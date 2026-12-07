@@ -150,6 +150,19 @@ h2:first-child{margin-top:4px}
 .fl li{padding:9px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:10px;font-size:15px}
 .fl li:first-child{border-top:0}
 .fl b{color:var(--ac);font-weight:650;white-space:nowrap}
+.fl li.hl{background:var(--acs);border-radius:8px;padding-left:8px;padding-right:8px}
+.cal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:12px;margin:6px 0 10px}
+.mo{background:var(--sf);border:1px solid var(--line);border-radius:12px;padding:10px 10px 8px}
+.mo b{display:block;font-size:14.5px;font-weight:650;margin:0 4px 6px;text-transform:capitalize}
+.gd{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;text-align:center}
+.gd i{font-style:normal;font-size:11.5px;color:var(--mut);font-weight:600;padding-bottom:2px}
+.gd span,.gd button{aspect-ratio:1;display:grid;place-items:center;border-radius:8px;font-size:13.5px;font-variant-numeric:tabular-nums;border:0;background:transparent;color:var(--ink);font-family:inherit;padding:0}
+.gd .ps{color:var(--mut);opacity:.5}
+.gd .td{outline:1.5px solid var(--ac);font-weight:700}
+.gd button{cursor:pointer;font-weight:700;color:#fff;background:var(--ac)}
+.gd button.es{background:light-dark(#2366b5,#7fb0ef);color:light-dark(#fff,#0d1315)}
+.lgd{display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--mut);margin:0 0 6px}
+.lgd s{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:4px;text-decoration:none;vertical-align:-1px}
 .arc a{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
 .arc a span{color:var(--mut);font-size:14px;text-align:right}
 </style>
@@ -189,6 +202,21 @@ function item(n){
 }
 function figs(a){return Array.isArray(a)&&a.length?`<div class="figs">${a.map(f=>`<div><b>${esc(f.v)}${f.u?`<small>${esc(f.u)}</small>`:''}</b><span>${esc(f.t)}</span></div>`).join('')}</div>`:''}
 
+function calendar(C){
+  const f=/^(\d{4})-(\d{2})-(\d{2})$/.exec(data.fecha||'');if(!f)return '';
+  const Y=+f[1],M0=+f[2]-1,D=+f[3];
+  const ev={};C.forEach(c=>{if(/^\d{4}-\d{2}-\d{2}$/.test(c.fecha||'')){(ev[c.fecha]=ev[c.fecha]||[]).push(c)}});
+  const months=[[Y,M0]];const nx=M0===11?[Y+1,0]:[Y,M0+1];
+  if(Object.keys(ev).some(k=>k.startsWith(nx[0]+'-'+String(nx[1]+1).padStart(2,'0'))))months.push(nx);
+  const pad=n=>String(n).padStart(2,'0');
+  const one=([y,m])=>{const first=(new Date(y,m,1).getDay()+6)%7,days=new Date(y,m+1,0).getDate();
+    let g=['L','M','X','J','V','S','D'].map(w=>`<i>${w}</i>`).join('')+'<span></span>'.repeat(first);
+    for(let d=1;d<=days;d++){const k=`${y}-${pad(m+1)}-${pad(d)}`,e=ev[k],today=y===Y&&m===M0&&d===D,past=y===Y&&m===M0&&d<D;
+      g+=e?`<button type="button" class="${e.some(x=>x.ambito==='estatal'||x.ambito==='ccaa')?'es':''}${today?' td':''}" data-cal="${k}" aria-label="${d}: ${esc(e.map(x=>x.t).join('; '))}">${d}</button>`:`<span class="${today?'td':past?'ps':''}">${d}</span>`}
+    return `<div class="mo"><b>${new Date(y,m,1).toLocaleString('es-ES',{month:'long'})} ${y}</b><div class="gd">${g}</div></div>`};
+  return `<div class="lgd"><span><s style="background:var(--ac)"></s>Europa e internacional</span><span><s style="background:light-dark(#2366b5,#7fb0ef)"></s>España y CCAA</span><span><s style="outline:1.5px solid var(--ac)"></s>Hoy</span></div><div class="cal">${months.map(one).join('')}</div>`;
+}
+
 function vActualidad(){
   const list=(data.actualidad||[]);
   const ok=n=>ambito==='todo'||n.ambito===ambito;
@@ -210,8 +238,8 @@ function vActualidad(){
     ${P.regla?`<p class="rule">${esc(P.regla)}</p>`:''}
     ${P.url?`<p class="note">Fuente: ${link(P.fuente||'Faus Moliner',P.url)}</p>`:''}</div>`;
   }
-  const C=(data.calendario||[]).filter(c=>ambito==='todo'||!c.ambito||c.ambito===ambito);
-  if(C.length)s+=`<h2>Próximas fechas</h2><ul class="fl">${C.map(c=>`<li><b>${fmtd(c.fecha)}</b><span>${c.url?link(c.t,c.url):esc(c.t)}</span></li>`).join('')}</ul>`;
+  const C=(data.calendario||[]).filter(c=>ambito==='todo'||!c.ambito||c.ambito===ambito).slice().sort((a,b)=>String(a.fecha).localeCompare(String(b.fecha)));
+  if(C.length)s+=`<h2>Calendario</h2><p class="sub">Fechas importantes: reuniones, plazos y entradas en vigor. Toca un día marcado para ver su evento.</p>`+calendar(C)+`<ul class="fl">${C.map(c=>`<li id="c-${esc(c.fecha)}"><b>${fmtd(c.fecha)}</b><span>${c.url?link(c.t,c.url):esc(c.t)}${c.ambito?` <span class="tag">${esc(AMB[c.ambito]||c.ambito)}</span>`:''}</span></li>`).join('')}</ul>`;
   return s;
 }
 
@@ -317,6 +345,7 @@ $('#tab-global').addEventListener('click',()=>{tab='global';setHash('global');re
 $('#view').addEventListener('change',e=>{view=e.target.value;tab='sector';try{localStorage.setItem('pd-view',view)}catch(_){};setHash(view);render();scrollTo(0,0)});
 $('#main').addEventListener('click',e=>{
   const b=e.target.closest('[data-amb]');if(b){ambito=b.dataset.amb;render();return}
+  const c=e.target.closest('[data-cal]');if(c){document.querySelectorAll('.fl li.hl').forEach(x=>x.classList.remove('hl'));const li=document.getElementById('c-'+c.dataset.cal);if(li){li.classList.add('hl');li.scrollIntoView({behavior:'smooth',block:'center'})}return}
   const q=e.target.closest('[data-q]');if(q){const t=document.getElementById('q-'+q.dataset.q.replace(' ','-'));if(t)t.scrollIntoView({behavior:'smooth'})}
 });
 window.addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(k==='archivo'){tab='archivo'}else if(k==='global'){tab='global'}else if(['actualidad','farmacos','mercados','ensayos'].includes(k)){tab='sector';view=k}render()});

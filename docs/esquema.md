@@ -44,6 +44,8 @@ Reglas generales
     "publicadas": ["1. Transparencia y sanciones (STS 1198/2026)", "…"]   // lista acumulada
   },
   "calendario": [ {"fecha": "2026-12-15", "t": "Reunión del HTACG", "ambito": "europeo", "url": "https://…"} ],
+                                                       // fechas importantes de las próximas semanas (CCAA, Estado, UE, internacional), siempre con ambito:
+                                                       // la app las pinta en un calendario mensual (mes en curso y el siguiente si tiene fechas) y en lista
   "aprobaciones": [                                    // aprobaciones y decisiones FDA/EMA/CHMP desde la edición anterior
     {"titulo": "La FDA aprueba …", "medio": "FDA", "fecha": "2026-12-08", "url": "https://…", "texto": "…", "alerta": true}
   ],
