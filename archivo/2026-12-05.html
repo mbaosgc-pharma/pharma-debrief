@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Pharma Debrief">
+<meta name="theme-color" content="#0e7c86">
+<meta http-equiv="Cache-Control" content="no-cache">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../icons/icon-192.png">
+<style>
+.top{padding-top:calc(26px + env(safe-area-inset-top,0px))!important}
+.wrap{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+body{padding-bottom:env(safe-area-inset-bottom,0px)}
+.nav a.arc{background:#fff;color:#0e7c86}
+.old{background:#fff6e0;color:#6b4a00;font-size:14.5px;padding:10px max(5vw,16px);text-align:center}
+.old a{color:#0a5e66;font-weight:600}
+</style>
+<title>Pharma Debrief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE work: calm executive morning brief, read on a phone
+   IDEA a pharmacy leaflet / clinical report: soft teal header band, colour-coded therapeutic-style categories, calendar leaves for dates
+   PICTURE key-figures strip + month calendar with marked events + tear-off date leaves
+   COLOUR teal #0e7c86 dominant, clinical blue #2366b5 support, mint #e8f6f3 fields, coral #e8664f accent only for "por qué importa"
+   TYPE Figtree (soft humanist sans) 600 titles, 400 text
+   LAYOUT one column up to 1080px; figures 4-up; calendar beside agenda list on wide, stacked on phone */
+:root{color-scheme:light dark;--bg:light-dark(#f7fbfb,#0c1a1d);--card:light-dark(#fff,#132529);--ink:light-dark(#16323a,#e4f1f2);--mut:light-dark(#5b7178,#9db5ba);--line:light-dark(#dcebec,#22393e);--teal:light-dark(#0e7c86,#4fc3c9);--teal2:light-dark(#0a5e66,#7fd6da);--blue:light-dark(#2366b5,#7fb0ef);--mint:light-dark(#e6f5f2,#16302f);--green:light-dark(#2f9468,#6fd3a3);--slate:light-dark(#4d6680,#a9bdd3);--coral:light-dark(#d9573f,#ff9a83);--amber:light-dark(#b7791f,#f2c46d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,"Segoe UI",Helvetica,Arial,sans-serif;overflow-x:clip}
+a{color:var(--teal);text-underline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,16px)}
+.sec{padding-top:26px;padding-bottom:8px}
+.hd{display:flex;align-items:center;gap:12px;margin:0 0 14px}
+.ic{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:#fff}
+.ic svg{width:20px;height:20px}
+.hd h2{font-weight:650;font-size:24px;line-height:1.15;margin:0;letter-spacing:-.01em}
+.hd p{margin:0;color:var(--mut);font-size:14.5px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body><div class="old">Edición archivada del sábado 5 de diciembre de 2026. <a href="../">Ver la última edición</a></div>
+
+<style>
+.top{background:linear-gradient(135deg,#0e7c86,#2366b5);color:#fff;padding:26px 0 0}
+.top h1{font-weight:700;font-size:clamp(34px,6.4vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0}
+.top h1 span{font-weight:400;opacity:.85}
+.ed{margin-top:8px;font-size:15.5px;opacity:.92}
+.ed b{font-weight:600}
+.nav{display:flex;gap:8px;overflow-x:auto;padding:18px 0 16px;scrollbar-width:none}
+.nav a{flex:none;color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.14);min-height:40px}
+.nav a:hover,.nav a:focus-visible{background:#fff;color:#0e7c86;outline:none}
+</style>
+<header class="top">
+  <div class="wrap">
+    <h1>Pharma Debrief <span>· pharma &amp; biotech</span></h1>
+    <div class="ed"><b>Sábado 5 de diciembre de 2026</b> — Edición semanal, semana del 30 nov al 4 dic</div>
+    <nav class="nav" aria-label="Secciones"><a href="#cifras">Cifras</a><a href="#esencial">Lo esencial</a><a href="#agenda">Calendario</a><a href="#ue">Regulación UE</a><a href="#nacional">Política nacional</a><a href="#industria">Industria</a><a href="#radar">Radar</a><a href="#pildora">Píldora jurídica</a><a class="arc" href="./">Ediciones anteriores</a></nav>
+  </div>
+</header>
+
+<style>
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:-1px;padding-top:20px}
+.fg{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.fg .v{font-size:clamp(26px,4.2vw,34px);font-weight:700;line-height:1.05;color:var(--teal);white-space:nowrap}
+.fg .v small{font-size:.5em;font-weight:600;color:var(--mut);margin-left:4px}
+.fg p{margin:6px 0 0;font-size:14px;line-height:1.4;color:var(--mut)}
+@media(max-width:760px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="wrap" id="cifras" aria-label="La semana en cifras">
+  <div class="figs">
+    <div class="fg"><div class="v">180<small>días</small></div><p>Nuevo plazo general de autorización nacional (antes 210)</p></div>
+    <div class="fg"><div class="v">5<small>JCA</small></div><p>Evaluaciones clínicas conjuntas suspendidas a 1 de diciembre</p></div>
+    <div class="fg"><div class="v">12<small>meses</small></div><p>Preaviso obligatorio antes de retirar un medicamento</p></div>
+    <div class="fg"><div class="v">58,2<small>%</small></div><p>Gasto sanitario en atención curativa en España (UE: 53,3%)</p></div>
+  </div>
+</section>
+
+<style>
+.ess{display:grid;gap:14px}
+.it{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;border-left:6px solid var(--c)}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);padding:4px 10px;border-radius:999px}
+.dt{font-size:13.5px;color:var(--mut);margin-left:8px}
+.it h3{font-weight:650;font-size:20px;line-height:1.25;margin:10px 0 8px;text-wrap:balance}
+.it p{margin:0 0 9px;max-width:72ch}
+.why{background:color-mix(in srgb,var(--coral) 9%,transparent);border-radius:12px;padding:10px 14px;font-weight:500}
+.why b{color:var(--coral)}
+.lk{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin-top:8px;font-weight:600}
+</style>
+<section class="wrap sec" id="esencial">
+  <div class="hd"><div class="ic" style="background:var(--coral)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></div><div><h2>Lo esencial de la semana</h2><p>Tres asuntos que marcan agenda para la industria</p></div></div>
+  <div class="ess">
+    <article class="it" style="--c:var(--blue)">
+      <span class="chip">Regulación UE</span><span class="dt">3–4 dic</span>
+      <h3>La reforma farmacéutica europea ya está en el Diario Oficial: primeras disposiciones el 23 de diciembre</h3>
+      <p>Publicado el paquete, arranca la fase de aplicación, escalonada hasta diciembre de 2028. Para la industria: cuatro años adicionales de protección de datos por una nueva indicación con beneficio clínico considerable; posible pérdida de protección comercial en un país si durante tres años no se tramita precio, financiación o comercialización sin justificación; dos años para llevar al mercado una nueva indicación pediátrica; preaviso de 12 meses para retiradas, con traspaso a otro fabricante; el plazo general de autorización nacional baja de 210 a 180 días; y la financiación pública recibida deberá declararse en 30 días tras la autorización, con auditoría externa.</p>
+      <p>Desde el 23 de diciembre se aplican tres piezas, según la AEMPS: entornos de pruebas regulatorios (sandboxes), incentivos frente a la resistencia antimicrobiana (bono transferible de exclusividad de datos y compra conjunta voluntaria) y, seis meses después, la notificación anticipada y los planes de prevención de desabastecimientos.</p>
+      <p class="why"><b>Por qué importa.</b> Cambia el cálculo de exclusividades, obliga a planificar el lanzamiento país a país y añade obligaciones de suministro y de transparencia sobre fondos públicos.</p>
+      <div class="lk"><a href="https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/las-farmacias-dispensaran-medicamentos-devueltos-otras-novedades-de-la-reforma-farmaceutica-europea/367703_0.html">Redacción Médica: 16 novedades</a><a href="https://diariofarma.com/2026/12/03/la-aemps-da-la-bienvenida-a-la-reforma-farmaceutica-y-anuncia-tres-medidas-clave-para-diciembre">Diariofarma: medidas AEMPS</a><a href="https://diariofarma.com/2026/12/03/bruselas-celebra-la-publicacion-de-la-reforma-farmaceutica-y-abre-la-etapa-de-aplicacion">Diariofarma: Bruselas</a></div>
+    </article>
+    <article class="it" style="--c:var(--teal)">
+      <span class="chip">Acceso / HTA</span><span class="dt">4 dic</span>
+      <h3>Las exigencias documentales de las JCA ya han provocado la suspensión de cuatro evaluaciones</h3>
+      <p>Las evaluaciones clínicas conjuntas (JCA) del Reglamento europeo de HTA, en vigor desde enero de 2025, endurecen el listón. A 1 de diciembre había cinco suspendidas, seis informes publicados y 19 en curso. Cuatro suspensiones se deben a dosieres deficientes: búsquedas de evidencia incompletas, selección de estudios mal justificada, comparaciones indirectas limitadas y falta de datos de validez; la quinta, a una solicitud de autorización retirada. Llegan de media unos once meses después de la validación por la EMA y no se esperan reanudaciones a corto plazo. No bloquean la autorización: sintilimab obtuvo opinión positiva del CHMP igualmente. En paralelo, la AEMPS completó el piloto nacional de PICO.</p>
+      <p class="why"><b>Por qué importa.</b> El dosier JCA pasa a ser un riesgo crítico para el calendario de acceso; los Estados pueden además pedir documentación directamente.</p>
+      <div class="lk"><a href="https://diariofarma.com/2026/12/04/las-exigencias-documentales-de-las-jca-provocan-ya-la-suspension-de-cuatro-evaluaciones">Diariofarma: suspensiones JCA</a><a href="https://diariofarma.com/2026/12/03/la-aemps-completa-el-piloto-nacional-de-pico-para-aplicar-el-reglamento-europeo-de-ets">Diariofarma: piloto PICO</a></div>
+    </article>
+    <article class="it" style="--c:var(--slate)">
+      <span class="chip">Política nacional</span><span class="dt">3–4 dic</span>
+      <h3>Del 29-N al relevo en Sanidad: el calendario para nombrar al sucesor de Mónica García</h3>
+      <p>Las Cortes se constituyen el 23 de diciembre; después llegará la ronda de consultas del Jefe del Estado. PP y Vox han iniciado contactos sobre el reparto de la cartera de Sanidad, que Feijóo sitúa entre sus prioridades. El Ministerio en funciones aplaza decisiones: Infecciosas se prorroga hasta el 3 de marzo y la Agencia Estatal de Salud Pública sigue sin arrancar porque las comunidades del PP no acudieron a dos convocatorias de su Consejo Rector. Los sindicatos médicos piden al nuevo Gobierno un estatuto y una mesa de negociación propios.</p>
+      <p class="why"><b>Por qué importa.</b> Cambio de interlocutor en Sanidad y expedientes en pausa hasta que haya Gobierno: conviene revisar qué trámites dependen de una firma ministerial.</p>
+      <div class="lk"><a href="https://gacetamedica.com/politica/calendario-nombramiento-nuevo-ministro-sanidad-29n/">Gaceta Médica: calendario</a><a href="https://gacetamedica.com/politica/pp-vox-primeros-contactos-sanidad-feijoo/">Gaceta Médica: PP y Vox</a><a href="https://www.redaccionmedica.com/politica/ministerio-sanidad/20261204/la-falta-de-un-consejo-rector-retrasa-el-despliegue-la-agencia-salud-publica/367807_0.html">Redacción Médica: Agencia de Salud Pública</a></div>
+    </article>
+  </div>
+</section>
+
+<style>
+.cal{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:18px;align-items:start}
+.mo{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.mo h3{margin:0;background:var(--teal);color:#fff;font-weight:650;font-size:17px;padding:12px 16px;display:flex;justify-content:space-between}
+.mo h3 span{font-weight:400;opacity:.85}
+.gr{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;padding:12px}
+.gr .w{font-size:12.5px;color:var(--mut);text-align:center;font-weight:600;padding-bottom:4px}
+.gr .d{aspect-ratio:1;display:grid;place-items:center;border-radius:10px;font-size:14.5px;font-variant-numeric:tabular-nums;position:relative}
+.gr .d.past{color:var(--mut);opacity:.55}
+.gr .d.today{outline:2px solid var(--teal);font-weight:700}
+.gr .d.ev{background:var(--teal);color:#fff;font-weight:700;cursor:pointer}
+.gr .d.ev.k2{background:var(--blue)}
+.gr .d.ev::after{content:"";position:absolute;bottom:5px;width:4px;height:4px;border-radius:50%;background:#fff}
+.lg{display:flex;gap:14px;flex-wrap:wrap;padding:0 14px 12px;font-size:13px;color:var(--mut)}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.evs{display:grid;gap:10px}
+.evc{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;align-items:start}
+.leaf{border-radius:10px;overflow:hidden;text-align:center;border:1px solid var(--line);background:var(--card)}
+.leaf b{display:block;background:var(--c,var(--teal));color:#fff;font-size:12px;font-weight:600;padding:3px 0;text-transform:lowercase}
+.leaf span{display:block;font-size:24px;font-weight:700;line-height:1.3;padding:2px 0 3px;color:var(--ink)}
+.leaf span.y{font-size:16px;line-height:1.95}
+.evc strong{display:block;font-weight:650;font-size:16.5px;line-height:1.3}
+.evc p{margin:3px 0 0;font-size:14.5px;color:var(--mut)}
+.evc.hl{outline:2px solid var(--teal)}
+.later{margin:18px 0 0;font-weight:650;font-size:16px}
+@media(max-width:760px){.cal{grid-template-columns:1fr}.mo{max-width:420px}}
+</style>
+<section class="wrap sec" id="agenda">
+  <div class="hd"><div class="ic" style="background:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></div><div><h2>Calendario</h2><p>Lo que viene: reuniones, plazos y entradas en vigor</p></div></div>
+  <div class="cal">
+    <div class="mo">
+      <h3>Diciembre <span>2026</span></h3>
+      <div class="gr" id="grid"></div>
+      <div class="lg"><span><i style="background:var(--teal)"></i>Europa</span><span><i style="background:var(--blue)"></i>España</span><span><i style="outline:2px solid var(--teal)"></i>Hoy</span></div>
+    </div>
+    <div class="evs">
+      <div class="evc" id="e7"><div class="leaf"><b>lun</b><span>7</span></div><div><strong>Última Comisión de Salud Pública del Parlamento Europeo en 2026</strong><p>Reparto de fondos EU4Health 2026, con malestar por el recorte de 1.000 millones; VIH y sida en agenda. <a href="https://www.redaccionmedica.com/politica/internacional/20261204/europa-cerrara-el-lunes-su-ano-sanitario-con-reparto-de-fondos-europeos-la-lucha-contra-vih/367784_0.html">Fuente</a></p></div></div>
+      <div class="evc" id="e8"><div class="leaf"><b>mar</b><span>8</span></div><div><strong>Plazo de enmiendas a los informes presupuestarios de la Comisión y agencias</strong><p>Parlamento Europeo, tras la reunión del lunes.</p></div></div>
+      <div class="evc" id="e23"><div class="leaf" style="--c:var(--blue)"><b>mié</b><span>23</span></div><div><strong>Constitución de las Cortes y primeras disposiciones de la reforma farmacéutica</strong><p>Arranca el proceso de investidura. En la UE se aplican los sandboxes regulatorios y los incentivos antimicrobianos.</p></div></div>
+    </div>
+  </div>
+  <p class="later">Más adelante</p>
+  <div class="evs" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:10px">
+    <div class="evc"><div class="leaf"><b>ene 27</b><span>31</span></div><div><strong>Cierre de la consulta sobre el bono transferible de exclusividad</strong><p>Incentivo para antimicrobianos prioritarios.</p></div></div>
+    <div class="evc"><div class="leaf" style="--c:var(--blue)"><b>mar 27</b><span>3</span></div><div><strong>Nuevo plazo para la especialidad de Infecciosas</strong><p>Lo resolverá el próximo Gobierno.</p></div></div>
+    <div class="evc"><div class="leaf"><b>jun 27</b><span class="y">aprox.</span></div><div><strong>Notificación anticipada y planes antidesabastecimiento</strong><p>Seis meses tras la entrada en vigor: aviso hasta con seis meses de antelación ante interrupciones de más de dos semanas.</p></div></div>
+    <div class="evc"><div class="leaf"><b>dic</b><span class="y">2028</span></div><div><strong>Aplicación general de la reforma farmacéutica</strong><p>Incluye el prospecto electrónico, híbrido papel y digital por defecto.</p></div></div>
+  </div>
+</section>
+
+<style>
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.n{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;border-top:4px solid var(--c)}
+.meta{font-size:13px;color:var(--mut);margin-bottom:4px}
+.meta b{color:var(--c);font-weight:600}
+.n h3{font-weight:650;font-size:16.5px;line-height:1.32;margin:0 0 6px}
+.n h3 a{color:var(--ink);text-decoration:none}
+.n h3 a:hover{color:var(--teal);text-decoration:underline}
+.n p{margin:0;font-size:15px;color:color-mix(in srgb,var(--ink) 85%,var(--mut))}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+</style>
+<section class="wrap sec" id="ue" style="--c:var(--blue)">
+  <div class="hd"><div class="ic" style="background:var(--blue)"><svg viewBox="0 0 24 24" fill="currentColor"><g id="st"><circle cx="12" cy="4.5" r="1.4"/></g><use href="#st" transform="rotate(45 12 12)"/><use href="#st" transform="rotate(90 12 12)"/><use href="#st" transform="rotate(135 12 12)"/><use href="#st" transform="rotate(180 12 12)"/><use href="#st" transform="rotate(225 12 12)"/><use href="#st" transform="rotate(270 12 12)"/><use href="#st" transform="rotate(315 12 12)"/></svg></div><div><h2>Regulación UE</h2></div></div>
+  <div class="grid">
+    <div class="n"><div class="meta"><b>Redacción Médica</b> · 4 dic</div><h3><a href="https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/europa-pone-fecha-la-obligacion-del-prospecto-electronico-para-los-medicamentos/367698_0.html">Europa pone fecha a la obligación del prospecto electrónico</a></h3><p>Regla general híbrida: papel más versión digital. Los Estados pueden optar por solo digital, pero entonces el laboratorio debe entregar copia impresa gratuita si se pide. Envases con código legible digitalmente y versión electrónica también en inglés. Horizonte: diciembre de 2028.</p></div>
+    <div class="n"><div class="meta"><b>Diariofarma</b> · 4 dic</div><h3><a href="https://diariofarma.com/2026/12/04/preavisos-y-control-de-comercio-paralelo-asi-afecta-la-norma-ue-a-farmacia-comunitaria">Preavisos y control de comercio paralelo: así afecta la norma UE</a></h3><p>Los titulares deberán avisar a la agencia nacional y a la EMA de ceses o interrupciones de suministro de más de dos semanas, hasta con seis meses de antelación, y tener planes de prevención. Los Estados podrán exigir a los mayoristas que informen de salidas de producto de su territorio.</p></div>
+    <div class="n"><div class="meta"><b>Diariofarma</b> · 4 dic</div><h3><a href="https://diariofarma.com/2026/12/04/la-eurocamara-avala-reformar-los-reglamentos-europeos-de-productos-sanitarios-e-in-vitro">La Eurocámara avala reformar los reglamentos de productos sanitarios e in vitro</a></h3><p>Paso adelante para revisar MDR e IVDR con el objetivo de agilizar el acceso al mercado. MedTech Europe apoya el voto, aunque pide varios ajustes al texto.</p></div>
+    <div class="n"><div class="meta"><b>Redacción Médica</b> · 2 dic</div><h3><a href="https://www.redaccionmedica.com/opinion/20261202/analisis-del-real-decreto-plan-estatal-de-preparacion-respuesta-frente-amenazas-graves-para-la-salud/367309_12.html">Análisis del Real Decreto del Plan Estatal de Preparación y Respuesta</a></h3><p>El RD 1072/2026 ordena la gobernanza, la coordinación y la movilización de recursos ante amenazas graves para la salud. Texto íntegro en <a href="https://gacetamedica.com/politica/consulta-real-decreto-emergencias-sanitarias-pdf/">Gaceta Médica</a>.</p></div>
+  </div>
+</section>
+
+<section class="wrap sec" id="nacional" style="--c:var(--slate)">
+  <div class="hd"><div class="ic" style="background:var(--slate)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 20h18M5 20V10M9.5 20V10M14.5 20V10M19 20V10M2.5 9.5 12 4l9.5 5.5z"/></svg></div><div><h2>Política nacional</h2></div></div>
+  <div class="grid">
+    <div class="n"><div class="meta"><b>Gaceta Médica</b> · 3 dic</div><h3><a href="https://gacetamedica.com/profesion/infecciosas-sanidad-prorrogara-decision-especialidad-proximo-gobierno/">Sanidad prorroga otros tres meses la decisión sobre la especialidad de Infecciosas</a></h3><p>El expediente para crear la especialidad MIR de Enfermedades Infecciosas se aplaza hasta el 3 de marzo; la SEIMC exige resolución.</p></div>
+    <div class="n"><div class="meta"><b>Infosalus</b> · 4 dic</div><h3><a href="https://www.infosalus.com/actualidad/noticia-fundacion-idis-reclama-nuevo-gobierno-historia-clinica-interoperable-todos-centros-sanitarios-20261204113514.html">La Fundación IDIS pide al nuevo Gobierno una historia clínica interoperable</a></h3><p>La sanidad privada sitúa la interoperabilidad de datos entre todos los centros como prioridad para la nueva legislatura.</p></div>
+    <div class="n"><div class="meta"><b>Diariofarma</b> · 3 dic</div><h3><a href="https://diariofarma.com/2026/12/03/espana-destina-el-582-de-su-gasto-sanitario-a-atencion-curativa-frente-al-53-de-la-ue">España destina el 58,2% de su gasto sanitario a atención curativa, frente al 53,3% de la UE</a></h3><p>Dato útil para argumentarios de acceso: más peso relativo de lo curativo que la media europea.</p></div>
+    <div class="n"><div class="meta"><b>Médicos y Pacientes</b> · 20 nov</div><h3><a href="https://www.medicosypacientes.com/articulo/la-omc-pide-un-nuevo-marco-regulatorio-de-la-publicidad-sanitaria-para-reforzar-la-proteccion-de-los-pacientes/">La OMC pide un nuevo marco regulatorio de la publicidad sanitaria</a></h3><p>La organización colegial reclama endurecer la regulación de la publicidad sanitaria para proteger a los pacientes; tema a vigilar en la próxima legislatura.</p></div>
+  </div>
+</section>
+
+<section class="wrap sec" id="industria" style="--c:var(--green)">
+  <div class="hd"><div class="ic" style="background:var(--green)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5.5 9.5A1.6 1.6 0 0 0 5.9 21h12.2a1.6 1.6 0 0 0 1.4-2.5L14 9V3M7.5 15h9"/></svg></div><div><h2>Industria y mercado</h2></div></div>
+  <div class="grid">
+    <div class="n"><div class="meta"><b>Redacción Médica</b> · 4 dic</div><h3><a href="https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/un-estudio-sobre-mounjaro-confirma-una-perdida-media-de-kg-los-seis-meses-en-pacientes-con-obesidad/367550_0.html">Un estudio sobre Mounjaro confirma una pérdida media de 14 kg a los seis meses</a></h3><p>Datos de tirzepatida en pacientes con obesidad a seis meses; refuerza el relato de valor del segmento GLP-1/GIP.</p></div>
+    <div class="n"><div class="meta"><b>Redacción Médica</b> · 4 dic</div><h3><a href="https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/la-industria-farmaceutica-espanola-se-lanza-por-el-talento-joven-con-un-triple-plan-mas-alla-del-sueldo/367751_0.html">La industria farmacéutica española se lanza por el talento joven</a></h3><p>Flexibilidad horaria y beneficios sociales (98% de las compañías), teletrabajo (89%), formación digital e IA (96%); casi dos de cada tres empresas convierten prácticas en contratos indefinidos.</p></div>
+    <div class="n"><div class="meta"><b>Gaceta Médica</b> · 4 dic</div><h3><a href="https://gacetamedica.com/investigacion/rsc/msd-ciencia-compromiso-responsabilidad-construir-reputacion-impacto/">MSD presenta su Informe de Impacto 2025/2026</a></h3><p>Dentro de la serie de reputación corporativa, junto a <a href="https://gacetamedica.com/investigacion/rsc/rovi-compromiso-climatico-eficiencia-energetica-adaptacion-plantas-reputacion-corporativa/">ROVI y su plan climático</a> en plantas.</p></div>
+    <div class="n"><div class="meta"><b>Diariofarma</b> · 4 dic</div><h3><a href="https://diariofarma.com/2026/12/04/la-red-unicas-arranca-en-cataluna-para-compartir-datos-ee-rr-pediatricas">La Red Únicas arranca en Cataluña para compartir datos de enfermedades raras pediátricas</a></h3><p>Infraestructura de datos relevante para desarrollo y evidencia en huérfanos pediátricos.</p></div>
+  </div>
+</section>
+
+<style>
+.warn{display:flex;gap:10px;align-items:flex-start;background:color-mix(in srgb,var(--amber) 12%,transparent);border-radius:12px;padding:10px 14px;font-size:14.5px;margin:0 0 12px}
+.warn b{color:var(--amber)}
+</style>
+<section class="wrap sec" id="radar" style="--c:var(--amber)">
+  <div class="hd"><div class="ic" style="background:var(--amber)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg></div><div><h2>Radar</h2></div></div>
+  <p class="warn"><span><b>PR Noticias.</b> Medio de tono sensacionalista: útil como termómetro de relato, no como fuente. Contrastar antes de usar.</span></p>
+  <div class="grid">
+    <div class="n"><div class="meta"><b>PR Noticias</b> · 1 dic</div><h3><a href="https://prnoticias.com/2026/12/01/china-a-la-cabeza-del-liderazgo-farmaceutico/">China, a la cabeza del liderazgo farmacéutico</a></h3><p>Sostiene que China ya concentra el 22,5% de los ensayos clínicos citados y amenaza la posición europea en innovación.</p></div>
+    <div class="n"><div class="meta"><b>PR Noticias</b> · 3 dic</div><h3><a href="https://prnoticias.com/2026/12/03/europa-busca-blindar-su-soberania-sanitaria-con-innovacion-biomedica-e-inteligencia-artificial/">Europa busca blindar su soberanía sanitaria con innovación biomédica e IA</a></h3><p>Relato de autonomía estratégica: menos dependencia exterior en el suministro de medicamentos.</p></div>
+  </div>
+</section>
+
+<style>
+.pil{background:#0b3f47;color:#eaf7f6;padding:28px 0 30px;margin-top:26px}
+.pil .hd h2{color:#fff}
+.pil .hd p{color:#a9d6d4}
+.pil .q{font-weight:600;font-size:clamp(20px,3.4vw,25px);line-height:1.28;margin:4px 0 18px;max-width:40ch;text-wrap:balance}
+.pg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pg div{background:rgba(255,255,255,.06);border-radius:14px;padding:14px 16px}
+.pg h4{margin:0 0 4px;font-size:15px;font-weight:650;color:#7fe0d4}
+.pg p{margin:0;font-size:15px}
+.rule{margin:14px 0 0;padding:14px 16px;border-radius:14px;background:#7fe0d4;color:#0b3f47;font-weight:600}
+.pil a{color:#7fe0d4}
+.pil .src{font-size:14px;margin-top:12px;color:#a9d6d4}
+@media(max-width:760px){.pg{grid-template-columns:1fr}}
+</style>
+<section class="pil" id="pildora">
+  <div class="wrap">
+    <div class="hd"><div class="ic" style="background:#13707a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2.5 6a3 3 0 0 0 5 0zM20 7l-2.5 6a3 3 0 0 0 5 0z"/></svg></div><div><h2>Píldora jurídica</h2><p>Nº 1 · Transparencia</p></div></div>
+    <p class="q">¿Puede un laboratorio impedir que se publique una sanción alegando daño a su reputación?</p>
+    <div class="pg">
+      <div><h4>El caso</h4><p>Alguien pidió a la Generalitat los datos de sanciones a residencias de mayores. El TSJ de Cataluña ocultó la identidad de las sancionadas por riesgo reputacional y perjuicio económico. La Generalitat recurrió en casación.</p></div>
+      <div><h4>Qué dice el Supremo</h4><p>STS 1198/2026, de 28 de octubre: estima el recurso. El límite de "intereses económicos y comerciales" de la Ley de Transparencia (art. 14.1.h) protege posiciones competitivas o negociadoras legítimas, no la imagen. Hay que acreditar un perjuicio concreto, real o razonablemente previsible, y ponderarlo con el interés público.</p></div>
+      <div><h4>Doctrina fijada</h4><p>Las sanciones administrativas firmes a personas jurídicas son, por regla general, información accesible.</p></div>
+      <div><h4>Para la industria</h4><p>Aunque la norma sectorial solo obliga a publicar sanciones graves y muy graves, las leves pueden pedirse por transparencia. Para oponerse habrá que probar un daño específico; el argumento genérico de imagen no basta.</p></div>
+      <div><h4>Concepto clave: casación y doctrina</h4><p>El Supremo admite un recurso de casación cuando aprecia "interés casacional objetivo" y, al resolverlo, fija doctrina: una interpretación que complementa la ley y que, en la práctica, los tribunales inferiores aplican en casos similares. Por eso una sola sentencia puede cambiar la práctica de todo un sector.</p></div>
+      <div><h4>Cómo leer una sentencia</h4><p>Busca tres cosas: la cuestión que el auto de admisión declaró de interés casacional, el fundamento de derecho que le da respuesta (ahí está la doctrina) y el fallo. Lo demás es contexto.</p></div>
+    </div>
+    <p class="rule">Regla para recordar: la transparencia es la regla; el límite comercial es la excepción, y la carga de probar el perjuicio recae en quien la invoca.</p>
+    <p class="src">Fuente: <a href="https://faus-moliner.com/que-debe-entenderse-por-intereses-economicos-y-comerciales-a-efectos-de-limitar-el-acceso-a-la-informacion-publica/">Faus Moliner, cápsula del 24 nov 2026</a></p>
+  </div>
+</section>
+
+<style>
+.foot{padding-top:22px;padding-bottom:40px;font-size:14px;color:var(--mut)}
+.foot p{margin:0 0 8px;max-width:80ch}
+.foot b{color:var(--ink);font-weight:600}
+</style>
+<footer class="wrap foot">
+  <p><b>Píldoras publicadas:</b> 1. Transparencia y sanciones (STS 1198/2026).</p>
+  <p><b>Fuentes revisadas:</b> Redacción Médica, Diariofarma, Gaceta Médica, Médicos y Pacientes, Infosalus, PR Noticias, Faus Moliner. Diario Médico no permite la consulta automática y no se incluye en esta edición.</p>
+  <p>Próxima edición: lunes 7 de diciembre, 8:00.</p>
+</footer>
+
+<script>
+{
+  const Y=2026,M=11,TODAY=5;
+  const EV={7:'k1',8:'k1',23:'k2'};
+  const g=document.getElementById('grid');
+  const wd=['L','M','X','J','V','S','D'];
+  const first=(new Date(Y,M,1).getDay()+6)%7;
+  const days=new Date(Y,M+1,0).getDate();
+  let h=wd.map(w=>'<div class="w">'+w+'</div>').join('');
+  for(let i=0;i<first;i++)h+='<div></div>';
+  for(let d=1;d<=days;d++){
+    let c='d';
+    if(EV[d])c+=' ev'+(EV[d]==='k2'?' k2':'');
+    else if(d<TODAY)c+=' past';
+    if(d===TODAY)c+=' today';
+    h+='<div class="'+c+'" data-d="'+d+'"'+(EV[d]?' role="button" tabindex="0" aria-label="Ver evento del '+d+'"':'')+'>'+d+'</div>';
+  }
+  g.innerHTML=h;
+  const go=d=>{const e=document.getElementById('e'+d);if(!e)return;document.querySelectorAll('.evc.hl').forEach(x=>x.classList.remove('hl'));e.classList.add('hl');e.scrollIntoView({behavior:'smooth',block:'nearest'});};
+  g.addEventListener('click',e=>{const t=e.target.closest('.d.ev');if(t)go(t.dataset.d);});
+  g.addEventListener('keydown',e=>{const t=e.target.closest('.d.ev');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();go(t.dataset.d);}});
+}
+</script>
+</body>
+</html>
