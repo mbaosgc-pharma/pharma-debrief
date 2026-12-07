@@ -191,7 +191,10 @@ function vActualidad(){
   const list=(data.actualidad||[]);
   const ok=n=>ambito==='todo'||n.ambito===ambito;
   const ess=(data.resumen||[]);
-  let s=`<h2>Lo esencial</h2>`;
+  let s='';
+  const W=data.semana||[];
+  if(W.length)s+=`<h2>Balance de la semana</h2><ul class="ess">${W.map(r=>`<li>${r.alerta?WARN:''}${r.url?link(r.t,r.url):esc(r.t)}${r.x?`<div style="font-weight:400;color:var(--mut);font-size:14.5px;margin-top:2px">${esc(r.x)}</div>`:''}</li>`).join('')}</ul>`;
+  s+=`<h2>Lo esencial</h2>`;
   s+=ess.length?`<ul class="ess">${ess.map(r=>`<li>${r.alerta?WARN:''}${r.url?link(r.t,r.url):esc(r.t)}</li>`).join('')}</ul>`:'';
   s+=figs(data.cifras);
   s+=`<h2>Actualidad</h2><div class="chips" role="group" aria-label="Ámbito">${['todo','ccaa','estatal','europeo','internacional'].map(k=>`<button type="button" data-amb="${k}" aria-pressed="${ambito===k}">${k==='todo'?'Todo':AMB[k]}</button>`).join('')}</div>`;

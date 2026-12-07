@@ -36,6 +36,8 @@ def validate(d, kind="edicion"):
         errs.append("edición: etiqueta debe ser como 'Martes 8 de diciembre de 2026'")
     for i, r in enumerate(d.get("resumen", [])):
         _req(r, ["t"], f"resumen[{i}]", errs); _url(r.get("url"), f"resumen[{i}]", errs)
+    for i, r in enumerate(d.get("semana", [])):
+        _req(r, ["t"], f"semana[{i}]", errs); _url(r.get("url"), f"semana[{i}]", errs)
     for sec in ["actualidad", "aprobaciones", "global"]:
         for i, n in enumerate(d.get(sec, [])):
             _req(n, ["titulo", "url", "medio"], f"{sec}[{i}]", errs)

@@ -16,6 +16,9 @@ Reglas generales
   "resumen": [                                         // Lo esencial: 3–5 frases de una línea
     {"t": "La FDA aprueba … y …", "url": "https://…", "alerta": true}
   ],
+  "semana": [                                         // SOLO los viernes: balance de la semana, 5 puntos
+    {"t": "Titular del hecho de la semana", "x": "2–3 frases de contexto.", "url": "https://…", "alerta": false}
+  ],
   "cifras": [ {"v": "180", "u": "días", "t": "Nuevo plazo de autorización nacional (antes 210)"} ],   // 2–4
   "actualidad": [                                      // noticias + normas + jurisprudencia del día
     {
