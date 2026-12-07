@@ -3,6 +3,7 @@
 Cada edición es un fichero JSON. `tools/build.py` lo valida (con `tools/validate.py`) y genera la web app (`index.html`), la página para Claude (`dist/claude.html`) y la copia del archivo (`archivo/AAAA-MM-DD.json`). El diseño vive en `app/template.html`: **nunca se escribe HTML en la edición**, solo texto plano en estos campos.
 
 Reglas generales
+- Resúmenes SIEMPRE en "puntos": 2–4 bullets cortos (máx. ~20 palabras cada uno) con solo los datos clave: qué, quién, cifras, cuándo. Nada de párrafos: quien quiera más abre el enlace. "porque", "efecto" y "significa": una sola frase corta, y solo si aporta.
 - Todo en español, estilo ejecutivo, sin emoticonos. Textos con tus propias palabras (nunca párrafos copiados).
 - Fechas `AAAA-MM-DD`. URLs completas `https://…` al artículo (nunca a la portada). Nada inventado: si un dato no está verificado, se omite o va a `null`.
 - `alerta: true` (icono de aviso) solo en lo realmente importante: como mucho 3–4 por edición en total.
@@ -27,7 +28,7 @@ Reglas generales
       "tipo": "noticia",                               // noticia | norma (BOE/DOUE/boletines CCAA) | jurisprudencia
       "titulo": "Titular del medio (traducido si está en inglés)",
       "medio": "Diariofarma", "fecha": "2026-12-08", "url": "https://…",
-      "texto": "Resumen de 40–90 palabras.",
+      "puntos": ["Dato clave 1", "Dato clave 2", "Dato clave 3"],   // 2–4 bullets, solo lo esencial, máx. ~20 palabras cada uno
       "porque": "Opcional: impacto para un laboratorio, una frase.",
       "alerta": false,
       "cierre": false,                                 // true si la añade la actualización de cierre
@@ -47,7 +48,7 @@ Reglas generales
                                                        // fechas importantes de las próximas semanas (CCAA, Estado, UE, internacional), siempre con ambito:
                                                        // la app las pinta en un calendario mensual (mes en curso y el siguiente si tiene fechas) y en lista
   "aprobaciones": [                                    // aprobaciones y decisiones FDA/EMA/CHMP desde la edición anterior
-    {"titulo": "La FDA aprueba …", "medio": "FDA", "fecha": "2026-12-08", "url": "https://…", "texto": "…", "alerta": true}
+    {"titulo": "La FDA aprueba …", "medio": "FDA", "fecha": "2026-12-08", "url": "https://…", "puntos": ["…", "…"], "alerta": true}
   ],
   "mercados": {
     "resumen": "Mejor: … (+x %). Peor: … (−y %). Motivo de movimientos > ±5 %.",
@@ -60,14 +61,14 @@ Reglas generales
   },
   "ensayos": {
     "resultados": [ {"area": "Oncología", "titulo": "…", "fase": "Fase 3", "medio": "Fierce Biotech", "fecha": "2026-12-08",
-                     "url": "https://…", "texto": "Fármaco, compañía y diseño.", "resultado": "Variable primaria con cifras.",
+                     "url": "https://…", "puntos": ["Fármaco, compañía y diseño", "Resultado principal con cifras", "Seguridad"],
                      "significa": "Una frase.", "nct": "NCT01234567", "alerta": false} ],
     "nuevos":     [ {"modalidad": "Edición génica", "titulo": "Candidato · promotor · indicación", "fase": "Fase 1",
-                     "promotor": "…", "url": "https://…", "texto": "Diseño y por qué es novedoso.", "nct": "NCT01234567"} ]
+                     "promotor": "…", "url": "https://…", "puntos": ["Diseño del estudio", "Por qué es novedoso"], "nct": "NCT01234567"} ]
   },
   "global": [                                          // pestaña Global: política mundial que mueve mercados (muy alto nivel)
     {"titulo": "…", "region": "EE. UU.", "impacto": "alto", "medio": "Reuters", "fecha": "2026-12-08", "url": "https://…",
-     "texto": "Qué ha pasado, 2–3 frases.", "efecto": "Cómo puede afectar a las farmacéuticas en bolsa."}
+     "puntos": ["Qué ha pasado", "Dato clave"], "efecto": "Cómo puede afectar a las farmacéuticas en bolsa (una frase)."}
   ],
   "fuentes": "Fuentes revisadas: … No accesibles: …"
 }

@@ -46,6 +46,19 @@ def validate(d, kind="edicion"):
                 errs.append(f"actualidad[{i}]: ambito debe ser uno de {sorted(AMBITOS)}")
             if sec == "global" and n.get("impacto") not in {"alto", "medio", "bajo"}:
                 errs.append(f"global[{i}]: impacto debe ser alto, medio o bajo")
+    if str(d.get("fecha", "")) >= "2026-12-08":
+        def _pts(n, where):
+            p = n.get("puntos")
+            if not isinstance(p, list) or not 1 <= len(p) <= 4:
+                errs.append(f"{where}: 'puntos' debe ser una lista de 1–4 bullets")
+            elif any(len(str(x).split()) > 30 for x in p):
+                errs.append(f"{where}: algún bullet supera 30 palabras; acórtalo")
+        for sec in ["actualidad", "aprobaciones", "global"]:
+            for i, n in enumerate(d.get(sec, [])):
+                _pts(n, f"{sec}[{i}]")
+        for g in ["resultados", "nuevos"]:
+            for i, n in enumerate((d.get("ensayos") or {}).get(g, []) or []):
+                _pts(n, f"ensayos.{g}[{i}]")
     m = d.get("mercados") or {}
     for g in ["pharma", "biotech", "otros"]:
         for i, r in enumerate(m.get(g, []) or []):
