@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-07T22:29:57+00:00 -->
+<!-- build-stamp 2026-12-07T22:42:36+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -53,9 +53,9 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 <style>
 .pushbar{display:none;align-items:center;gap:10px 12px;flex-wrap:wrap;background:#e6f5f2;color:#0a5e66;padding:10px max(5vw,16px);font-size:14.5px}
 .pushbar.on{display:flex}
-.pushbar button,.pushbar a.gh{font:600 14px Figtree,sans-serif;border:0;border-radius:999px;padding:10px 16px;min-height:40px;background:#0e7c86;color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
-.pushbar textarea{width:100%;min-height:80px;font:12px ui-monospace,monospace;border:1px solid #9fd3cf;border-radius:10px;padding:8px}
-.pushbar ol{margin:4px 0;padding-left:20px;width:100%}
+.pbtn,.pushbar button,.pushbar a.gh{font:600 14px Figtree,sans-serif;border:0;border-radius:999px;padding:10px 16px;min-height:40px;background:#0e7c86;color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.pcode,.pushbar textarea{width:100%;min-height:80px;font:12px ui-monospace,monospace;border:1px solid #9fd3cf;border-radius:10px;padding:8px}
+.pflow ol,.pushbar ol{margin:4px 0;padding-left:20px;width:100%}
 </style>
 <div class="pushbar" id="pushbar"><span id="pushmsg">Recibe un aviso en el móvil con cada nueva edición.</span><button id="pushbtn" type="button">Activar avisos</button></div>
 <script>
@@ -69,11 +69,12 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stro
     bar.classList.add('on');
     if(!standalone){msg.textContent='Para recibir avisos, abre el Pharma Debrief desde su icono en la pantalla de inicio y pulsa ahí "Activar avisos".';btn.style.display='none';}
   }
-  btn.addEventListener('click',async()=>{
+  // Flujo de activación reutilizable: barra superior y pantalla Menú > Avisos
+  const flow=async(box,say,hide)=>{
     try{
       const perm=await Notification.requestPermission();
-      if(perm!=='granted'){msg.textContent='No se han activado. Puedes permitirlos en Ajustes > Notificaciones > Pharma Debrief.';btn.style.display='none';return;}
-      msg.textContent='Preparando…';
+      if(perm!=='granted'){say('No se han activado. Permítelos en Ajustes del iPhone > Notificaciones > Pharma Debrief y vuelve a intentarlo.');hide();return;}
+      say('Preparando…');
       const kp=await crypto.subtle.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign']);
       const jwk=await crypto.subtle.exportKey('jwk',kp.privateKey);
       const pub=new Uint8Array([4,...u8(jwk.x),...u8(jwk.y)]);
@@ -81,11 +82,20 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stro
       const old=await reg.pushManager.getSubscription(); if(old) await old.unsubscribe();
       const sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:pub});
       const code=JSON.stringify({k:jwk.d,s:sub.toJSON()});
-      bar.innerHTML='<span>Último paso, solo una vez:</span><ol><li>Pulsa <b>Copiar código</b>.</li><li>Pulsa <b>Abrir GitHub</b>. En <b>Name</b> escribe <b>PUSH_CONFIG</b>, en <b>Secret</b> pega el código y pulsa <b>Add secret</b>.</li></ol><button id="pcopy" type="button">Copiar código</button><a class="gh" href="https://github.com/mbaosgc-pharma/pharma-debrief/settings/secrets/actions/new">Abrir GitHub</a><textarea id="pcode" readonly></textarea>';
-      const ta=document.getElementById('pcode'),cp=document.getElementById('pcopy');ta.value=code;
+      box.innerHTML='<span>Último paso:</span><ol><li>Pulsa <b>Copiar código</b>.</li><li>Pulsa <b>Abrir GitHub</b>, borra el contenido de <b>Value</b>, pega el código y pulsa <b>Update secret</b>. (Si GitHub dice que no existe, créalo con el nombre <b>PUSH_CONFIG</b> y pulsa <b>Add secret</b>.)</li><li>Avisa a Claude para enviar un aviso de prueba.</li></ol><button class="pbtn" type="button" data-pcopy>Copiar código</button> <a class="gh pbtn" href="https://github.com/mbaosgc-pharma/pharma-debrief/settings/secrets/actions/PUSH_CONFIG">Abrir GitHub</a><textarea class="pcode" readonly></textarea>';
+      const ta=box.querySelector('.pcode'),cp=box.querySelector('[data-pcopy]');ta.value=code;
       cp.onclick=async()=>{try{await navigator.clipboard.writeText(code);cp.textContent='Copiado';}catch(_){ta.focus();ta.select();cp.textContent='Selecciona el texto y cópialo';}ls('pd-push','1');};
-    }catch(e){msg.textContent='No se pudieron activar los avisos: '+e.message;}
-  });
+    }catch(e){say('No se pudieron activar los avisos: '+e.message);}
+  };
+  btn.addEventListener('click',()=>flow(bar,t=>msg.textContent=t,()=>btn.style.display='none'));
+  window.pdPush=async el=>{
+    const perm=window.Notification?Notification.permission:'no disponible';
+    const reg='serviceWorker' in navigator?await navigator.serviceWorker.getRegistration():null;
+    const sub=reg&&reg.pushManager?await reg.pushManager.getSubscription():null;
+    const st=!standalone?'Estás en Safari. Los avisos solo funcionan en la app abierta desde su icono de la pantalla de inicio.':!('PushManager' in window)?'Este iPhone no admite avisos web (hace falta iOS 16.4 o posterior).':perm==='denied'?'Las notificaciones están bloqueadas: actívalas en Ajustes del iPhone > Notificaciones > Pharma Debrief.':sub?'Avisos activados en este iPhone. Si no te llegan, pulsa Renovar y guarda el código nuevo en GitHub.':'Avisos sin activar en este iPhone.';
+    el.innerHTML=`<p class="pst">${st}</p>`+(standalone&&'PushManager' in window&&perm!=='denied'?`<button class="pbtn" type="button" id="pgo">${sub?'Renovar avisos':'Activar avisos'}</button><div class="pflow"></div>`:'');
+    const go=el.querySelector('#pgo');if(go)go.onclick=()=>flow(el.querySelector('.pflow'),t=>el.querySelector('.pst').textContent=t,()=>go.style.display='none');
+  };
 }
 </script>
 
@@ -308,6 +318,7 @@ const IC={
  regulacion:P('<path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/>'),
  safety:P('<path d="M12 3.5 2.8 19.5h18.4z"/><path d="M12 10v4M12 17h.01"/>'),
  radar:P('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/><path d="M12 12l5.5-5.5"/>'),
+ avisos:P('<path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>'),
  archivo:P('<rect x="3.5" y="4" width="17" height="5" rx="1.5"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9M10 13h4"/>'),
  obesidad:P('<rect x="4" y="5" width="16" height="14" rx="2"/><path d="M6.5 15l3-4 2.5 2.5 3-4.5 2.5 3"/>'),
  oncologia:P('<path d="M8 3c0 5 8 6 8 11 0 3-2 5-4 7M16 3c0 5-8 6-8 11 0 3 2 5 4 7M9 7h6M9.5 17h5"/>'),
@@ -318,7 +329,7 @@ const MENU=[
  ['Información',[['hoy','Hoy'],['noticias','Noticias y jurisprudencia'],['global','Global'],['agenda','Agenda']]],
  ['Investment Intelligence',[['mercados','Mercados'],['catalizadores','Catalizadores'],['patentes','Patent Cliff'],['mna','M&A y Licensing'],['rnpv','Calculadora rNPV']]],
  ['Industry Intelligence',[['pipeline','Pipeline por área'],['ensayos','Ensayos clínicos'],['regulacion','Regulación y Market Access'],['safety','Safety Watch'],['radar','Radar tecnológico']]],
- ['Archivo',[['archivo','Ediciones anteriores']]]
+ ['Archivo y ajustes',[['archivo','Ediciones anteriores'],['avisos','Avisos en el móvil']]]
 ];
 const TITLES=Object.fromEntries(MENU.flatMap(g=>g[1]));
 
@@ -529,6 +540,7 @@ V.archivo=async()=>{let s=head('archivo','Todas las ediciones publicadas.');
   try{const j=await (await fetch('archivo/ediciones.json',{cache:'no-store'})).json();s+=`<div class="arc">${Object.entries(j).map(([d,e])=>`<a href="${e.html?'archivo/'+esc(d)+'.html':'?d='+esc(d)}"><b>${esc(e.label)}</b><span>${esc(e.kind||'')}</span></a>`).join('')}</div>`}catch(e){s+='<p class="empty">No se pudo cargar el archivo.</p>'}
   return s};
 
+V.avisos=()=>head('avisos','Recibe un aviso con cada edición nueva; al tocarlo se abre la app en Hoy.')+`<div class="card" id="avisosbox"><p class="empty">${CFG.archivo?'Comprobando…':'Los avisos se activan en la web app instalada en el iPhone.'}</p></div>`;
 const foot=()=>`<div class="foot">${data.fuentes?`<p>${esc(data.fuentes)}</p>`:''}${data.actualizado?`<p>Actualizado: ${esc(data.actualizado)} (hora de Madrid).</p>`:''}</div>`;
 function menu(){$('#menulist').innerHTML=MENU.map(([g,its])=>`<div class="grp"><p>${esc(g)}</p>${its.map(([k,t])=>`<a href="#${k}" data-go="${k}" ${route===k||(k==='pipeline'&&route.startsWith('area-'))?'aria-current="page"':''}>${IC[k]}<span>${esc(t)}</span>${CHEV}</a>`).join('')}</div>`).join('')}
 const openMenu=()=>{menu();document.body.classList.add('menu');$('#drawer').setAttribute('aria-hidden','false')};
@@ -544,6 +556,7 @@ async function render(){
   const h=route.startsWith('area-')?areaView(route.slice(5)):await V[route]();
   $('#main').innerHTML=h+foot();
   if(route==='rnpv')initRnpv();
+  if(route==='avisos'&&window.pdPush&&CFG.archivo)window.pdPush(document.getElementById('avisosbox'));
 }
 function go(r){route=valid(r)?r:'hoy';setHash(route);closeMenu();render();scrollTo(0,0)}
 document.addEventListener('click',e=>{

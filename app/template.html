@@ -260,6 +260,7 @@ const IC={
  regulacion:P('<path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/>'),
  safety:P('<path d="M12 3.5 2.8 19.5h18.4z"/><path d="M12 10v4M12 17h.01"/>'),
  radar:P('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/><path d="M12 12l5.5-5.5"/>'),
+ avisos:P('<path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>'),
  archivo:P('<rect x="3.5" y="4" width="17" height="5" rx="1.5"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9M10 13h4"/>'),
  obesidad:P('<rect x="4" y="5" width="16" height="14" rx="2"/><path d="M6.5 15l3-4 2.5 2.5 3-4.5 2.5 3"/>'),
  oncologia:P('<path d="M8 3c0 5 8 6 8 11 0 3-2 5-4 7M16 3c0 5-8 6-8 11 0 3 2 5 4 7M9 7h6M9.5 17h5"/>'),
@@ -270,7 +271,7 @@ const MENU=[
  ['Información',[['hoy','Hoy'],['noticias','Noticias y jurisprudencia'],['global','Global'],['agenda','Agenda']]],
  ['Investment Intelligence',[['mercados','Mercados'],['catalizadores','Catalizadores'],['patentes','Patent Cliff'],['mna','M&A y Licensing'],['rnpv','Calculadora rNPV']]],
  ['Industry Intelligence',[['pipeline','Pipeline por área'],['ensayos','Ensayos clínicos'],['regulacion','Regulación y Market Access'],['safety','Safety Watch'],['radar','Radar tecnológico']]],
- ['Archivo',[['archivo','Ediciones anteriores']]]
+ ['Archivo y ajustes',[['archivo','Ediciones anteriores'],['avisos','Avisos en el móvil']]]
 ];
 const TITLES=Object.fromEntries(MENU.flatMap(g=>g[1]));
 
@@ -481,6 +482,7 @@ V.archivo=async()=>{let s=head('archivo','Todas las ediciones publicadas.');
   try{const j=await (await fetch('archivo/ediciones.json',{cache:'no-store'})).json();s+=`<div class="arc">${Object.entries(j).map(([d,e])=>`<a href="${e.html?'archivo/'+esc(d)+'.html':'?d='+esc(d)}"><b>${esc(e.label)}</b><span>${esc(e.kind||'')}</span></a>`).join('')}</div>`}catch(e){s+='<p class="empty">No se pudo cargar el archivo.</p>'}
   return s};
 
+V.avisos=()=>head('avisos','Recibe un aviso con cada edición nueva; al tocarlo se abre la app en Hoy.')+`<div class="card" id="avisosbox"><p class="empty">${CFG.archivo?'Comprobando…':'Los avisos se activan en la web app instalada en el iPhone.'}</p></div>`;
 const foot=()=>`<div class="foot">${data.fuentes?`<p>${esc(data.fuentes)}</p>`:''}${data.actualizado?`<p>Actualizado: ${esc(data.actualizado)} (hora de Madrid).</p>`:''}</div>`;
 function menu(){$('#menulist').innerHTML=MENU.map(([g,its])=>`<div class="grp"><p>${esc(g)}</p>${its.map(([k,t])=>`<a href="#${k}" data-go="${k}" ${route===k||(k==='pipeline'&&route.startsWith('area-'))?'aria-current="page"':''}>${IC[k]}<span>${esc(t)}</span>${CHEV}</a>`).join('')}</div>`).join('')}
 const openMenu=()=>{menu();document.body.classList.add('menu');$('#drawer').setAttribute('aria-hidden','false')};
@@ -496,6 +498,7 @@ async function render(){
   const h=route.startsWith('area-')?areaView(route.slice(5)):await V[route]();
   $('#main').innerHTML=h+foot();
   if(route==='rnpv')initRnpv();
+  if(route==='avisos'&&window.pdPush&&CFG.archivo)window.pdPush(document.getElementById('avisosbox'));
 }
 function go(r){route=valid(r)?r:'hoy';setHash(route);closeMenu();render();scrollTo(0,0)}
 document.addEventListener('click',e=>{
