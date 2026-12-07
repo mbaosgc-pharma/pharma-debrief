@@ -355,7 +355,7 @@ function pdufaCal(){
 /* ---------------- vistas ---------------- */
 const V={};
 V.hoy=()=>{
-  let s=`<h1>Hoy</h1><p class="lead">${esc(data.etiqueta||'')}${data.tipo?' · '+esc(data.tipo):''}</p>`;
+  let s=`<h1>Hoy</h1><p class="lead">${esc(data.etiqueta||'')}</p>`;
   const W=data.semana||[];
   if(W.length)s+=`<h2>Balance de la semana</h2><ul class="ess">${W.map(r=>`<li>${r.alerta?WARN:''}${r.url?link(r.t,r.url):esc(r.t)}</li>`).join('')}</ul>`;
   s+=`<h2>Lo esencial</h2><ul class="ess">${(data.resumen||[]).map(r=>`<li>${r.alerta?WARN:''}${r.url?link(r.t,r.url):esc(r.t)}</li>`).join('')||'<li>Sin resumen en esta edición.</li>'}</ul>`;
