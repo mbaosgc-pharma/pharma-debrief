@@ -3,7 +3,7 @@
   {"nombre": "Eli Lilly", "ticker": "LLY", "yahoo": "LLY", "stooq": "lly.us", "producto": "Obesidad y diabetes"},
   {"nombre": "Johnson & Johnson", "ticker": "JNJ", "yahoo": "JNJ", "stooq": "jnj.us", "producto": "Oncología e inmunología"},
   {"nombre": "AbbVie", "ticker": "ABBV", "yahoo": "ABBV", "stooq": "abbv.us", "producto": "Skyrizi, Rinvoq"},
-  {"nombre": "Roche", "ticker": "ROG", "yahoo": "ROG.SW", "stooq": "", "producto": "Oncología y diagnóstico"},
+  {"nombre": "Roche", "ticker": "RHHBY", "yahoo": "RHHBY", "stooq": "rhhby.us", "producto": "Oncología y diagnóstico"},
   {"nombre": "Merck & Co.", "ticker": "MRK", "yahoo": "MRK", "stooq": "mrk.us", "producto": "Keytruda"},
   {"nombre": "AstraZeneca", "ticker": "AZN", "yahoo": "AZN", "stooq": "azn.us", "producto": "Oncología, ADC"},
   {"nombre": "Novartis", "ticker": "NVS", "yahoo": "NVS", "stooq": "nvs.us", "producto": "Radioligandos"},
