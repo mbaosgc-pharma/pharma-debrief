@@ -1,0 +1,31 @@
+name: Aviso de nueva edición
+on:
+  push:
+    branches: [main]
+    paths: [index.html]
+  workflow_dispatch:
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preparar el aviso
+        run: python3 tools/notify_payload.py > payload.json && cat payload.json
+      - name: Enviar a cada dispositivo suscrito
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+        run: |
+          if [ -z "$VAPID_PRIVATE_KEY" ]; then echo "Falta el secreto VAPID_PRIVATE_KEY"; exit 1; fi
+          PUB=$(cat push/vapid_public.txt)
+          PAYLOAD=$(cat payload.json)
+          n=$(python3 -c "import json;print(len(json.load(open('push/subscriptions.json'))))")
+          echo "Dispositivos suscritos: $n"
+          for i in $(seq 0 $((n-1))); do
+            EP=$(python3 -c "import json;print(json.load(open('push/subscriptions.json'))[$i]['endpoint'])")
+            P256=$(python3 -c "import json;print(json.load(open('push/subscriptions.json'))[$i]['keys']['p256dh'])")
+            AUTH=$(python3 -c "import json;print(json.load(open('push/subscriptions.json'))[$i]['keys']['auth'])")
+            npx -y web-push@3.6.7 send-notification --endpoint="$EP" --key="$P256" --auth="$AUTH" \
+              --payload="$PAYLOAD" --ttl=43200 \
+              --vapid-subject="https://mbaosgc-pharma.github.io/pharma-debrief/" \
+              --vapid-pubkey="$PUB" --vapid-pvtkey="$VAPID_PRIVATE_KEY" || echo "Fallo al enviar al dispositivo $i"
+          done

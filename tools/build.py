@@ -54,6 +54,43 @@ body{{padding-bottom:env(safe-area-inset-bottom,0px)}}
 </style>"""
 
 
+PUSH_KEY = (root / "push" / "vapid_public.txt").read_text().strip() if (root / "push" / "vapid_public.txt").exists() else ""
+PUSH = """<style>
+.pushbar{display:none;align-items:center;gap:12px;flex-wrap:wrap;background:#e6f5f2;color:#0a5e66;padding:10px max(5vw,16px);font-size:14.5px}
+.pushbar.on{display:flex}
+.pushbar button{font:600 14px Figtree,sans-serif;border:0;border-radius:999px;padding:10px 16px;min-height:40px;background:#0e7c86;color:#fff;cursor:pointer}
+.pushbar textarea{width:100%;min-height:90px;font:12px ui-monospace,monospace;border:1px solid #9fd3cf;border-radius:10px;padding:8px}
+</style>
+<div class="pushbar" id="pushbar"><span id="pushmsg">Recibe un aviso en el móvil con cada nueva edición.</span><button id="pushbtn" type="button">Activar avisos</button></div>
+<script>
+{
+  const KEY='__KEY__';
+  const bar=document.getElementById('pushbar'),msg=document.getElementById('pushmsg'),btn=document.getElementById('pushbtn');
+  const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+  const done=()=>{try{return localStorage.getItem('pd-push')==='1'}catch(_){return false}};
+  const b64=s=>{const p='='.repeat((4-s.length%4)%4);const r=atob((s+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from([...r].map(c=>c.charCodeAt(0)))};
+  if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});}
+  if(KEY&&'serviceWorker' in navigator&&'PushManager' in window&&!done()&&!(window.Notification&&Notification.permission==='denied')){
+    bar.classList.add('on');
+    if(!standalone){msg.textContent='Para recibir avisos, abre el Pharma Debrief desde su icono en la pantalla de inicio y pulsa aquí "Activar avisos".';btn.style.display='none';}
+  }
+  btn.addEventListener('click',async()=>{
+    try{
+      const perm=await Notification.requestPermission();
+      if(perm!=='granted'){msg.textContent='No se han activado los avisos. Puedes permitirlos en Ajustes > Notificaciones > Pharma Debrief.';btn.style.display='none';return;}
+      const reg=await navigator.serviceWorker.ready;
+      const sub=(await reg.pushManager.getSubscription())||(await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(KEY)}));
+      const code=JSON.stringify(sub);
+      msg.textContent='Último paso: copia este código y pégaselo a Claude en el chat.';
+      btn.textContent='Copiar código';
+      const ta=document.createElement('textarea');ta.readOnly=true;ta.value=code;bar.appendChild(ta);
+      btn.onclick=async()=>{try{await navigator.clipboard.writeText(code);btn.textContent='Copiado';try{localStorage.setItem('pd-push','1')}catch(_){}}catch(_){ta.select();btn.textContent='Selecciona y copia el texto';}};
+    }catch(e){msg.textContent='No se pudieron activar los avisos: '+e.message;}
+  });
+}
+</script>""".replace("__KEY__", PUSH_KEY)
+
+
 RELOAD = """<script>
 {
   const loaded=Date.now();
@@ -79,6 +116,7 @@ def page(prefix, archive_href, archived):
                   f'<a href="../">Ver la última edición</a></div>')
         out = re.sub(r'(<body[^>]*>)', lambda x: x.group(1) + banner, out, count=1)
     else:
+        out = re.sub(r'(</header>)', lambda x: x.group(1) + PUSH, out, count=1)
         out, n = re.subn(r'</body>(?![\s\S]*</body>)', RELOAD, out, count=1)
         if n != 1:
             sys.exit("no se encontró </body>")
