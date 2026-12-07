@@ -22,6 +22,12 @@ archive_only = "--archive-only" in sys.argv
 if len(args) != 1:
     sys.exit(__doc__)
 src = pathlib.Path(args[0]).read_text(encoding="utf-8")
+# si la copia trae el envoltorio del visor de Claude (dos documentos anidados), quédate con el documento interior
+_docs = [m.start() for m in re.finditer(r"<!doctype html", src, re.I)]
+if len(_docs) > 1:
+    inner = src[_docs[-1]:]
+    end = re.search(r"</html>", inner, re.I)
+    src = inner[:end.end()] + "\n" if end else inner
 
 m = re.search(r'<div class="ed"><b>([^<]+)</b>\s*(?:—|-)?\s*([^<]*)</div>', src)
 if not m:
