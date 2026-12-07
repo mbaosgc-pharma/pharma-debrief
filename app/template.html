@@ -14,8 +14,10 @@
    COLOUR near-white ground, ink, teal #0e7c86 accent, amber only for alerts, green/red only for prices
    TYPE Figtree 600/700 titles, 400 text
    LAYOUT single reading column (max 780px); fixed bottom bar; left drawer menu */
-:root{color-scheme:light dark;--bg:light-dark(#f8faf9,#0d1315);--sf:light-dark(#fff,#141c1f);--ink:light-dark(#13252a,#e6eeef);--mut:light-dark(#62767b,#93a7ab);--line:light-dark(#e3eaea,#24302f);--ac:light-dark(#0e7c86,#4fc3c9);--acs:light-dark(#e7f4f3,#16302f);--bl:light-dark(#2366b5,#7fb0ef);--al:light-dark(#c26a06,#f5a524);--als:light-dark(#fdf3e6,#2b2213);--up:light-dark(#15803d,#4ade80);--dn:light-dark(#c2410c,#fb8a64);--ic:light-dark(#4a5a5f,#a9b8bb)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light dark;--bg:#f8faf9;--sf:#fff;--ink:#13252a;--mut:#62767b;--line:#e3eaea;--ac:#0e7c86;--acs:#e7f4f3;--bl:#2366b5;--al:#c26a06;--als:#fdf3e6;--up:#15803d;--dn:#c2410c;--ic:#4a5a5f}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1315;--sf:#141c1f;--ink:#e6eeef;--mut:#93a7ab;--line:#24302f;--ac:#4fc3c9;--acs:#16302f;--bl:#7fb0ef;--al:#f5a524;--als:#2b2213;--up:#4ade80;--dn:#fb8a64;--ic:#a9b8bb}}
+:root[data-theme=light]{color-scheme:light;--bg:#f8faf9;--sf:#fff;--ink:#13252a;--mut:#62767b;--line:#e3eaea;--ac:#0e7c86;--acs:#e7f4f3;--bl:#2366b5;--al:#c26a06;--als:#fdf3e6;--up:#15803d;--dn:#c2410c;--ic:#4a5a5f}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0d1315;--sf:#141c1f;--ink:#e6eeef;--mut:#93a7ab;--line:#24302f;--ac:#4fc3c9;--acs:#16302f;--bl:#7fb0ef;--al:#f5a524;--als:#2b2213;--up:#4ade80;--dn:#fb8a64;--ic:#a9b8bb}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,"Segoe UI",Helvetica,Arial,sans-serif;overflow-x:clip}
@@ -135,7 +137,7 @@ body.menu .drawer{transform:none}
 .gd .ps{color:var(--mut);opacity:.5}
 .gd .td{outline:1.5px solid var(--ac);font-weight:700}
 .gd button{cursor:pointer;font-weight:700;color:#fff;background:var(--ac)}
-.gd button.es{background:var(--bl);color:light-dark(#fff,#0d1315)}
+.gd button.es{background:var(--bl);color:#fff}
 .lgd{display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--mut);padding:0 12px 10px}
 .lgd s{display:inline-block;width:9px;height:9px;border-radius:3px;margin-right:4px;vertical-align:-1px}
 .evs{display:grid;gap:8px}
@@ -186,6 +188,9 @@ body.menu .drawer{transform:none}
 </style>
 
 <style>
+.fx{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 4px}
+.fx a{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:12px 4px 10px;color:var(--ink);text-decoration:none;font-size:11.5px;font-weight:600;line-height:1.2;min-height:76px}
+.fx a svg.i{width:24px;height:24px;color:var(--ac)}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}
 .tile{display:flex;align-items:center;gap:12px;background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:16px 14px;color:var(--ink);text-decoration:none;min-height:78px}
 .tile svg.i{width:26px;height:26px;color:var(--ic)}
@@ -357,6 +362,8 @@ function pdufaCal(){
 const V={};
 V.hoy=()=>{
   let s=`<h1>Hoy</h1><p class="lead">${esc(data.etiqueta||'')}</p>`;
+  const SH={noticias:'Noticias',regulacion:'Market Access',pipeline:'Pipeline',ensayos:'Ensayos',mna:'M&A',rnpv:'rNPV',archivo:'Archivo',avisos:'Avisos',radar:'Radar',safety:'Safety'};
+  s+=`<div class="fx" role="navigation" aria-label="Funciones">${MENU.flatMap(g=>g[1]).filter(([k])=>k!=='hoy').map(([k,t])=>`<a href="#${k}" data-go="${k}">${IC[k]}<span>${esc(SH[k]||t)}</span></a>`).join('')}</div>`;
   const W=data.semana||[];
   if(W.length)s+=`<h2>Balance de la semana</h2><ul class="ess">${W.map(r=>`<li>${r.alerta?WARN:''}${r.url?link(r.t,r.url):esc(r.t)}</li>`).join('')}</ul>`;
   s+=`<h2>Lo esencial</h2><ul class="ess">${(data.resumen||[]).map(r=>`<li>${r.alerta?WARN:''}${r.url?link(r.t,r.url):esc(r.t)}</li>`).join('')||'<li>Sin resumen en esta edición.</li>'}</ul>`;

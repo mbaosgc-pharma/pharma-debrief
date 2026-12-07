@@ -62,14 +62,22 @@ HEAD = """<meta name="viewport" content="width=device-width, initial-scale=1, vi
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/diario-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/diario-192.png">"""
+BUILD = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
 TAIL = """<script>
 {
-  const loaded=Date.now();
-  document.addEventListener('visibilitychange',()=>{
-    if(document.visibilityState==='visible'&&Date.now()-loaded>30*60*1000){location.reload();}
-  });
+  // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
+  const BUILD="%s";
+  const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
+    if(!v||v.build===BUILD)return;
+    let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
+    if(k===v.build)return;
+    try{sessionStorage.setItem('pd-rl',v.build)}catch(_){}
+    location.replace(location.pathname+'?v='+encodeURIComponent(v.build)+location.hash);
+  }).catch(()=>{});
+  check();
+  document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')check()});
 }
-</script>"""
+</script>""" % BUILD
 PUSH = (root / "app" / "push.html").read_text(encoding="utf-8")
 
 
@@ -154,7 +162,7 @@ def page(github):
     if github:
         out = out.replace('<meta name="viewport" content="width=device-width, initial-scale=1">\n<!--HEAD-->', HEAD)
         out = out.replace("<!--PUSH-->", PUSH).replace("<!--TAIL-->", TAIL)
-        stamp = "<!-- build-stamp " + datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds") + " -->\n"
+        stamp = "<!-- build-stamp " + BUILD + " -->\n"
         out = out.replace("<!DOCTYPE html>\n", "<!DOCTYPE html>\n" + stamp, 1)
     else:
         out = out.replace("<!--HEAD-->\n", "").replace("<!--PUSH-->\n", "").replace("<!--TAIL-->\n", "")
@@ -172,6 +180,7 @@ reg_path.write_text(json.dumps(dict(sorted(reg.items(), reverse=True)), ensure_a
 
 if not archive_only:
     (root / "index.html").write_text(page(True), encoding="utf-8")
+    (root / "version.json").write_text(json.dumps({"build": BUILD}), encoding="utf-8")
     (root / "dist").mkdir(exist_ok=True)
     (root / "dist" / "claude.html").write_text(page(False), encoding="utf-8")
 
