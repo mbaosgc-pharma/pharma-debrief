@@ -6,6 +6,8 @@ on:
   workflow_dispatch:
 jobs:
   notify:
+    # solo avisa de ediciones nuevas (commits "Edición del …"), no de cambios de diseño
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'Edición')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

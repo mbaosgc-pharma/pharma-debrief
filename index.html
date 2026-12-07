@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-07T22:25:58+00:00 -->
+<!-- build-stamp 2026-12-07T22:29:57+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -64,7 +64,7 @@ svg.i{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stro
   const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
   const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(_){return null}};
   const u8=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-s.length%4)%4)),c=>c.charCodeAt(0));
-  if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});}
+  if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>r.update()).catch(()=>{});navigator.serviceWorker.addEventListener('message',ev=>{const u=ev.data&&ev.data.go;if(u&&String(u).startsWith(location.origin))location.href=u});}
   if('serviceWorker' in navigator&&'PushManager' in window&&ls('pd-push')!=='1'&&!(window.Notification&&Notification.permission==='denied')){
     bar.classList.add('on');
     if(!standalone){msg.textContent='Para recibir avisos, abre el Pharma Debrief desde su icono en la pantalla de inicio y pulsa ahí "Activar avisos".';btn.style.display='none';}

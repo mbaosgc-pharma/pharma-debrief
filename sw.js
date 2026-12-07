@@ -12,11 +12,18 @@ self.addEventListener('push', e => {
     data: { url: d.url || './' }
   }));
 });
+// Al tocar el aviso: abre la app (o la trae al frente) y la lleva a la edición nueva.
 self.addEventListener('notificationclick', e => {
   e.notification.close();
   const url = new URL((e.notification.data && e.notification.data.url) || './', self.registration.scope).href;
-  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(ws => {
-    for (const w of ws) { if ('focus' in w) { if ('navigate' in w) w.navigate(url); return w.focus(); } }
-    return self.clients.openWindow(url);
-  }));
+  e.waitUntil((async () => {
+    const ws = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    const w = ws.find(c => c.url.startsWith(self.registration.scope)) || ws[0];
+    if (w) {
+      try { await w.focus(); } catch (_) {}
+      try { await w.navigate(url); } catch (_) { w.postMessage({ go: url }); }
+      return;
+    }
+    if (self.clients.openWindow) return self.clients.openWindow(url);
+  })());
 });
