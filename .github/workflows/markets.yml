@@ -1,0 +1,28 @@
+name: Cotizaciones
+on:
+  schedule:
+    - cron: "5 7,8 * * 1-5"     # apertura de Europa (verano / invierno)
+    - cron: "35 13,14 * * 1-5"  # apertura de Wall Street
+    - cron: "40 15,16 * * 1-5"  # cierre de Europa
+    - cron: "10 20,21 * * 1-5"  # cierre de Wall Street
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: cotizaciones
+  cancel-in-progress: false
+jobs:
+  quotes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar cotizaciones
+        run: python3 tools/markets.py
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/mercados.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Cotizaciones $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done

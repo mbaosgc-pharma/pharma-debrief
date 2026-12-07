@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--HEAD-->
+<title>Pharma Debrief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE work: calm executive morning brief, read on a phone
+   IDEA a clinical report sheet: white paper, hairline rules, one teal accent, amber only for alerts
+   PICTURE the view itself: quarter strip of drug decisions, market rows with change bars
+   COLOUR near-white ground, ink, teal #0e7c86, amber alert, green/red only for prices
+   TYPE Figtree 600 titles, 400 text
+   LAYOUT single reading column (max 780px), sticky top bar with tabs and the section dropdown */
+:root{color-scheme:light dark;--bg:light-dark(#f8faf9,#0d1315);--sf:light-dark(#fff,#141c1f);--ink:light-dark(#13252a,#e6eeef);--mut:light-dark(#62767b,#93a7ab);--line:light-dark(#e3eaea,#24302f);--ac:light-dark(#0e7c86,#4fc3c9);--acs:light-dark(#e7f4f3,#16302f);--al:light-dark(#c26a06,#f5a524);--als:light-dark(#fdf3e6,#2b2213);--up:light-dark(#15803d,#4ade80);--dn:light-dark(#c2410c,#fb8a64)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,"Segoe UI",Helvetica,Arial,sans-serif;overflow-x:clip}
+a{color:var(--ac);text-underline-offset:3px}
+.col{max-width:780px;margin:0 auto;padding:0 max(5vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:14px 0 6px}
+.brand b{font-weight:700;font-size:19px;letter-spacing:-.01em;white-space:nowrap}
+.brand b i{font-style:normal;color:var(--ac)}
+.brand span{font-size:13.5px;color:var(--mut);text-align:right}
+.ctl{display:flex;gap:10px;align-items:center;padding:6px 0 12px}
+.tabs{display:inline-flex;background:var(--line);border-radius:10px;padding:3px;flex:none}
+.tabs button{font:600 14px Figtree,sans-serif;border:0;background:transparent;color:var(--mut);padding:8px 14px;border-radius:8px;min-height:36px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--sf);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.sel{position:relative;flex:1}
+.sel select{width:100%;appearance:none;-webkit-appearance:none;font:600 15px Figtree,sans-serif;color:var(--ink);background:var(--sf);border:1px solid var(--line);border-radius:10px;padding:9px 36px 9px 12px;min-height:42px}
+.sel::after{content:"";position:absolute;right:14px;top:50%;width:8px;height:8px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.sel.off{visibility:hidden}
+.old{background:var(--als);color:var(--ink);font-size:14px;padding:8px 0}
+</style>
+<header class="bar">
+  <div class="col">
+    <div class="brand"><b>Pharma <i>Debrief</i></b><span id="when"></span></div>
+    <div class="ctl">
+      <div class="tabs" role="tablist" aria-label="Pestañas">
+        <button role="tab" id="tab-sector" aria-selected="true" type="button">Sector</button>
+        <button role="tab" id="tab-global" aria-selected="false" type="button">Global</button>
+      </div>
+      <label class="sel" id="selwrap"><span class="vh" style="position:absolute;left:-9999px">Sección</span>
+        <select id="view">
+          <option value="actualidad">Actualidad y jurisprudencia</option>
+          <option value="farmacos">Nuevos fármacos · FDA y PDUFA</option>
+          <option value="mercados">Mercados · apertura y cierre</option>
+          <option value="ensayos">Ensayos clínicos</option>
+        </select>
+      </label>
+    </div>
+  </div>
+  <div class="old" id="oldbar" hidden><div class="col" id="oldtxt"></div></div>
+</header>
+<!--PUSH-->
+
+<style>
+main{padding-top:18px;padding-bottom:40px}
+h2{font-weight:650;font-size:22px;line-height:1.2;letter-spacing:-.01em;margin:26px 0 4px}
+h2:first-child{margin-top:4px}
+.sub{color:var(--mut);font-size:14.5px;margin:0 0 12px}
+.it{padding:14px 0;border-top:1px solid var(--line)}
+.it:first-of-type{border-top:0}
+.it h3{font-weight:600;font-size:17px;line-height:1.32;margin:2px 0 5px;text-wrap:pretty}
+.it h3 a{color:var(--ink);text-decoration:none}
+.it h3 a:hover{color:var(--ac);text-decoration:underline}
+.it p{margin:0 0 6px;font-size:15.5px}
+.meta{font-size:13px;color:var(--mut);display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center}
+.tag{font-size:12px;font-weight:600;color:var(--ac);background:var(--acs);border-radius:6px;padding:1px 7px}
+.why{font-size:15px;color:var(--ink);border-left:2px solid var(--ac);padding-left:10px;margin:6px 0}
+.more{font-size:14px;display:flex;flex-wrap:wrap;gap:4px 14px}
+.warn{display:inline-block;width:17px;height:17px;vertical-align:-3px;margin-right:6px;color:var(--al)}
+.it.al h3 a{color:var(--ink)}
+.alrow{background:var(--als);border-radius:12px;padding:12px 14px;margin:6px 0}
+.ess{list-style:none;margin:0 0 4px;padding:0}
+.ess li{padding:9px 0;border-top:1px solid var(--line);font-size:15.5px;font-weight:500}
+.ess li a{color:var(--ink);text-decoration:none}
+.ess li a:hover{text-decoration:underline}
+.ess li:first-child{border-top:0}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
+.chips button{flex:none;font:600 13.5px Figtree,sans-serif;border:1px solid var(--line);background:var(--sf);color:var(--mut);border-radius:999px;padding:7px 13px;min-height:36px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.empty{color:var(--mut);font-size:15px;padding:10px 0}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:6px 0 4px}
+.figs div{background:var(--sf);padding:10px 12px}
+.figs b{display:block;font-size:22px;font-weight:700;line-height:1.1;color:var(--ac);white-space:nowrap}
+.figs b small{font-size:.55em;color:var(--mut);margin-left:3px;font-weight:600}
+.figs span{font-size:13px;color:var(--mut);line-height:1.35;display:block;margin-top:3px}
+</style>
+<main class="col" id="main" aria-live="polite"></main>
+
+<style>
+.qs{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px;margin:6px 0 14px}
+.qs button{font:inherit;text-align:left;border:1px solid var(--line);background:var(--sf);border-radius:10px;padding:8px 10px;cursor:pointer;color:var(--ink);min-height:44px}
+.qs button b{display:block;font-size:13.5px;font-weight:650}
+.qs button span{display:flex;gap:3px;margin-top:5px;flex-wrap:wrap}
+.qs button i{width:7px;height:7px;border-radius:50%;background:var(--ac)}
+.qs button i.a{background:var(--al)}
+.qs button em{font-style:normal;font-size:12px;color:var(--mut)}
+.qh{display:flex;justify-content:space-between;align-items:baseline;margin:18px 0 2px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.qh b{font-size:17px}
+.qh span{font-size:13px;color:var(--mut)}
+.dr{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:4px 12px;padding:12px 0;border-top:1px solid var(--line)}
+.dr:first-of-type{border-top:0}
+.dt{font-weight:700;font-size:15px;line-height:1.15;color:var(--ac);white-space:nowrap}
+.dt small{display:block;font-size:12px;color:var(--mut);font-weight:500}
+.dr h3{margin:0;font-size:16.5px;font-weight:600;line-height:1.3}
+.dr p{margin:3px 0 0;font-size:14.5px}
+.eu{display:inline-flex;gap:6px;align-items:center;font-size:13px;margin-top:5px;color:var(--mut)}
+.eu b{color:var(--ink);font-weight:600}
+.note{font-size:13px;color:var(--mut);margin:14px 0 0;line-height:1.5}
+@media(max-width:560px){.qs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
+
+<style>
+.mk{width:100%;border-collapse:collapse;font-size:14.5px;margin:4px 0 6px}
+.mk th{font-size:12.5px;color:var(--mut);font-weight:600;text-align:right;padding:6px 6px;border-bottom:1px solid var(--line)}
+.mk th:first-child{text-align:left}
+.mk td{padding:9px 6px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mk td:first-child{text-align:left;white-space:normal}
+.mk td:first-child b{font-weight:600}
+.mk td:first-child span{display:block;font-size:12.5px;color:var(--mut)}
+.mk .v{font-weight:650}
+.mk .up{color:var(--up)}.mk .dn{color:var(--dn)}
+.cb{display:block;height:4px;border-radius:2px;background:var(--line);margin-top:5px;position:relative;width:64px;margin-left:auto}
+.cb i{position:absolute;top:0;bottom:0;border-radius:2px}
+.sum{font-size:15px;margin:4px 0 10px}
+@media(max-width:520px){.mk .op{display:none}}
+</style>
+
+<style>
+.foot{border-top:1px solid var(--line);padding-top:16px;padding-bottom:calc(40px + env(safe-area-inset-bottom,0px));font-size:13.5px;color:var(--mut)}
+.foot p{margin:0 0 6px}
+.pil{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:16px;margin:8px 0}
+.pil .q{font-weight:600;font-size:18px;line-height:1.3;margin:6px 0 10px}
+.pil h4{margin:12px 0 2px;font-size:14px;color:var(--ac);font-weight:650}
+.pil p{margin:0;font-size:15px}
+.pil .rule{margin-top:12px;background:var(--acs);border-radius:10px;padding:10px 12px;font-weight:600;font-size:15px}
+.fl{list-style:none;padding:0;margin:0}
+.fl li{padding:9px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:10px;font-size:15px}
+.fl li:first-child{border-top:0}
+.fl b{color:var(--ac);font-weight:650;white-space:nowrap}
+.arc a{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+.arc a span{color:var(--mut);font-size:14px;text-align:right}
+</style>
+<footer class="col foot" id="foot"></footer>
+
+<script>
+{
+const ED=/*EDICION*/null;
+const PIPE=/*PIPELINE*/null;
+const CFG=/*CONFIG*/{"archivo":false};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https?:\/\//i.test(String(u||''))?esc(u):'';
+const WARN='<svg class="warn" viewBox="0 0 24 24" aria-label="Importante" role="img"><path fill="currentColor" d="M12 2.8 1.6 20.6c-.4.7.1 1.6.9 1.6h19c.8 0 1.3-.9.9-1.6L12 2.8Z"/><path fill="var(--sf)" d="M11 9h2v6h-2zM11 16.6h2v2h-2z"/></svg>';
+const MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const AMB={ccaa:'CCAA',estatal:'Estatal',europeo:'Europeo',internacional:'Internacional'};
+const fmtd=s=>{const m=/^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(s||'');if(!m)return esc(s||'');return (m[3]?(+m[3])+' ':'')+MES[+m[2]-1]+(m[3]?'':' '+m[1])};
+const link=(t,u)=>url(u)?`<a href="${url(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+const more=a=>Array.isArray(a)&&a.length?`<div class="more">${a.map(x=>link(x.t||x.titulo||'Más',x.url)).join('')}</div>`:'';
+const setHash=k=>{try{history.replaceState(null,'','#'+k)}catch(_){}};
+let data=ED, ambito='todo', view='actualidad', tab='sector';
+try{const v=localStorage.getItem('pd-view');if(v)view=v;}catch(_){}
+const h=location.hash.slice(1);
+if(['actualidad','farmacos','mercados','ensayos'].includes(h))view=h;
+if(h==='global')tab='global';
+if(h==='archivo')tab='archivo';
+
+function item(n){
+  const al=n.alerta?WARN:'';
+  return `<article class="it${n.alerta?' al':''}" ${n.id?`id="${esc(n.id)}"`:''}>
+    <div class="meta">${n.ambito?`<span class="tag">${esc(AMB[n.ambito]||n.ambito)}</span>`:''}${n.tipo&&n.tipo!=='noticia'?`<span>${esc(n.tipo==='jurisprudencia'?'Jurisprudencia':n.tipo==='norma'?'Norma':n.tipo)}</span>`:''}<span>${esc(n.medio||'')}${n.fecha?' · '+fmtd(n.fecha):''}</span>${n.cierre?'<span class="tag" style="color:var(--al);background:var(--als)">Cierre</span>':''}</div>
+    <h3>${al}${link(n.titulo,n.url)}</h3>
+    ${n.texto?`<p>${esc(n.texto)}</p>`:''}
+    ${n.porque?`<p class="why"><b>Por qué importa.</b> ${esc(n.porque)}</p>`:''}
+    ${more(n.enlaces)}
+  </article>`;
+}
+function figs(a){return Array.isArray(a)&&a.length?`<div class="figs">${a.map(f=>`<div><b>${esc(f.v)}${f.u?`<small>${esc(f.u)}</small>`:''}</b><span>${esc(f.t)}</span></div>`).join('')}</div>`:''}
+
+function vActualidad(){
+  const list=(data.actualidad||[]);
+  const ok=n=>ambito==='todo'||n.ambito===ambito;
+  const ess=(data.resumen||[]);
+  let s=`<h2>Lo esencial</h2>`;
+  s+=ess.length?`<ul class="ess">${ess.map(r=>`<li>${r.alerta?WARN:''}${r.url?link(r.t,r.url):esc(r.t)}</li>`).join('')}</ul>`:'';
+  s+=figs(data.cifras);
+  s+=`<h2>Actualidad</h2><div class="chips" role="group" aria-label="Ámbito">${['todo','ccaa','estatal','europeo','internacional'].map(k=>`<button type="button" data-amb="${k}" aria-pressed="${ambito===k}">${k==='todo'?'Todo':AMB[k]}</button>`).join('')}</div>`;
+  const f=list.filter(ok);
+  s+=f.length?f.map(item).join(''):`<p class="empty">Sin novedades en este ámbito en la edición de hoy.</p>`;
+  const P=data.pildora;
+  if(P&&(ambito==='todo'||P.ambito===ambito)){
+    s+=`<h2>Jurisprudencia</h2><p class="sub">Píldora para aprender cómo funciona${P.ambito?' · '+esc(AMB[P.ambito]||P.ambito):''}${P.numero?' · Nº '+esc(P.numero):''}</p>
+    <div class="pil"><div class="meta">${esc(P.tema||'')}</div><p class="q">${esc(P.pregunta||'')}</p>
+    ${(P.bloques||[]).map(b=>`<h4>${esc(b.t)}</h4><p>${esc(b.x)}</p>`).join('')}
+    ${P.regla?`<p class="rule">${esc(P.regla)}</p>`:''}
+    ${P.url?`<p class="note">Fuente: ${link(P.fuente||'Faus Moliner',P.url)}</p>`:''}</div>`;
+  }
+  const C=(data.calendario||[]).filter(c=>ambito==='todo'||!c.ambito||c.ambito===ambito);
+  if(C.length)s+=`<h2>Próximas fechas</h2><ul class="fl">${C.map(c=>`<li><b>${fmtd(c.fecha)}</b><span>${c.url?link(c.t,c.url):esc(c.t)}</span></li>`).join('')}</ul>`;
+  return s;
+}
+
+function quarterOf(p){const m=/^(\d{4})-(?:T(\d)|(\d{2}))/.exec(p||'');if(!m)return '';const q=m[2]?+m[2]:Math.floor((+m[3]-1)/3)+1;return 'T'+q+' '+m[1]}
+function vFarmacos(){
+  const P=PIPE||{farmacos:[],trimestres:[]};
+  const qs=P.trimestres||[];
+  const by={};qs.forEach(q=>by[q]=[]);
+  (P.farmacos||[]).forEach(f=>{const q=quarterOf(f.pdufa);(by[q]=by[q]||[]).push(f)});
+  let s=`<h2>Calendario PDUFA ${esc(P.periodo||'')}</h2><p class="sub">Fármacos con más potencial de cambiar la práctica clínica, por trimestre de decisión de la FDA, con la llegada estimada a la UE.</p>`;
+  s+=`<div class="qs" style="--n:${qs.length||1}">${qs.map(q=>`<button type="button" data-q="${esc(q)}"><b>${esc(q)}</b><span>${(by[q]||[]).map(f=>`<i class="${f.alerta?'a':''}"></i>`).join('')||'<em>sin fechas</em>'}</span></button>`).join('')}</div>`;
+  qs.forEach(q=>{
+    const a=(by[q]||[]).slice().sort((x,y)=>String(x.pdufa).localeCompare(String(y.pdufa)));
+    s+=`<div class="qh" id="q-${esc(q.replace(' ','-'))}"><b>${esc(q)}</b><span>${a.length} decisi${a.length===1?'ón':'ones'}</span></div>`;
+    s+=a.length?a.map(f=>{const d=/^(\d{4})-(\d{2})-(\d{2})$/.exec(f.pdufa);
+      return `<div class="dr"><div class="dt">${d?(+d[3])+' '+MES[+d[2]-1]:esc(f.pdufa.includes('T')?quarterOf(f.pdufa).split(' ')[0]:MES[+f.pdufa.slice(5,7)-1]||'')}<small>${f.pdufa_aprox?'aprox.':'PDUFA'}</small></div>
+      <div><h3>${f.alerta?WARN:''}${link(f.farmaco,f.url)}</h3><p>${esc(f.compania)} · ${esc(f.indicacion)}</p><p style="color:var(--mut)">${esc(f.por_que||'')}</p>
+      <div class="eu">UE (estimación): <b>${esc(f.ema_est||'s/d')}</b></div></div></div>`}).join(''):`<p class="empty">Aún no hay fechas PDUFA confirmadas para este trimestre.</p>`;
+  });
+  const A=data.aprobaciones||[];
+  s+=`<h2>Aprobaciones y decisiones recientes</h2>`+(A.length?A.map(item).join(''):`<p class="empty">Sin aprobaciones relevantes desde la edición anterior.</p>`);
+  s+=`<p class="note"><b>Cómo se estima la llegada a la UE.</b> ${esc(P.metodo_ema||'')} Calendario actualizado el ${fmtd(P.actualizado)}.</p>`;
+  return s;
+}
+
+function mkTable(t,rows){
+  if(!rows||!rows.length)return '';
+  return `<h2>${esc(t)}</h2><table class="mk"><thead><tr><th>Compañía</th><th class="op">Apertura</th><th>Cierre</th><th>Var.</th></tr></thead><tbody>${rows.map(r=>{
+    const v=typeof r.var==='number'?r.var:null, cls=v==null?'':v>=0?'up':'dn', w=v==null?0:Math.min(Math.abs(v)*6,50);
+    const n=x=>x==null||x===''?'s/d':esc(typeof x==='number'?x.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2}):x);
+    return `<tr><td><b>${r.alerta?WARN:''}${esc(r.nombre)}</b><span>${esc(r.ticker)}${r.producto?' · '+esc(r.producto):''}${r.estado==='en sesión'?' · <em style="font-style:normal;color:var(--ac)">en sesión</em>':r.fecha?' · '+fmtd(r.fecha):''}</span></td><td class="op">${n(r.apertura)}</td><td>${n(r.cierre)}${r.moneda?` <small style="color:var(--mut)">${esc(r.moneda)}</small>`:''}</td><td class="v ${cls}">${v==null?'s/d':(v>0?'+':'')+v.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})+' %'}<span class="cb"><i style="${v==null?'':v>=0?`left:50%;width:${w}%;background:var(--up)`:`left:${50-w}%;width:${w}%;background:var(--dn)`}"></i></span></td></tr>`}).join('')}</tbody></table>`;
+}
+let LIVE=null;
+const hora=iso=>{try{return new Date(iso).toLocaleString('es-ES',{timeZone:'Europe/Madrid',weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}catch(_){return iso}};
+function vMercados(){
+  const M=data.mercados||{};
+  const L=LIVE&&data===ED?LIVE:null;
+  let s=`<h2>Mercados</h2>`;
+  if(M.resumen)s+=`<p class="sum">${esc(M.resumen)}</p>`;
+  if(L)s+=`<p class="sub">Datos actualizados el ${esc(hora(L.actualizado))} (hora de Madrid).</p>`;
+  const PH=L?L.pharma:M.pharma,BT=L?L.biotech:M.biotech;
+  if(!(PH&&PH.length)&&!(BT&&BT.length))s+=`<p class="empty">Las cotizaciones aparecerán con la próxima actualización automática: apertura y cierre de Europa y de Wall Street, de lunes a viernes.</p>`;
+  s+=mkTable('Top 10 pharma',PH)+mkTable('Top 5 biotech',BT);
+  if(M.otros&&M.otros.length)s+=mkTable('En el radar',M.otros);
+  if(M.notas&&M.notas.length)s+=M.notas.map(item).join('');
+  s+=`<p class="note">${L?'Apertura y último precio de la sesión (cierre si ha terminado), variación frente al cierre anterior. Datos con retraso de Yahoo Finance, se actualizan en la apertura y el cierre de Europa y de Wall Street.':esc(M.nota||'Cotizaciones con retraso.')+(M.sesion_us?' Sesión EE. UU.: '+fmtd(M.sesion_us)+'.':'')+(M.sesion_eu?' Sesión Europa: '+fmtd(M.sesion_eu)+'.':'')}</p>`;
+  return s;
+}
+
+function trial(n,nuevo){
+  return `<article class="it${n.alerta?' al':''}"><div class="meta">${n.area?`<span class="tag">${esc(n.area)}</span>`:''}${n.modalidad?`<span class="tag">${esc(n.modalidad)}</span>`:''}${n.fase?`<span>${esc(n.fase)}</span>`:''}<span>${esc(n.medio||n.promotor||'')}${n.fecha?' · '+fmtd(n.fecha):''}</span></div>
+  <h3>${n.alerta?WARN:''}${link(n.titulo,n.url)}</h3>
+  ${n.texto?`<p>${esc(n.texto)}</p>`:''}
+  ${n.resultado?`<p><b>Resultado.</b> ${esc(n.resultado)}</p>`:''}
+  ${n.significa?`<p class="why"><b>Qué significa.</b> ${esc(n.significa)}</p>`:''}
+  ${n.nct&&/^NCT\d{8}$/.test(n.nct)?`<div class="more"><a href="https://clinicaltrials.gov/study/${n.nct}" target="_blank" rel="noopener">${n.nct}</a></div>`:''}</article>`;
+}
+function vEnsayos(){
+  const E=data.ensayos||{};
+  return `<h2>Resultados más prometedores</h2><p class="sub">Por área terapéutica, desde la edición anterior.</p>`+((E.resultados||[]).map(n=>trial(n)).join('')||'<p class="empty">Sin resultados relevantes hoy.</p>')+
+  `<h2>Nuevos ensayos con nuevos productos</h2><p class="sub">Terapias novedosas que acaban de entrar en estudio clínico.</p>`+((E.nuevos||[]).map(n=>trial(n,1)).join('')||'<p class="empty">Sin nuevos ensayos destacados hoy.</p>');
+}
+
+function vGlobal(){
+  const G=data.global||[];
+  const lv={alto:'Impacto alto',medio:'Impacto medio',bajo:'Impacto bajo'};
+  return `<h2>Política global y mercados</h2><p class="sub">Lo que puede mover los mercados financieros y las cotizaciones de las farmacéuticas.</p>`+
+  (G.length?G.map(n=>`<article class="it${n.impacto==='alto'?' al':''}"><div class="meta"><span class="tag"${n.impacto==='alto'?' style="color:var(--al);background:var(--als)"':''}>${esc(lv[n.impacto]||'Impacto')}</span><span>${esc(n.region||'')}</span><span>${esc(n.medio||'')}${n.fecha?' · '+fmtd(n.fecha):''}</span></div>
+  <h3>${n.impacto==='alto'?WARN:''}${link(n.titulo,n.url)}</h3>${n.texto?`<p>${esc(n.texto)}</p>`:''}${n.efecto?`<p class="why"><b>Efecto en pharma.</b> ${esc(n.efecto)}</p>`:''}</article>`).join(''):'<p class="empty">Sin novedades globales relevantes.</p>');
+}
+
+async function vArchivo(){
+  let s=`<h2>Ediciones anteriores</h2>`;
+  try{const r=await fetch('archivo/ediciones.json',{cache:'no-store'});const j=await r.json();
+    s+=`<div class="arc">${Object.entries(j).map(([d,e])=>`<a href="${e.html?'archivo/'+esc(d)+'.html':'?d='+esc(d)+'#actualidad'}"><b>${esc(e.label)}</b><span>${esc(e.kind||'')}</span></a>`).join('')}</div>`;
+  }catch(e){s+='<p class="empty">No se pudo cargar el archivo.</p>'}
+  return s;
+}
+
+function foot(){
+  const d=data||{};
+  $('#foot').innerHTML=`${d.fuentes?`<p>${esc(d.fuentes)}</p>`:''}${d.actualizado?`<p>Actualizado: ${esc(d.actualizado)} (hora de Madrid).</p>`:''}${CFG.archivo?`<p><a href="#archivo" id="toarc">Ediciones anteriores</a></p>`:''}`;
+}
+
+async function render(){
+  $('#tab-sector').setAttribute('aria-selected',tab==='sector');
+  $('#tab-global').setAttribute('aria-selected',tab==='global');
+  $('#selwrap').classList.toggle('off',tab!=='sector');
+  $('#view').value=view;
+  const m=$('#main');
+  if(!data){m.innerHTML='<p class="empty">No hay edición disponible.</p>';return}
+  const dd=/^(\d{4})-(\d{2})-(\d{2})$/.exec(data.fecha||''),wk=(data.etiqueta||'').slice(0,3);
+  const tp=/cierre/i.test(data.tipo||'')?' · cierre':/semanal/i.test(data.tipo||'')?' · semanal':/actualizada/i.test(data.tipo||'')?' · actualizada':'';
+  $('#when').textContent=dd?`${wk} ${+dd[3]} ${MES[+dd[2]-1]}${tp}`:(data.etiqueta||'');
+  if(tab==='archivo')m.innerHTML=await vArchivo();
+  else if(tab==='global')m.innerHTML=vGlobal();
+  else m.innerHTML=view==='farmacos'?vFarmacos():view==='mercados'?vMercados():view==='ensayos'?vEnsayos():vActualidad();
+  foot();
+}
+
+$('#tab-sector').addEventListener('click',()=>{tab='sector';setHash(view);render();scrollTo(0,0)});
+$('#tab-global').addEventListener('click',()=>{tab='global';setHash('global');render();scrollTo(0,0)});
+$('#view').addEventListener('change',e=>{view=e.target.value;tab='sector';try{localStorage.setItem('pd-view',view)}catch(_){};setHash(view);render();scrollTo(0,0)});
+$('#main').addEventListener('click',e=>{
+  const b=e.target.closest('[data-amb]');if(b){ambito=b.dataset.amb;render();return}
+  const q=e.target.closest('[data-q]');if(q){const t=document.getElementById('q-'+q.dataset.q.replace(' ','-'));if(t)t.scrollIntoView({behavior:'smooth'})}
+});
+window.addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(k==='archivo'){tab='archivo'}else if(k==='global'){tab='global'}else if(['actualidad','farmacos','mercados','ensayos'].includes(k)){tab='sector';view=k}render()});
+
+const qd=new URLSearchParams(location.search).get('d');
+if(CFG.archivo&&!qd){fetch('data/mercados.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.pharma){LIVE=j;if(tab==='sector'&&view==='mercados')render()}}).catch(()=>{})}
+if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
+  fetch('archivo/'+qd+'.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{data=j;$('#oldbar').hidden=false;$('#oldtxt').innerHTML=`Edición archivada del ${esc(j.etiqueta||qd)}. <a href="./">Ver la última</a>`;render()}).catch(()=>render());
+}else render();
+}
+</script>
+<!--TAIL-->
+</body>
+</html>

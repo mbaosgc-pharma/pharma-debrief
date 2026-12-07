@@ -1,10 +1,11 @@
 {
  "2026-12-07": {
   "label": "Lunes 7 de diciembre de 2026",
-  "kind": "Edición diaria · actualizada al cierre"
+  "kind": "Edición diaria · actualizada"
  },
  "2026-12-05": {
   "label": "Sábado 5 de diciembre de 2026",
-  "kind": "Edición semanal, semana del 30 nov al 4 dic"
+  "kind": "Edición semanal, semana del 30 nov al 4 dic",
+  "html": true
  }
 }

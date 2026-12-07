@@ -1,0 +1,493 @@
+{
+ "fecha": "2026-12-07",
+ "etiqueta": "Lunes 7 de diciembre de 2026",
+ "tipo": "Edición diaria · actualizada",
+ "resumen": [
+  {
+   "t": "Retatrutida, el agonista triple de Lilly, supera a Zepbound en el primer cara a cara de fase 3",
+   "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+   "alerta": true
+  },
+  {
+   "t": "Las exigencias documentales de las JCA causan ya la suspensión de cuatro evaluaciones",
+   "url": "https://diariofarma.com/2026/12/04/las-exigencias-documentales-de-las-jca-provocan-ya-la-suspension-de-cuatro-evaluaciones",
+   "alerta": false
+  },
+  {
+   "t": "Las farmacias dispensarán medicamentos devueltos (y otras 16 novedades de la reforma farmacéutica europea)",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/las-farmacias-dispensaran-medicamentos-devueltos-otras-novedades-de-la-reforma-farmaceutica-europea/367703_0.html",
+   "alerta": false
+  },
+  {
+   "t": "La falta de un Consejo Rector retrasa el despliegue de la Agencia de Salud Pública",
+   "url": "https://www.redaccionmedica.com/politica/ministerio-sanidad/20261204/la-falta-de-un-consejo-rector-retrasa-el-despliegue-la-agencia-salud-publica/367807_0.html",
+   "alerta": false
+  }
+ ],
+ "cifras": [
+  {
+   "v": "26",
+   "u": "%",
+   "t": "Pérdida de peso a 80 semanas con retatrutida en TRIUMPH-5, frente al 20% de Zepbound (863 pacientes)"
+  },
+  {
+   "v": "4",
+   "u": "JCA",
+   "t": "Evaluaciones clínicas conjuntas suspendidas por deficiencias del dosier; cinco suspensiones en total, el 16,7% de los expedientes"
+  },
+  {
+   "v": "180",
+   "u": "días",
+   "t": "Nuevo plazo máximo de autorización nacional con la reforma farmacéutica (antes, 210)"
+  },
+  {
+   "v": "−20",
+   "u": "%",
+   "t": "Caída interanual del empleo en la industria productiva del medicamento en España (2T 2026), hasta 90.260 trabajadores"
+  }
+ ],
+ "actualidad": [
+  {
+   "id": "e1",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "titulo": "Retatrutida, el agonista triple de Lilly, supera a Zepbound en el primer cara a cara de fase 3",
+   "medio": "BioPharma Dive",
+   "fecha": "2026-12-07",
+   "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/",
+   "texto": "TRIUMPH-5 aleatorizó a 863 personas con obesidad, algunas con diabetes, a la dosis máxima tolerada de retatrutida (agonista de los receptores GIP, GLP-1 y glucagón) o de tirzepatida durante 80 semanas. Con el tratamiento completo, la pérdida de peso fue del 26% frente al 20% (25,7% y 20,3% en el estimando de eficacia que comunica Lilly); en personas sin diabetes, 29% frente a 24%. La contrapartida: más abandonos (8% frente a 4%) y más efectos gastrointestinales. Lilly prevé presentar la solicitud en EE. UU. antes de que acabe el primer trimestre de 2027. Zepbound factura ya más de 5.000 millones de dólares por trimestre, y Leerink calcula para retatrutida ventas de 15.000 millones anuales en 2032.",
+   "alerta": true,
+   "porque": "El listón de eficacia en obesidad sube del 20% al 26% y lo fija el propio líder: la tolerabilidad y la persistencia pasan a ser el terreno donde Novo y los nuevos entrantes tendrán que diferenciarse, mientras en España la financiación sigue limitada a diabetes tipo 2.",
+   "enlaces": [
+    {
+     "t": "Nota de prensa de Lilly",
+     "url": "https://www.prnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial-302958333.html"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "titulo": "Las exigencias documentales de las JCA causan ya la suspensión de cuatro evaluaciones",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-04",
+   "url": "https://diariofarma.com/2026/12/04/las-exigencias-documentales-de-las-jca-provocan-ya-la-suspension-de-cuatro-evaluaciones",
+   "texto": "El registro de la Comisión (actualizado a 1 de diciembre) arroja, desde que se aplica el reglamento europeo de HTA, seis informes publicados, 19 en curso y cinco procedimientos suspendidos. Uno, sasanlimab, por retirada de la solicitud ante la EMA; los otros cuatro (Tacquell en melanoma, catequentinib en sarcomas, sintilimab en cáncer de pulmón no microcítico y zamtocabtagene autoleucel en linfoma B de células grandes) por no cumplir el artículo 9 del reglamento. Las suspensiones llegaron, de media, 325,5 días después de validarse la solicitud ante la EMA. Los fallos no son solo formales: búsquedas de evidencia incompletas, poca justificación para incluir o excluir estudios, comparaciones indirectas débiles y resultados ausentes para algunas preguntas PICO. Suspender la JCA no frena la vía regulatoria (sintilimab obtuvo opinión positiva del CHMP el 12 de noviembre), pero los Estados pueden volver a pedir esa documentación en sus evaluaciones nacionales. El grupo de coordinación tratará cómo reactivar procedimientos en su reunión del 15 de diciembre y no prevé reiniciar ninguno a corto plazo.",
+   "alerta": false,
+   "porque": "Un dosier JCA defectuoso no bloquea la autorización, pero sí traslada el trabajo a cada país y retrasa el acceso: la calidad metodológica del dosier ya es un riesgo de calendario comercial."
+  },
+  {
+   "id": "e3",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "titulo": "Las farmacias dispensarán medicamentos devueltos (y otras 16 novedades de la reforma farmacéutica europea)",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-04",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/las-farmacias-dispensaran-medicamentos-devueltos-otras-novedades-de-la-reforma-farmaceutica-europea/367703_0.html",
+   "texto": "Repaso de lo que trae el nuevo paquete legislativo, cuyas tres primeras disposiciones se aplican el 23 de diciembre: entornos de pruebas regulatorios, incentivos antimicrobianos (bono transferible de exclusividad, con consulta abierta hasta el 31 de enero, y compra conjunta voluntaria por suscripción) y, seis meses después, notificación anticipada y planes de prevención de desabastecimientos, según recordó la AEMPS. Para la industria destacan: plazo nacional de autorización de 180 días; pérdida de la protección comercial en un país tras tres años de incumplimiento de suministro sin causa justificada; obligación de comercializar la indicación pediátrica en dos años y avisar con 12 meses antes de retirar un producto; cuatro años de protección de datos por nueva indicación con beneficio clínico considerable; publicación en 30 días de las ayudas públicas recibidas para I+D, con auditoría externa; y prohibición de ventajas económicas o en especie en la promoción, con la hospitalidad en congresos limitada a fines científicos.",
+   "alerta": false,
+   "porque": "Suministro, transparencia de I+D y promoción pasan a ser obligaciones con consecuencias directas sobre la exclusividad y la actividad comercial: conviene mapear ya qué cambia en cada función.",
+   "enlaces": [
+    {
+     "t": "Diariofarma: las medidas del 23 de diciembre",
+     "url": "https://diariofarma.com/2026/12/03/la-aemps-da-la-bienvenida-a-la-reforma-farmaceutica-y-anuncia-tres-medidas-clave-para-diciembre"
+    },
+    {
+     "t": "Infosalus: la AEMPS",
+     "url": "https://www.infosalus.com/actualidad/noticia-aemps-destaca-nueva-legislacion-farmaceutica-ue-modernizara-marco-regulador-medicamentos-20261204105830.html"
+    }
+   ]
+  },
+  {
+   "id": "e4",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "titulo": "La falta de un Consejo Rector retrasa el despliegue de la Agencia de Salud Pública",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-04",
+   "url": "https://www.redaccionmedica.com/politica/ministerio-sanidad/20261204/la-falta-de-un-consejo-rector-retrasa-el-despliegue-la-agencia-salud-publica/367807_0.html",
+   "texto": "La Agencia Estatal de Salud Pública, cuyos estatutos se publicaron en el BOE en noviembre, no puede arrancar: las comunidades del PP no acudieron a las dos reuniones convocadas por Sanidad la semana pasada y no se alcanzó el mínimo de votos para constituir su Consejo Rector. Con el Ministerio en funciones, el trámite pasará previsiblemente al nuevo Gobierno. Aragón, que albergará la sede, sí acudió, pero sostiene que un Gobierno en funciones no debe tomar estas decisiones y que lo ocurrido \"ni bloquea ni retrasa\" la puesta en marcha. No hay nueva convocatoria prevista.",
+   "alerta": false,
+   "porque": "Primera señal de cómo la transición frena los expedientes abiertos en Sanidad: interlocutores y calendarios de las piezas pendientes quedan en manos del próximo equipo."
+  },
+  {
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "titulo": "La Eurocámara avala reformar los reglamentos europeos de productos sanitarios e in vitro",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-04",
+   "url": "https://diariofarma.com/2026/12/04/la-eurocamara-avala-reformar-los-reglamentos-europeos-de-productos-sanitarios-e-in-vitro",
+   "texto": "La comisión SANT aprobó el informe de Oliver Schenk (28 a favor, 3 en contra, 6 abstenciones): fin del límite general de cinco años a los certificados, tasas hasta un 50% menores para pymes y productos huérfanos y pediátricos, más papel de la EMA en desabastecimientos y notificación de ciberincidentes en 24 horas vía Eudamed. MedTech Europe lo apoya, con ajustes ( Diariofarma ).",
+   "enlaces": [
+    {
+     "t": "Diariofarma",
+     "url": "https://diariofarma.com/2026/12/04/medtech-europe-apoya-el-voto-europeo-sobre-productos-sanitarios-pero-pide-varios-ajustes"
+    }
+   ]
+  },
+  {
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "titulo": "Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-07",
+   "url": "https://diariofarma.com/2026/12/07/farmacia-renueva-su-plan-de-estudios-para-sumar-farmacogenomica-e-inteligencia-artificial",
+   "texto": "El BOE publica la Orden CNU/1342/2026, que sustituye a la de 2008 y fija los requisitos del Grado en Farmacia: 300 ECTS (240 en nueve módulos mínimos), enseñanza solo presencial, prácticas tuteladas de 24 ECTS (seis meses y 600 horas) y TFG de 6 ECTS. Entra en vigor el 8 de diciembre; los títulos ofertados desde el curso 2030-2031 deberán cumplirla por completo.",
+   "cierre": true
+  },
+  {
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "titulo": "El Cuerpo de Farmacéuticos Titulares suma más de 80 profesionales que han superado la fase de oposición",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-07",
+   "url": "https://www.redaccionmedica.com/politica/ministerio-sanidad/20261207/el-cuerpo-de-farmaceuticos-titulares-suma-mas-profesionales-que-han-superado-la-fase-oposicion/367826_0.html",
+   "texto": "El BOE publica la relación de 82 aspirantes aprobados, firmada por la subsecretaria de Sanidad. Deberán superar el curso selectivo o periodo de prácticas para ser nombrados funcionarios de carrera.",
+   "cierre": true
+  },
+  {
+   "ambito": "ccaa",
+   "tipo": "noticia",
+   "titulo": "Castilla y León, entre las comunidades que más antibióticos consumen: \"Debemos avanzar hacia un uso más racional\"",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-06",
+   "url": "https://www.redaccionmedica.com/autonomias/castilla-leon/20261206/castilla-leon-entre-las-comunidades-que-mas-antibioticos-consumen-debemos-avanzar-hacia-un-uso-racional/367823_0.html",
+   "texto": "La comunidad, en torno al quinto puesto nacional, prioriza reducir el uso de antibióticos hasta 2030. Recuerda el objetivo europeo: un 20% menos que en 2019, un 27% en el caso de España. El consumo creció tras la pandemia y los datos de 2025 apuntan a un descenso."
+  },
+  {
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "titulo": "Industria pone en valor el modelo integrado de fabricación de vacunas de Hipra",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-07",
+   "url": "https://diariofarma.com/2026/12/07/industria-pone-en-valor-el-modelo-integrado-de-fabricacion-de-vacunas-de-hipra",
+   "texto": "El secretario de Estado de Industria en funciones, Jordi García Brustenga, visitó el campus de Aiguaviva (Girona). Hipra suma seis centros de producción, 109 vacunas en más de 100 países, diez plantas abiertas entre 2016 y 2025 y una unidad de CDMO desde 2025. Es uno de los cuatro fabricantes de la red EU FAB de HERA y cifra su capacidad en más de 30.000 millones de dosis anuales en cinco años.",
+   "cierre": true
+  },
+  {
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "titulo": "Oryzon incluye a los primeros pacientes en VIVALDI, su estudio con CETLAM de iadademstat en leucemia mieloide aguda",
+   "medio": "Oryzon",
+   "fecha": "2026-12-07",
+   "url": "https://www.globenewswire.com/news-release/2026/12/07/3416268/0/en/oryzon-announces-first-patients-enrolled-in-vivaldi-a-pilot-collaborative-study-with-cetlam-investigating-iadademstat-in-newly-diagnosed-aml.html",
+   "texto": "Fase Ib piloto promovida por el grupo cooperativo CETLAM en unos 15 hospitales españoles: iadademstat (inhibidor oral de LSD1) con azacitidina y venetoclax en LMA de nuevo diagnóstico de alto riesgo, como la TP53 mutada, y su uso de mantenimiento tras el trasplante. Sirve de antesala a la fase III ALICE-3, prevista para 2027 si hay acuerdo regulatorio y financiación.",
+   "cierre": true
+  },
+  {
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "titulo": "El empleo en la industria del medicamento en España cae un 20%, hasta los 90.260 trabajadores",
+   "medio": "Infosalus",
+   "fecha": "2026-12-04",
+   "url": "https://www.infosalus.com/farmacia/noticia-empleo-industria-medicamento-espana-cae-20-90260-trabajadores-20261204135909.html",
+   "texto": "Según Randstad Research, la industria productiva perdió 22.740 empleos en el segundo trimestre de 2026 frente al año anterior, aunque sigue un 14% por encima de 2019. La fabricación de productos farmacéuticos de base cae un 40,7% y la de especialidades, un 9,1%. Cataluña concentra el 49,6% del empleo y Madrid, el 23,1%.",
+   "cierre": true
+  },
+  {
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "titulo": "Un estudio sobre Mounjaro confirma una pérdida media de 14 kg a los seis meses en pacientes con obesidad",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-04",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/un-estudio-sobre-mounjaro-confirma-una-perdida-media-de-kg-los-seis-meses-en-pacientes-con-obesidad/367550_0.html",
+   "texto": "Análisis intermedio de AVANZ-O, observacional en 30 unidades de Endocrinología españolas (374 pacientes), presentado en la SEEDO: 14,2 kg de pérdida media, el 40% deja de cumplir criterios de obesidad. Datos difundidos por Lilly, en plena discusión sobre su financiación, limitada a diabetes tipo 2."
+  },
+  {
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "titulo": "La industria farmacéutica española se lanza a por el talento joven con un triple plan más allá del sueldo",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-04",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/la-industria-farmaceutica-espanola-se-lanza-por-el-talento-joven-con-un-triple-plan-mas-alla-del-sueldo/367751_0.html",
+   "texto": "Farmaindustria detalla tres palancas: beneficios sociales y flexibilidad (98% de las compañías), teletrabajo (89%) y formación en digitalización e IA (96%). Los menores de 30 años fueron el 37,6% de las contrataciones de 2025."
+  },
+  {
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "titulo": "La discrepancia en unos datos retrasa el plan de AbbVie y Genmab para cambiar la primera línea del linfoma",
+   "medio": "BioPharma Dive",
+   "fecha": "2026-12-07",
+   "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/",
+   "texto": "AbbVie y Genmab aplazan la solicitud de Epkinly (epcoritamab) con R-CHOP en linfoma B difuso de células grandes no tratado: la FDA pidió una evaluación independiente adicional tras detectar una \"discrepancia\" en los datos de progresión del análisis intermedio. En octubre, la fase 3 mostró casi la mitad de riesgo de progresión o muerte que R-CHOP solo. Genmab cayó un 5% y no hay nueva fecha. Epkinly facturó 491 millones de dólares en nueve meses.",
+   "cierre": true
+  },
+  {
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "titulo": "Sanofi corre para reinventarse y recuperar la confianza de los inversores ante el precipicio de patentes",
+   "medio": "STAT",
+   "fecha": "2026-12-07",
+   "url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/",
+   "texto": "Paulo Fontoura, jefe de I+D desde septiembre, admite que la compañía va \"por detrás\" y que la compra de Insmed (dos fármacos aprobados y un candidato en cuatro fases 3) no basta para reparar la cartera temprana con la que debe compensar el vencimiento de Dupixent.",
+   "cierre": true
+  },
+  {
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "titulo": "El CEO fundador de Ultragenyx deja la compañía para dirigir una nueva startup de terapia génica",
+   "medio": "BioPharma Dive",
+   "fecha": "2026-12-07",
+   "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/",
+   "texto": "Emil Kakkis sale tras 16 años al frente; el director financiero, Howard Horn, asume de forma interina mientras se busca sucesor. Kakkis liderará una empresa de terapia génica en alzhéimer. Ultragenyx tiene seis productos aprobados, pero perdió 118 millones de dólares en el tercer trimestre con 173 millones de ingresos, y este año fracasó en Angelman.",
+   "cierre": true
+  },
+  {
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "titulo": "Lundbeck traza el camino hacia una franquicia de migraña de 2.300 millones de dólares",
+   "medio": "Lundbeck",
+   "fecha": "2026-12-07",
+   "url": "https://www.prnewswire.com/news-releases/lundbeck-outlines-path-to-usd-2-3-billion-migraine-franchise-at-capital-markets-event-302959493.html",
+   "texto": "Eleva a 1.800 millones de dólares el pico de ventas de Vyepti (antes, 1.400) y lleva su anti-PACAP bocunebart a fase III en migraña crónica (ESTABLISH 1 y 2), con datos previstos en 2028. El evento con inversores es el 8 de diciembre.",
+   "cierre": true
+  },
+  {
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "titulo": "Europa busca blindar su soberanía sanitaria con innovación biomédica e inteligencia artificial",
+   "medio": "PR Noticias (tono sensacionalista)",
+   "fecha": "2026-12-03",
+   "url": "https://prnoticias.com/2026/12/03/europa-busca-blindar-su-soberania-sanitaria-con-innovacion-biomedica-e-inteligencia-artificial/",
+   "texto": "Plantea que Europa debe recuperar el liderazgo en investigación biomédica y reducir su dependencia de terceros países en medicamentos. Relato en línea con el debate del Biotech Act.",
+   "porque": "Medio de tono sensacionalista: útil como termómetro de relato, no como fuente."
+  }
+ ],
+ "calendario": [
+  {
+   "fecha": "2026-12-07",
+   "t": "Arranca el CHMP de diciembre y última Comisión de Salud Pública del Parlamento Europeo",
+   "url": "https://www.ema.europa.eu/sk/events/committee-medicinal-products-human-use-chmp-07-10-december-2026",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2026-12-08",
+   "t": "Plazo de enmiendas a los informes presupuestarios de la Comisión y agencias",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2026-12-09",
+   "t": "Decisión de tipos de la Reserva Federal (última reunión del año)",
+   "ambito": "internacional",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
+  },
+  {
+   "fecha": "2026-12-10",
+   "t": "Cierre de la reunión de diciembre del CHMP",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2026-12-10",
+   "t": "IPC de noviembre en EE. UU.",
+   "ambito": "internacional",
+   "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings"
+  },
+  {
+   "fecha": "2026-12-12",
+   "t": "Arranca el congreso de la ASH en Nueva Orleans (12-15 de diciembre)",
+   "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+   "ambito": "internacional"
+  },
+  {
+   "fecha": "2026-12-15",
+   "t": "Reunión del Grupo de Coordinación de HTA (HTACG)",
+   "url": "https://diariofarma.com/2026/12/04/las-exigencias-documentales-de-las-jca-provocan-ya-la-suspension-de-cuatro-evaluaciones",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2026-12-16",
+   "t": "Última Comisión Interministerial de Precios del año",
+   "url": "https://www.sanidad.gob.es/en/areas/farmacia/precios/comisionInteministerial/calendario/docs/CALENDARIO_REUNIONES_enero_diciembre_2026.pdf",
+   "ambito": "estatal"
+  },
+  {
+   "fecha": "2026-12-23",
+   "t": "Constitución de las Cortes y primeras disposiciones de la reforma farmacéutica",
+   "ambito": "estatal"
+  }
+ ],
+ "aprobaciones": [
+  {
+   "titulo": "La FDA aprueba Gazyva (obinutuzumab) para el lupus eritematoso sistémico",
+   "medio": "Lupus Foundation of America",
+   "fecha": "2026-12-04",
+   "url": "https://www.prnewswire.com/news-releases/fda-approves-gazyva-obinutuzumab-for-treatment-of-systemic-lupus-erythematosus-302958382.html",
+   "texto": "El anti-CD20 de Roche se autoriza en adultos con LES moderado a grave que reciben terapia estándar, tras su aprobación en nefritis lúpica en 2025. En la fase 3 ALLEGORY respondió el 76,7% frente al 53,5% con placebo a 52 semanas, y el 80% bajó los corticoides por debajo de 7,5 mg/día (54,1% con placebo), sin nuevas señales de seguridad.",
+   "cierre": true,
+   "alerta": true
+  },
+  {
+   "titulo": "La FDA aprueba los biosimilares de Prolia y Xgeva de Alvotech",
+   "medio": "Alvotech",
+   "fecha": "2026-12-04",
+   "url": "https://www.globenewswire.com/news-release/2026/12/04/3415838/0/en/u-s-fda-approves-alvotech-s-avt03-biosimilars-to-prolia-and-xgeva.html",
+   "texto": "AVT03 (denosumab-bcfi) llega como Sybdensi, biosimilar de Prolia, y Fidoncy, de Xgeva; Dr. Reddy's tiene los derechos exclusivos en EE. UU. Alvotech logró ese día tres aprobaciones de la FDA, con un biosimilar de Simponi. Más presión sobre la franquicia de denosumab de Amgen.",
+   "cierre": true
+  }
+ ],
+ "mercados": {
+  "nota": "Cotizaciones con retraso."
+ },
+ "ensayos": {
+  "resultados": [
+   {
+    "area": "Hematología",
+    "titulo": "En anemia aplásica grave, el trasplante de donante no emparentado supera a la inmunosupresión estándar",
+    "medio": "NMDP",
+    "fecha": "2026-12-07",
+    "url": "https://www.globenewswire.com/news-release/2026/12/07/3416684/0/en/for-children-and-young-adults-with-severe-aplastic-anemia-marrow-transplant-with-unrelated-donors-outperforms-the-current-standard-of-care-immune-suppressing-medicines.html",
+    "texto": "Trasplante de médula de donante no emparentado (HLA 9/10 o 10/10) frente a inmunosupresión; NMDP y CIBMTR. Fase 3 aleatorizada, 53 pacientes de 1 a 24 años; late-breaker del ASH. Supervivencia libre de fallo al año: 87% frente a 39% (p<0,001); supervivencia global, 96% en ambos brazos. Seguridad: EICH aguda grado II-IV del 9%.",
+    "significa": "refuerza el trasplante como primera opción en jóvenes y resta espacio a la inmunosupresión como estándar.",
+    "nct": "NCT05600426"
+   },
+   {
+    "area": "Neuroinmunología",
+    "titulo": "Empasiprubart supera a las inmunoglobulinas en neuropatía motora multifocal",
+    "medio": "argenx",
+    "fecha": "2026-12-02",
+    "url": "https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html",
+    "texto": "Empasiprubart (inhibidor de C2), argenx. Fase 3 EMPASSION, doble ciego frente a IgIV, 2:1, 154 pacientes. Primaria (no inferioridad en fuerza de prensión a 24 semanas): +18,82 kPa (IC 95%: 14,32-23,33; p<0,0001); también superior (+20,75 kPa) y mejor en MMN-RODS. Eventos adversos mayoritariamente leves o moderados.",
+    "significa": "primera alternativa seria a la IgIV en MMN y segunda pata de argenx más allá de FcRn.",
+    "nct": "NCT06742190"
+   },
+   {
+    "area": "Inmunología",
+    "titulo": "Litifilimab gana en lupus cutáneo y falla en lupus sistémico",
+    "medio": "Biogen",
+    "fecha": "2026-12-03",
+    "url": "https://www.globenewswire.com/news-release/2026/12/03/3414567/0/en/biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus.html",
+    "texto": "Litifilimab, Biogen. AMETHYST (fase 2/3, 455 pacientes con lupus cutáneo) cumple la primaria CLASI-70 a 24 semanas (p=0,0001). En LES, TOPAZ-1 (549) y TOPAZ-2 (561) no alcanzan SRI-4 a 52 semanas, con tendencias numéricas favorables. Sin nuevas señales de seguridad.",
+    "significa": "Biogen se centrará en lupus cutáneo; el LES sigue resistiéndose a los biológicos nuevos, justo cuando Gazyva entra en él.",
+    "nct": "NCT05531565"
+   },
+   {
+    "area": "Neurología",
+    "titulo": "Lundbeck logra un éxito clave con el fármaco antiepiléptico comprado en una operación multimillonaria",
+    "medio": "BioPharma Dive",
+    "fecha": "2026-12-01",
+    "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/",
+    "texto": "Bexicaserina, Lundbeck (vía Longboard). DEEp OCEAN, fase tardía con unos 370 pacientes con encefalopatías epilépticas y del desarrollo: tras 15 semanas, las crisis motoras contables bajaron un 47% frente al 4% con placebo; cumplió todos los secundarios clave. Solicitud a la FDA prevista a mediados de 2027.",
+    "significa": "valida los 2.600 millones pagados por Longboard; la acción subió más de un 14%."
+   }
+  ],
+  "nuevos": [
+   {
+    "modalidad": "Molécula first-in-class",
+    "titulo": "CORE-1201 obtiene luz verde de la FDA para entrar en humanos en carcinoma urotelial",
+    "medio": "CORE Biomedicine",
+    "fecha": "2026-12-07",
+    "url": "https://www.prnewswire.com/news-releases/core-biomedicine-japan-announces-fda-clearance-of-investigational-new-drug-application-for-core-1201-a-novel-ppar-inverse-agonist-for-urothelial-carcinoma-302959159.html",
+    "texto": "Agonista inverso oral de PPARγ (CORE Biomedicine Japan) para carcinoma urotelial avanzado. La FDA autoriza la IND de un ensayo de fase 1; sin fecha de inicio ni diseño publicados. Novedad: un mecanismo inédito en oncología urológica, el agonismo inverso de PPARγ, con desarrollo clínico que arranca en EE. UU. Sin NCT publicado."
+   },
+   {
+    "modalidad": "Terapia génica",
+    "titulo": "Axovia administra la primera dosis de AXV-101 en ceguera por mutaciones de BBS1",
+    "medio": "Axovia Therapeutics",
+    "fecha": "2026-12-03",
+    "url": "https://www.globenewswire.com/news-release/2026/12/03/3414495/0/en/axovia-therapeutics-doses-first-patient-in-phase-1-axis-trial-of-axv-101-for-the-treatment-of-blindness-associated-with-bbs1-mutations.html",
+    "texto": "Terapia génica subretiniana de dosis única que aporta una copia funcional de BBS1 en la degeneración retiniana del síndrome de Bardet-Biedl. Fase 1 AXIS abierta y de escalada de dosis, hasta 12 pacientes de 4 a 17 años; compara el ojo tratado con el no tratado. No hay tratamientos aprobados. Registro ISRCTN96250868 (sin NCT)."
+   },
+   {
+    "modalidad": "ADC",
+    "titulo": "Immunome trata al primer paciente con IM-1340, un posible ADC first-in-class",
+    "medio": "Immunome",
+    "fecha": "2026-12-02",
+    "url": "https://www.businesswire.com/news/home/20261202158656/en/Immunome-Announces-First-Patient-Dosed-in-Phase-1-Trial-Evaluating-IM-1340-a-Potential-First-in-Class-ADC-in-Patients-with-Advanced-Solid-Tumors",
+    "texto": "Conjugado anticuerpo-fármaco contra una diana no revelada con HC74, carga propia inhibidora de la topoisomerasa I. Fase 1 de escalada y expansión en tumores sólidos avanzados (colorrectal, pulmón microcítico y no microcítico, neuroendocrinos). Es su tercer ADC en clínica. Sin NCT publicado."
+   },
+   {
+    "modalidad": "Terapia génica intratecal",
+    "titulo": "GEMMABio completa la primera cohorte de GB221 en atrofia muscular espinal tipo 1",
+    "medio": "GEMMABio",
+    "fecha": "2026-12-01",
+    "url": "https://www.prnewswire.com/news-releases/gemmabio-announces-completion-of-first-patient-cohort-in-charisma-trial-of-gb221-investigational-nextgeneration-gene-therapy-for-spinal-muscular-atrophy-type-1-sma1-302954136.html",
+    "texto": "AAVhu68 con SMN1 optimizado, inyectado una vez en la cisterna magna. Fase 1/2 CHARISMA: tres lactantes tratados en Porto Alegre, sin toxicidad limitante de dosis; el comité independiente recomienda avanzar. Novedad: primera terapia génica de nueva generación para AME1 en el líquido cefalorraquídeo, diseñada para evitar la sobreexpresión y la neurotoxicidad sensorial."
+   }
+  ]
+ },
+ "global": [
+  {
+   "titulo": "La Fed decide el miércoles con una subida de tipos casi descontada",
+   "region": "EE. UU.",
+   "impacto": "alto",
+   "medio": "Reuters",
+   "fecha": "2026-12-04",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets",
+   "texto": "La última reunión de la Reserva Federal de 2026 termina el 9 de diciembre. El mercado da por hecha una subida para frenar la inflación, tras la de septiembre (la primera en tres años) y la pausa de octubre en el 3,75–4 %. La atención estará en las proyecciones y en el presidente, Kevin Warsh, por si anticipa más subidas en 2027.",
+   "efecto": "Tipos más altos encarecen la financiación de las biotech sin beneficios y suelen castigar su cotización más que la de las grandes farmacéuticas, que actúan como valor defensivo."
+  },
+  {
+   "titulo": "Diciembre llega cargado de riesgos: Oriente Medio, inflación, aranceles y el caso Nvidia",
+   "region": "Global",
+   "impacto": "alto",
+   "medio": "Reuters",
+   "fecha": "2026-11-27",
+   "url": "https://www.streetinsider.com/Reuters/Take+Five%3A+A+December+to+remember/27405129.html",
+   "texto": "Reuters resume los focos de riesgo del mes: la guerra en Oriente Medio, el repunte de la inflación, las dudas sobre la financiación del negocio de la IA tras el caso Nvidia y la vuelta de las amenazas arancelarias. La volatilidad de acciones y bonos ha subido.",
+   "efecto": "En episodios de aversión al riesgo el sector salud suele aguantar mejor que el índice, pero los aranceles son un riesgo directo para los laboratorios que fabrican fuera de EE. UU."
+  },
+  {
+   "titulo": "Semana de datos: IPC de noviembre en EE. UU. el jueves 10",
+   "region": "EE. UU.",
+   "impacto": "medio",
+   "medio": "Finviz",
+   "fecha": "2026-12-07",
+   "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings",
+   "texto": "Tras la Fed, el dato de inflación del jueves marcará las expectativas de tipos para el inicio de 2027.",
+   "efecto": "Una inflación alta reforzaría la expectativa de más subidas, lo que presiona a las biotech de pequeña y mediana capitalización."
+  },
+  {
+   "titulo": "Marco vigente: arancel del 100 % a los fármacos con patente salvo acuerdos de precio (MFN)",
+   "region": "EE. UU.",
+   "impacto": "medio",
+   "medio": "Axios",
+   "fecha": "2026-04-02",
+   "url": "https://www.axios.com/2026/04/02/trump-drug-prices-tariffs",
+   "texto": "EE. UU. grava con un 100 % los medicamentos con patente importados; quedan exentas las compañías que firman acuerdos de precio de 'nación más favorecida' y se comprometen a fabricar en el país. Contexto de fondo para cualquier movimiento de las farmacéuticas en bolsa.",
+   "efecto": "Las compañías con acuerdo y fabricación en EE. UU. están protegidas; las demás, sobre todo las que dependen de exportar desde Europa o Asia, son las más expuestas."
+  }
+ ],
+ "pildora": {
+  "numero": 3,
+  "tema": "Contratación pública",
+  "ambito": "estatal",
+  "pregunta": "¿Puede la Administración excluir tu oferta por incumplir un requisito que ella misma flexibilizó al responder una consulta?",
+  "bloques": [
+   {
+    "t": "El caso",
+    "x": "El Institut Català de la Salut licitó el suministro de catéteres y drenajes. El pliego pedía 2.500 ml de capacidad para un lote; una empresa preguntó si se aceptaría desde 2.100 ml y el órgano respondió que se podía aceptar \"una capacidad de hasta 2.500 mililitros\". Después la excluyó por \"capacidad diferente a la solicitada\" y por no acreditar que el producto estuviera libre de DEHP."
+   },
+   {
+    "t": "Qué dice el tribunal",
+    "x": "Resolución 399/2026, de 8 de octubre, del Tribunal Català de Contractes del Sector Públic. El pliego declaraba vinculantes las respuestas publicadas en el perfil del contratante, así que el ICS no podía excluir el producto por algo que él mismo había admitido; de hecho, se allanó. Sobre el DEHP, la ficha decía \"libre de PVC\", indicio que no se había valorado. Anula exclusión y adjudicación y ordena valorar de nuevo."
+   },
+   {
+    "t": "La regla",
+    "x": "Los pliegos son ley del contrato para todos, también para la Administración. Si los pliegos dan carácter vinculante a las respuestas (art. 138.3 LCSP), esas respuestas pasan a formar parte de las reglas del juego. Y una exclusión técnica exige un incumplimiento claro: se presume que la oferta se ajusta a los pliegos."
+   },
+   {
+    "t": "Para la industria",
+    "x": "La fase de preguntas merece tanta atención como la oferta: aclara dudas, pero también fija interpretaciones que pueden abrir la puerta a competidores. Lee la letra de cada respuesta (\"hasta 2.500 ml\" no es \"2.500 ml\") y declara de forma expresa en la ficha técnica cada característica exigida en lugar de esperar que se deduzca."
+   },
+   {
+    "t": "Concepto clave: recurso especial en materia de contratación",
+    "x": "Vía administrativa rápida para impugnar pliegos, exclusiones o adjudicaciones de contratos públicos de cierto importe, antes de ir a los tribunales. La resuelve un órgano independiente del que contrata: el Tribunal Administrativo Central de Recursos Contractuales o el equivalente autonómico, como el tribunal catalán de este caso. Si se recurre la adjudicación, el contrato queda en suspenso hasta que se resuelve."
+   },
+   {
+    "t": "Glosario del caso",
+    "x": "Allanamiento: la parte recurrida reconoce que el recurrente tiene razón. Retrotraer actuaciones: volver el procedimiento al punto en que se cometió el error y repetir desde ahí. Perfil del contratante: web oficial donde el órgano publica pliegos, respuestas y resoluciones."
+   }
+  ],
+  "regla": "lo que la Administración responde en la licitación la vincula a ella tanto como a ti; pregunta con estrategia y guarda las respuestas.",
+  "fuente": "Faus Moliner, \"La administración también puede ser esclava de sus palabras\", cápsula nº 278, 24 nov 2026",
+  "url": "https://faus-moliner.com/la-administracion-tambien-puede-ser-esclava-de-sus-palabras/",
+  "publicadas": [
+   "1. Transparencia y sanciones (STS 1198/2026).",
+   "2. IA en la publicidad de medicamentos (art. 50.4 del Reglamento de IA).",
+   "3. Respuestas vinculantes en licitaciones (Resolución 399/2026 del Tribunal Català de Contractes del Sector Públic)."
+  ]
+ },
+ "fuentes": "Fuentes revisadas: Redacción Médica, Diariofarma, Gaceta Médica, Médicos y Pacientes, Infosalus, PR Noticias, Faus Moliner, EMA y Ministerio de Sanidad (calendario CIPM). Al cierre: BioPharma Dive, STAT, notas de prensa de compañías (GlobeNewswire, PR Newswire, Business Wire), Bolsamanía y stockanalysis.com. No accesibles en la actualización de cierre: Diario Médico, Fierce Pharma y Fierce Biotech, Endpoints, la sala de prensa de la FDA y las portadas de ConSalud, Gaceta Médica, El Global y la AEMPS; se cubrieron por búsqueda cuando fue posible.",
+ "actualizado": "22:30"
+}

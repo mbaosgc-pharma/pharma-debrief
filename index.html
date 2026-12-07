@@ -1,71 +1,78 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-07T19:08:25+00:00 -->
+<!-- build-stamp 2026-12-07T21:13:00+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Pharma Debrief">
-<meta name="theme-color" content="#0e7c86">
+<meta name="theme-color" content="#f8faf9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d1315" media="(prefers-color-scheme: dark)">
 <meta http-equiv="Cache-Control" content="no-cache">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/diario-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/diario-192.png">
-<style>
-.top{padding-top:calc(26px + env(safe-area-inset-top,0px))!important}
-.wrap{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-body{padding-bottom:env(safe-area-inset-bottom,0px)}
-.nav a.arc{background:#fff;color:#0e7c86}
-.old{background:#fff6e0;color:#6b4a00;font-size:14.5px;padding:10px max(5vw,16px);text-align:center}
-.old a{color:#0a5e66;font-weight:600}
-</style>
 <title>Pharma Debrief</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap">
 <style>
 /* VOICE work: calm executive morning brief, read on a phone
-   IDEA a pharmacy leaflet / clinical report: soft teal header band, colour-coded therapeutic-style categories, calendar leaves for dates
-   PICTURE key-figures strip + month calendar with marked events + tear-off date leaves
-   COLOUR teal #0e7c86 dominant, clinical blue #2366b5 support, mint #e8f6f3 fields, coral #e8664f accent only for "por qué importa"
-   TYPE Figtree (soft humanist sans) 600 titles, 400 text
-   LAYOUT one column up to 1080px; figures 4-up; calendar beside agenda list on wide, stacked on phone */
-:root{color-scheme:light dark;--bg:light-dark(#f7fbfb,#0c1a1d);--card:light-dark(#fff,#132529);--ink:light-dark(#16323a,#e4f1f2);--mut:light-dark(#5b7178,#9db5ba);--line:light-dark(#dcebec,#22393e);--teal:light-dark(#0e7c86,#4fc3c9);--teal2:light-dark(#0a5e66,#7fd6da);--blue:light-dark(#2366b5,#7fb0ef);--mint:light-dark(#e6f5f2,#16302f);--green:light-dark(#2f9468,#6fd3a3);--slate:light-dark(#4d6680,#a9bdd3);--coral:light-dark(#d9573f,#ff9a83);--amber:light-dark(#b7791f,#f2c46d)}
+   IDEA a clinical report sheet: white paper, hairline rules, one teal accent, amber only for alerts
+   PICTURE the view itself: quarter strip of drug decisions, market rows with change bars
+   COLOUR near-white ground, ink, teal #0e7c86, amber alert, green/red only for prices
+   TYPE Figtree 600 titles, 400 text
+   LAYOUT single reading column (max 780px), sticky top bar with tabs and the section dropdown */
+:root{color-scheme:light dark;--bg:light-dark(#f8faf9,#0d1315);--sf:light-dark(#fff,#141c1f);--ink:light-dark(#13252a,#e6eeef);--mut:light-dark(#62767b,#93a7ab);--line:light-dark(#e3eaea,#24302f);--ac:light-dark(#0e7c86,#4fc3c9);--acs:light-dark(#e7f4f3,#16302f);--al:light-dark(#c26a06,#f5a524);--als:light-dark(#fdf3e6,#2b2213);--up:light-dark(#15803d,#4ade80);--dn:light-dark(#c2410c,#fb8a64)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:16px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,"Segoe UI",Helvetica,Arial,sans-serif;overflow-x:clip}
-a{color:var(--teal);text-underline-offset:3px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,16px)}
-.sec{padding-top:26px;padding-bottom:8px}
-.hd{display:flex;align-items:center;gap:12px;margin:0 0 14px}
-.ic{flex:none;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:#fff}
-.ic svg{width:20px;height:20px}
-.hd h2{font-weight:650;font-size:24px;line-height:1.15;margin:0;letter-spacing:-.01em}
-.hd p{margin:0;color:var(--mut);font-size:14.5px}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,"Segoe UI",Helvetica,Arial,sans-serif;overflow-x:clip}
+a{color:var(--ac);text-underline-offset:3px}
+.col{max-width:780px;margin:0 auto;padding:0 max(5vw,16px)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.top{background:linear-gradient(135deg,#0e7c86,#2366b5);color:#fff;padding:26px 0 0}
-.top h1{font-weight:700;font-size:clamp(34px,6.4vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0}
-.top h1 span{font-weight:400;opacity:.85}
-.ed{margin-top:8px;font-size:15.5px;opacity:.92}
-.ed b{font-weight:600}
-.nav{display:flex;gap:8px;overflow-x:auto;padding:18px 0 16px;scrollbar-width:none}
-.nav a{flex:none;color:#fff;text-decoration:none;font-size:14px;font-weight:600;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.14);min-height:40px}
-.nav a:hover,.nav a:focus-visible{background:#fff;color:#0e7c86;outline:none}
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding:14px 0 6px}
+.brand b{font-weight:700;font-size:19px;letter-spacing:-.01em;white-space:nowrap}
+.brand b i{font-style:normal;color:var(--ac)}
+.brand span{font-size:13.5px;color:var(--mut);text-align:right}
+.ctl{display:flex;gap:10px;align-items:center;padding:6px 0 12px}
+.tabs{display:inline-flex;background:var(--line);border-radius:10px;padding:3px;flex:none}
+.tabs button{font:600 14px Figtree,sans-serif;border:0;background:transparent;color:var(--mut);padding:8px 14px;border-radius:8px;min-height:36px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--sf);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.sel{position:relative;flex:1}
+.sel select{width:100%;appearance:none;-webkit-appearance:none;font:600 15px Figtree,sans-serif;color:var(--ink);background:var(--sf);border:1px solid var(--line);border-radius:10px;padding:9px 36px 9px 12px;min-height:42px}
+.sel::after{content:"";position:absolute;right:14px;top:50%;width:8px;height:8px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:translateY(-70%) rotate(45deg);pointer-events:none}
+.sel.off{visibility:hidden}
+.old{background:var(--als);color:var(--ink);font-size:14px;padding:8px 0}
 </style>
-<header class="top">
-  <div class="wrap">
-    <h1>Pharma Debrief <span>· pharma &amp; biotech</span></h1>
-    <div class="ed"><b>Lunes 7 de diciembre de 2026</b> — Edición diaria · actualizada al cierre</div>
-    <nav class="nav" aria-label="Secciones"><a href="#cifras">Cifras</a><a href="#cierre">Cierre</a><a href="#esencial">Lo esencial</a><a href="#mercados">Mercados</a><a href="#ensayos">Ensayos</a><a href="#agenda">Calendario</a><a href="#ue">Regulación UE</a><a href="#nacional">Política nacional</a><a href="#industria">Industria</a><a href="#internacional">Internacional</a><a href="#novel">Novel Therapies</a><a href="#radar">Radar</a><a href="#pildora">Píldora jurídica</a><a class="arc" href="archivo/">Ediciones anteriores</a></nav>
+<header class="bar">
+  <div class="col">
+    <div class="brand"><b>Pharma <i>Debrief</i></b><span id="when"></span></div>
+    <div class="ctl">
+      <div class="tabs" role="tablist" aria-label="Pestañas">
+        <button role="tab" id="tab-sector" aria-selected="true" type="button">Sector</button>
+        <button role="tab" id="tab-global" aria-selected="false" type="button">Global</button>
+      </div>
+      <label class="sel" id="selwrap"><span class="vh" style="position:absolute;left:-9999px">Sección</span>
+        <select id="view">
+          <option value="actualidad">Actualidad y jurisprudencia</option>
+          <option value="farmacos">Nuevos fármacos · FDA y PDUFA</option>
+          <option value="mercados">Mercados · apertura y cierre</option>
+          <option value="ensayos">Ensayos clínicos</option>
+        </select>
+      </label>
+    </div>
   </div>
-</header><style>
+  <div class="old" id="oldbar" hidden><div class="col" id="oldtxt"></div></div>
+</header>
+<style>
 .pushbar{display:none;align-items:center;gap:10px 12px;flex-wrap:wrap;background:#e6f5f2;color:#0a5e66;padding:10px max(5vw,16px);font-size:14.5px}
 .pushbar.on{display:flex}
 .pushbar button,.pushbar a.gh{font:600 14px Figtree,sans-serif;border:0;border-radius:999px;padding:10px 16px;min-height:40px;background:#0e7c86;color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
@@ -104,367 +111,266 @@ a{color:var(--teal);text-underline-offset:3px}
 }
 </script>
 
-<style>
-.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:-1px;padding-top:20px}
-.fg{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
-.fg .v{font-size:clamp(26px,4.2vw,34px);font-weight:700;line-height:1.05;color:var(--teal);white-space:nowrap}
-.fg .v small{font-size:.5em;font-weight:600;color:var(--mut);margin-left:4px}
-.fg p{margin:6px 0 0;font-size:14px;line-height:1.4;color:var(--mut)}
-@media(max-width:760px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-<section class="wrap" id="cifras" aria-label="Cifras del día">
-  <div class="figs">
-    <div class="fg"><div class="v">26<small>%</small></div><p>Pérdida de peso a 80 semanas con retatrutida en TRIUMPH-5, frente al 20% de Zepbound (863 pacientes)</p></div>
-    <div class="fg"><div class="v">4<small>JCA</small></div><p>Evaluaciones clínicas conjuntas suspendidas por deficiencias del dosier; cinco suspensiones en total, el 16,7% de los expedientes</p></div>
-    <div class="fg"><div class="v">180<small>días</small></div><p>Nuevo plazo máximo de autorización nacional con la reforma farmacéutica (antes, 210)</p></div>
-    <div class="fg"><div class="v">−20<small>%</small></div><p>Caída interanual del empleo en la industria productiva del medicamento en España (2T 2026), hasta 90.260 trabajadores</p></div>
-  </div>
-</section>
 
 <style>
-.ess{display:grid;gap:14px}
-.it{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;border-left:6px solid var(--c)}
-.chip{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--c);background:color-mix(in srgb,var(--c) 12%,transparent);padding:4px 10px;border-radius:999px}
-.dt{font-size:13.5px;color:var(--mut);margin-left:8px}
-.it h3{font-weight:650;font-size:20px;line-height:1.25;margin:10px 0 8px;text-wrap:balance}
-.it p{margin:0 0 9px;max-width:72ch}
-.why{background:color-mix(in srgb,var(--coral) 9%,transparent);border-radius:12px;padding:10px 14px;font-weight:500}
-.why b{color:var(--coral)}
-.lk{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin-top:8px;font-weight:600}
-.cl{margin:0;padding:0;list-style:none;display:grid;gap:10px}
-.cl li{padding-left:16px;position:relative;max-width:80ch}
-.cl li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--coral)}
-.cl a.in{font-weight:600;color:var(--ink);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--coral) 50%,transparent)}
-.cl a.in:hover{color:var(--teal)}
-.cl .src{font-size:14px;font-weight:600;white-space:nowrap}
+main{padding-top:18px;padding-bottom:40px}
+h2{font-weight:650;font-size:22px;line-height:1.2;letter-spacing:-.01em;margin:26px 0 4px}
+h2:first-child{margin-top:4px}
+.sub{color:var(--mut);font-size:14.5px;margin:0 0 12px}
+.it{padding:14px 0;border-top:1px solid var(--line)}
+.it:first-of-type{border-top:0}
+.it h3{font-weight:600;font-size:17px;line-height:1.32;margin:2px 0 5px;text-wrap:pretty}
+.it h3 a{color:var(--ink);text-decoration:none}
+.it h3 a:hover{color:var(--ac);text-decoration:underline}
+.it p{margin:0 0 6px;font-size:15.5px}
+.meta{font-size:13px;color:var(--mut);display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center}
+.tag{font-size:12px;font-weight:600;color:var(--ac);background:var(--acs);border-radius:6px;padding:1px 7px}
+.why{font-size:15px;color:var(--ink);border-left:2px solid var(--ac);padding-left:10px;margin:6px 0}
+.more{font-size:14px;display:flex;flex-wrap:wrap;gap:4px 14px}
+.warn{display:inline-block;width:17px;height:17px;vertical-align:-3px;margin-right:6px;color:var(--al)}
+.it.al h3 a{color:var(--ink)}
+.alrow{background:var(--als);border-radius:12px;padding:12px 14px;margin:6px 0}
+.ess{list-style:none;margin:0 0 4px;padding:0}
+.ess li{padding:9px 0;border-top:1px solid var(--line);font-size:15.5px;font-weight:500}
+.ess li a{color:var(--ink);text-decoration:none}
+.ess li a:hover{text-decoration:underline}
+.ess li:first-child{border-top:0}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
+.chips button{flex:none;font:600 13.5px Figtree,sans-serif;border:1px solid var(--line);background:var(--sf);color:var(--mut);border-radius:999px;padding:7px 13px;min-height:36px;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.empty{color:var(--mut);font-size:15px;padding:10px 0}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:6px 0 4px}
+.figs div{background:var(--sf);padding:10px 12px}
+.figs b{display:block;font-size:22px;font-weight:700;line-height:1.1;color:var(--ac);white-space:nowrap}
+.figs b small{font-size:.55em;color:var(--mut);margin-left:3px;font-weight:600}
+.figs span{font-size:13px;color:var(--mut);line-height:1.35;display:block;margin-top:3px}
 </style>
-<section class="wrap sec" id="cierre">
-  <div class="hd"><div class="ic" style="background:var(--coral)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg></div><div><h2>Lo nuevo al cierre</h2><p>Lo que ha dejado la tarde del lunes</p></div></div>
-  <div class="it" style="--c:var(--coral)">
-    <ul class="cl">
-      <li><a class="in" href="#c-retatrutida">Lilly gana su propio cara a cara:</a> retatrutida logra un 26% de pérdida de peso frente al 20% de Zepbound en la fase 3 TRIUMPH-5 y llegará a la FDA antes de abril de 2027. <a class="src" href="https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/">BioPharma Dive</a></li>
-      <li><a class="in" href="#c-epkinly">La FDA frena a AbbVie y Genmab</a> en primera línea de linfoma: pide una revisión independiente por una "discrepancia" en los datos de progresión de Epkinly. <a class="src" href="https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/">BioPharma Dive</a></li>
-      <li><a class="in" href="#c-nmdp">Primer late-breaker del ASH:</a> en anemia aplásica grave pediátrica, el trasplante de donante no emparentado dobla la supervivencia libre de fallo frente a la inmunosupresión (87% frente a 39%). <a class="src" href="https://www.globenewswire.com/news-release/2026/12/07/3416684/0/en/for-children-and-young-adults-with-severe-aplastic-anemia-marrow-transplant-with-unrelated-donors-outperforms-the-current-standard-of-care-immune-suppressing-medicines.html">NMDP</a></li>
-      <li><a class="in" href="#c-hipra">Industria respalda a Hipra</a> como modelo de fabricación integrada de vacunas, y <a class="in" href="#c-oryzon">Oryzon</a> incluye los primeros pacientes en VIVALDI, su estudio con el grupo español CETLAM en leucemia mieloide aguda. <a class="src" href="https://diariofarma.com/2026/12/07/industria-pone-en-valor-el-modelo-integrado-de-fabricacion-de-vacunas-de-hipra">Diariofarma</a></li>
-      <li><a class="in" href="#c-farmacia">El Grado en Farmacia se renueva:</a> el BOE publica la orden que añade farmacogenómica e IA al plan de estudios; entra en vigor mañana. <a class="src" href="https://diariofarma.com/2026/12/07/farmacia-renueva-su-plan-de-estudios-para-sumar-farmacogenomica-e-inteligencia-artificial">Diariofarma</a></li>
-    </ul>
-  </div>
-</section>
-
-<section class="wrap sec" id="esencial">
-  <div class="hd"><div class="ic" style="background:var(--coral)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.5 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg></div><div><h2>Lo esencial</h2><p>Lo que deja el cierre del viernes y, al cierre del lunes, el cara a cara de Lilly en obesidad</p></div></div>
-  <div class="ess">
-    <article class="it" id="c-retatrutida" style="--c:var(--green)">
-      <span class="chip">Obesidad</span><span class="dt">BioPharma Dive · 7 dic</span> <span class="chip" style="--c:var(--coral)">Cierre</span>
-      <h3>Retatrutida, el agonista triple de Lilly, supera a Zepbound en el primer cara a cara de fase 3</h3>
-      <p>TRIUMPH-5 aleatorizó a 863 personas con obesidad, algunas con diabetes, a la dosis máxima tolerada de retatrutida (agonista de los receptores GIP, GLP-1 y glucagón) o de tirzepatida durante 80 semanas. Con el tratamiento completo, la pérdida de peso fue del 26% frente al 20% (25,7% y 20,3% en el estimando de eficacia que comunica Lilly); en personas sin diabetes, 29% frente a 24%.</p>
-      <p>La contrapartida: más abandonos (8% frente a 4%) y más efectos gastrointestinales. Lilly prevé presentar la solicitud en EE. UU. antes de que acabe el primer trimestre de 2027. Zepbound factura ya más de 5.000 millones de dólares por trimestre, y Leerink calcula para retatrutida ventas de 15.000 millones anuales en 2032.</p>
-      <p class="why"><b>Por qué importa.</b> El listón de eficacia en obesidad sube del 20% al 26% y lo fija el propio líder: la tolerabilidad y la persistencia pasan a ser el terreno donde Novo y los nuevos entrantes tendrán que diferenciarse, mientras en España la financiación sigue limitada a diabetes tipo 2.</p>
-      <div class="lk"><a href="https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/">BioPharma Dive: TRIUMPH-5</a><a href="https://www.prnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial-302958333.html">Nota de prensa de Lilly</a></div>
-    </article>
-    <article class="it" style="--c:var(--blue)">
-      <span class="chip">HTA UE</span><span class="dt">Diariofarma · 4 dic</span>
-      <h3>Las exigencias documentales de las JCA causan ya la suspensión de cuatro evaluaciones</h3>
-      <p>El registro de la Comisión (actualizado a 1 de diciembre) arroja, desde que se aplica el reglamento europeo de HTA, seis informes publicados, 19 en curso y cinco procedimientos suspendidos. Uno, sasanlimab, por retirada de la solicitud ante la EMA; los otros cuatro (Tacquell en melanoma, catequentinib en sarcomas, sintilimab en cáncer de pulmón no microcítico y zamtocabtagene autoleucel en linfoma B de células grandes) por no cumplir el artículo 9 del reglamento. Las suspensiones llegaron, de media, 325,5 días después de validarse la solicitud ante la EMA.</p>
-      <p>Los fallos no son solo formales: búsquedas de evidencia incompletas, poca justificación para incluir o excluir estudios, comparaciones indirectas débiles y resultados ausentes para algunas preguntas PICO. Suspender la JCA no frena la vía regulatoria (sintilimab obtuvo opinión positiva del CHMP el 12 de noviembre), pero los Estados pueden volver a pedir esa documentación en sus evaluaciones nacionales. El grupo de coordinación tratará cómo reactivar procedimientos en su reunión del 15 de diciembre y no prevé reiniciar ninguno a corto plazo.</p>
-      <p class="why"><b>Por qué importa.</b> Un dosier JCA defectuoso no bloquea la autorización, pero sí traslada el trabajo a cada país y retrasa el acceso: la calidad metodológica del dosier ya es un riesgo de calendario comercial.</p>
-      <div class="lk"><a href="https://diariofarma.com/2026/12/04/las-exigencias-documentales-de-las-jca-provocan-ya-la-suspension-de-cuatro-evaluaciones">Diariofarma: JCA suspendidas</a></div>
-    </article>
-    <article class="it" style="--c:var(--teal)">
-      <span class="chip">Reforma farmacéutica</span><span class="dt">Redacción Médica · 4 dic</span>
-      <h3>Las farmacias dispensarán medicamentos devueltos (y otras 16 novedades de la reforma farmacéutica europea)</h3>
-      <p>Repaso de lo que trae el nuevo paquete legislativo, cuyas tres primeras disposiciones se aplican el 23 de diciembre: entornos de pruebas regulatorios, incentivos antimicrobianos (bono transferible de exclusividad, con consulta abierta hasta el 31 de enero, y compra conjunta voluntaria por suscripción) y, seis meses después, notificación anticipada y planes de prevención de desabastecimientos, según recordó la AEMPS.</p>
-      <p>Para la industria destacan: plazo nacional de autorización de 180 días; pérdida de la protección comercial en un país tras tres años de incumplimiento de suministro sin causa justificada; obligación de comercializar la indicación pediátrica en dos años y avisar con 12 meses antes de retirar un producto; cuatro años de protección de datos por nueva indicación con beneficio clínico considerable; publicación en 30 días de las ayudas públicas recibidas para I+D, con auditoría externa; y prohibición de ventajas económicas o en especie en la promoción, con la hospitalidad en congresos limitada a fines científicos.</p>
-      <p class="why"><b>Por qué importa.</b> Suministro, transparencia de I+D y promoción pasan a ser obligaciones con consecuencias directas sobre la exclusividad y la actividad comercial: conviene mapear ya qué cambia en cada función.</p>
-      <div class="lk"><a href="https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/las-farmacias-dispensaran-medicamentos-devueltos-otras-novedades-de-la-reforma-farmaceutica-europea/367703_0.html">Redacción Médica: las 17 novedades</a><a href="https://diariofarma.com/2026/12/03/la-aemps-da-la-bienvenida-a-la-reforma-farmaceutica-y-anuncia-tres-medidas-clave-para-diciembre">Diariofarma: las medidas del 23 de diciembre</a><a href="https://www.infosalus.com/actualidad/noticia-aemps-destaca-nueva-legislacion-farmaceutica-ue-modernizara-marco-regulador-medicamentos-20261204105830.html">Infosalus: la AEMPS</a></div>
-    </article>
-    <article class="it" style="--c:var(--slate)">
-      <span class="chip">Política sanitaria</span><span class="dt">Redacción Médica · 4 dic</span>
-      <h3>La falta de un Consejo Rector retrasa el despliegue de la Agencia de Salud Pública</h3>
-      <p>La Agencia Estatal de Salud Pública, cuyos estatutos se publicaron en el BOE en noviembre, no puede arrancar: las comunidades del PP no acudieron a las dos reuniones convocadas por Sanidad la semana pasada y no se alcanzó el mínimo de votos para constituir su Consejo Rector. Con el Ministerio en funciones, el trámite pasará previsiblemente al nuevo Gobierno.</p>
-      <p>Aragón, que albergará la sede, sí acudió, pero sostiene que un Gobierno en funciones no debe tomar estas decisiones y que lo ocurrido "ni bloquea ni retrasa" la puesta en marcha. No hay nueva convocatoria prevista.</p>
-      <p class="why"><b>Por qué importa.</b> Primera señal de cómo la transición frena los expedientes abiertos en Sanidad: interlocutores y calendarios de las piezas pendientes quedan en manos del próximo equipo.</p>
-      <div class="lk"><a href="https://www.redaccionmedica.com/politica/ministerio-sanidad/20261204/la-falta-de-un-consejo-rector-retrasa-el-despliegue-la-agencia-salud-publica/367807_0.html">Redacción Médica: la Agencia de Salud Pública</a></div>
-    </article>
-  </div>
-</section>
+<main class="col" id="main" aria-live="polite"></main>
 
 <style>
-.mkg-t{margin:18px 0 10px;font-size:15px;font-weight:650;color:var(--teal2);display:flex;align-items:center;gap:8px}
-.mkg-t::after{content:"";flex:1;height:1px;background:var(--line)}
-.mkg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:10px}
-.mkc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;display:flex;flex-direction:column;gap:6px}
-.mkc.off{opacity:.72}
-.mkh{display:flex;gap:10px;align-items:center}
-.mono{flex:none;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:12.5px;font-weight:700;letter-spacing:.02em;color:#fff;background:linear-gradient(135deg,var(--m),color-mix(in srgb,var(--m) 60%,#0b3f47))}
-.mkh b{display:block;font-weight:650;font-size:15.5px;line-height:1.2}
-.mkh div span{display:block;color:var(--mut);font-size:12.5px;line-height:1.3}
-.mkh .mono,.co .mono{color:#fff;line-height:1}
-.px{font-size:22px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.1;margin-top:2px}
-.op2{font-size:12.5px;color:var(--mut)}
-.db{height:6px;border-radius:3px;background:var(--line);position:relative}
-.db i{position:absolute;top:0;bottom:0;border-radius:3px}
-.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
-.trio div{background:var(--mint);border-radius:10px;padding:5px 6px;text-align:center}
-.trio span{display:block;font-size:11.5px;color:var(--mut);font-weight:600}
-.trio b{font-size:14px;font-variant-numeric:tabular-nums}
-.up{color:var(--green)}.dn{color:var(--coral)}.nd{color:var(--mut);font-weight:500}
-.tl{font-size:13px;font-weight:600}
-.mknote{font-size:13px;color:var(--mut)}
-.mksum{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;margin:0 0 4px}
-.mksum div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:14px}
-.mksum b{display:block;font-size:12.5px;color:var(--mut);font-weight:600}
-.mksum strong{font-size:17px}
-.co{display:flex;align-items:center;gap:8px;margin:8px 0 6px;font-size:13.5px;color:var(--mut)}
-.co .mono{width:34px;height:34px;border-radius:9px;font-size:10.5px}
-.co b{color:var(--ink);font-weight:650;font-size:14.5px}
-@media(max-width:600px){.mkg{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.mkc{padding:10px;gap:5px}.mkh{gap:8px}.mkh .mono{width:34px;height:34px;border-radius:9px;font-size:10.5px}.mkh b{font-size:14px}.mkh div span{font-size:11.5px}.px{font-size:18px}.op2{font-size:11.5px}.trio{grid-template-columns:1fr;gap:3px}.trio div{display:flex;justify-content:space-between;align-items:baseline;padding:3px 8px;text-align:left}.trio span{font-size:11.5px}.trio b{font-size:13px}}
+.qs{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:6px;margin:6px 0 14px}
+.qs button{font:inherit;text-align:left;border:1px solid var(--line);background:var(--sf);border-radius:10px;padding:8px 10px;cursor:pointer;color:var(--ink);min-height:44px}
+.qs button b{display:block;font-size:13.5px;font-weight:650}
+.qs button span{display:flex;gap:3px;margin-top:5px;flex-wrap:wrap}
+.qs button i{width:7px;height:7px;border-radius:50%;background:var(--ac)}
+.qs button i.a{background:var(--al)}
+.qs button em{font-style:normal;font-size:12px;color:var(--mut)}
+.qh{display:flex;justify-content:space-between;align-items:baseline;margin:18px 0 2px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.qh b{font-size:17px}
+.qh span{font-size:13px;color:var(--mut)}
+.dr{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:4px 12px;padding:12px 0;border-top:1px solid var(--line)}
+.dr:first-of-type{border-top:0}
+.dt{font-weight:700;font-size:15px;line-height:1.15;color:var(--ac);white-space:nowrap}
+.dt small{display:block;font-size:12px;color:var(--mut);font-weight:500}
+.dr h3{margin:0;font-size:16.5px;font-weight:600;line-height:1.3}
+.dr p{margin:3px 0 0;font-size:14.5px}
+.eu{display:inline-flex;gap:6px;align-items:center;font-size:13px;margin-top:5px;color:var(--mut)}
+.eu b{color:var(--ink);font-weight:600}
+.note{font-size:13px;color:var(--mut);margin:14px 0 0;line-height:1.5}
+@media(max-width:560px){.qs{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
-<section class="wrap sec" id="mercados">
-  <div class="hd"><div class="ic" style="background:var(--green)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M5 16l4-5 4 3 6-8"/></svg></div><div><h2>Mercados</h2><p>Lista de seguimiento: última sesión cerrada y variación diaria, mensual y anual</p></div></div>
-  <div class="mksum"><div><b>Mejor del día</b><strong class="up">Vertex +2,74%</strong> (viernes 4)</div><div><b>Peor del día</b><strong class="dn">Faes Farma −0,58%</strong> (lunes 7)</div><div><b>Ibex 35</b><strong class="up">19.498,4 · +0,16%</strong> (lunes 7)</div></div>
-  <p class="mknote" style="margin:6px 0 0">Ningún movimiento superior a ±5% confirmado. Solo 5 de 21 valores tienen dato verificado de hoy o de la última sesión; el resto figura como s/d (ver pie).</p>
-  <h3 class="mkg-t">Big Pharma</h3>
-<div class="mkg">
-<div class="mkc"><div class="mkh"><span class="mono" style="--m:var(--teal)">LLY</span><div><b>Eli Lilly</b><span>Obesidad: tirzepatida, orforglipron</span></div></div><div class="px">1.424,07 $</div><div class="op2">Apertura 1.416,07 $ · vie 4</div><div class="db"><i style="left:50%;width:11.9%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="up">+2,38%</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div><a class="tl" href="#c-retatrutida">Noticia: TRIUMPH-5</a></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--blue)">NVO</span><div><b>Novo Nordisk</b><span>Semaglutida, CagriSema</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--slate)">AZN</span><div><b>AstraZeneca</b><span>Oncología, ADC</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--teal)">MRK</span><div><b>Merck &amp; Co</b><span>Keytruda</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--blue)">ROG</span><div><b>Roche</b><span>Oncología, neurociencia; Gazyva en lupus</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div><a class="tl" href="#c-gazyva">Noticia: Gazyva en LES</a></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--slate)">NVS</span><div><b>Novartis</b><span>Radioligandos</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--teal)">SNY</span><div><b>Sanofi</b><span>Dupixent, inmunología</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--blue)">ABBV</span><div><b>AbbVie</b><span>Skyrizi, Rinvoq; Epkinly</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div><a class="tl" href="#c-epkinly">Noticia: Epkinly</a></div>
-</div>
-  <h3 class="mkg-t">Biotech</h3>
-<div class="mkg">
-<div class="mkc"><div class="mkh"><span class="mono" style="--m:var(--teal)">VRTX</span><div><b>Vertex</b><span>Dolor no opioide, FQ, renal</span></div></div><div class="px">547,34 $</div><div class="op2">Apertura 536,29 $ · vie 4</div><div class="db"><i style="left:50%;width:13.7%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="up">+2,74%</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--blue)">REGN</span><div><b>Regeneron</b><span>Inmunología, oftalmología</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--slate)">AMGN</span><div><b>Amgen</b><span>MariTide; denosumab</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--teal)">GILD</span><div><b>Gilead</b><span>Lenacapavir</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--blue)">ARGX</span><div><b>argenx</b><span>FcRn; empasiprubart</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div><a class="tl" href="#c-argenx">Noticia: EMPASSION</a></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--slate)">ALNY</span><div><b>Alnylam</b><span>ARN de interferencia</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--teal)">RVMD</span><div><b>Revolution Medicines</b><span>Inhibidores RAS en páncreas</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--blue)">SMMT</span><div><b>Summit</b><span>Ivonescimab PD-1/VEGF</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-</div>
-  <h3 class="mkg-t">España</h3>
-<div class="mkg">
-<div class="mkc"><div class="mkh"><span class="mono" style="--m:var(--teal)">GRF</span><div><b>Grifols</b><span>Hemoderivados</span></div></div><div class="px">9,622 €</div><div class="op2">Apertura 9,642 € · lun 7</div><div class="db"><i style="left:50%;width:1.4%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="up">+0,29%</b></div><div><span>Mes</span><b class="dn">-15,4%</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-<div class="mkc"><div class="mkh"><span class="mono" style="--m:var(--blue)">ROVI</span><div><b>Rovi</b><span>Heparinas, CDMO</span></div></div><div class="px">65,750 €</div><div class="op2">Apertura s/d · lun 7</div><div class="db"><i style="left:50%;width:3.4%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="up">+0,69%</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--slate)">ALM</span><div><b>Almirall</b><span>Dermatología</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-<div class="mkc off"><div class="mkh"><span class="mono" style="--m:var(--teal)">PHM</span><div><b>PharmaMar</b><span>Oncología: lurbinectedina</span></div></div><div class="px nd">s/d</div><div class="op2">Sin dato verificado</div><div class="db"><i style="left:50%;width:0.0%;background:var(--green)"></i></div><div class="trio"><div><span>Día</span><b class="nd">s/d</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="nd">s/d</b></div></div></div>
-<div class="mkc"><div class="mkh"><span class="mono" style="--m:var(--blue)">FAE</span><div><b>Faes Farma</b><span>Bilastina</span></div></div><div class="px">5,100 €</div><div class="op2">Apertura s/d · lun 7</div><div class="db"><i style="left:47.1%;width:2.9%;background:var(--coral)"></i></div><div class="trio"><div><span>Día</span><b class="dn">-0,58%</b></div><div><span>Mes</span><b class="nd">s/d</b></div><div><span>Año</span><b class="up">+12,2%</b></div></div></div>
-</div>
-  <p class="mknote" style="margin-top:12px">Cotizaciones con retraso: sesión del viernes 4 de diciembre (EE. UU.; la de hoy cierra a las 22:00) y del lunes 7 (España). Fuentes: stockanalysis.com (Lilly, Vertex), Bolsamanía (Grifols, Rovi; mes de Grifols frente al 9 de noviembre) e Investing.com (Faes Farma; año como "Var. en un año"). La apertura de Rovi no figura porque las fuentes no coinciden. En esta actualización las fuentes solo devolvieron copias antiguas para el resto, que se descartan. Las iniciales sustituyen a los logos.</p>
-</section>
-<section class="wrap sec" id="ensayos" style="--c:var(--blue)">
-  <div class="hd"><div class="ic" style="background:var(--blue)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><div><h2>Resultados de ensayos clínicos</h2><p>Lecturas de la última semana, con la compañía y dónde cotiza</p></div></div>
-  <div class="grid">
-    <div class="n"><div class="meta"><span class="chip">Cardiometabólico y obesidad</span><span class="chip" style="--c:var(--coral)">Cierre</span><b>Eli Lilly</b> · 7 dic</div><div class="co"><span class="mono" style="--m:var(--teal)">LLY</span><span><b>Eli Lilly</b> · NYSE: LLY</span></div><h3><a href="#c-retatrutida">Retatrutida supera a Zepbound en TRIUMPH-5</a></h3><p>Fase 3 cara a cara, 863 pacientes, 80 semanas: 26% frente a 20% de pérdida de peso; abandonos 8% frente a 4%. Solicitud a la FDA antes de abril de 2027. Análisis completo en <a href="#c-retatrutida">Lo esencial</a>.</p></div>
-    <div class="n" id="c-nmdp"><div class="meta"><span class="chip">Hematología</span><span class="chip" style="--c:var(--coral)">Cierre</span><b>NMDP</b> · 7 dic</div><div class="co"><span class="mono" style="--m:var(--slate)">NMDP</span><span><b>NMDP y CIBMTR</b> · sin cotización (académico, sin ánimo de lucro)</span></div><h3><a href="https://www.globenewswire.com/news-release/2026/12/07/3416684/0/en/for-children-and-young-adults-with-severe-aplastic-anemia-marrow-transplant-with-unrelated-donors-outperforms-the-current-standard-of-care-immune-suppressing-medicines.html">En anemia aplásica grave, el trasplante de donante no emparentado supera a la inmunosupresión estándar</a></h3><p>Trasplante de médula de donante no emparentado (HLA 9/10 o 10/10) frente a inmunosupresión; NMDP y CIBMTR. Fase 3 aleatorizada, 53 pacientes de 1 a 24 años; late-breaker del ASH. Supervivencia libre de fallo al año: 87% frente a 39% (p&lt;0,001); supervivencia global, 96% en ambos brazos. Seguridad: EICH aguda grado II-IV del 9%. <a href="https://clinicaltrials.gov/study/NCT05600426">NCT05600426</a></p><p><b>Qué significa:</b> refuerza el trasplante como primera opción en jóvenes y resta espacio a la inmunosupresión como estándar.</p></div>
-    <div class="n" id="c-argenx"><div class="meta"><span class="chip">Neuroinmunología</span><span class="chip" style="--c:var(--coral)">Cierre</span><b>argenx</b> · 2 dic</div><div class="co"><span class="mono" style="--m:var(--blue)">ARGX</span><span><b>argenx</b> · Euronext Bruselas y Nasdaq: ARGX</span></div><h3><a href="https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html">Empasiprubart supera a las inmunoglobulinas en neuropatía motora multifocal</a></h3><p>Empasiprubart (inhibidor de C2), argenx. Fase 3 EMPASSION, doble ciego frente a IgIV, 2:1, 154 pacientes. Primaria (no inferioridad en fuerza de prensión a 24 semanas): +18,82 kPa (IC 95%: 14,32-23,33; p&lt;0,0001); también superior (+20,75 kPa) y mejor en MMN-RODS. Eventos adversos mayoritariamente leves o moderados. <a href="https://clinicaltrials.gov/study/NCT06742190">NCT06742190</a></p><p><b>Qué significa:</b> primera alternativa seria a la IgIV en MMN y segunda pata de argenx más allá de FcRn.</p></div>
-    <div class="n"><div class="meta"><span class="chip">Inmunología</span><span class="chip" style="--c:var(--coral)">Cierre</span><b>Biogen</b> · 3 dic</div><div class="co"><span class="mono" style="--m:var(--teal)">BIIB</span><span><b>Biogen</b> · Nasdaq: BIIB</span></div><h3><a href="https://www.globenewswire.com/news-release/2026/12/03/3414567/0/en/biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus.html">Litifilimab gana en lupus cutáneo y falla en lupus sistémico</a></h3><p>Litifilimab, Biogen. AMETHYST (fase 2/3, 455 pacientes con lupus cutáneo) cumple la primaria CLASI-70 a 24 semanas (p=0,0001). En LES, TOPAZ-1 (549) y TOPAZ-2 (561) no alcanzan SRI-4 a 52 semanas, con tendencias numéricas favorables. Sin nuevas señales de seguridad. <a href="https://clinicaltrials.gov/study/NCT05531565">NCT05531565</a></p><p><b>Qué significa:</b> Biogen se centrará en lupus cutáneo; el LES sigue resistiéndose a los biológicos nuevos, justo cuando Gazyva entra en él.</p></div>
-    <div class="n"><div class="meta"><span class="chip">Neurología</span><span class="chip" style="--c:var(--coral)">Cierre</span><b>BioPharma Dive</b> · 1 dic</div><div class="co"><span class="mono" style="--m:var(--slate)">HLUN</span><span><b>Lundbeck</b> · Nasdaq Copenhague: HLUN B</span></div><h3><a href="https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/">Lundbeck logra un éxito clave con el fármaco antiepiléptico comprado en una operación multimillonaria</a></h3><p>Bexicaserina, Lundbeck (vía Longboard). DEEp OCEAN, fase tardía con unos 370 pacientes con encefalopatías epilépticas y del desarrollo: tras 15 semanas, las crisis motoras contables bajaron un 47% frente al 4% con placebo; cumplió todos los secundarios clave. Solicitud a la FDA prevista a mediados de 2027.</p><p><b>Qué significa:</b> valida los 2.600 millones pagados por Longboard; la acción subió más de un 14%.</p></div>
-  </div>
-</section>
 
 <style>
-.cal{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:18px;align-items:start}
-.mo{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
-.mo h3{margin:0;background:var(--teal);color:#fff;font-weight:650;font-size:17px;padding:12px 16px;display:flex;justify-content:space-between}
-.mo h3 span{font-weight:400;opacity:.85}
-.gr{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;padding:12px}
-.gr .w{font-size:12.5px;color:var(--mut);text-align:center;font-weight:600;padding-bottom:4px}
-.gr .d{aspect-ratio:1;display:grid;place-items:center;border-radius:10px;font-size:14.5px;font-variant-numeric:tabular-nums;position:relative}
-.gr .d.past{color:var(--mut);opacity:.55}
-.gr .d.today{outline:2px solid var(--teal);font-weight:700}
-.gr .d.ev{background:var(--teal);color:#fff;font-weight:700;cursor:pointer}
-.gr .d.ev.k2{background:var(--blue)}
-.gr .d.ev::after{content:"";position:absolute;bottom:5px;width:4px;height:4px;border-radius:50%;background:#fff}
-.lg{display:flex;gap:14px;flex-wrap:wrap;padding:0 14px 12px;font-size:13px;color:var(--mut)}
-.lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
-.evs{display:grid;gap:10px}
-.evc{display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;align-items:start}
-.leaf{border-radius:10px;overflow:hidden;text-align:center;border:1px solid var(--line);background:var(--card)}
-.leaf b{display:block;background:var(--c,var(--teal));color:#fff;font-size:12px;font-weight:600;padding:3px 0;text-transform:lowercase}
-.leaf span{display:block;font-size:24px;font-weight:700;line-height:1.3;padding:2px 0 3px;color:var(--ink)}
-.leaf span.y{font-size:16px;line-height:1.95}
-.evc strong{display:block;font-weight:650;font-size:16.5px;line-height:1.3}
-.evc p{margin:3px 0 0;font-size:14.5px;color:var(--mut)}
-.evc.hl{outline:2px solid var(--teal)}
-.later{margin:18px 0 0;font-weight:650;font-size:16px}
-@media(max-width:760px){.cal{grid-template-columns:1fr}.mo{max-width:420px}}
+.mk{width:100%;border-collapse:collapse;font-size:14.5px;margin:4px 0 6px}
+.mk th{font-size:12.5px;color:var(--mut);font-weight:600;text-align:right;padding:6px 6px;border-bottom:1px solid var(--line)}
+.mk th:first-child{text-align:left}
+.mk td{padding:9px 6px;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.mk td:first-child{text-align:left;white-space:normal}
+.mk td:first-child b{font-weight:600}
+.mk td:first-child span{display:block;font-size:12.5px;color:var(--mut)}
+.mk .v{font-weight:650}
+.mk .up{color:var(--up)}.mk .dn{color:var(--dn)}
+.cb{display:block;height:4px;border-radius:2px;background:var(--line);margin-top:5px;position:relative;width:64px;margin-left:auto}
+.cb i{position:absolute;top:0;bottom:0;border-radius:2px}
+.sum{font-size:15px;margin:4px 0 10px}
+@media(max-width:520px){.mk .op{display:none}}
 </style>
-<section class="wrap sec" id="agenda">
-  <div class="hd"><div class="ic" style="background:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></div><div><h2>Calendario</h2><p>Lo que viene: reuniones, plazos y entradas en vigor</p></div></div>
-  <div class="cal">
-    <div class="mo">
-      <h3>Diciembre <span>2026</span></h3>
-      <div class="gr" id="grid"></div>
-      <div class="lg"><span><i style="background:var(--teal)"></i>Europa e internacional</span><span><i style="background:var(--blue)"></i>España</span><span><i style="outline:2px solid var(--teal)"></i>Hoy</span></div>
-    </div>
-    <div class="evs">
-      <div class="evc" id="e7"><div class="leaf"><b>lun</b><span>7</span></div><div><strong>Arranca el CHMP de diciembre y última Comisión de Salud Pública del Parlamento Europeo</strong><p>El comité de la EMA se reúne en Ámsterdam del 7 al 10 (<a href="https://www.ema.europa.eu/sk/events/committee-medicinal-products-human-use-chmp-07-10-december-2026">EMA</a>). En la Eurocámara, reparto de fondos EU4Health 2026 y VIH en agenda (<a href="https://www.redaccionmedica.com/politica/internacional/20261204/europa-cerrara-el-lunes-su-ano-sanitario-con-reparto-de-fondos-europeos-la-lucha-contra-vih/367784_0.html">Redacción Médica</a>).</p></div></div>
-      <div class="evc" id="e8"><div class="leaf"><b>mar</b><span>8</span></div><div><strong>Plazo de enmiendas a los informes presupuestarios de la Comisión y agencias</strong><p>Parlamento Europeo, tras la reunión del lunes. En España entra en vigor la Orden CNU/1342/2026, nuevo marco del Grado en Farmacia (<a href="https://diariofarma.com/2026/12/07/farmacia-renueva-su-plan-de-estudios-para-sumar-farmacogenomica-e-inteligencia-artificial">Diariofarma</a>).</p></div></div>
-      <div class="evc" id="e10"><div class="leaf"><b>jue</b><span>10</span></div><div><strong>Cierre de la reunión de diciembre del CHMP</strong><p>Último día de sesiones del comité de medicamentos de uso humano de la EMA.</p></div></div>
-      <div class="evc" id="e12"><div class="leaf"><b>sáb</b><span>12</span></div><div><strong>Arranca el congreso de la ASH en Nueva Orleans (12-15 de diciembre)</strong><p>Hematología: epcoritamab, pirtobrutinib, etavopivat y los late-breakers de bitopertina (día 15) y trasplante en anemia aplásica (<a href="https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html">AbbVie</a>, <a href="https://www.globenewswire.com/news-release/2026/12/07/3416349/0/en/disc-medicine-announces-late-breaking-oral-presentation-of-bitopertin-phase-3-apollo-data-at-68th-american-society-of-hematology-ash-annual-meeting.html">Disc Medicine</a>).</p></div></div>
-      <div class="evc" id="e15"><div class="leaf"><b>mar</b><span>15</span></div><div><strong>Reunión del Grupo de Coordinación de HTA (HTACG)</strong><p>Seguirá analizando cómo reactivar las JCA suspendidas (<a href="https://diariofarma.com/2026/12/04/las-exigencias-documentales-de-las-jca-provocan-ya-la-suspension-de-cuatro-evaluaciones">Diariofarma</a>).</p></div></div>
-      <div class="evc" id="e16"><div class="leaf" style="--c:var(--blue)"><b>mié</b><span>16</span></div><div><strong>Última Comisión Interministerial de Precios del año</strong><p>Reunión ordinaria de diciembre según el calendario oficial de la CIPM (<a href="https://www.sanidad.gob.es/en/areas/farmacia/precios/comisionInteministerial/calendario/docs/CALENDARIO_REUNIONES_enero_diciembre_2026.pdf">Sanidad</a>).</p></div></div>
-      <div class="evc" id="e23"><div class="leaf" style="--c:var(--blue)"><b>mié</b><span>23</span></div><div><strong>Constitución de las Cortes y primeras disposiciones de la reforma farmacéutica</strong><p>Arranca el proceso de investidura. En la UE se aplican los sandboxes regulatorios y los incentivos antimicrobianos.</p></div></div>
-    </div>
-  </div>
-  <p class="later">Más adelante</p>
-  <div class="evs" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin-top:10px">
-    <div class="evc"><div class="leaf" style="--c:var(--blue)"><b>ene 27</b><span class="y">aprox.</span></div><div><strong>Nomenclátor: acuerdos de la CIPM de noviembre</strong><p>Plazo habitual, primeros días del segundo mes tras la reunión; puede variar y requiere aceptación de los laboratorios.</p></div></div>
-    <div class="evc"><div class="leaf"><b>ene 27</b><span>31</span></div><div><strong>Cierre de la consulta sobre el bono transferible de exclusividad</strong><p>Requisitos técnicos del incentivo para antimicrobianos prioritarios.</p></div></div>
-    <div class="evc"><div class="leaf" style="--c:var(--blue)"><b>mar 27</b><span>3</span></div><div><strong>Nuevo plazo para la especialidad de Infecciosas</strong><p>Lo resolverá el próximo Gobierno.</p></div></div>
-    <div class="evc"><div class="leaf"><b>1T 2027</b><span class="y">aprox.</span></div><div><strong>Lilly solicita a la FDA la aprobación de retatrutida en obesidad</strong><p>Antes de que termine el primer trimestre, según la compañía (<a href="https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/">BioPharma Dive</a>).</p></div></div>
-    <div class="evc"><div class="leaf" style="--c:var(--blue)"><b>mar 27</b><span>31</span></div><div><strong>Nacho Abia deja la dirección ejecutiva de Grifols</strong><p>Vence su contrato; el Consejo informará del sucesor.</p></div></div>
-    <div class="evc"><div class="leaf"><b>jun 27</b><span class="y">aprox.</span></div><div><strong>Notificación anticipada y planes antidesabastecimiento</strong><p>Seis meses tras el 23 de diciembre: aviso hasta con seis meses de antelación ante interrupciones de más de dos semanas.</p></div></div>
-    <div class="evc"><div class="leaf"><b>año</b><span class="y">2028</span></div><div><strong>Las JCA se amplían a los medicamentos huérfanos</strong><p>En 2030, a todos los de autorización centralizada.</p></div></div>
-    <div class="evc"><div class="leaf"><b>dic</b><span class="y">2028</span></div><div><strong>Aplicación general de la reforma farmacéutica</strong><p>Incluye el prospecto electrónico, híbrido papel y digital por defecto.</p></div></div>
-  </div>
-</section>
 
 <style>
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.n{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;border-top:4px solid var(--c)}
-.meta{font-size:13px;color:var(--mut);margin-bottom:4px}
-.meta b{color:var(--c);font-weight:600}
-.meta .chip{font-size:12px;padding:2px 9px;margin-right:6px}
-.n h3{font-weight:650;font-size:16.5px;line-height:1.32;margin:0 0 6px}
-.n h3 a{color:var(--ink);text-decoration:none}
-.n h3 a:hover{color:var(--teal);text-decoration:underline}
-.n p{margin:0;font-size:15px;color:color-mix(in srgb,var(--ink) 85%,var(--mut))}
-.n p+p{margin-top:6px}
-@media(max-width:760px){.grid{grid-template-columns:1fr}}
+.foot{border-top:1px solid var(--line);padding-top:16px;padding-bottom:calc(40px + env(safe-area-inset-bottom,0px));font-size:13.5px;color:var(--mut)}
+.foot p{margin:0 0 6px}
+.pil{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:16px;margin:8px 0}
+.pil .q{font-weight:600;font-size:18px;line-height:1.3;margin:6px 0 10px}
+.pil h4{margin:12px 0 2px;font-size:14px;color:var(--ac);font-weight:650}
+.pil p{margin:0;font-size:15px}
+.pil .rule{margin-top:12px;background:var(--acs);border-radius:10px;padding:10px 12px;font-weight:600;font-size:15px}
+.fl{list-style:none;padding:0;margin:0}
+.fl li{padding:9px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:10px;font-size:15px}
+.fl li:first-child{border-top:0}
+.fl b{color:var(--ac);font-weight:650;white-space:nowrap}
+.arc a{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none}
+.arc a span{color:var(--mut);font-size:14px;text-align:right}
 </style>
-<section class="wrap sec" id="ue" style="--c:var(--blue)">
-  <div class="hd"><div class="ic" style="background:var(--blue)"><svg viewBox="0 0 24 24" fill="currentColor"><g id="st"><circle cx="12" cy="4.5" r="1.4"/></g><use href="#st" transform="rotate(45 12 12)"/><use href="#st" transform="rotate(90 12 12)"/><use href="#st" transform="rotate(135 12 12)"/><use href="#st" transform="rotate(180 12 12)"/><use href="#st" transform="rotate(225 12 12)"/><use href="#st" transform="rotate(270 12 12)"/><use href="#st" transform="rotate(315 12 12)"/></svg></div><div><h2>Regulación UE</h2></div></div>
-  <div class="grid">
-    <div class="n"><div class="meta"><b>Diariofarma</b> · 4 dic</div><h3><a href="https://diariofarma.com/2026/12/04/la-eurocamara-avala-reformar-los-reglamentos-europeos-de-productos-sanitarios-e-in-vitro">La Eurocámara avala reformar los reglamentos europeos de productos sanitarios e in vitro</a></h3><p>La comisión SANT aprobó el informe de Oliver Schenk (28 a favor, 3 en contra, 6 abstenciones): fin del límite general de cinco años a los certificados, tasas hasta un 50% menores para pymes y productos huérfanos y pediátricos, más papel de la EMA en desabastecimientos y notificación de ciberincidentes en 24 horas vía Eudamed. MedTech Europe lo apoya, con ajustes (<a href="https://diariofarma.com/2026/12/04/medtech-europe-apoya-el-voto-europeo-sobre-productos-sanitarios-pero-pide-varios-ajustes">Diariofarma</a>).</p></div>
-  </div>
-</section>
-
-<section class="wrap sec" id="nacional" style="--c:var(--slate)">
-  <div class="hd"><div class="ic" style="background:var(--slate)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 20h18M5 20V10M9.5 20V10M14.5 20V10M19 20V10M2.5 9.5 12 4l9.5 5.5z"/></svg></div><div><h2>Política nacional</h2></div></div>
-  <div class="grid">
-    <div class="n" id="c-farmacia"><div class="meta"><span class="chip" style="--c:var(--coral)">Cierre</span><b>Diariofarma</b> · 7 dic</div><h3><a href="https://diariofarma.com/2026/12/07/farmacia-renueva-su-plan-de-estudios-para-sumar-farmacogenomica-e-inteligencia-artificial">Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial</a></h3><p>El BOE publica la Orden CNU/1342/2026, que sustituye a la de 2008 y fija los requisitos del Grado en Farmacia: 300 ECTS (240 en nueve módulos mínimos), enseñanza solo presencial, prácticas tuteladas de 24 ECTS (seis meses y 600 horas) y TFG de 6 ECTS. Entra en vigor el 8 de diciembre; los títulos ofertados desde el curso 2030-2031 deberán cumplirla por completo.</p></div>
-    <div class="n"><div class="meta"><span class="chip" style="--c:var(--coral)">Cierre</span><b>Redacción Médica</b> · 7 dic</div><h3><a href="https://www.redaccionmedica.com/politica/ministerio-sanidad/20261207/el-cuerpo-de-farmaceuticos-titulares-suma-mas-profesionales-que-han-superado-la-fase-oposicion/367826_0.html">El Cuerpo de Farmacéuticos Titulares suma más de 80 profesionales que han superado la fase de oposición</a></h3><p>El BOE publica la relación de 82 aspirantes aprobados, firmada por la subsecretaria de Sanidad. Deberán superar el curso selectivo o periodo de prácticas para ser nombrados funcionarios de carrera.</p></div>
-    <div class="n"><div class="meta"><b>Redacción Médica</b> · 6 dic</div><h3><a href="https://www.redaccionmedica.com/autonomias/castilla-leon/20261206/castilla-leon-entre-las-comunidades-que-mas-antibioticos-consumen-debemos-avanzar-hacia-un-uso-racional/367823_0.html">Castilla y León, entre las comunidades que más antibióticos consumen: "Debemos avanzar hacia un uso más racional"</a></h3><p>La comunidad, en torno al quinto puesto nacional, prioriza reducir el uso de antibióticos hasta 2030. Recuerda el objetivo europeo: un 20% menos que en 2019, un 27% en el caso de España. El consumo creció tras la pandemia y los datos de 2025 apuntan a un descenso.</p></div>
-  </div>
-</section>
-
-<section class="wrap sec" id="industria" style="--c:var(--green)">
-  <div class="hd"><div class="ic" style="background:var(--green)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v6l-5.5 9.5A1.6 1.6 0 0 0 5.9 21h12.2a1.6 1.6 0 0 0 1.4-2.5L14 9V3M7.5 15h9"/></svg></div><div><h2>Industria y mercado</h2></div></div>
-  <div class="grid">
-    <div class="n" id="c-hipra"><div class="meta"><span class="chip" style="--c:var(--coral)">Cierre</span><b>Diariofarma</b> · 7 dic</div><h3><a href="https://diariofarma.com/2026/12/07/industria-pone-en-valor-el-modelo-integrado-de-fabricacion-de-vacunas-de-hipra">Industria pone en valor el modelo integrado de fabricación de vacunas de Hipra</a></h3><p>El secretario de Estado de Industria en funciones, Jordi García Brustenga, visitó el campus de Aiguaviva (Girona). Hipra suma seis centros de producción, 109 vacunas en más de 100 países, diez plantas abiertas entre 2016 y 2025 y una unidad de CDMO desde 2025. Es uno de los cuatro fabricantes de la red EU FAB de HERA y cifra su capacidad en más de 30.000 millones de dosis anuales en cinco años.</p></div>
-    <div class="n" id="c-oryzon"><div class="meta"><span class="chip" style="--c:var(--coral)">Cierre</span><b>Oryzon</b> · 7 dic</div><h3><a href="https://www.globenewswire.com/news-release/2026/12/07/3416268/0/en/oryzon-announces-first-patients-enrolled-in-vivaldi-a-pilot-collaborative-study-with-cetlam-investigating-iadademstat-in-newly-diagnosed-aml.html">Oryzon incluye a los primeros pacientes en VIVALDI, su estudio con CETLAM de iadademstat en leucemia mieloide aguda</a></h3><p>Fase Ib piloto promovida por el grupo cooperativo CETLAM en unos 15 hospitales españoles: iadademstat (inhibidor oral de LSD1) con azacitidina y venetoclax en LMA de nuevo diagnóstico de alto riesgo, como la TP53 mutada, y su uso de mantenimiento tras el trasplante. Sirve de antesala a la fase III ALICE-3, prevista para 2027 si hay acuerdo regulatorio y financiación.</p></div>
-    <div class="n"><div class="meta"><span class="chip" style="--c:var(--coral)">Cierre</span><b>Infosalus</b> · 4 dic</div><h3><a href="https://www.infosalus.com/farmacia/noticia-empleo-industria-medicamento-espana-cae-20-90260-trabajadores-20261204135909.html">El empleo en la industria del medicamento en España cae un 20%, hasta los 90.260 trabajadores</a></h3><p>Según Randstad Research, la industria productiva perdió 22.740 empleos en el segundo trimestre de 2026 frente al año anterior, aunque sigue un 14% por encima de 2019. La fabricación de productos farmacéuticos de base cae un 40,7% y la de especialidades, un 9,1%. Cataluña concentra el 49,6% del empleo y Madrid, el 23,1%.</p></div>
-    <div class="n"><div class="meta"><b>Redacción Médica</b> · 4 dic</div><h3><a href="https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/un-estudio-sobre-mounjaro-confirma-una-perdida-media-de-kg-los-seis-meses-en-pacientes-con-obesidad/367550_0.html">Un estudio sobre Mounjaro confirma una pérdida media de 14 kg a los seis meses en pacientes con obesidad</a></h3><p>Análisis intermedio de AVANZ-O, observacional en 30 unidades de Endocrinología españolas (374 pacientes), presentado en la SEEDO: 14,2 kg de pérdida media, el 40% deja de cumplir criterios de obesidad. Datos difundidos por Lilly, en plena discusión sobre su financiación, limitada a diabetes tipo 2.</p></div>
-    <div class="n"><div class="meta"><b>Redacción Médica</b> · 4 dic</div><h3><a href="https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/la-industria-farmaceutica-espanola-se-lanza-por-el-talento-joven-con-un-triple-plan-mas-alla-del-sueldo/367751_0.html">La industria farmacéutica española se lanza a por el talento joven con un triple plan más allá del sueldo</a></h3><p>Farmaindustria detalla tres palancas: beneficios sociales y flexibilidad (98% de las compañías), teletrabajo (89%) y formación en digitalización e IA (96%). Los menores de 30 años fueron el 37,6% de las contrataciones de 2025.</p></div>
-  </div>
-</section>
-
-<section class="wrap sec" id="internacional" style="--c:var(--teal)">
-  <div class="hd"><div class="ic" style="background:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg></div><div><h2>Internacional y biotech</h2><p>Aprobaciones, operaciones y movimientos fuera de España</p></div></div>
-  <div class="grid">
-    <div class="n" id="c-epkinly"><div class="meta"><span class="chip" style="--c:var(--coral)">Cierre</span><b>BioPharma Dive</b> · 7 dic</div><h3><a href="https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/">La discrepancia en unos datos retrasa el plan de AbbVie y Genmab para cambiar la primera línea del linfoma</a></h3><p>AbbVie y Genmab aplazan la solicitud de Epkinly (epcoritamab) con R-CHOP en linfoma B difuso de células grandes no tratado: la FDA pidió una evaluación independiente adicional tras detectar una "discrepancia" en los datos de progresión del análisis intermedio. En octubre, la fase 3 mostró casi la mitad de riesgo de progresión o muerte que R-CHOP solo. Genmab cayó un 5% y no hay nueva fecha. Epkinly facturó 491 millones de dólares en nueve meses.</p></div>
-    <div class="n" id="c-gazyva"><div class="meta"><span class="chip" style="--c:var(--coral)">Cierre</span><b>Lupus Foundation of America</b> · 4 dic</div><h3><a href="https://www.prnewswire.com/news-releases/fda-approves-gazyva-obinutuzumab-for-treatment-of-systemic-lupus-erythematosus-302958382.html">La FDA aprueba Gazyva (obinutuzumab) para el lupus eritematoso sistémico</a></h3><p>El anti-CD20 de Roche se autoriza en adultos con LES moderado a grave que reciben terapia estándar, tras su aprobación en nefritis lúpica en 2025. En la fase 3 ALLEGORY respondió el 76,7% frente al 53,5% con placebo a 52 semanas, y el 80% bajó los corticoides por debajo de 7,5 mg/día (54,1% con placebo), sin nuevas señales de seguridad.</p></div>
-    <div class="n"><div class="meta"><span class="chip" style="--c:var(--coral)">Cierre</span><b>Alvotech</b> · 4 dic</div><h3><a href="https://www.globenewswire.com/news-release/2026/12/04/3415838/0/en/u-s-fda-approves-alvotech-s-avt03-biosimilars-to-prolia-and-xgeva.html">La FDA aprueba los biosimilares de Prolia y Xgeva de Alvotech</a></h3><p>AVT03 (denosumab-bcfi) llega como Sybdensi, biosimilar de Prolia, y Fidoncy, de Xgeva; Dr. Reddy's tiene los derechos exclusivos en EE. UU. Alvotech logró ese día tres aprobaciones de la FDA, con un biosimilar de Simponi. Más presión sobre la franquicia de denosumab de Amgen.</p></div>
-    <div class="n"><div class="meta"><span class="chip" style="--c:var(--coral)">Cierre</span><b>STAT</b> · 7 dic</div><h3><a href="https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/">Sanofi corre para reinventarse y recuperar la confianza de los inversores ante el precipicio de patentes</a></h3><p>Paulo Fontoura, jefe de I+D desde septiembre, admite que la compañía va "por detrás" y que la compra de Insmed (dos fármacos aprobados y un candidato en cuatro fases 3) no basta para reparar la cartera temprana con la que debe compensar el vencimiento de Dupixent.</p></div>
-    <div class="n"><div class="meta"><span class="chip" style="--c:var(--coral)">Cierre</span><b>BioPharma Dive</b> · 7 dic</div><h3><a href="https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/">El CEO fundador de Ultragenyx deja la compañía para dirigir una nueva startup de terapia génica</a></h3><p>Emil Kakkis sale tras 16 años al frente; el director financiero, Howard Horn, asume de forma interina mientras se busca sucesor. Kakkis liderará una empresa de terapia génica en alzhéimer. Ultragenyx tiene seis productos aprobados, pero perdió 118 millones de dólares en el tercer trimestre con 173 millones de ingresos, y este año fracasó en Angelman.</p></div>
-    <div class="n"><div class="meta"><span class="chip" style="--c:var(--coral)">Cierre</span><b>Lundbeck</b> · 7 dic</div><h3><a href="https://www.prnewswire.com/news-releases/lundbeck-outlines-path-to-usd-2-3-billion-migraine-franchise-at-capital-markets-event-302959493.html">Lundbeck traza el camino hacia una franquicia de migraña de 2.300 millones de dólares</a></h3><p>Eleva a 1.800 millones de dólares el pico de ventas de Vyepti (antes, 1.400) y lleva su anti-PACAP bocunebart a fase III en migraña crónica (ESTABLISH 1 y 2), con datos previstos en 2028. El evento con inversores es el 8 de diciembre.</p></div>
-  </div>
-</section>
-
-
-<section class="wrap sec" id="novel" style="--c:var(--green)">
-  <div class="hd"><div class="ic" style="background:var(--green)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M7 3c0 6 10 6 10 12s-10 6-10 6M17 3c0 6-10 6-10 12s10 6 10 6M8 7h8M8 17h8"/></svg></div><div><h2>Novel Therapies</h2><p>Nuevas terapias en estudio</p></div></div>
-  <div class="grid">
-    <div class="n"><div class="meta"><span class="chip">Molécula first-in-class</span><span class="chip" style="--c:var(--coral)">Cierre</span><b>CORE Biomedicine</b> · 7 dic</div><h3><a href="https://www.prnewswire.com/news-releases/core-biomedicine-japan-announces-fda-clearance-of-investigational-new-drug-application-for-core-1201-a-novel-ppar-inverse-agonist-for-urothelial-carcinoma-302959159.html">CORE-1201 obtiene luz verde de la FDA para entrar en humanos en carcinoma urotelial</a></h3><p>Agonista inverso oral de PPARγ (CORE Biomedicine Japan) para carcinoma urotelial avanzado. La FDA autoriza la IND de un ensayo de fase 1; sin fecha de inicio ni diseño publicados. Novedad: un mecanismo inédito en oncología urológica, el agonismo inverso de PPARγ, con desarrollo clínico que arranca en EE. UU. Sin NCT publicado.</p></div>
-    <div class="n"><div class="meta"><span class="chip">Terapia génica</span><span class="chip" style="--c:var(--coral)">Cierre</span><b>Axovia Therapeutics</b> · 3 dic</div><h3><a href="https://www.globenewswire.com/news-release/2026/12/03/3414495/0/en/axovia-therapeutics-doses-first-patient-in-phase-1-axis-trial-of-axv-101-for-the-treatment-of-blindness-associated-with-bbs1-mutations.html">Axovia administra la primera dosis de AXV-101 en ceguera por mutaciones de BBS1</a></h3><p>Terapia génica subretiniana de dosis única que aporta una copia funcional de BBS1 en la degeneración retiniana del síndrome de Bardet-Biedl. Fase 1 AXIS abierta y de escalada de dosis, hasta 12 pacientes de 4 a 17 años; compara el ojo tratado con el no tratado. No hay tratamientos aprobados. Registro ISRCTN96250868 (sin NCT).</p></div>
-    <div class="n"><div class="meta"><span class="chip">ADC</span><span class="chip" style="--c:var(--coral)">Cierre</span><b>Immunome</b> · 2 dic</div><h3><a href="https://www.businesswire.com/news/home/20261202158656/en/Immunome-Announces-First-Patient-Dosed-in-Phase-1-Trial-Evaluating-IM-1340-a-Potential-First-in-Class-ADC-in-Patients-with-Advanced-Solid-Tumors">Immunome trata al primer paciente con IM-1340, un posible ADC first-in-class</a></h3><p>Conjugado anticuerpo-fármaco contra una diana no revelada con HC74, carga propia inhibidora de la topoisomerasa I. Fase 1 de escalada y expansión en tumores sólidos avanzados (colorrectal, pulmón microcítico y no microcítico, neuroendocrinos). Es su tercer ADC en clínica. Sin NCT publicado.</p></div>
-    <div class="n"><div class="meta"><span class="chip">Terapia génica intratecal</span><span class="chip" style="--c:var(--coral)">Cierre</span><b>GEMMABio</b> · 1 dic</div><h3><a href="https://www.prnewswire.com/news-releases/gemmabio-announces-completion-of-first-patient-cohort-in-charisma-trial-of-gb221-investigational-nextgeneration-gene-therapy-for-spinal-muscular-atrophy-type-1-sma1-302954136.html">GEMMABio completa la primera cohorte de GB221 en atrofia muscular espinal tipo 1</a></h3><p>AAVhu68 con SMN1 optimizado, inyectado una vez en la cisterna magna. Fase 1/2 CHARISMA: tres lactantes tratados en Porto Alegre, sin toxicidad limitante de dosis; el comité independiente recomienda avanzar. Novedad: primera terapia génica de nueva generación para AME1 en el líquido cefalorraquídeo, diseñada para evitar la sobreexpresión y la neurotoxicidad sensorial.</p></div>
-  </div>
-</section>
-
-<style>
-.warn{display:flex;gap:10px;align-items:flex-start;background:color-mix(in srgb,var(--amber) 12%,transparent);border-radius:12px;padding:10px 14px;font-size:14.5px;margin:0 0 12px}
-.warn b{color:var(--amber)}
-</style>
-<section class="wrap sec" id="radar" style="--c:var(--amber)">
-  <div class="hd"><div class="ic" style="background:var(--amber)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4"/><path d="M12 12l6-6"/></svg></div><div><h2>Radar</h2></div></div>
-  <p class="warn"><span><b>PR Noticias.</b> Medio de tono sensacionalista: útil como termómetro de relato, no como fuente. Contrastar antes de usar. Sin piezas nuevas desde el 3 de diciembre; su portada mezcla titulares y entradillas, así que conviene verificar cada enlace.</span></p>
-  <div class="grid">
-    <div class="n"><div class="meta"><b>PR Noticias</b> · 3 dic</div><h3><a href="https://prnoticias.com/2026/12/03/europa-busca-blindar-su-soberania-sanitaria-con-innovacion-biomedica-e-inteligencia-artificial/">Europa busca blindar su soberanía sanitaria con innovación biomédica e inteligencia artificial</a></h3><p>Plantea que Europa debe recuperar el liderazgo en investigación biomédica y reducir su dependencia de terceros países en medicamentos. Relato en línea con el debate del Biotech Act.</p></div>
-  </div>
-</section>
-
-<style>
-.pil{background:#0b3f47;color:#eaf7f6;padding:28px 0 30px;margin-top:26px}
-.pil .hd h2{color:#fff}
-.pil .hd p{color:#a9d6d4}
-.pil .q{font-weight:600;font-size:clamp(20px,3.4vw,25px);line-height:1.28;margin:4px 0 18px;max-width:40ch;text-wrap:balance}
-.pg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.pg div{background:rgba(255,255,255,.06);border-radius:14px;padding:14px 16px}
-.pg h4{margin:0 0 4px;font-size:15px;font-weight:650;color:#7fe0d4}
-.pg p{margin:0;font-size:15px}
-.rule{margin:14px 0 0;padding:14px 16px;border-radius:14px;background:#7fe0d4;color:#0b3f47;font-weight:600}
-.pil a{color:#7fe0d4}
-.pil .src{font-size:14px;margin-top:12px;color:#a9d6d4}
-@media(max-width:760px){.pg{grid-template-columns:1fr}}
-</style>
-<section class="pil" id="pildora">
-  <div class="wrap">
-    <div class="hd"><div class="ic" style="background:#13707a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v18M7 21h10M4 7h16M4 7l-2.5 6a3 3 0 0 0 5 0zM20 7l-2.5 6a3 3 0 0 0 5 0z"/></svg></div><div><h2>Píldora jurídica</h2><p>Nº 3 · Contratación pública</p></div></div>
-    <p class="q">¿Puede la Administración excluir tu oferta por incumplir un requisito que ella misma flexibilizó al responder una consulta?</p>
-    <div class="pg">
-      <div><h4>El caso</h4><p>El Institut Català de la Salut licitó el suministro de catéteres y drenajes. El pliego pedía 2.500 ml de capacidad para un lote; una empresa preguntó si se aceptaría desde 2.100 ml y el órgano respondió que se podía aceptar "una capacidad de hasta 2.500 mililitros". Después la excluyó por "capacidad diferente a la solicitada" y por no acreditar que el producto estuviera libre de DEHP.</p></div>
-      <div><h4>Qué dice el tribunal</h4><p>Resolución 399/2026, de 8 de octubre, del Tribunal Català de Contractes del Sector Públic. El pliego declaraba vinculantes las respuestas publicadas en el perfil del contratante, así que el ICS no podía excluir el producto por algo que él mismo había admitido; de hecho, se allanó. Sobre el DEHP, la ficha decía "libre de PVC", indicio que no se había valorado. Anula exclusión y adjudicación y ordena valorar de nuevo.</p></div>
-      <div><h4>La regla</h4><p>Los pliegos son ley del contrato para todos, también para la Administración. Si los pliegos dan carácter vinculante a las respuestas (art. 138.3 LCSP), esas respuestas pasan a formar parte de las reglas del juego. Y una exclusión técnica exige un incumplimiento claro: se presume que la oferta se ajusta a los pliegos.</p></div>
-      <div><h4>Para la industria</h4><p>La fase de preguntas merece tanta atención como la oferta: aclara dudas, pero también fija interpretaciones que pueden abrir la puerta a competidores. Lee la letra de cada respuesta ("hasta 2.500 ml" no es "2.500 ml") y declara de forma expresa en la ficha técnica cada característica exigida en lugar de esperar que se deduzca.</p></div>
-      <div><h4>Concepto clave: recurso especial en materia de contratación</h4><p>Vía administrativa rápida para impugnar pliegos, exclusiones o adjudicaciones de contratos públicos de cierto importe, antes de ir a los tribunales. La resuelve un órgano independiente del que contrata: el Tribunal Administrativo Central de Recursos Contractuales o el equivalente autonómico, como el tribunal catalán de este caso. Si se recurre la adjudicación, el contrato queda en suspenso hasta que se resuelve.</p></div>
-      <div><h4>Glosario del caso</h4><p><b>Allanamiento:</b> la parte recurrida reconoce que el recurrente tiene razón. <b>Retrotraer actuaciones:</b> volver el procedimiento al punto en que se cometió el error y repetir desde ahí. <b>Perfil del contratante:</b> web oficial donde el órgano publica pliegos, respuestas y resoluciones.</p></div>
-    </div>
-    <p class="rule">Regla para recordar: lo que la Administración responde en la licitación la vincula a ella tanto como a ti; pregunta con estrategia y guarda las respuestas.</p>
-    <p class="src">Fuente: <a href="https://faus-moliner.com/la-administracion-tambien-puede-ser-esclava-de-sus-palabras/">Faus Moliner, "La administración también puede ser esclava de sus palabras", cápsula nº 278, 24 nov 2026</a></p>
-  </div>
-</section>
-
-<style>
-.foot{padding-top:22px;padding-bottom:40px;font-size:14px;color:var(--mut)}
-.foot p{margin:0 0 8px;max-width:80ch}
-.foot b{color:var(--ink);font-weight:600}
-</style>
-<footer class="wrap foot">
-  <p><b>Píldoras publicadas:</b> 1. Transparencia y sanciones (STS 1198/2026). 2. IA en la publicidad de medicamentos (art. 50.4 del Reglamento de IA). 3. Respuestas vinculantes en licitaciones (Resolución 399/2026 del Tribunal Català de Contractes del Sector Públic).</p>
-  <p><b>Esta edición:</b> el fin de semana apenas deja actualidad sectorial; se recogen piezas del viernes 4 que no habían entrado en la edición anterior y lo publicado el sábado y el domingo. La actualización de cierre añade las secciones de Mercados, Internacional y biotech, Ensayos y Novel Therapies, con lecturas de la última semana; las piezas añadidas llevan la marca "Cierre". Lunes de puente en buena parte de España: poca actualidad nacional por la tarde.</p>
-  <p><b>Fuentes revisadas:</b> Redacción Médica, Diariofarma, Gaceta Médica, Médicos y Pacientes, Infosalus, PR Noticias, Faus Moliner, EMA y Ministerio de Sanidad (calendario CIPM). Al cierre: BioPharma Dive, STAT, notas de prensa de compañías (GlobeNewswire, PR Newswire, Business Wire), Bolsamanía y stockanalysis.com. No accesibles en la actualización de cierre: Diario Médico, Fierce Pharma y Fierce Biotech, Endpoints, la sala de prensa de la FDA y las portadas de ConSalud, Gaceta Médica, El Global y la AEMPS; se cubrieron por búsqueda cuando fue posible.</p>
-  <p>Actualizada al cierre: 20:08 (hora de Madrid)</p>
-  <p>Próxima edición: martes 8 de diciembre, 8:00.</p>
-</footer>
+<footer class="col foot" id="foot"></footer>
 
 <script>
 {
-  const Y=2026,M=11,TODAY=7;
-  const EV={7:'k1',8:'k1',10:'k1',12:'k1',15:'k1',16:'k2',23:'k2'};
-  const g=document.getElementById('grid');
-  const wd=['L','M','X','J','V','S','D'];
-  const first=(new Date(Y,M,1).getDay()+6)%7;
-  const days=new Date(Y,M+1,0).getDate();
-  let h=wd.map(w=>'<div class="w">'+w+'</div>').join('');
-  for(let i=0;i<first;i++)h+='<div></div>';
-  for(let d=1;d<=days;d++){
-    let c='d';
-    if(EV[d])c+=' ev'+(EV[d]==='k2'?' k2':'');
-    else if(d<TODAY)c+=' past';
-    if(d===TODAY)c+=' today';
-    h+='<div class="'+c+'" data-d="'+d+'"'+(EV[d]?' role="button" tabindex="0" aria-label="Ver evento del '+d+'"':'')+'>'+d+'</div>';
+const ED={"fecha": "2026-12-07", "etiqueta": "Lunes 7 de diciembre de 2026", "tipo": "Edición diaria · actualizada", "resumen": [{"t": "Retatrutida, el agonista triple de Lilly, supera a Zepbound en el primer cara a cara de fase 3", "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/", "alerta": true}, {"t": "Las exigencias documentales de las JCA causan ya la suspensión de cuatro evaluaciones", "url": "https://diariofarma.com/2026/12/04/las-exigencias-documentales-de-las-jca-provocan-ya-la-suspension-de-cuatro-evaluaciones", "alerta": false}, {"t": "Las farmacias dispensarán medicamentos devueltos (y otras 16 novedades de la reforma farmacéutica europea)", "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/las-farmacias-dispensaran-medicamentos-devueltos-otras-novedades-de-la-reforma-farmaceutica-europea/367703_0.html", "alerta": false}, {"t": "La falta de un Consejo Rector retrasa el despliegue de la Agencia de Salud Pública", "url": "https://www.redaccionmedica.com/politica/ministerio-sanidad/20261204/la-falta-de-un-consejo-rector-retrasa-el-despliegue-la-agencia-salud-publica/367807_0.html", "alerta": false}], "cifras": [{"v": "26", "u": "%", "t": "Pérdida de peso a 80 semanas con retatrutida en TRIUMPH-5, frente al 20% de Zepbound (863 pacientes)"}, {"v": "4", "u": "JCA", "t": "Evaluaciones clínicas conjuntas suspendidas por deficiencias del dosier; cinco suspensiones en total, el 16,7% de los expedientes"}, {"v": "180", "u": "días", "t": "Nuevo plazo máximo de autorización nacional con la reforma farmacéutica (antes, 210)"}, {"v": "−20", "u": "%", "t": "Caída interanual del empleo en la industria productiva del medicamento en España (2T 2026), hasta 90.260 trabajadores"}], "actualidad": [{"id": "e1", "ambito": "internacional", "tipo": "noticia", "titulo": "Retatrutida, el agonista triple de Lilly, supera a Zepbound en el primer cara a cara de fase 3", "medio": "BioPharma Dive", "fecha": "2026-12-07", "url": "https://www.biopharmadive.com/news/lilly-retatrutide-zepbound-tirzepatide-head-to-head-results/876538/", "texto": "TRIUMPH-5 aleatorizó a 863 personas con obesidad, algunas con diabetes, a la dosis máxima tolerada de retatrutida (agonista de los receptores GIP, GLP-1 y glucagón) o de tirzepatida durante 80 semanas. Con el tratamiento completo, la pérdida de peso fue del 26% frente al 20% (25,7% y 20,3% en el estimando de eficacia que comunica Lilly); en personas sin diabetes, 29% frente a 24%. La contrapartida: más abandonos (8% frente a 4%) y más efectos gastrointestinales. Lilly prevé presentar la solicitud en EE. UU. antes de que acabe el primer trimestre de 2027. Zepbound factura ya más de 5.000 millones de dólares por trimestre, y Leerink calcula para retatrutida ventas de 15.000 millones anuales en 2032.", "alerta": true, "porque": "El listón de eficacia en obesidad sube del 20% al 26% y lo fija el propio líder: la tolerabilidad y la persistencia pasan a ser el terreno donde Novo y los nuevos entrantes tendrán que diferenciarse, mientras en España la financiación sigue limitada a diabetes tipo 2.", "enlaces": [{"t": "Nota de prensa de Lilly", "url": "https://www.prnewswire.com/news-releases/lillys-retatrutide-is-the-first-therapy-to-deliver-superior-weight-loss-vs-zepbound-tirzepatide-in-head-to-head-phase-3-trial-302958333.html"}]}, {"id": "e2", "ambito": "europeo", "tipo": "noticia", "titulo": "Las exigencias documentales de las JCA causan ya la suspensión de cuatro evaluaciones", "medio": "Diariofarma", "fecha": "2026-12-04", "url": "https://diariofarma.com/2026/12/04/las-exigencias-documentales-de-las-jca-provocan-ya-la-suspension-de-cuatro-evaluaciones", "texto": "El registro de la Comisión (actualizado a 1 de diciembre) arroja, desde que se aplica el reglamento europeo de HTA, seis informes publicados, 19 en curso y cinco procedimientos suspendidos. Uno, sasanlimab, por retirada de la solicitud ante la EMA; los otros cuatro (Tacquell en melanoma, catequentinib en sarcomas, sintilimab en cáncer de pulmón no microcítico y zamtocabtagene autoleucel en linfoma B de células grandes) por no cumplir el artículo 9 del reglamento. Las suspensiones llegaron, de media, 325,5 días después de validarse la solicitud ante la EMA. Los fallos no son solo formales: búsquedas de evidencia incompletas, poca justificación para incluir o excluir estudios, comparaciones indirectas débiles y resultados ausentes para algunas preguntas PICO. Suspender la JCA no frena la vía regulatoria (sintilimab obtuvo opinión positiva del CHMP el 12 de noviembre), pero los Estados pueden volver a pedir esa documentación en sus evaluaciones nacionales. El grupo de coordinación tratará cómo reactivar procedimientos en su reunión del 15 de diciembre y no prevé reiniciar ninguno a corto plazo.", "alerta": false, "porque": "Un dosier JCA defectuoso no bloquea la autorización, pero sí traslada el trabajo a cada país y retrasa el acceso: la calidad metodológica del dosier ya es un riesgo de calendario comercial."}, {"id": "e3", "ambito": "europeo", "tipo": "noticia", "titulo": "Las farmacias dispensarán medicamentos devueltos (y otras 16 novedades de la reforma farmacéutica europea)", "medio": "Redacción Médica", "fecha": "2026-12-04", "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/las-farmacias-dispensaran-medicamentos-devueltos-otras-novedades-de-la-reforma-farmaceutica-europea/367703_0.html", "texto": "Repaso de lo que trae el nuevo paquete legislativo, cuyas tres primeras disposiciones se aplican el 23 de diciembre: entornos de pruebas regulatorios, incentivos antimicrobianos (bono transferible de exclusividad, con consulta abierta hasta el 31 de enero, y compra conjunta voluntaria por suscripción) y, seis meses después, notificación anticipada y planes de prevención de desabastecimientos, según recordó la AEMPS. Para la industria destacan: plazo nacional de autorización de 180 días; pérdida de la protección comercial en un país tras tres años de incumplimiento de suministro sin causa justificada; obligación de comercializar la indicación pediátrica en dos años y avisar con 12 meses antes de retirar un producto; cuatro años de protección de datos por nueva indicación con beneficio clínico considerable; publicación en 30 días de las ayudas públicas recibidas para I+D, con auditoría externa; y prohibición de ventajas económicas o en especie en la promoción, con la hospitalidad en congresos limitada a fines científicos.", "alerta": false, "porque": "Suministro, transparencia de I+D y promoción pasan a ser obligaciones con consecuencias directas sobre la exclusividad y la actividad comercial: conviene mapear ya qué cambia en cada función.", "enlaces": [{"t": "Diariofarma: las medidas del 23 de diciembre", "url": "https://diariofarma.com/2026/12/03/la-aemps-da-la-bienvenida-a-la-reforma-farmaceutica-y-anuncia-tres-medidas-clave-para-diciembre"}, {"t": "Infosalus: la AEMPS", "url": "https://www.infosalus.com/actualidad/noticia-aemps-destaca-nueva-legislacion-farmaceutica-ue-modernizara-marco-regulador-medicamentos-20261204105830.html"}]}, {"id": "e4", "ambito": "estatal", "tipo": "noticia", "titulo": "La falta de un Consejo Rector retrasa el despliegue de la Agencia de Salud Pública", "medio": "Redacción Médica", "fecha": "2026-12-04", "url": "https://www.redaccionmedica.com/politica/ministerio-sanidad/20261204/la-falta-de-un-consejo-rector-retrasa-el-despliegue-la-agencia-salud-publica/367807_0.html", "texto": "La Agencia Estatal de Salud Pública, cuyos estatutos se publicaron en el BOE en noviembre, no puede arrancar: las comunidades del PP no acudieron a las dos reuniones convocadas por Sanidad la semana pasada y no se alcanzó el mínimo de votos para constituir su Consejo Rector. Con el Ministerio en funciones, el trámite pasará previsiblemente al nuevo Gobierno. Aragón, que albergará la sede, sí acudió, pero sostiene que un Gobierno en funciones no debe tomar estas decisiones y que lo ocurrido \"ni bloquea ni retrasa\" la puesta en marcha. No hay nueva convocatoria prevista.", "alerta": false, "porque": "Primera señal de cómo la transición frena los expedientes abiertos en Sanidad: interlocutores y calendarios de las piezas pendientes quedan en manos del próximo equipo."}, {"ambito": "europeo", "tipo": "noticia", "titulo": "La Eurocámara avala reformar los reglamentos europeos de productos sanitarios e in vitro", "medio": "Diariofarma", "fecha": "2026-12-04", "url": "https://diariofarma.com/2026/12/04/la-eurocamara-avala-reformar-los-reglamentos-europeos-de-productos-sanitarios-e-in-vitro", "texto": "La comisión SANT aprobó el informe de Oliver Schenk (28 a favor, 3 en contra, 6 abstenciones): fin del límite general de cinco años a los certificados, tasas hasta un 50% menores para pymes y productos huérfanos y pediátricos, más papel de la EMA en desabastecimientos y notificación de ciberincidentes en 24 horas vía Eudamed. MedTech Europe lo apoya, con ajustes ( Diariofarma ).", "enlaces": [{"t": "Diariofarma", "url": "https://diariofarma.com/2026/12/04/medtech-europe-apoya-el-voto-europeo-sobre-productos-sanitarios-pero-pide-varios-ajustes"}]}, {"ambito": "estatal", "tipo": "noticia", "titulo": "Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial", "medio": "Diariofarma", "fecha": "2026-12-07", "url": "https://diariofarma.com/2026/12/07/farmacia-renueva-su-plan-de-estudios-para-sumar-farmacogenomica-e-inteligencia-artificial", "texto": "El BOE publica la Orden CNU/1342/2026, que sustituye a la de 2008 y fija los requisitos del Grado en Farmacia: 300 ECTS (240 en nueve módulos mínimos), enseñanza solo presencial, prácticas tuteladas de 24 ECTS (seis meses y 600 horas) y TFG de 6 ECTS. Entra en vigor el 8 de diciembre; los títulos ofertados desde el curso 2030-2031 deberán cumplirla por completo.", "cierre": true}, {"ambito": "estatal", "tipo": "noticia", "titulo": "El Cuerpo de Farmacéuticos Titulares suma más de 80 profesionales que han superado la fase de oposición", "medio": "Redacción Médica", "fecha": "2026-12-07", "url": "https://www.redaccionmedica.com/politica/ministerio-sanidad/20261207/el-cuerpo-de-farmaceuticos-titulares-suma-mas-profesionales-que-han-superado-la-fase-oposicion/367826_0.html", "texto": "El BOE publica la relación de 82 aspirantes aprobados, firmada por la subsecretaria de Sanidad. Deberán superar el curso selectivo o periodo de prácticas para ser nombrados funcionarios de carrera.", "cierre": true}, {"ambito": "ccaa", "tipo": "noticia", "titulo": "Castilla y León, entre las comunidades que más antibióticos consumen: \"Debemos avanzar hacia un uso más racional\"", "medio": "Redacción Médica", "fecha": "2026-12-06", "url": "https://www.redaccionmedica.com/autonomias/castilla-leon/20261206/castilla-leon-entre-las-comunidades-que-mas-antibioticos-consumen-debemos-avanzar-hacia-un-uso-racional/367823_0.html", "texto": "La comunidad, en torno al quinto puesto nacional, prioriza reducir el uso de antibióticos hasta 2030. Recuerda el objetivo europeo: un 20% menos que en 2019, un 27% en el caso de España. El consumo creció tras la pandemia y los datos de 2025 apuntan a un descenso."}, {"ambito": "estatal", "tipo": "noticia", "titulo": "Industria pone en valor el modelo integrado de fabricación de vacunas de Hipra", "medio": "Diariofarma", "fecha": "2026-12-07", "url": "https://diariofarma.com/2026/12/07/industria-pone-en-valor-el-modelo-integrado-de-fabricacion-de-vacunas-de-hipra", "texto": "El secretario de Estado de Industria en funciones, Jordi García Brustenga, visitó el campus de Aiguaviva (Girona). Hipra suma seis centros de producción, 109 vacunas en más de 100 países, diez plantas abiertas entre 2016 y 2025 y una unidad de CDMO desde 2025. Es uno de los cuatro fabricantes de la red EU FAB de HERA y cifra su capacidad en más de 30.000 millones de dosis anuales en cinco años.", "cierre": true}, {"ambito": "estatal", "tipo": "noticia", "titulo": "Oryzon incluye a los primeros pacientes en VIVALDI, su estudio con CETLAM de iadademstat en leucemia mieloide aguda", "medio": "Oryzon", "fecha": "2026-12-07", "url": "https://www.globenewswire.com/news-release/2026/12/07/3416268/0/en/oryzon-announces-first-patients-enrolled-in-vivaldi-a-pilot-collaborative-study-with-cetlam-investigating-iadademstat-in-newly-diagnosed-aml.html", "texto": "Fase Ib piloto promovida por el grupo cooperativo CETLAM en unos 15 hospitales españoles: iadademstat (inhibidor oral de LSD1) con azacitidina y venetoclax en LMA de nuevo diagnóstico de alto riesgo, como la TP53 mutada, y su uso de mantenimiento tras el trasplante. Sirve de antesala a la fase III ALICE-3, prevista para 2027 si hay acuerdo regulatorio y financiación.", "cierre": true}, {"ambito": "estatal", "tipo": "noticia", "titulo": "El empleo en la industria del medicamento en España cae un 20%, hasta los 90.260 trabajadores", "medio": "Infosalus", "fecha": "2026-12-04", "url": "https://www.infosalus.com/farmacia/noticia-empleo-industria-medicamento-espana-cae-20-90260-trabajadores-20261204135909.html", "texto": "Según Randstad Research, la industria productiva perdió 22.740 empleos en el segundo trimestre de 2026 frente al año anterior, aunque sigue un 14% por encima de 2019. La fabricación de productos farmacéuticos de base cae un 40,7% y la de especialidades, un 9,1%. Cataluña concentra el 49,6% del empleo y Madrid, el 23,1%.", "cierre": true}, {"ambito": "estatal", "tipo": "noticia", "titulo": "Un estudio sobre Mounjaro confirma una pérdida media de 14 kg a los seis meses en pacientes con obesidad", "medio": "Redacción Médica", "fecha": "2026-12-04", "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/un-estudio-sobre-mounjaro-confirma-una-perdida-media-de-kg-los-seis-meses-en-pacientes-con-obesidad/367550_0.html", "texto": "Análisis intermedio de AVANZ-O, observacional en 30 unidades de Endocrinología españolas (374 pacientes), presentado en la SEEDO: 14,2 kg de pérdida media, el 40% deja de cumplir criterios de obesidad. Datos difundidos por Lilly, en plena discusión sobre su financiación, limitada a diabetes tipo 2."}, {"ambito": "estatal", "tipo": "noticia", "titulo": "La industria farmacéutica española se lanza a por el talento joven con un triple plan más allá del sueldo", "medio": "Redacción Médica", "fecha": "2026-12-04", "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261204/la-industria-farmaceutica-espanola-se-lanza-por-el-talento-joven-con-un-triple-plan-mas-alla-del-sueldo/367751_0.html", "texto": "Farmaindustria detalla tres palancas: beneficios sociales y flexibilidad (98% de las compañías), teletrabajo (89%) y formación en digitalización e IA (96%). Los menores de 30 años fueron el 37,6% de las contrataciones de 2025."}, {"ambito": "internacional", "tipo": "noticia", "titulo": "La discrepancia en unos datos retrasa el plan de AbbVie y Genmab para cambiar la primera línea del linfoma", "medio": "BioPharma Dive", "fecha": "2026-12-07", "url": "https://www.biopharmadive.com/news/abbvie-genmab-fda-reassess-epkinly-lymphoma-data/876526/", "texto": "AbbVie y Genmab aplazan la solicitud de Epkinly (epcoritamab) con R-CHOP en linfoma B difuso de células grandes no tratado: la FDA pidió una evaluación independiente adicional tras detectar una \"discrepancia\" en los datos de progresión del análisis intermedio. En octubre, la fase 3 mostró casi la mitad de riesgo de progresión o muerte que R-CHOP solo. Genmab cayó un 5% y no hay nueva fecha. Epkinly facturó 491 millones de dólares en nueve meses.", "cierre": true}, {"ambito": "internacional", "tipo": "noticia", "titulo": "Sanofi corre para reinventarse y recuperar la confianza de los inversores ante el precipicio de patentes", "medio": "STAT", "fecha": "2026-12-07", "url": "https://www.statnews.com/2026/12/07/sanofi-research-development-chief-paulo-fontoura-interview/", "texto": "Paulo Fontoura, jefe de I+D desde septiembre, admite que la compañía va \"por detrás\" y que la compra de Insmed (dos fármacos aprobados y un candidato en cuatro fases 3) no basta para reparar la cartera temprana con la que debe compensar el vencimiento de Dupixent.", "cierre": true}, {"ambito": "internacional", "tipo": "noticia", "titulo": "El CEO fundador de Ultragenyx deja la compañía para dirigir una nueva startup de terapia génica", "medio": "BioPharma Dive", "fecha": "2026-12-07", "url": "https://www.biopharmadive.com/news/Ultragenyx-emil-kakkis-retire-amlogenyx-alzheimers-startup/876537/", "texto": "Emil Kakkis sale tras 16 años al frente; el director financiero, Howard Horn, asume de forma interina mientras se busca sucesor. Kakkis liderará una empresa de terapia génica en alzhéimer. Ultragenyx tiene seis productos aprobados, pero perdió 118 millones de dólares en el tercer trimestre con 173 millones de ingresos, y este año fracasó en Angelman.", "cierre": true}, {"ambito": "internacional", "tipo": "noticia", "titulo": "Lundbeck traza el camino hacia una franquicia de migraña de 2.300 millones de dólares", "medio": "Lundbeck", "fecha": "2026-12-07", "url": "https://www.prnewswire.com/news-releases/lundbeck-outlines-path-to-usd-2-3-billion-migraine-franchise-at-capital-markets-event-302959493.html", "texto": "Eleva a 1.800 millones de dólares el pico de ventas de Vyepti (antes, 1.400) y lleva su anti-PACAP bocunebart a fase III en migraña crónica (ESTABLISH 1 y 2), con datos previstos en 2028. El evento con inversores es el 8 de diciembre.", "cierre": true}, {"ambito": "estatal", "tipo": "noticia", "titulo": "Europa busca blindar su soberanía sanitaria con innovación biomédica e inteligencia artificial", "medio": "PR Noticias (tono sensacionalista)", "fecha": "2026-12-03", "url": "https://prnoticias.com/2026/12/03/europa-busca-blindar-su-soberania-sanitaria-con-innovacion-biomedica-e-inteligencia-artificial/", "texto": "Plantea que Europa debe recuperar el liderazgo en investigación biomédica y reducir su dependencia de terceros países en medicamentos. Relato en línea con el debate del Biotech Act.", "porque": "Medio de tono sensacionalista: útil como termómetro de relato, no como fuente."}], "calendario": [{"fecha": "2026-12-07", "t": "Arranca el CHMP de diciembre y última Comisión de Salud Pública del Parlamento Europeo", "url": "https://www.ema.europa.eu/sk/events/committee-medicinal-products-human-use-chmp-07-10-december-2026", "ambito": "europeo"}, {"fecha": "2026-12-08", "t": "Plazo de enmiendas a los informes presupuestarios de la Comisión y agencias", "ambito": "europeo"}, {"fecha": "2026-12-09", "t": "Decisión de tipos de la Reserva Federal (última reunión del año)", "ambito": "internacional", "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"}, {"fecha": "2026-12-10", "t": "Cierre de la reunión de diciembre del CHMP", "ambito": "europeo"}, {"fecha": "2026-12-10", "t": "IPC de noviembre en EE. UU.", "ambito": "internacional", "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings"}, {"fecha": "2026-12-12", "t": "Arranca el congreso de la ASH en Nueva Orleans (12-15 de diciembre)", "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html", "ambito": "internacional"}, {"fecha": "2026-12-15", "t": "Reunión del Grupo de Coordinación de HTA (HTACG)", "url": "https://diariofarma.com/2026/12/04/las-exigencias-documentales-de-las-jca-provocan-ya-la-suspension-de-cuatro-evaluaciones", "ambito": "europeo"}, {"fecha": "2026-12-16", "t": "Última Comisión Interministerial de Precios del año", "url": "https://www.sanidad.gob.es/en/areas/farmacia/precios/comisionInteministerial/calendario/docs/CALENDARIO_REUNIONES_enero_diciembre_2026.pdf", "ambito": "estatal"}, {"fecha": "2026-12-23", "t": "Constitución de las Cortes y primeras disposiciones de la reforma farmacéutica", "ambito": "estatal"}], "aprobaciones": [{"titulo": "La FDA aprueba Gazyva (obinutuzumab) para el lupus eritematoso sistémico", "medio": "Lupus Foundation of America", "fecha": "2026-12-04", "url": "https://www.prnewswire.com/news-releases/fda-approves-gazyva-obinutuzumab-for-treatment-of-systemic-lupus-erythematosus-302958382.html", "texto": "El anti-CD20 de Roche se autoriza en adultos con LES moderado a grave que reciben terapia estándar, tras su aprobación en nefritis lúpica en 2025. En la fase 3 ALLEGORY respondió el 76,7% frente al 53,5% con placebo a 52 semanas, y el 80% bajó los corticoides por debajo de 7,5 mg/día (54,1% con placebo), sin nuevas señales de seguridad.", "cierre": true, "alerta": true}, {"titulo": "La FDA aprueba los biosimilares de Prolia y Xgeva de Alvotech", "medio": "Alvotech", "fecha": "2026-12-04", "url": "https://www.globenewswire.com/news-release/2026/12/04/3415838/0/en/u-s-fda-approves-alvotech-s-avt03-biosimilars-to-prolia-and-xgeva.html", "texto": "AVT03 (denosumab-bcfi) llega como Sybdensi, biosimilar de Prolia, y Fidoncy, de Xgeva; Dr. Reddy's tiene los derechos exclusivos en EE. UU. Alvotech logró ese día tres aprobaciones de la FDA, con un biosimilar de Simponi. Más presión sobre la franquicia de denosumab de Amgen.", "cierre": true}], "mercados": {"nota": "Cotizaciones con retraso."}, "ensayos": {"resultados": [{"area": "Hematología", "titulo": "En anemia aplásica grave, el trasplante de donante no emparentado supera a la inmunosupresión estándar", "medio": "NMDP", "fecha": "2026-12-07", "url": "https://www.globenewswire.com/news-release/2026/12/07/3416684/0/en/for-children-and-young-adults-with-severe-aplastic-anemia-marrow-transplant-with-unrelated-donors-outperforms-the-current-standard-of-care-immune-suppressing-medicines.html", "texto": "Trasplante de médula de donante no emparentado (HLA 9/10 o 10/10) frente a inmunosupresión; NMDP y CIBMTR. Fase 3 aleatorizada, 53 pacientes de 1 a 24 años; late-breaker del ASH. Supervivencia libre de fallo al año: 87% frente a 39% (p<0,001); supervivencia global, 96% en ambos brazos. Seguridad: EICH aguda grado II-IV del 9%.", "significa": "refuerza el trasplante como primera opción en jóvenes y resta espacio a la inmunosupresión como estándar.", "nct": "NCT05600426"}, {"area": "Neuroinmunología", "titulo": "Empasiprubart supera a las inmunoglobulinas en neuropatía motora multifocal", "medio": "argenx", "fecha": "2026-12-02", "url": "https://www.globenewswire.com/news-release/2026/12/02/3413643/0/en/argenx-announces-positive-topline-results-from-phase-3-empassion-study-of-empasiprubart-in-multifocal-motor-neuropathy.html", "texto": "Empasiprubart (inhibidor de C2), argenx. Fase 3 EMPASSION, doble ciego frente a IgIV, 2:1, 154 pacientes. Primaria (no inferioridad en fuerza de prensión a 24 semanas): +18,82 kPa (IC 95%: 14,32-23,33; p<0,0001); también superior (+20,75 kPa) y mejor en MMN-RODS. Eventos adversos mayoritariamente leves o moderados.", "significa": "primera alternativa seria a la IgIV en MMN y segunda pata de argenx más allá de FcRn.", "nct": "NCT06742190"}, {"area": "Inmunología", "titulo": "Litifilimab gana en lupus cutáneo y falla en lupus sistémico", "medio": "Biogen", "fecha": "2026-12-03", "url": "https://www.globenewswire.com/news-release/2026/12/03/3414567/0/en/biogen-announces-topline-phase-3-results-from-the-litifilimab-program-in-both-cutaneous-lupus-erythematosus-and-systemic-lupus-erythematosus.html", "texto": "Litifilimab, Biogen. AMETHYST (fase 2/3, 455 pacientes con lupus cutáneo) cumple la primaria CLASI-70 a 24 semanas (p=0,0001). En LES, TOPAZ-1 (549) y TOPAZ-2 (561) no alcanzan SRI-4 a 52 semanas, con tendencias numéricas favorables. Sin nuevas señales de seguridad.", "significa": "Biogen se centrará en lupus cutáneo; el LES sigue resistiéndose a los biológicos nuevos, justo cuando Gazyva entra en él.", "nct": "NCT05531565"}, {"area": "Neurología", "titulo": "Lundbeck logra un éxito clave con el fármaco antiepiléptico comprado en una operación multimillonaria", "medio": "BioPharma Dive", "fecha": "2026-12-01", "url": "https://www.biopharmadive.com/news/lundbeck-seizure-bexicaserin-dee-longboard-trial-ocean-results/876009/", "texto": "Bexicaserina, Lundbeck (vía Longboard). DEEp OCEAN, fase tardía con unos 370 pacientes con encefalopatías epilépticas y del desarrollo: tras 15 semanas, las crisis motoras contables bajaron un 47% frente al 4% con placebo; cumplió todos los secundarios clave. Solicitud a la FDA prevista a mediados de 2027.", "significa": "valida los 2.600 millones pagados por Longboard; la acción subió más de un 14%."}], "nuevos": [{"modalidad": "Molécula first-in-class", "titulo": "CORE-1201 obtiene luz verde de la FDA para entrar en humanos en carcinoma urotelial", "medio": "CORE Biomedicine", "fecha": "2026-12-07", "url": "https://www.prnewswire.com/news-releases/core-biomedicine-japan-announces-fda-clearance-of-investigational-new-drug-application-for-core-1201-a-novel-ppar-inverse-agonist-for-urothelial-carcinoma-302959159.html", "texto": "Agonista inverso oral de PPARγ (CORE Biomedicine Japan) para carcinoma urotelial avanzado. La FDA autoriza la IND de un ensayo de fase 1; sin fecha de inicio ni diseño publicados. Novedad: un mecanismo inédito en oncología urológica, el agonismo inverso de PPARγ, con desarrollo clínico que arranca en EE. UU. Sin NCT publicado."}, {"modalidad": "Terapia génica", "titulo": "Axovia administra la primera dosis de AXV-101 en ceguera por mutaciones de BBS1", "medio": "Axovia Therapeutics", "fecha": "2026-12-03", "url": "https://www.globenewswire.com/news-release/2026/12/03/3414495/0/en/axovia-therapeutics-doses-first-patient-in-phase-1-axis-trial-of-axv-101-for-the-treatment-of-blindness-associated-with-bbs1-mutations.html", "texto": "Terapia génica subretiniana de dosis única que aporta una copia funcional de BBS1 en la degeneración retiniana del síndrome de Bardet-Biedl. Fase 1 AXIS abierta y de escalada de dosis, hasta 12 pacientes de 4 a 17 años; compara el ojo tratado con el no tratado. No hay tratamientos aprobados. Registro ISRCTN96250868 (sin NCT)."}, {"modalidad": "ADC", "titulo": "Immunome trata al primer paciente con IM-1340, un posible ADC first-in-class", "medio": "Immunome", "fecha": "2026-12-02", "url": "https://www.businesswire.com/news/home/20261202158656/en/Immunome-Announces-First-Patient-Dosed-in-Phase-1-Trial-Evaluating-IM-1340-a-Potential-First-in-Class-ADC-in-Patients-with-Advanced-Solid-Tumors", "texto": "Conjugado anticuerpo-fármaco contra una diana no revelada con HC74, carga propia inhibidora de la topoisomerasa I. Fase 1 de escalada y expansión en tumores sólidos avanzados (colorrectal, pulmón microcítico y no microcítico, neuroendocrinos). Es su tercer ADC en clínica. Sin NCT publicado."}, {"modalidad": "Terapia génica intratecal", "titulo": "GEMMABio completa la primera cohorte de GB221 en atrofia muscular espinal tipo 1", "medio": "GEMMABio", "fecha": "2026-12-01", "url": "https://www.prnewswire.com/news-releases/gemmabio-announces-completion-of-first-patient-cohort-in-charisma-trial-of-gb221-investigational-nextgeneration-gene-therapy-for-spinal-muscular-atrophy-type-1-sma1-302954136.html", "texto": "AAVhu68 con SMN1 optimizado, inyectado una vez en la cisterna magna. Fase 1/2 CHARISMA: tres lactantes tratados en Porto Alegre, sin toxicidad limitante de dosis; el comité independiente recomienda avanzar. Novedad: primera terapia génica de nueva generación para AME1 en el líquido cefalorraquídeo, diseñada para evitar la sobreexpresión y la neurotoxicidad sensorial."}]}, "global": [{"titulo": "La Fed decide el miércoles con una subida de tipos casi descontada", "region": "EE. UU.", "impacto": "alto", "medio": "Reuters", "fecha": "2026-12-04", "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets", "texto": "La última reunión de la Reserva Federal de 2026 termina el 9 de diciembre. El mercado da por hecha una subida para frenar la inflación, tras la de septiembre (la primera en tres años) y la pausa de octubre en el 3,75–4 %. La atención estará en las proyecciones y en el presidente, Kevin Warsh, por si anticipa más subidas en 2027.", "efecto": "Tipos más altos encarecen la financiación de las biotech sin beneficios y suelen castigar su cotización más que la de las grandes farmacéuticas, que actúan como valor defensivo."}, {"titulo": "Diciembre llega cargado de riesgos: Oriente Medio, inflación, aranceles y el caso Nvidia", "region": "Global", "impacto": "alto", "medio": "Reuters", "fecha": "2026-11-27", "url": "https://www.streetinsider.com/Reuters/Take+Five%3A+A+December+to+remember/27405129.html", "texto": "Reuters resume los focos de riesgo del mes: la guerra en Oriente Medio, el repunte de la inflación, las dudas sobre la financiación del negocio de la IA tras el caso Nvidia y la vuelta de las amenazas arancelarias. La volatilidad de acciones y bonos ha subido.", "efecto": "En episodios de aversión al riesgo el sector salud suele aguantar mejor que el índice, pero los aranceles son un riesgo directo para los laboratorios que fabrican fuera de EE. UU."}, {"titulo": "Semana de datos: IPC de noviembre en EE. UU. el jueves 10", "region": "EE. UU.", "impacto": "medio", "medio": "Finviz", "fecha": "2026-12-07", "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings", "texto": "Tras la Fed, el dato de inflación del jueves marcará las expectativas de tipos para el inicio de 2027.", "efecto": "Una inflación alta reforzaría la expectativa de más subidas, lo que presiona a las biotech de pequeña y mediana capitalización."}, {"titulo": "Marco vigente: arancel del 100 % a los fármacos con patente salvo acuerdos de precio (MFN)", "region": "EE. UU.", "impacto": "medio", "medio": "Axios", "fecha": "2026-04-02", "url": "https://www.axios.com/2026/04/02/trump-drug-prices-tariffs", "texto": "EE. UU. grava con un 100 % los medicamentos con patente importados; quedan exentas las compañías que firman acuerdos de precio de 'nación más favorecida' y se comprometen a fabricar en el país. Contexto de fondo para cualquier movimiento de las farmacéuticas en bolsa.", "efecto": "Las compañías con acuerdo y fabricación en EE. UU. están protegidas; las demás, sobre todo las que dependen de exportar desde Europa o Asia, son las más expuestas."}], "pildora": {"numero": 3, "tema": "Contratación pública", "ambito": "estatal", "pregunta": "¿Puede la Administración excluir tu oferta por incumplir un requisito que ella misma flexibilizó al responder una consulta?", "bloques": [{"t": "El caso", "x": "El Institut Català de la Salut licitó el suministro de catéteres y drenajes. El pliego pedía 2.500 ml de capacidad para un lote; una empresa preguntó si se aceptaría desde 2.100 ml y el órgano respondió que se podía aceptar \"una capacidad de hasta 2.500 mililitros\". Después la excluyó por \"capacidad diferente a la solicitada\" y por no acreditar que el producto estuviera libre de DEHP."}, {"t": "Qué dice el tribunal", "x": "Resolución 399/2026, de 8 de octubre, del Tribunal Català de Contractes del Sector Públic. El pliego declaraba vinculantes las respuestas publicadas en el perfil del contratante, así que el ICS no podía excluir el producto por algo que él mismo había admitido; de hecho, se allanó. Sobre el DEHP, la ficha decía \"libre de PVC\", indicio que no se había valorado. Anula exclusión y adjudicación y ordena valorar de nuevo."}, {"t": "La regla", "x": "Los pliegos son ley del contrato para todos, también para la Administración. Si los pliegos dan carácter vinculante a las respuestas (art. 138.3 LCSP), esas respuestas pasan a formar parte de las reglas del juego. Y una exclusión técnica exige un incumplimiento claro: se presume que la oferta se ajusta a los pliegos."}, {"t": "Para la industria", "x": "La fase de preguntas merece tanta atención como la oferta: aclara dudas, pero también fija interpretaciones que pueden abrir la puerta a competidores. Lee la letra de cada respuesta (\"hasta 2.500 ml\" no es \"2.500 ml\") y declara de forma expresa en la ficha técnica cada característica exigida en lugar de esperar que se deduzca."}, {"t": "Concepto clave: recurso especial en materia de contratación", "x": "Vía administrativa rápida para impugnar pliegos, exclusiones o adjudicaciones de contratos públicos de cierto importe, antes de ir a los tribunales. La resuelve un órgano independiente del que contrata: el Tribunal Administrativo Central de Recursos Contractuales o el equivalente autonómico, como el tribunal catalán de este caso. Si se recurre la adjudicación, el contrato queda en suspenso hasta que se resuelve."}, {"t": "Glosario del caso", "x": "Allanamiento: la parte recurrida reconoce que el recurrente tiene razón. Retrotraer actuaciones: volver el procedimiento al punto en que se cometió el error y repetir desde ahí. Perfil del contratante: web oficial donde el órgano publica pliegos, respuestas y resoluciones."}], "regla": "lo que la Administración responde en la licitación la vincula a ella tanto como a ti; pregunta con estrategia y guarda las respuestas.", "fuente": "Faus Moliner, \"La administración también puede ser esclava de sus palabras\", cápsula nº 278, 24 nov 2026", "url": "https://faus-moliner.com/la-administracion-tambien-puede-ser-esclava-de-sus-palabras/", "publicadas": ["1. Transparencia y sanciones (STS 1198/2026).", "2. IA en la publicidad de medicamentos (art. 50.4 del Reglamento de IA).", "3. Respuestas vinculantes en licitaciones (Resolución 399/2026 del Tribunal Català de Contractes del Sector Públic)."]}, "fuentes": "Fuentes revisadas: Redacción Médica, Diariofarma, Gaceta Médica, Médicos y Pacientes, Infosalus, PR Noticias, Faus Moliner, EMA y Ministerio de Sanidad (calendario CIPM). Al cierre: BioPharma Dive, STAT, notas de prensa de compañías (GlobeNewswire, PR Newswire, Business Wire), Bolsamanía y stockanalysis.com. No accesibles en la actualización de cierre: Diario Médico, Fierce Pharma y Fierce Biotech, Endpoints, la sala de prensa de la FDA y las portadas de ConSalud, Gaceta Médica, El Global y la AEMPS; se cubrieron por búsqueda cuando fue posible.", "actualizado": "22:30"};
+const PIPE={"actualizado": "2026-12-07", "periodo": "2026/2027", "trimestres": ["T4 2026", "T1 2027", "T2 2027", "T3 2027", "T4 2027"], "metodo_ema": "Estimación propia, no una fecha oficial. Si hay solicitud en la EMA validada: validación + unos 13-15 meses (210 días de evaluación del CHMP con paradas de reloj, más unos 2 meses hasta la decisión de la Comisión Europea), o unos 9-10 meses si tiene evaluación acelerada. Si no hay solicitud anunciada en la UE: fecha PDUFA + 12-18 meses, el desfase habitual entre la aprobación en EE. UU. y en la UE. Se revisa cuando la compañía anuncia la solicitud o el CHMP emite opinión.", "farmacos": [{"farmaco": "CagriSema (cagrilintida + semaglutida)", "compania": "Novo Nordisk", "area": "Obesidad", "indicacion": "Control de peso crónico en adultos con obesidad o sobrepeso", "por_que": "Primera combinación inyectable de un análogo de amilina con un GLP-1", "pdufa": "2026-12", "pdufa_aprox": true, "estado": "PDUFA", "ema_estado": "Sin solicitud en la UE confirmada en las fuentes revisadas", "ema_est": "T1 2028", "url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026", "alerta": true}, {"farmaco": "Lorundrostat", "compania": "Mineralys Therapeutics", "area": "Cardiovascular", "indicacion": "Hipertensión", "por_que": "Inhibidor de la aldosterona sintasa: nuevo mecanismo para la hipertensión no controlada", "pdufa": "2026-12-22", "estado": "PDUFA", "ema_estado": "Sin solicitud en la UE anunciada", "ema_est": "T1 2028", "url": "https://biopharmawatch.substack.com/p/20-fda-decisions-by-may-2027-the"}, {"farmaco": "Anitocabtagene autoleucel (anito-cel)", "compania": "Gilead / Arcellx", "area": "Hematología", "indicacion": "Mieloma múltiple en recaída o refractario", "por_que": "CAR-T dirigida a BCMA con un dominio de unión sintético distinto de las CAR-T actuales", "pdufa": "2026-12-23", "estado": "PDUFA", "ema_estado": "Sin solicitud en la UE anunciada", "ema_est": "T1 2028", "url": "https://www.2minutemedicine.com/?p=83226", "alerta": true}, {"farmaco": "Zeleciment rostudirsen (DYNE-251)", "compania": "Dyne Therapeutics", "area": "Neuromuscular", "indicacion": "Distrofia muscular de Duchenne con salto del exón 51", "por_que": "Oligonucleótido conjugado a anticuerpo que llega al músculo con más eficiencia", "pdufa": "2027-01-21", "estado": "PDUFA (revisión prioritaria, aprobación acelerada)", "ema_estado": "Sin solicitud en la UE anunciada", "ema_est": "T2 2028", "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"}, {"farmaco": "Ulixacaltamida", "compania": "Praxis Precision Medicines", "area": "Neurología", "indicacion": "Temblor esencial", "por_que": "Sería el primer fármaco desarrollado específicamente para el temblor esencial en décadas", "pdufa": "2027-01-29", "estado": "PDUFA", "ema_estado": "Sin solicitud en la UE anunciada", "ema_est": "T2 2028", "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"}, {"farmaco": "Infigratinib oral", "compania": "BridgeBio Pharma", "area": "Enfermedades raras", "indicacion": "Acondroplasia infantil", "por_que": "Primer tratamiento oral para la acondroplasia; los aprobados son inyectables", "pdufa": "2027-02-04", "estado": "PDUFA (revisión prioritaria)", "ema_estado": "Sin solicitud en la UE anunciada", "ema_est": "T2 2028", "url": "https://www.regardsofwallstreet.com/tools/fda-calendar"}, {"farmaco": "AD109", "compania": "Apnimed", "area": "Sueño", "indicacion": "Apnea obstructiva del sueño", "por_que": "Primer tratamiento oral dirigido a la causa neuromuscular de la apnea", "pdufa": "2027-02-28", "estado": "PDUFA", "ema_estado": "Sin solicitud en la UE anunciada", "ema_est": "T2 2028", "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"}, {"farmaco": "Zasocitinib (TAK-279)", "compania": "Takeda", "area": "Inmunología", "indicacion": "Psoriasis en placas", "por_que": "Inhibidor oral muy selectivo de TYK2", "pdufa": "2027-T1", "pdufa_aprox": true, "estado": "PDUFA (trimestre)", "ema_estado": "Sin solicitud en la UE confirmada en las fuentes revisadas", "ema_est": "T2 2028", "url": "https://www.2minutemedicine.com/?p=83226"}, {"farmaco": "Zanzalintinib + atezolizumab", "compania": "Exelixis", "area": "Oncología", "indicacion": "Cáncer colorrectal metastásico", "por_que": "Nueva opción para un cáncer colorrectal con pocas alternativas en líneas avanzadas", "pdufa": "2027-03-03", "estado": "PDUFA (ampliado 3 meses)", "ema_estado": "Sin solicitud en la UE anunciada", "ema_est": "T2 2028", "url": "https://www.rttnews.com/CorpInfo/FDADetail.aspx?ID=2628"}, {"farmaco": "Lonvoguran ziclumeran (lonvo-z)", "compania": "Intellia Therapeutics", "area": "Enfermedades raras", "indicacion": "Angioedema hereditario (16 años o más)", "por_que": "Sería la primera terapia de edición génica CRISPR in vivo: una sola dosis", "pdufa": "2027-03-10", "estado": "PDUFA (revisión prioritaria)", "ema_estado": "Sin solicitud en la UE anunciada", "ema_est": "T2 2028", "url": "https://finviz.com/news/389506/intellia-therapeutics-announces-fda-acceptance-of-biologics-license-application-with-priority-review-for-lonvoguran-ziclumeran-lonvo-z-for-hereditary-angioedema-hae", "alerta": true}, {"farmaco": "AMT-130", "compania": "uniQure", "area": "Neurología", "indicacion": "Enfermedad de Huntington", "por_que": "Terapia génica de una sola administración; sería el primer tratamiento que frena la progresión", "pdufa": "2027-05-01", "estado": "PDUFA (revisión prioritaria, aprobación acelerada)", "ema_estado": "Solicitud presentada en Reino Unido (MHRA), no en la EMA", "ema_est": "No antes de 2028", "url": "https://www.biopharmadive.com/news/uniqure-submit-fda-approval-huntingtons-gene-therapy/829400/", "alerta": true}, {"farmaco": "Tinlarebant", "compania": "Belite Bio", "area": "Oftalmología", "indicacion": "Enfermedad de Stargardt tipo 1", "por_que": "Sería el primer tratamiento aprobado para la enfermedad de Stargardt", "pdufa": "2027-05-12", "estado": "PDUFA", "ema_estado": "Sin solicitud en la UE anunciada", "ema_est": "T3 2028", "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"}, {"farmaco": "Mezigdomida + carfilzomib + dexametasona", "compania": "Bristol Myers Squibb", "area": "Hematología", "indicacion": "Mieloma múltiple", "por_que": "Modulador CELMoD de nueva generación", "pdufa": "2027-05-13", "estado": "PDUFA", "ema_estado": "Sin solicitud en la UE anunciada", "ema_est": "T3 2028", "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"}, {"farmaco": "Darovasertib + crizotinib", "compania": "IDEAYA Biosciences", "area": "Oncología", "indicacion": "Melanoma uveal metastásico", "por_que": "Combinación dirigida (PKC + MET) para un tumor sin tratamientos eficaces", "pdufa": "2027-05-30", "estado": "PDUFA", "ema_estado": "Sin solicitud en la UE anunciada", "ema_est": "T3 2028", "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"}, {"farmaco": "Sacituzumab tirumotecán (sac-TMT)", "compania": "Merck & Co.", "area": "Oncología", "indicacion": "Cáncer de endometrio tras platino y anti-PD-1/PD-L1", "por_que": "Conjugado anticuerpo-fármaco (ADC) dirigido a TROP2", "pdufa": "2027-06-15", "estado": "PDUFA", "ema_estado": "Sin solicitud en la UE anunciada", "ema_est": "T3 2028", "url": "https://www.pdufa.bio/condition/cancer"}, {"farmaco": "Vamikibart", "compania": "Roche", "area": "Oftalmología", "indicacion": "Edema macular uveítico", "por_que": "Anticuerpo anti-IL-6 intravítreo", "pdufa": "2027-07", "pdufa_aprox": true, "estado": "PDUFA (mes)", "ema_estado": "Sin solicitud en la UE confirmada en las fuentes revisadas", "ema_est": "T4 2028", "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"}, {"farmaco": "Azetukalner", "compania": "Xenon Pharmaceuticals", "area": "Neurología", "indicacion": "Crisis epilépticas focales", "por_que": "Abridor de canales Kv7 con un mecanismo distinto al de los antiepilépticos habituales", "pdufa": "2027-09-17", "estado": "PDUFA", "ema_estado": "Sin solicitud en la UE anunciada", "ema_est": "T4 2028", "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"}, {"farmaco": "Seralutinib", "compania": "Gossamer Bio", "area": "Respiratorio", "indicacion": "Hipertensión arterial pulmonar", "por_que": "Inhibidor inhalado de PDGFR/CSF1R/c-KIT que apunta a revertir el remodelado vascular", "pdufa": "2027-09-17", "estado": "PDUFA", "ema_estado": "Sin solicitud en la UE anunciada", "ema_est": "T4 2028", "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"}]};
+const CFG={"archivo": true};
+const $=s=>document.querySelector(s);
+const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https?:\/\//i.test(String(u||''))?esc(u):'';
+const WARN='<svg class="warn" viewBox="0 0 24 24" aria-label="Importante" role="img"><path fill="currentColor" d="M12 2.8 1.6 20.6c-.4.7.1 1.6.9 1.6h19c.8 0 1.3-.9.9-1.6L12 2.8Z"/><path fill="var(--sf)" d="M11 9h2v6h-2zM11 16.6h2v2h-2z"/></svg>';
+const MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+const AMB={ccaa:'CCAA',estatal:'Estatal',europeo:'Europeo',internacional:'Internacional'};
+const fmtd=s=>{const m=/^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(s||'');if(!m)return esc(s||'');return (m[3]?(+m[3])+' ':'')+MES[+m[2]-1]+(m[3]?'':' '+m[1])};
+const link=(t,u)=>url(u)?`<a href="${url(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
+const more=a=>Array.isArray(a)&&a.length?`<div class="more">${a.map(x=>link(x.t||x.titulo||'Más',x.url)).join('')}</div>`:'';
+const setHash=k=>{try{history.replaceState(null,'','#'+k)}catch(_){}};
+let data=ED, ambito='todo', view='actualidad', tab='sector';
+try{const v=localStorage.getItem('pd-view');if(v)view=v;}catch(_){}
+const h=location.hash.slice(1);
+if(['actualidad','farmacos','mercados','ensayos'].includes(h))view=h;
+if(h==='global')tab='global';
+if(h==='archivo')tab='archivo';
+
+function item(n){
+  const al=n.alerta?WARN:'';
+  return `<article class="it${n.alerta?' al':''}" ${n.id?`id="${esc(n.id)}"`:''}>
+    <div class="meta">${n.ambito?`<span class="tag">${esc(AMB[n.ambito]||n.ambito)}</span>`:''}${n.tipo&&n.tipo!=='noticia'?`<span>${esc(n.tipo==='jurisprudencia'?'Jurisprudencia':n.tipo==='norma'?'Norma':n.tipo)}</span>`:''}<span>${esc(n.medio||'')}${n.fecha?' · '+fmtd(n.fecha):''}</span>${n.cierre?'<span class="tag" style="color:var(--al);background:var(--als)">Cierre</span>':''}</div>
+    <h3>${al}${link(n.titulo,n.url)}</h3>
+    ${n.texto?`<p>${esc(n.texto)}</p>`:''}
+    ${n.porque?`<p class="why"><b>Por qué importa.</b> ${esc(n.porque)}</p>`:''}
+    ${more(n.enlaces)}
+  </article>`;
+}
+function figs(a){return Array.isArray(a)&&a.length?`<div class="figs">${a.map(f=>`<div><b>${esc(f.v)}${f.u?`<small>${esc(f.u)}</small>`:''}</b><span>${esc(f.t)}</span></div>`).join('')}</div>`:''}
+
+function vActualidad(){
+  const list=(data.actualidad||[]);
+  const ok=n=>ambito==='todo'||n.ambito===ambito;
+  const ess=(data.resumen||[]);
+  let s=`<h2>Lo esencial</h2>`;
+  s+=ess.length?`<ul class="ess">${ess.map(r=>`<li>${r.alerta?WARN:''}${r.url?link(r.t,r.url):esc(r.t)}</li>`).join('')}</ul>`:'';
+  s+=figs(data.cifras);
+  s+=`<h2>Actualidad</h2><div class="chips" role="group" aria-label="Ámbito">${['todo','ccaa','estatal','europeo','internacional'].map(k=>`<button type="button" data-amb="${k}" aria-pressed="${ambito===k}">${k==='todo'?'Todo':AMB[k]}</button>`).join('')}</div>`;
+  const f=list.filter(ok);
+  s+=f.length?f.map(item).join(''):`<p class="empty">Sin novedades en este ámbito en la edición de hoy.</p>`;
+  const P=data.pildora;
+  if(P&&(ambito==='todo'||P.ambito===ambito)){
+    s+=`<h2>Jurisprudencia</h2><p class="sub">Píldora para aprender cómo funciona${P.ambito?' · '+esc(AMB[P.ambito]||P.ambito):''}${P.numero?' · Nº '+esc(P.numero):''}</p>
+    <div class="pil"><div class="meta">${esc(P.tema||'')}</div><p class="q">${esc(P.pregunta||'')}</p>
+    ${(P.bloques||[]).map(b=>`<h4>${esc(b.t)}</h4><p>${esc(b.x)}</p>`).join('')}
+    ${P.regla?`<p class="rule">${esc(P.regla)}</p>`:''}
+    ${P.url?`<p class="note">Fuente: ${link(P.fuente||'Faus Moliner',P.url)}</p>`:''}</div>`;
   }
-  g.innerHTML=h;
-  const go=d=>{const e=document.getElementById('e'+d);if(!e)return;document.querySelectorAll('.evc.hl').forEach(x=>x.classList.remove('hl'));e.classList.add('hl');e.scrollIntoView({behavior:'smooth',block:'nearest'});};
-  g.addEventListener('click',e=>{const t=e.target.closest('.d.ev');if(t)go(t.dataset.d);});
-  g.addEventListener('keydown',e=>{const t=e.target.closest('.d.ev');if(t&&(e.key==='Enter'||e.key===' ')){e.preventDefault();go(t.dataset.d);}});
+  const C=(data.calendario||[]).filter(c=>ambito==='todo'||!c.ambito||c.ambito===ambito);
+  if(C.length)s+=`<h2>Próximas fechas</h2><ul class="fl">${C.map(c=>`<li><b>${fmtd(c.fecha)}</b><span>${c.url?link(c.t,c.url):esc(c.t)}</span></li>`).join('')}</ul>`;
+  return s;
+}
+
+function quarterOf(p){const m=/^(\d{4})-(?:T(\d)|(\d{2}))/.exec(p||'');if(!m)return '';const q=m[2]?+m[2]:Math.floor((+m[3]-1)/3)+1;return 'T'+q+' '+m[1]}
+function vFarmacos(){
+  const P=PIPE||{farmacos:[],trimestres:[]};
+  const qs=P.trimestres||[];
+  const by={};qs.forEach(q=>by[q]=[]);
+  (P.farmacos||[]).forEach(f=>{const q=quarterOf(f.pdufa);(by[q]=by[q]||[]).push(f)});
+  let s=`<h2>Calendario PDUFA ${esc(P.periodo||'')}</h2><p class="sub">Fármacos con más potencial de cambiar la práctica clínica, por trimestre de decisión de la FDA, con la llegada estimada a la UE.</p>`;
+  s+=`<div class="qs" style="--n:${qs.length||1}">${qs.map(q=>`<button type="button" data-q="${esc(q)}"><b>${esc(q)}</b><span>${(by[q]||[]).map(f=>`<i class="${f.alerta?'a':''}"></i>`).join('')||'<em>sin fechas</em>'}</span></button>`).join('')}</div>`;
+  qs.forEach(q=>{
+    const a=(by[q]||[]).slice().sort((x,y)=>String(x.pdufa).localeCompare(String(y.pdufa)));
+    s+=`<div class="qh" id="q-${esc(q.replace(' ','-'))}"><b>${esc(q)}</b><span>${a.length} decisi${a.length===1?'ón':'ones'}</span></div>`;
+    s+=a.length?a.map(f=>{const d=/^(\d{4})-(\d{2})-(\d{2})$/.exec(f.pdufa);
+      return `<div class="dr"><div class="dt">${d?(+d[3])+' '+MES[+d[2]-1]:esc(f.pdufa.includes('T')?quarterOf(f.pdufa).split(' ')[0]:MES[+f.pdufa.slice(5,7)-1]||'')}<small>${f.pdufa_aprox?'aprox.':'PDUFA'}</small></div>
+      <div><h3>${f.alerta?WARN:''}${link(f.farmaco,f.url)}</h3><p>${esc(f.compania)} · ${esc(f.indicacion)}</p><p style="color:var(--mut)">${esc(f.por_que||'')}</p>
+      <div class="eu">UE (estimación): <b>${esc(f.ema_est||'s/d')}</b></div></div></div>`}).join(''):`<p class="empty">Aún no hay fechas PDUFA confirmadas para este trimestre.</p>`;
+  });
+  const A=data.aprobaciones||[];
+  s+=`<h2>Aprobaciones y decisiones recientes</h2>`+(A.length?A.map(item).join(''):`<p class="empty">Sin aprobaciones relevantes desde la edición anterior.</p>`);
+  s+=`<p class="note"><b>Cómo se estima la llegada a la UE.</b> ${esc(P.metodo_ema||'')} Calendario actualizado el ${fmtd(P.actualizado)}.</p>`;
+  return s;
+}
+
+function mkTable(t,rows){
+  if(!rows||!rows.length)return '';
+  return `<h2>${esc(t)}</h2><table class="mk"><thead><tr><th>Compañía</th><th class="op">Apertura</th><th>Cierre</th><th>Var.</th></tr></thead><tbody>${rows.map(r=>{
+    const v=typeof r.var==='number'?r.var:null, cls=v==null?'':v>=0?'up':'dn', w=v==null?0:Math.min(Math.abs(v)*6,50);
+    const n=x=>x==null||x===''?'s/d':esc(typeof x==='number'?x.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2}):x);
+    return `<tr><td><b>${r.alerta?WARN:''}${esc(r.nombre)}</b><span>${esc(r.ticker)}${r.producto?' · '+esc(r.producto):''}${r.estado==='en sesión'?' · <em style="font-style:normal;color:var(--ac)">en sesión</em>':r.fecha?' · '+fmtd(r.fecha):''}</span></td><td class="op">${n(r.apertura)}</td><td>${n(r.cierre)}${r.moneda?` <small style="color:var(--mut)">${esc(r.moneda)}</small>`:''}</td><td class="v ${cls}">${v==null?'s/d':(v>0?'+':'')+v.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})+' %'}<span class="cb"><i style="${v==null?'':v>=0?`left:50%;width:${w}%;background:var(--up)`:`left:${50-w}%;width:${w}%;background:var(--dn)`}"></i></span></td></tr>`}).join('')}</tbody></table>`;
+}
+let LIVE=null;
+const hora=iso=>{try{return new Date(iso).toLocaleString('es-ES',{timeZone:'Europe/Madrid',weekday:'short',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}catch(_){return iso}};
+function vMercados(){
+  const M=data.mercados||{};
+  const L=LIVE&&data===ED?LIVE:null;
+  let s=`<h2>Mercados</h2>`;
+  if(M.resumen)s+=`<p class="sum">${esc(M.resumen)}</p>`;
+  if(L)s+=`<p class="sub">Datos actualizados el ${esc(hora(L.actualizado))} (hora de Madrid).</p>`;
+  const PH=L?L.pharma:M.pharma,BT=L?L.biotech:M.biotech;
+  if(!(PH&&PH.length)&&!(BT&&BT.length))s+=`<p class="empty">Las cotizaciones aparecerán con la próxima actualización automática: apertura y cierre de Europa y de Wall Street, de lunes a viernes.</p>`;
+  s+=mkTable('Top 10 pharma',PH)+mkTable('Top 5 biotech',BT);
+  if(M.otros&&M.otros.length)s+=mkTable('En el radar',M.otros);
+  if(M.notas&&M.notas.length)s+=M.notas.map(item).join('');
+  s+=`<p class="note">${L?'Apertura y último precio de la sesión (cierre si ha terminado), variación frente al cierre anterior. Datos con retraso de Yahoo Finance, se actualizan en la apertura y el cierre de Europa y de Wall Street.':esc(M.nota||'Cotizaciones con retraso.')+(M.sesion_us?' Sesión EE. UU.: '+fmtd(M.sesion_us)+'.':'')+(M.sesion_eu?' Sesión Europa: '+fmtd(M.sesion_eu)+'.':'')}</p>`;
+  return s;
+}
+
+function trial(n,nuevo){
+  return `<article class="it${n.alerta?' al':''}"><div class="meta">${n.area?`<span class="tag">${esc(n.area)}</span>`:''}${n.modalidad?`<span class="tag">${esc(n.modalidad)}</span>`:''}${n.fase?`<span>${esc(n.fase)}</span>`:''}<span>${esc(n.medio||n.promotor||'')}${n.fecha?' · '+fmtd(n.fecha):''}</span></div>
+  <h3>${n.alerta?WARN:''}${link(n.titulo,n.url)}</h3>
+  ${n.texto?`<p>${esc(n.texto)}</p>`:''}
+  ${n.resultado?`<p><b>Resultado.</b> ${esc(n.resultado)}</p>`:''}
+  ${n.significa?`<p class="why"><b>Qué significa.</b> ${esc(n.significa)}</p>`:''}
+  ${n.nct&&/^NCT\d{8}$/.test(n.nct)?`<div class="more"><a href="https://clinicaltrials.gov/study/${n.nct}" target="_blank" rel="noopener">${n.nct}</a></div>`:''}</article>`;
+}
+function vEnsayos(){
+  const E=data.ensayos||{};
+  return `<h2>Resultados más prometedores</h2><p class="sub">Por área terapéutica, desde la edición anterior.</p>`+((E.resultados||[]).map(n=>trial(n)).join('')||'<p class="empty">Sin resultados relevantes hoy.</p>')+
+  `<h2>Nuevos ensayos con nuevos productos</h2><p class="sub">Terapias novedosas que acaban de entrar en estudio clínico.</p>`+((E.nuevos||[]).map(n=>trial(n,1)).join('')||'<p class="empty">Sin nuevos ensayos destacados hoy.</p>');
+}
+
+function vGlobal(){
+  const G=data.global||[];
+  const lv={alto:'Impacto alto',medio:'Impacto medio',bajo:'Impacto bajo'};
+  return `<h2>Política global y mercados</h2><p class="sub">Lo que puede mover los mercados financieros y las cotizaciones de las farmacéuticas.</p>`+
+  (G.length?G.map(n=>`<article class="it${n.impacto==='alto'?' al':''}"><div class="meta"><span class="tag"${n.impacto==='alto'?' style="color:var(--al);background:var(--als)"':''}>${esc(lv[n.impacto]||'Impacto')}</span><span>${esc(n.region||'')}</span><span>${esc(n.medio||'')}${n.fecha?' · '+fmtd(n.fecha):''}</span></div>
+  <h3>${n.impacto==='alto'?WARN:''}${link(n.titulo,n.url)}</h3>${n.texto?`<p>${esc(n.texto)}</p>`:''}${n.efecto?`<p class="why"><b>Efecto en pharma.</b> ${esc(n.efecto)}</p>`:''}</article>`).join(''):'<p class="empty">Sin novedades globales relevantes.</p>');
+}
+
+async function vArchivo(){
+  let s=`<h2>Ediciones anteriores</h2>`;
+  try{const r=await fetch('archivo/ediciones.json',{cache:'no-store'});const j=await r.json();
+    s+=`<div class="arc">${Object.entries(j).map(([d,e])=>`<a href="${e.html?'archivo/'+esc(d)+'.html':'?d='+esc(d)+'#actualidad'}"><b>${esc(e.label)}</b><span>${esc(e.kind||'')}</span></a>`).join('')}</div>`;
+  }catch(e){s+='<p class="empty">No se pudo cargar el archivo.</p>'}
+  return s;
+}
+
+function foot(){
+  const d=data||{};
+  $('#foot').innerHTML=`${d.fuentes?`<p>${esc(d.fuentes)}</p>`:''}${d.actualizado?`<p>Actualizado: ${esc(d.actualizado)} (hora de Madrid).</p>`:''}${CFG.archivo?`<p><a href="#archivo" id="toarc">Ediciones anteriores</a></p>`:''}`;
+}
+
+async function render(){
+  $('#tab-sector').setAttribute('aria-selected',tab==='sector');
+  $('#tab-global').setAttribute('aria-selected',tab==='global');
+  $('#selwrap').classList.toggle('off',tab!=='sector');
+  $('#view').value=view;
+  const m=$('#main');
+  if(!data){m.innerHTML='<p class="empty">No hay edición disponible.</p>';return}
+  const dd=/^(\d{4})-(\d{2})-(\d{2})$/.exec(data.fecha||''),wk=(data.etiqueta||'').slice(0,3);
+  const tp=/cierre/i.test(data.tipo||'')?' · cierre':/semanal/i.test(data.tipo||'')?' · semanal':/actualizada/i.test(data.tipo||'')?' · actualizada':'';
+  $('#when').textContent=dd?`${wk} ${+dd[3]} ${MES[+dd[2]-1]}${tp}`:(data.etiqueta||'');
+  if(tab==='archivo')m.innerHTML=await vArchivo();
+  else if(tab==='global')m.innerHTML=vGlobal();
+  else m.innerHTML=view==='farmacos'?vFarmacos():view==='mercados'?vMercados():view==='ensayos'?vEnsayos():vActualidad();
+  foot();
+}
+
+$('#tab-sector').addEventListener('click',()=>{tab='sector';setHash(view);render();scrollTo(0,0)});
+$('#tab-global').addEventListener('click',()=>{tab='global';setHash('global');render();scrollTo(0,0)});
+$('#view').addEventListener('change',e=>{view=e.target.value;tab='sector';try{localStorage.setItem('pd-view',view)}catch(_){};setHash(view);render();scrollTo(0,0)});
+$('#main').addEventListener('click',e=>{
+  const b=e.target.closest('[data-amb]');if(b){ambito=b.dataset.amb;render();return}
+  const q=e.target.closest('[data-q]');if(q){const t=document.getElementById('q-'+q.dataset.q.replace(' ','-'));if(t)t.scrollIntoView({behavior:'smooth'})}
+});
+window.addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(k==='archivo'){tab='archivo'}else if(k==='global'){tab='global'}else if(['actualidad','farmacos','mercados','ensayos'].includes(k)){tab='sector';view=k}render()});
+
+const qd=new URLSearchParams(location.search).get('d');
+if(CFG.archivo&&!qd){fetch('data/mercados.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.pharma){LIVE=j;if(tab==='sector'&&view==='mercados')render()}}).catch(()=>{})}
+if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
+  fetch('archivo/'+qd+'.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{data=j;$('#oldbar').hidden=false;$('#oldtxt').innerHTML=`Edición archivada del ${esc(j.etiqueta||qd)}. <a href="./">Ver la última</a>`;render()}).catch(()=>render());
+}else render();
 }
 </script>
 <script>

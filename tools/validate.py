@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""Comprueba que una edición (o data/pipeline.json) sigue el formato de docs/esquema.md.
+Uso: python3 tools/validate.py <edicion.json> [--pipeline]"""
+import json, re, sys
+
+URL = re.compile(r"^https?://\S+$")
+DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+AMBITOS = {"ccaa", "estatal", "europeo", "internacional"}
+
+
+def _req(o, keys, where, errs):
+    for k in keys:
+        if not o.get(k):
+            errs.append(f"{where}: falta '{k}'")
+
+
+def _url(u, where, errs):
+    if u and not URL.match(str(u)):
+        errs.append(f"{where}: url no válida ({u})")
+
+
+def validate(d, kind="edicion"):
+    errs = []
+    if kind == "pipeline":
+        _req(d, ["actualizado", "trimestres", "farmacos"], "pipeline", errs)
+        for i, f in enumerate(d.get("farmacos", [])):
+            _req(f, ["farmaco", "compania", "indicacion", "pdufa", "ema_est", "url"], f"farmacos[{i}]", errs)
+            if not re.match(r"^\d{4}-(\d{2}(-\d{2})?|T[1-4])$", str(f.get("pdufa", ""))):
+                errs.append(f"farmacos[{i}]: pdufa debe ser AAAA-MM-DD, AAAA-MM o AAAA-T1..T4")
+            _url(f.get("url"), f"farmacos[{i}]", errs)
+        return errs
+    _req(d, ["fecha", "etiqueta", "tipo"], "edición", errs)
+    if d.get("fecha") and not DATE.match(d["fecha"]):
+        errs.append("edición: fecha debe ser AAAA-MM-DD")
+    if not re.match(r"^\w+ \d{1,2} de \w+ de \d{4}$", str(d.get("etiqueta", ""))):
+        errs.append("edición: etiqueta debe ser como 'Martes 8 de diciembre de 2026'")
+    for i, r in enumerate(d.get("resumen", [])):
+        _req(r, ["t"], f"resumen[{i}]", errs); _url(r.get("url"), f"resumen[{i}]", errs)
+    for sec in ["actualidad", "aprobaciones", "global"]:
+        for i, n in enumerate(d.get(sec, [])):
+            _req(n, ["titulo", "url", "medio"], f"{sec}[{i}]", errs)
+            _url(n.get("url"), f"{sec}[{i}]", errs)
+            if sec == "actualidad" and n.get("ambito") not in AMBITOS:
+                errs.append(f"actualidad[{i}]: ambito debe ser uno de {sorted(AMBITOS)}")
+            if sec == "global" and n.get("impacto") not in {"alto", "medio", "bajo"}:
+                errs.append(f"global[{i}]: impacto debe ser alto, medio o bajo")
+    m = d.get("mercados") or {}
+    for g in ["pharma", "biotech", "otros"]:
+        for i, r in enumerate(m.get(g, []) or []):
+            _req(r, ["nombre", "ticker"], f"mercados.{g}[{i}]", errs)
+            for k in ["apertura", "cierre", "var"]:
+                if r.get(k) is not None and not isinstance(r.get(k), (int, float)):
+                    errs.append(f"mercados.{g}[{i}].{k}: número o null (nunca texto)")
+    e = d.get("ensayos") or {}
+    for g in ["resultados", "nuevos"]:
+        for i, n in enumerate(e.get(g, []) or []):
+            _req(n, ["titulo", "url"], f"ensayos.{g}[{i}]", errs); _url(n.get("url"), f"ensayos.{g}[{i}]", errs)
+            if n.get("nct") and not re.match(r"^NCT\d{8}$", n["nct"]):
+                errs.append(f"ensayos.{g}[{i}]: nct no válido")
+    p = d.get("pildora")
+    if p:
+        _req(p, ["pregunta", "bloques", "url"], "pildora", errs)
+    for i, c in enumerate(d.get("calendario", [])):
+        _req(c, ["fecha", "t"], f"calendario[{i}]", errs)
+    return errs
+
+
+if __name__ == "__main__":
+    data = json.load(open(sys.argv[1], encoding="utf-8"))
+    errs = validate(data, "pipeline" if "--pipeline" in sys.argv else "edicion")
+    print("OK" if not errs else "\n".join(errs))
+    sys.exit(1 if errs else 0)
