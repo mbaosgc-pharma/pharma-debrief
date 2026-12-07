@@ -188,9 +188,6 @@ body.menu .drawer{transform:none}
 </style>
 
 <style>
-.fx{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 4px}
-.fx a{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:12px 4px 10px;color:var(--ink);text-decoration:none;font-size:11.5px;font-weight:600;line-height:1.2;min-height:76px}
-.fx a svg.i{width:24px;height:24px;color:var(--ac)}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0}
 .tile{display:flex;align-items:center;gap:12px;background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:16px 14px;color:var(--ink);text-decoration:none;min-height:78px}
 .tile svg.i{width:26px;height:26px;color:var(--ic)}
@@ -362,8 +359,6 @@ function pdufaCal(){
 const V={};
 V.hoy=()=>{
   let s=`<h1>Hoy</h1><p class="lead">${esc(data.etiqueta||'')}</p>`;
-  const SH={noticias:'Noticias',regulacion:'Market Access',pipeline:'Pipeline',ensayos:'Ensayos',mna:'M&A',rnpv:'rNPV',archivo:'Archivo',avisos:'Avisos',radar:'Radar',safety:'Safety'};
-  s+=`<div class="fx" role="navigation" aria-label="Funciones">${MENU.flatMap(g=>g[1]).filter(([k])=>k!=='hoy').map(([k,t])=>`<a href="#${k}" data-go="${k}">${IC[k]}<span>${esc(SH[k]||t)}</span></a>`).join('')}</div>`;
   const W=data.semana||[];
   if(W.length)s+=`<h2>Balance de la semana</h2><ul class="ess">${W.map(r=>`<li>${r.alerta?WARN:''}${r.url?link(r.t,r.url):esc(r.t)}</li>`).join('')}</ul>`;
   s+=`<h2>Lo esencial</h2><ul class="ess">${(data.resumen||[]).map(r=>`<li>${r.alerta?WARN:''}${r.url?link(r.t,r.url):esc(r.t)}</li>`).join('')||'<li>Sin resumen en esta edición.</li>'}</ul>`;

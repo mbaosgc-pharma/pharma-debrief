@@ -4,6 +4,13 @@ on:
     branches: [main]
     paths: [index.html]
   workflow_dispatch:
+    inputs:
+      titulo:
+        description: Título del aviso (vacío = aviso de la última edición)
+        required: false
+      texto:
+        description: Texto del aviso
+        required: false
 jobs:
   notify:
     # solo avisa de ediciones nuevas (commits "Edición del …"), no de cambios de diseño
@@ -15,6 +22,9 @@ jobs:
         with:
           node-version: 20
       - name: Preparar el aviso
+        env:
+          TITULO: ${{ inputs.titulo }}
+          TEXTO: ${{ inputs.texto }}
         run: python3 tools/notify_payload.py > payload.json && cat payload.json
       - name: Enviar al iPhone
         env:
