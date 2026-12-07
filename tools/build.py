@@ -129,7 +129,11 @@ def page(prefix, archive_href, archived):
 arch = root / "archivo"
 arch.mkdir(exist_ok=True)
 if not archive_only:
-    (root / "index.html").write_text(page("", "archivo/", False), encoding="utf-8")
+    import datetime
+    stamp = "<!-- build-stamp " + datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds") + " -->\n"
+    main = page("", "archivo/", False)
+    main = re.sub(r"(<!DOCTYPE html>\s*)", lambda x: x.group(1) + stamp, main, count=1, flags=re.I)
+    (root / "index.html").write_text(main, encoding="utf-8")
 (arch / f"{date}.html").write_text(page("../", "./", True), encoding="utf-8")
 
 reg_path = arch / "ediciones.json"
