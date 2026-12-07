@@ -54,41 +54,44 @@ body{{padding-bottom:env(safe-area-inset-bottom,0px)}}
 </style>"""
 
 
-PUSH_KEY = (root / "push" / "vapid_public.txt").read_text().strip() if (root / "push" / "vapid_public.txt").exists() else ""
 PUSH = """<style>
-.pushbar{display:none;align-items:center;gap:12px;flex-wrap:wrap;background:#e6f5f2;color:#0a5e66;padding:10px max(5vw,16px);font-size:14.5px}
+.pushbar{display:none;align-items:center;gap:10px 12px;flex-wrap:wrap;background:#e6f5f2;color:#0a5e66;padding:10px max(5vw,16px);font-size:14.5px}
 .pushbar.on{display:flex}
-.pushbar button{font:600 14px Figtree,sans-serif;border:0;border-radius:999px;padding:10px 16px;min-height:40px;background:#0e7c86;color:#fff;cursor:pointer}
-.pushbar textarea{width:100%;min-height:90px;font:12px ui-monospace,monospace;border:1px solid #9fd3cf;border-radius:10px;padding:8px}
+.pushbar button,.pushbar a.gh{font:600 14px Figtree,sans-serif;border:0;border-radius:999px;padding:10px 16px;min-height:40px;background:#0e7c86;color:#fff;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+.pushbar textarea{width:100%;min-height:80px;font:12px ui-monospace,monospace;border:1px solid #9fd3cf;border-radius:10px;padding:8px}
+.pushbar ol{margin:4px 0;padding-left:20px;width:100%}
 </style>
 <div class="pushbar" id="pushbar"><span id="pushmsg">Recibe un aviso en el móvil con cada nueva edición.</span><button id="pushbtn" type="button">Activar avisos</button></div>
 <script>
 {
-  const KEY='__KEY__';
   const bar=document.getElementById('pushbar'),msg=document.getElementById('pushmsg'),btn=document.getElementById('pushbtn');
   const standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
-  const done=()=>{try{return localStorage.getItem('pd-push')==='1'}catch(_){return false}};
-  const b64=s=>{const p='='.repeat((4-s.length%4)%4);const r=atob((s+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from([...r].map(c=>c.charCodeAt(0)))};
+  const ls=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(_){return null}};
+  const u8=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-s.length%4)%4)),c=>c.charCodeAt(0));
   if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});}
-  if(KEY&&'serviceWorker' in navigator&&'PushManager' in window&&!done()&&!(window.Notification&&Notification.permission==='denied')){
+  if('serviceWorker' in navigator&&'PushManager' in window&&ls('pd-push')!=='1'&&!(window.Notification&&Notification.permission==='denied')){
     bar.classList.add('on');
-    if(!standalone){msg.textContent='Para recibir avisos, abre el Pharma Debrief desde su icono en la pantalla de inicio y pulsa aquí "Activar avisos".';btn.style.display='none';}
+    if(!standalone){msg.textContent='Para recibir avisos, abre el Pharma Debrief desde su icono en la pantalla de inicio y pulsa ahí "Activar avisos".';btn.style.display='none';}
   }
   btn.addEventListener('click',async()=>{
     try{
       const perm=await Notification.requestPermission();
-      if(perm!=='granted'){msg.textContent='No se han activado los avisos. Puedes permitirlos en Ajustes > Notificaciones > Pharma Debrief.';btn.style.display='none';return;}
+      if(perm!=='granted'){msg.textContent='No se han activado. Puedes permitirlos en Ajustes > Notificaciones > Pharma Debrief.';btn.style.display='none';return;}
+      msg.textContent='Preparando…';
+      const kp=await crypto.subtle.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign']);
+      const jwk=await crypto.subtle.exportKey('jwk',kp.privateKey);
+      const pub=new Uint8Array([4,...u8(jwk.x),...u8(jwk.y)]);
       const reg=await navigator.serviceWorker.ready;
-      const sub=(await reg.pushManager.getSubscription())||(await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64(KEY)}));
-      const code=JSON.stringify(sub);
-      msg.textContent='Último paso: copia este código y pégaselo a Claude en el chat.';
-      btn.textContent='Copiar código';
-      const ta=document.createElement('textarea');ta.readOnly=true;ta.value=code;bar.appendChild(ta);
-      btn.onclick=async()=>{try{await navigator.clipboard.writeText(code);btn.textContent='Copiado';try{localStorage.setItem('pd-push','1')}catch(_){}}catch(_){ta.select();btn.textContent='Selecciona y copia el texto';}};
+      const old=await reg.pushManager.getSubscription(); if(old) await old.unsubscribe();
+      const sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:pub});
+      const code=JSON.stringify({k:jwk.d,s:sub.toJSON()});
+      bar.innerHTML='<span>Último paso, solo una vez:</span><ol><li>Pulsa <b>Copiar código</b>.</li><li>Pulsa <b>Abrir GitHub</b>. En <b>Name</b> escribe <b>PUSH_CONFIG</b>, en <b>Secret</b> pega el código y pulsa <b>Add secret</b>.</li></ol><button id="pcopy" type="button">Copiar código</button><a class="gh" href="https://github.com/mbaosgc-pharma/pharma-debrief/settings/secrets/actions/new">Abrir GitHub</a><textarea id="pcode" readonly></textarea>';
+      const ta=document.getElementById('pcode'),cp=document.getElementById('pcopy');ta.value=code;
+      cp.onclick=async()=>{try{await navigator.clipboard.writeText(code);cp.textContent='Copiado';}catch(_){ta.focus();ta.select();cp.textContent='Selecciona el texto y cópialo';}ls('pd-push','1');};
     }catch(e){msg.textContent='No se pudieron activar los avisos: '+e.message;}
   });
 }
-</script>""".replace("__KEY__", PUSH_KEY)
+</script>"""
 
 
 RELOAD = """<script>
