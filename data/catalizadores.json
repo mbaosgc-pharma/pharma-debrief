@@ -1,0 +1,75 @@
+{
+ "actualizado": "2026-12-07",
+ "eventos": [
+  {
+   "fecha": "2026-12-07",
+   "fin": "2026-12-10",
+   "tipo": "CHMP",
+   "t": "Reunión de diciembre del CHMP (EMA): opiniones sobre nuevas autorizaciones",
+   "url": "https://www.ema.europa.eu/sk/events/committee-medicinal-products-human-use-chmp-07-10-december-2026"
+  },
+  {
+   "fecha": "2026-12-12",
+   "tipo": "PDUFA",
+   "t": "Imsidolimab (Quimilza) en psoriasis pustulosa generalizada",
+   "compania": "Vanda / AnaptysBio",
+   "ticker": "VNDA",
+   "url": "https://biopharmawatch.substack.com/p/20-fda-decisions-by-may-2027-the"
+  },
+  {
+   "fecha": "2026-12-12",
+   "fin": "2026-12-15",
+   "tipo": "Congreso",
+   "t": "Congreso de la ASH (hematología), Nueva Orleans",
+   "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html"
+  },
+  {
+   "fecha": "2026-12-17",
+   "tipo": "PDUFA",
+   "t": "Relacorilant en síndrome de Cushing (segunda revisión)",
+   "compania": "Corcept Therapeutics",
+   "ticker": "CORT",
+   "url": "https://biopharmawatch.substack.com/p/20-fda-decisions-by-may-2027-the"
+  },
+  {
+   "fecha": "2026-12-18",
+   "tipo": "PDUFA",
+   "t": "CAM2029 (octreotida de liberación prolongada)",
+   "compania": "Camurus",
+   "ticker": "CAMX",
+   "url": "https://catalystalert.io/pdufa"
+  },
+  {
+   "fecha": "2027-01-03",
+   "tipo": "PDUFA",
+   "t": "Efgartigimod (Vyvgart): nueva indicación",
+   "compania": "argenx",
+   "ticker": "ARGX",
+   "url": "https://catalystalert.io/pdufa"
+  },
+  {
+   "fecha": "2027-01-06",
+   "tipo": "PDUFA",
+   "t": "Anktiva + BCG en cáncer de vejiga no músculo-invasivo papilar (sBLA)",
+   "compania": "ImmunityBio",
+   "ticker": "IBRX",
+   "url": "https://www.merlintrader.com/free-catalyst-calendar/"
+  },
+  {
+   "fecha": "2027-01-10",
+   "tipo": "PDUFA",
+   "t": "Satralizumab (Enspryng) en MOGAD",
+   "compania": "Roche",
+   "ticker": "RHHBY",
+   "url": "https://catalystalert.io/pdufa"
+  },
+  {
+   "fecha": "2027-02-02",
+   "tipo": "PDUFA",
+   "t": "Lenacapavir (Yeztugo) en comprimidos para la PrEP del VIH",
+   "compania": "Gilead",
+   "ticker": "GILD",
+   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"
+  }
+ ]
+}

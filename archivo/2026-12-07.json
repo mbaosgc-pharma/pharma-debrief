@@ -68,6 +68,12 @@
     "Pérdida de peso: 26 % frente a 20 % (29 % frente a 24 % sin diabetes)",
     "Más abandonos (8 % frente a 4 %) y más efectos gastrointestinales",
     "Solicitud a la FDA antes del fin del T1 2027"
+   ],
+   "areas": [
+    "obesidad"
+   ],
+   "tecnologias": [
+    "GLP-1 e incretinas"
    ]
   },
   {
@@ -85,7 +91,8 @@
     "4 suspensiones por dosier deficiente: Tacquell, catequentinib, sintilimab y zamtocabtagene autoleucel",
     "No frenan la autorización de la EMA, pero los países pueden volver a pedir los datos",
     "El HTACG lo revisa el 15 de diciembre"
-   ]
+   ],
+   "tema": "acceso"
   },
   {
    "id": "e3",
@@ -113,7 +120,8 @@
     "Pérdida de protección comercial tras 3 años sin suministro justificado",
     "+4 años de protección de datos por nueva indicación con beneficio considerable",
     "Declarar ayudas públicas a I+D en 30 días y límites a la hospitalidad en congresos"
-   ]
+   ],
+   "tema": "regulacion"
   },
   {
    "id": "e4",
@@ -129,7 +137,8 @@
     "Las CCAA del PP no acudieron a las dos convocatorias de su Consejo Rector",
     "Sin quórum, la Agencia Estatal de Salud Pública no puede arrancar",
     "El trámite pasa previsiblemente al nuevo Gobierno; sin nueva convocatoria"
-   ]
+   ],
+   "tema": "regulacion"
   },
   {
    "ambito": "europeo",
@@ -149,11 +158,12 @@
     "Fin del límite general de 5 años a los certificados y tasas hasta un 50 % menores para pymes",
     "Notificación de ciberincidentes en 24 horas vía Eudamed",
     "MedTech Europe la apoya, con ajustes"
-   ]
+   ],
+   "tema": "regulacion"
   },
   {
    "ambito": "estatal",
-   "tipo": "noticia",
+   "tipo": "norma",
    "titulo": "Farmacia renueva su plan de estudios y suma farmacogenómica e inteligencia artificial",
    "medio": "Diariofarma",
    "fecha": "2026-12-07",
@@ -163,11 +173,12 @@
     "Orden CNU/1342/2026: nuevo plan del Grado en Farmacia (300 ECTS, solo presencial)",
     "Incorpora farmacogenómica e inteligencia artificial",
     "Obligatorio por completo desde el curso 2030-2031"
-   ]
+   ],
+   "tema": "regulacion"
   },
   {
    "ambito": "estatal",
-   "tipo": "noticia",
+   "tipo": "norma",
    "titulo": "El Cuerpo de Farmacéuticos Titulares suma más de 80 profesionales que han superado la fase de oposición",
    "medio": "Redacción Médica",
    "fecha": "2026-12-07",
@@ -189,7 +200,8 @@
     "Castilla y León, en torno al quinto puesto nacional en consumo de antibióticos",
     "Objetivo europeo para España: −27 % frente a 2019 en 2030",
     "Los datos de 2025 apuntan a un descenso"
-   ]
+   ],
+   "tema": "regulacion"
   },
   {
    "ambito": "estatal",
@@ -217,6 +229,9 @@
     "Primeros pacientes en VIVALDI, fase Ib con el grupo CETLAM en unos 15 hospitales",
     "Iadademstat + azacitidina + venetoclax en LMA de alto riesgo (TP53 mutada)",
     "Antesala de la fase 3 ALICE-3, prevista para 2027"
+   ],
+   "areas": [
+    "oncologia"
    ]
   },
   {
@@ -244,6 +259,12 @@
     "Estudio real AVANZ-O: 374 pacientes en 30 servicios de Endocrinología",
     "Tirzepatida: −14,2 kg de media a 6 meses",
     "El 40 % deja de cumplir criterios de obesidad; financiación limitada a diabetes tipo 2"
+   ],
+   "areas": [
+    "obesidad"
+   ],
+   "tecnologias": [
+    "GLP-1 e incretinas"
    ]
   },
   {
@@ -270,6 +291,12 @@
     "La FDA pide una revisión independiente por una discrepancia en los datos de progresión",
     "Se aplaza la solicitud de epcoritamab + R-CHOP en primera línea de linfoma B difuso",
     "Genmab cae un 5 %; sin nueva fecha"
+   ],
+   "areas": [
+    "oncologia"
+   ],
+   "tecnologias": [
+    "Biespecíficos"
    ]
   },
   {
@@ -283,7 +310,8 @@
    "puntos": [
     "El jefe de I+D admite que Sanofi va 'por detrás' en cartera temprana",
     "La compra de Insmed no basta para compensar el vencimiento de Dupixent"
-   ]
+   ],
+   "tema": "corporativo"
   },
   {
    "ambito": "internacional",
@@ -297,6 +325,12 @@
     "Emil Kakkis deja Ultragenyx tras 16 años para dirigir una startup de terapia génica en alzhéimer",
     "El director financiero asume de forma interina",
     "Pérdidas de 118 M$ en el 3T con 173 M$ de ingresos"
+   ],
+   "areas": [
+    "terapia-genica"
+   ],
+   "tecnologias": [
+    "Terapia génica"
    ]
   },
   {
@@ -311,7 +345,8 @@
     "Lundbeck eleva el pico de ventas de Vyepti a 1.800 M$",
     "Lleva el anti-PACAP bocunebart a fase 3 en migraña crónica (datos en 2028)",
     "Franquicia objetivo: 2.300 M$"
-   ]
+   ],
+   "tema": "corporativo"
   },
   {
    "ambito": "estatal",
@@ -378,6 +413,28 @@
    "fecha": "2026-12-23",
    "t": "Constitución de las Cortes y primeras disposiciones de la reforma farmacéutica",
    "ambito": "estatal"
+  },
+  {
+   "fecha": "2027-01-31",
+   "t": "Cierre de la consulta sobre el bono transferible de exclusividad (antimicrobianos)",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2027-03-03",
+   "t": "Nuevo plazo para la especialidad de Infecciosas",
+   "ambito": "estatal"
+  },
+  {
+   "fecha": "2027-06",
+   "aprox": true,
+   "t": "Notificación anticipada y planes antidesabastecimiento (reforma UE)",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2028-12",
+   "aprox": true,
+   "t": "Aplicación general de la reforma farmacéutica europea",
+   "ambito": "europeo"
   }
  ],
  "aprobaciones": [
@@ -392,6 +449,9 @@
     "Anti-CD20 de Roche para adultos con lupus sistémico moderado a grave",
     "Fase 3 ALLEGORY: respuesta del 76,7 % frente al 53,5 % con placebo",
     "El 80 % bajó los corticoides por debajo de 7,5 mg/día"
+   ],
+   "areas": [
+    "inmunologia"
    ]
   },
   {
@@ -633,6 +693,9 @@
      "Empasiprubart (anti-C2) de argenx frente a IgIV; fase 3 EMPASSION, 154 pacientes",
      "Fuerza de prensión: +18,82 kPa (no inferior y también superior)",
      "Seguridad: efectos adversos leves o moderados"
+    ],
+    "areas": [
+     "inmunologia"
     ]
    },
    {
@@ -647,6 +710,9 @@
      "Litifilimab (Biogen) cumple en lupus cutáneo: CLASI-70 a 24 semanas (p=0,0001)",
      "Falla en lupus sistémico: TOPAZ-1 y TOPAZ-2 no alcanzan SRI-4",
      "Sin nuevas señales de seguridad"
+    ],
+    "areas": [
+     "inmunologia"
     ]
    },
    {
@@ -673,6 +739,9 @@
     "puntos": [
      "Agonista inverso oral de PPARγ (CORE Biomedicine Japan) en carcinoma urotelial avanzado",
      "La FDA autoriza la fase 1; mecanismo inédito en oncología urológica"
+    ],
+    "areas": [
+     "oncologia"
     ]
    },
    {
@@ -684,6 +753,12 @@
     "puntos": [
      "Terapia génica subretiniana de dosis única para la ceguera del síndrome de Bardet-Biedl (BBS1)",
      "Fase 1 AXIS: hasta 12 pacientes de 4 a 17 años; sin tratamientos aprobados"
+    ],
+    "areas": [
+     "terapia-genica"
+    ],
+    "tecnologias": [
+     "Terapia génica"
     ]
    },
    {
@@ -695,6 +770,12 @@
     "puntos": [
      "ADC first-in-class con carga propia inhibidora de la topoisomerasa I",
      "Fase 1 en tumores sólidos: colorrectal, pulmón y neuroendocrinos"
+    ],
+    "areas": [
+     "oncologia"
+    ],
+    "tecnologias": [
+     "ADC"
     ]
    },
    {
@@ -706,6 +787,12 @@
     "puntos": [
      "Terapia génica AAV inyectada una vez en la cisterna magna para AME tipo 1",
      "Fase 1/2 CHARISMA: 3 lactantes sin toxicidad limitante; diseñada para evitar neurotoxicidad"
+    ],
+    "areas": [
+     "terapia-genica"
+    ],
+    "tecnologias": [
+     "Terapia génica"
     ]
    }
   ]

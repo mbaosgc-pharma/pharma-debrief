@@ -70,15 +70,31 @@ Reglas generales
     {"titulo": "…", "region": "EE. UU.", "impacto": "alto", "medio": "Reuters", "fecha": "2026-12-08", "url": "https://…",
      "puntos": ["Qué ha pasado", "Dato clave"], "efecto": "Cómo puede afectar a las farmacéuticas en bolsa (una frase)."}
   ],
+  "catalizadores": [                                   // eventos NUEVOS que mueven cotizaciones (se acumulan en data/catalizadores.json)
+    {"fecha": "2027-01-15", "fin": null, "tipo": "PDUFA", "t": "Fármaco · indicación", "compania": "…", "ticker": "…", "url": "https://…", "alerta": false}
+  ],                                                   // tipo: PDUFA | CHMP | Congreso | Lectura (datos de ensayo anunciados) | Resultados (trimestrales)
+  "acuerdos": [                                        // M&A y licencias NUEVAS (se acumulan 6 meses en data/acuerdos.json)
+    {"fecha": "2026-12-08", "tipo": "Adquisición", "comprador": "…", "objetivo": "…", "titulo": "…", "importe": "1.200 M$ + hasta 300 M$",
+     "valor_musd": 1500, "area": "Oncología", "areas": ["oncologia"], "puntos": ["…", "…"], "url": "https://…", "alerta": false}
+  ],                                                   // tipo: Adquisición | Licencia. valor_musd: total anunciado en millones de dólares, o null si no se publica
   "fuentes": "Fuentes revisadas: … No accesibles: …"
 }
 ```
 
+Etiquetas (secciones del menú)
+- `areas` (en actualidad, aprobaciones, ensayos y acuerdos): lista con `obesidad`, `oncologia`, `inmunologia`, `terapia-genica` si la noticia es de esa área. Alimenta "Pipeline por área".
+- `tema` (en actualidad y aprobaciones): `acceso` (precio, financiación, HTA, IPT, CIPM) → Market Access; `regulacion` (normas, reforma, agencias) → Regulación; `seguridad` (alertas AEMPS, PRAC, comunicaciones de seguridad FDA, retiradas de lotes, desabastecimientos) → Safety Watch; `corporativo`.
+- Safety Watch: revisa cada día las alertas y problemas de suministro de la AEMPS, el PRAC de la EMA y las comunicaciones de seguridad y retiradas de la FDA; lo relevante va en `actualidad` con `tema: "seguridad"`.
+- El Radar tecnológico se calcula solo (cuenta menciones reales en las ediciones de los últimos 30 días): no hay que escribir nada.
+
+Ficheros de datos que mantiene la tarea
+- `data/catalizadores.json`: congresos y fechas que no son PDUFA (las PDUFA salen de `data/pipeline.json`). build.py añade los de la edición y borra los pasados.
+- `data/acuerdos.json`: build.py añade los de la edición (por URL) y borra los de más de 6 meses.
+- `data/patentes.json` (Patent Cliff): solo datos verificados con su fuente (`url`). Revísalo el primer día laborable de cada mes; añade un fármaco solo si hay fuente sobre la fecha de pérdida de exclusividad y `ventas` solo si las ventas están publicadas.
+
 Mercados
-- Top 10 pharma por capitalización (revisar el orden el primer día laborable de cada mes en https://companiesmarketcap.com/pharmaceuticals/largest-pharmaceutical-companies-by-market-cap/): Eli Lilly (LLY), Johnson & Johnson (JNJ), AbbVie (ABBV), Roche (ROG, SIX), Merck & Co (MRK), AstraZeneca (AZN), Novartis (NVS), Novo Nordisk (NVO), Pfizer (PFE), Sanofi (SNY).
-- Top 5 biotech: Amgen (AMGN), Gilead (GILD), Vertex (VRTX), Regeneron (REGN), argenx (ARGX).
-- Sin valores españoles salvo que tengan interés inversor ese día (va en `otros`, con el motivo en `notas`).
-- Datos: WebFetch de `https://stockanalysis.com/stocks/<ticker>/?t=<AAAAMMDDhhmm>` (Roche: `https://stockanalysis.com/quote/swx/ROG/?t=…`). El `?t=` con la hora actual es obligatorio. Comprueba la fecha de la cotización: si no es la última sesión cerrada, deja `apertura`, `cierre` y `var` en `null`. Números siempre como número (punto decimal en el JSON).
+- Las cotizaciones las descarga sola una GitHub Action (`.github/workflows/markets.yml`) en `data/mercados.json` (Top 10 pharma y Top 5 biotech de `data/watchlist.json`), y la app las lee en directo. En la edición: copia `pharma` y `biotech` de `data/mercados.json` (git pull antes) y escribe tú solo `resumen` (mejor, peor y el motivo de movimientos > ±5 %) y `notas`.
+- Sin valores españoles salvo que tengan interés inversor ese día (van en `otros`, con el motivo en `notas`). Números siempre como número o `null`, nunca texto.
 
 Calendario de fármacos (`data/pipeline.json`)
 - Fármacos con más potencial de cambiar la práctica clínica y su fecha PDUFA, de T4 2026 a T4 2027 (`trimestres`). Al empezar un trimestre nuevo, quita el pasado y añade el siguiente.

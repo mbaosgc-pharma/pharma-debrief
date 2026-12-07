@@ -1,0 +1,106 @@
+{
+ "actualizado": "2026-12-07",
+ "cifras": [
+  {
+   "v": "99.000 M$",
+   "t": "Ventas mundiales en riesgo por vencimiento de patentes solo en 2028",
+   "fuente": "Evaluate, vía BioPharma Dive",
+   "url": "https://www.biopharmadive.com/news/pharma-patent-cliff-merck-abbvie-dealmaking/832700/"
+  },
+  {
+   "v": ">500.000 M$",
+   "t": "Ventas en riesgo por competencia genérica entre 2026 y 2032",
+   "fuente": "Evaluate, vía PharmaVoice",
+   "url": "https://www.pharmavoice.com/news/pharma-patent-cliff-merck-abbvie-dealmaking/832438/"
+  }
+ ],
+ "farmacos": [
+  {
+   "anio": 2026,
+   "farmaco": "Eliquis (apixabán)",
+   "compania": "Bristol Myers Squibb / Pfizer",
+   "detalle": "Perdió la exclusividad en Europa el 19 de mayo de 2026; vencimientos clave entre 2026 y 2028",
+   "ventas": "11.790 M$ (2022, según CNBC)",
+   "url": "https://www.delveinsight.com/blog/?p=36436"
+  },
+  {
+   "anio": 2026,
+   "farmaco": "Januvia / Janumet",
+   "compania": "Merck & Co.",
+   "detalle": "Vencimiento de exclusividad en 2026",
+   "url": "https://www.biospace.com/business/5-pharma-powerhouses-facing-massive-patent-cliffs-and-what-theyre-doing-about-it"
+  },
+  {
+   "anio": 2027,
+   "farmaco": "Ibrance (palbociclib)",
+   "compania": "Pfizer",
+   "detalle": "Extensión de patente en EE. UU. hasta marzo de 2027",
+   "url": "https://www.labiotech.eu/best-biotech/pharma-patent-cliff/"
+  },
+  {
+   "anio": 2027,
+   "farmaco": "Trulicity (dulaglutida)",
+   "compania": "Eli Lilly",
+   "detalle": "Fin de exclusividad en EE. UU. en 2027",
+   "url": "https://www.labiotech.eu/best-biotech/pharma-patent-cliff/"
+  },
+  {
+   "anio": 2027,
+   "farmaco": "Lynparza (olaparib)",
+   "compania": "AstraZeneca / Merck & Co.",
+   "detalle": "Vencimiento de exclusividad en 2027",
+   "url": "https://www.biospace.com/business/5-pharma-powerhouses-facing-massive-patent-cliffs-and-what-theyre-doing-about-it"
+  },
+  {
+   "anio": 2027,
+   "farmaco": "Imbruvica (ibrutinib)",
+   "compania": "Johnson & Johnson / AbbVie",
+   "detalle": "Riesgo creciente en 2027-2028",
+   "url": "https://www.pharmavoice.com/news/pharma-patent-cliff-merck-abbvie-dealmaking/832438/"
+  },
+  {
+   "anio": 2028,
+   "farmaco": "Keytruda (pembrolizumab)",
+   "compania": "Merck & Co.",
+   "detalle": "La patente del compuesto en EE. UU. vence en diciembre de 2028; Keytruda Qlex (subcutánea) protegida hasta 2031",
+   "ventas": "31.680 M$ (2025), 48,7 % de las ventas de Merck",
+   "url": "https://www.delveinsight.com/blog/?p=36436",
+   "alerta": true
+  },
+  {
+   "anio": 2028,
+   "farmaco": "Opdivo (nivolumab)",
+   "compania": "Bristol Myers Squibb",
+   "detalle": "Vencimientos clave de patente en 2028",
+   "url": "https://www.cnbc.com/2024/01/28/big-pharma-merck-bristol-myers-jj-prepare-to-lose-revenue.html"
+  },
+  {
+   "anio": 2028,
+   "farmaco": "Gardasil / Gardasil 9",
+   "compania": "Merck & Co.",
+   "detalle": "Vencimiento de exclusividad en 2028",
+   "url": "https://www.biospace.com/business/5-pharma-powerhouses-facing-massive-patent-cliffs-and-what-theyre-doing-about-it"
+  },
+  {
+   "anio": 2028,
+   "farmaco": "Darzalex (daratumumab)",
+   "compania": "Johnson & Johnson",
+   "detalle": "Riesgo creciente en 2027-2028",
+   "url": "https://www.pharmavoice.com/news/pharma-patent-cliff-merck-abbvie-dealmaking/832438/"
+  },
+  {
+   "anio": 2029,
+   "farmaco": "Praluent (alirocumab)",
+   "compania": "Sanofi / Regeneron",
+   "detalle": "Posible competencia a partir de 2029",
+   "url": "https://www.pharmavoice.com/news/pharma-patent-cliff-merck-abbvie-dealmaking/832438/"
+  },
+  {
+   "anio": 2030,
+   "farmaco": "Dupixent (dupilumab)",
+   "compania": "Sanofi / Regeneron",
+   "detalle": "Posible competencia hacia 2030",
+   "url": "https://www.pharmavoice.com/news/pharma-patent-cliff-merck-abbvie-dealmaking/832438/"
+  }
+ ]
+}

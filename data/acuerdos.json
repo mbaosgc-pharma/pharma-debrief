@@ -1,0 +1,95 @@
+{
+ "actualizado": "2026-12-07",
+ "acuerdos": [
+  {
+   "fecha": "2026-12-01",
+   "tipo": "Adquisición",
+   "comprador": "Shionogi",
+   "objetivo": "F2G",
+   "titulo": "Shionogi compra F2G y se queda con el antifúngico olorofim",
+   "importe": "800 M$ + hasta 750 M$",
+   "valor_musd": 1550,
+   "area": "Infecciosas",
+   "puntos": [
+    "800 M$ por adelantado y hasta 750 M$ condicionados",
+    "Incluye un hito de 150 M$ por la aprobación de olorofim en aspergilosis invasiva"
+   ],
+   "url": "https://www.pharmexec.com/view/shionogi-acquires-f2g-eli-lilly-multi-target-collaboration-biolojic-design-metis-ai-research-biogen"
+  },
+  {
+   "fecha": "2026-11",
+   "tipo": "Adquisición",
+   "comprador": "Sanofi",
+   "objetivo": "Insmed",
+   "titulo": "Sanofi compra Insmed por 41.000 M$, la mayor operación del año",
+   "importe": "41.000 M$",
+   "valor_musd": 41000,
+   "area": "Respiratorio",
+   "puntos": [
+    "Dos fármacos comercializados, entre ellos Brinsupri para la bronquiectasia",
+    "La mayor adquisición biofarmacéutica de 2026"
+   ],
+   "url": "https://www.labiotech.eu/?p=139094",
+   "alerta": true
+  },
+  {
+   "fecha": "2026-11",
+   "tipo": "Adquisición",
+   "comprador": "Johnson & Johnson",
+   "objetivo": "Ollin Biosciences",
+   "titulo": "J&J compra Ollin Biosciences (oftalmología)",
+   "importe": "2.200 M$ + hasta 1.125 M$",
+   "valor_musd": 3325,
+   "area": "Oftalmología",
+   "puntos": [
+    "2.200 M$ por adelantado y hasta 1.125 M$ en hitos"
+   ],
+   "url": "https://www.labiotech.eu/?p=139094"
+  },
+  {
+   "fecha": "2026-11-19",
+   "tipo": "Licencia",
+   "comprador": "AbbVie",
+   "objetivo": "DISCO Pharmaceuticals",
+   "titulo": "AbbVie y DISCO: biespecíficos AND-gated para tumores sólidos",
+   "importe": "Hasta 2.500 M$",
+   "valor_musd": 2500,
+   "area": "Oncología",
+   "puntos": [
+    "Pago inicial no revelado y hasta 2.500 M$ en opciones e hitos",
+    "Royalties escalonados sobre ventas mundiales"
+   ],
+   "url": "https://www.pharmexec.com/view/disco-abbvie-sign-gated-bispecific-deal"
+  },
+  {
+   "fecha": "2026-11-04",
+   "tipo": "Licencia",
+   "comprador": "AbbVie",
+   "objetivo": "Nxera Pharma",
+   "titulo": "AbbVie licencia el agonista EP4 de Nxera para la enfermedad inflamatoria intestinal",
+   "importe": "100 M$ + hasta 1.370 M$",
+   "valor_musd": 1470,
+   "area": "Inmunología",
+   "puntos": [
+    "100 M$ por adelantado",
+    "Hasta 1.370 M$ en hitos más royalties"
+   ],
+   "url": "https://www.pharmexec.com/view/boehringer-ingelheim-licenses-six-oncology-programs-sino-nxera-licenses-ep4-agonist-abbvie"
+  },
+  {
+   "fecha": "2026-11",
+   "tipo": "Licencia",
+   "comprador": "Arcera",
+   "objetivo": "Innogen Pharmaceuticals",
+   "titulo": "Arcera licencia la efsubaglutida alfa de Innogen",
+   "importe": "15 M$ + >1.000 M$ total",
+   "valor_musd": null,
+   "area": "Obesidad y diabetes",
+   "puntos": [
+    "15 M$ por adelantado y 38 M$ entre pago inicial e hitos cercanos",
+    "Valor potencial total superior a 1.000 M$"
+   ],
+   "url": "https://www.rttnews.com/3716299/innogen-pharmaceuticals-signs-licensing-deal-with-arcera-for-efsubaglutide-alfa.aspx"
+  }
+ ]
+}

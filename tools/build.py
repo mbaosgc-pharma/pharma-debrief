@@ -73,8 +73,83 @@ TAIL = """<script>
 PUSH = (root / "app" / "push.html").read_text(encoding="utf-8")
 
 
+DATA = root / "data"
+
+
+def _load(name, default):
+    f = DATA / name
+    return json.loads(f.read_text(encoding="utf-8")) if f.exists() else default
+
+
+hoy = ed["fecha"]
+# catalizadores: se añaden los de la edición y se quitan los pasados
+cat = _load("catalizadores.json", {"eventos": []})
+for e in ed.get("catalizadores", []) or []:
+    if not any(x.get("fecha") == e.get("fecha") and x.get("t") == e.get("t") for x in cat["eventos"]):
+        cat["eventos"].append(e)
+cat["eventos"] = sorted([e for e in cat["eventos"] if str(e.get("fin") or e.get("fecha")) >= hoy[:len(str(e.get("fin") or e.get("fecha")))]],
+                        key=lambda e: str(e.get("fecha")))
+cat["actualizado"] = hoy
+# acuerdos: acumulado de los últimos ~6 meses
+mna = _load("acuerdos.json", {"acuerdos": []})
+known = {a.get("url") for a in mna["acuerdos"]}
+for a in ed.get("acuerdos", []) or []:
+    if a.get("url") not in known:
+        mna["acuerdos"].append(a)
+lim = (datetime.date.fromisoformat(hoy) - datetime.timedelta(days=183)).isoformat()
+mna["acuerdos"] = [a for a in mna["acuerdos"] if str(a.get("fecha", "")) >= lim[:len(str(a.get("fecha", "")))]]
+mna["actualizado"] = hoy
+pat = _load("patentes.json", {"farmacos": []})
+if not archive_only:
+    (DATA / "catalizadores.json").write_text(json.dumps(cat, ensure_ascii=False, indent=1), encoding="utf-8")
+    (DATA / "acuerdos.json").write_text(json.dumps(mna, ensure_ascii=False, indent=1), encoding="utf-8")
+
+# radar tecnológico: menciones reales en las ediciones de los últimos 30 días
+TECH = [
+    ("GLP-1 e incretinas", r"GLP-?1|incretin|tirzepatid|semaglutid|retatrutid|orforglipron|cagrisema|amilina"),
+    ("ADC (anticuerpo-fármaco)", r"\bADCs?\b|anticuerpo[- ]fármaco|antibody[- ]drug"),
+    ("Biespecíficos", r"biespec[ií]fic|bispecific|T-cell engager|triespec|trispec"),
+    ("CAR-T y terapia celular", r"CAR-?T|terapia celular|cell therapy"),
+    ("Terapia génica", r"terapia g[ée]nica|gene therapy|\bAAV"),
+    ("Edición génica (CRISPR)", r"CRISPR|edici[oó]n g[ée]nica|gene editing|base editing"),
+    ("Radioligandos", r"radioligand|radiofármac|radiopharm"),
+    ("ARN (siARN, ARNm, antisentido)", r"siARN|siRNA|ARNm|mRNA|ARN de interferencia|antisentido|antisense|oligonucle"),
+    ("IA en I+D", r"inteligencia artificial|\bIA\b|\bAI\b|machine learning"),
+]
+import re as _re
+win = (datetime.date.fromisoformat(hoy) - datetime.timedelta(days=30)).isoformat()
+eds = []
+for f in sorted((root / "archivo").glob("*.json")):
+    if f.name == "ediciones.json" or not (win <= f.stem <= hoy):
+        continue
+    eds.append(json.loads(f.read_text(encoding="utf-8")) if f.stem != hoy else ed)
+if not any(e.get("fecha") == hoy for e in eds):
+    eds.append(ed)
+radar = {"dias": 30, "ediciones": len(eds), "tecnologias": []}
+for name, rx in TECH:
+    pat_rx = _re.compile(rx, _re.I)
+    hits, seen = [], set()
+    pool = []
+    for e in sorted(eds, key=lambda x: x.get("fecha", ""), reverse=True):
+        en = e.get("ensayos") or {}
+        pool += (e.get("actualidad") or []) + (e.get("aprobaciones") or []) + (en.get("resultados") or []) + (en.get("nuevos") or [])
+    pool += [a for a in mna["acuerdos"] if str(a.get("fecha", "")) >= win[:len(str(a.get("fecha", "")))]]
+    for e in [None]:
+        for n in pool:
+            txt = " ".join([str(n.get("titulo", "")), " ".join(map(str, n.get("puntos") or [])), str(n.get("texto", "")), str(n.get("modalidad", "")), " ".join(n.get("tecnologias") or [])])
+            if (name in (n.get("tecnologias") or [])) or pat_rx.search(txt):
+                if n.get("url") in seen:
+                    continue
+                seen.add(n.get("url"))
+                hits.append({"t": n.get("titulo", ""), "url": n.get("url", "")})
+    radar["tecnologias"].append({"nombre": name, "n": len(hits), "ultimas": hits[:3]})
+radar["tecnologias"].sort(key=lambda t: -t["n"])
+
+
 def page(github):
     out = tpl.replace("/*EDICION*/null", js(ed)).replace("/*PIPELINE*/null", js(pipe))
+    out = out.replace("/*CATALIZADORES*/null", js(cat)).replace("/*PATENTES*/null", js(pat))
+    out = out.replace("/*ACUERDOS*/null", js(mna)).replace("/*RADAR*/null", js(radar))
     out = out.replace('/*CONFIG*/{"archivo":false}', js({"archivo": github}))
     if github:
         out = out.replace('<meta name="viewport" content="width=device-width, initial-scale=1">\n<!--HEAD-->', HEAD)

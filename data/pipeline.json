@@ -22,7 +22,10 @@
    "ema_estado": "Sin solicitud en la UE confirmada en las fuentes revisadas",
    "ema_est": "T1 2028",
    "url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026",
-   "alerta": true
+   "alerta": true,
+   "grupos": [
+    "obesidad"
+   ]
   },
   {
    "farmaco": "Lorundrostat",
@@ -34,7 +37,8 @@
    "estado": "PDUFA",
    "ema_estado": "Sin solicitud en la UE anunciada",
    "ema_est": "T1 2028",
-   "url": "https://biopharmawatch.substack.com/p/20-fda-decisions-by-may-2027-the"
+   "url": "https://biopharmawatch.substack.com/p/20-fda-decisions-by-may-2027-the",
+   "grupos": []
   },
   {
    "farmaco": "Anitocabtagene autoleucel (anito-cel)",
@@ -47,7 +51,11 @@
    "ema_estado": "Sin solicitud en la UE anunciada",
    "ema_est": "T1 2028",
    "url": "https://www.2minutemedicine.com/?p=83226",
-   "alerta": true
+   "alerta": true,
+   "grupos": [
+    "oncologia",
+    "terapia-genica"
+   ]
   },
   {
    "farmaco": "Zeleciment rostudirsen (DYNE-251)",
@@ -59,7 +67,8 @@
    "estado": "PDUFA (revisión prioritaria, aprobación acelerada)",
    "ema_estado": "Sin solicitud en la UE anunciada",
    "ema_est": "T2 2028",
-   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"
+   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027",
+   "grupos": []
   },
   {
    "farmaco": "Ulixacaltamida",
@@ -71,7 +80,8 @@
    "estado": "PDUFA",
    "ema_estado": "Sin solicitud en la UE anunciada",
    "ema_est": "T2 2028",
-   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"
+   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027",
+   "grupos": []
   },
   {
    "farmaco": "Infigratinib oral",
@@ -83,7 +93,8 @@
    "estado": "PDUFA (revisión prioritaria)",
    "ema_estado": "Sin solicitud en la UE anunciada",
    "ema_est": "T2 2028",
-   "url": "https://www.regardsofwallstreet.com/tools/fda-calendar"
+   "url": "https://www.regardsofwallstreet.com/tools/fda-calendar",
+   "grupos": []
   },
   {
    "farmaco": "AD109",
@@ -95,7 +106,8 @@
    "estado": "PDUFA",
    "ema_estado": "Sin solicitud en la UE anunciada",
    "ema_est": "T2 2028",
-   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"
+   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027",
+   "grupos": []
   },
   {
    "farmaco": "Zasocitinib (TAK-279)",
@@ -108,7 +120,10 @@
    "estado": "PDUFA (trimestre)",
    "ema_estado": "Sin solicitud en la UE confirmada en las fuentes revisadas",
    "ema_est": "T2 2028",
-   "url": "https://www.2minutemedicine.com/?p=83226"
+   "url": "https://www.2minutemedicine.com/?p=83226",
+   "grupos": [
+    "inmunologia"
+   ]
   },
   {
    "farmaco": "Zanzalintinib + atezolizumab",
@@ -120,7 +135,10 @@
    "estado": "PDUFA (ampliado 3 meses)",
    "ema_estado": "Sin solicitud en la UE anunciada",
    "ema_est": "T2 2028",
-   "url": "https://www.rttnews.com/CorpInfo/FDADetail.aspx?ID=2628"
+   "url": "https://www.rttnews.com/CorpInfo/FDADetail.aspx?ID=2628",
+   "grupos": [
+    "oncologia"
+   ]
   },
   {
    "farmaco": "Lonvoguran ziclumeran (lonvo-z)",
@@ -133,7 +151,10 @@
    "ema_estado": "Sin solicitud en la UE anunciada",
    "ema_est": "T2 2028",
    "url": "https://finviz.com/news/389506/intellia-therapeutics-announces-fda-acceptance-of-biologics-license-application-with-priority-review-for-lonvoguran-ziclumeran-lonvo-z-for-hereditary-angioedema-hae",
-   "alerta": true
+   "alerta": true,
+   "grupos": [
+    "terapia-genica"
+   ]
   },
   {
    "farmaco": "AMT-130",
@@ -146,7 +167,10 @@
    "ema_estado": "Solicitud presentada en Reino Unido (MHRA), no en la EMA",
    "ema_est": "No antes de 2028",
    "url": "https://www.biopharmadive.com/news/uniqure-submit-fda-approval-huntingtons-gene-therapy/829400/",
-   "alerta": true
+   "alerta": true,
+   "grupos": [
+    "terapia-genica"
+   ]
   },
   {
    "farmaco": "Tinlarebant",
@@ -158,7 +182,8 @@
    "estado": "PDUFA",
    "ema_estado": "Sin solicitud en la UE anunciada",
    "ema_est": "T3 2028",
-   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"
+   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027",
+   "grupos": []
   },
   {
    "farmaco": "Mezigdomida + carfilzomib + dexametasona",
@@ -170,7 +195,10 @@
    "estado": "PDUFA",
    "ema_estado": "Sin solicitud en la UE anunciada",
    "ema_est": "T3 2028",
-   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"
+   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027",
+   "grupos": [
+    "oncologia"
+   ]
   },
   {
    "farmaco": "Darovasertib + crizotinib",
@@ -182,7 +210,10 @@
    "estado": "PDUFA",
    "ema_estado": "Sin solicitud en la UE anunciada",
    "ema_est": "T3 2028",
-   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"
+   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027",
+   "grupos": [
+    "oncologia"
+   ]
   },
   {
    "farmaco": "Sacituzumab tirumotecán (sac-TMT)",
@@ -194,7 +225,10 @@
    "estado": "PDUFA",
    "ema_estado": "Sin solicitud en la UE anunciada",
    "ema_est": "T3 2028",
-   "url": "https://www.pdufa.bio/condition/cancer"
+   "url": "https://www.pdufa.bio/condition/cancer",
+   "grupos": [
+    "oncologia"
+   ]
   },
   {
    "farmaco": "Vamikibart",
@@ -207,7 +241,8 @@
    "estado": "PDUFA (mes)",
    "ema_estado": "Sin solicitud en la UE confirmada en las fuentes revisadas",
    "ema_est": "T4 2028",
-   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"
+   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027",
+   "grupos": []
   },
   {
    "farmaco": "Azetukalner",
@@ -219,7 +254,8 @@
    "estado": "PDUFA",
    "ema_estado": "Sin solicitud en la UE anunciada",
    "ema_est": "T4 2028",
-   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"
+   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027",
+   "grupos": []
   },
   {
    "farmaco": "Seralutinib",
@@ -231,7 +267,8 @@
    "estado": "PDUFA",
    "ema_estado": "Sin solicitud en la UE anunciada",
    "ema_est": "T4 2028",
-   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"
+   "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027",
+   "grupos": []
   }
  ]
 }

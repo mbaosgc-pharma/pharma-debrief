@@ -72,6 +72,27 @@ def validate(d, kind="edicion"):
             _req(n, ["titulo", "url"], f"ensayos.{g}[{i}]", errs); _url(n.get("url"), f"ensayos.{g}[{i}]", errs)
             if n.get("nct") and not re.match(r"^NCT\d{8}$", n["nct"]):
                 errs.append(f"ensayos.{g}[{i}]: nct no válido")
+    AREAS = {"obesidad", "oncologia", "inmunologia", "terapia-genica"}
+    TEMAS = {"acceso", "regulacion", "seguridad", "corporativo"}
+    items = [("actualidad", n) for n in d.get("actualidad", [])] + [("aprobaciones", n) for n in d.get("aprobaciones", [])] \
+        + [("ensayos", n) for g in ["resultados", "nuevos"] for n in ((d.get("ensayos") or {}).get(g) or [])] + [("acuerdos", n) for n in d.get("acuerdos", [])]
+    for sec, n in items:
+        if n.get("areas") is not None and (not isinstance(n["areas"], list) or not set(n["areas"]) <= AREAS):
+            errs.append(f"{sec}: areas solo admite {sorted(AREAS)} ({n.get('titulo', '')[:40]})")
+        if n.get("tema") is not None and n["tema"] not in TEMAS:
+            errs.append(f"{sec}: tema debe ser uno de {sorted(TEMAS)} ({n.get('titulo', '')[:40]})")
+    for i, c in enumerate(d.get("catalizadores", []) or []):
+        _req(c, ["fecha", "tipo", "t"], f"catalizadores[{i}]", errs); _url(c.get("url"), f"catalizadores[{i}]", errs)
+        if c.get("tipo") not in {"PDUFA", "CHMP", "Congreso", "Lectura", "Resultados"}:
+            errs.append(f"catalizadores[{i}]: tipo debe ser PDUFA, CHMP, Congreso, Lectura o Resultados")
+        if not re.match(r"^\d{4}-\d{2}(-\d{2})?$", str(c.get("fecha", ""))):
+            errs.append(f"catalizadores[{i}]: fecha AAAA-MM-DD o AAAA-MM")
+    for i, a in enumerate(d.get("acuerdos", []) or []):
+        _req(a, ["fecha", "tipo", "comprador", "objetivo", "titulo", "url"], f"acuerdos[{i}]", errs); _url(a.get("url"), f"acuerdos[{i}]", errs)
+        if a.get("tipo") not in {"Adquisición", "Licencia"}:
+            errs.append(f"acuerdos[{i}]: tipo debe ser Adquisición o Licencia")
+        if a.get("valor_musd") is not None and not isinstance(a["valor_musd"], (int, float)):
+            errs.append(f"acuerdos[{i}]: valor_musd número o null")
     p = d.get("pildora")
     if p:
         _req(p, ["pregunta", "bloques", "url"], "pildora", errs)
