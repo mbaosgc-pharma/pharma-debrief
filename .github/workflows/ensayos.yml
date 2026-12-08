@@ -1,0 +1,37 @@
+name: Ensayos clínicos
+on:
+  schedule:
+    - cron: "15 6 * * *"   # cada día, 7:15 en invierno / 8:15 en verano (hora de Madrid)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ensayos
+  cancel-in-progress: false
+jobs:
+  ctgov:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar de ClinicalTrials.gov
+        run: python3 tools/ctgov.py
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ensayos_ct.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Ensayos clínicos $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+      - uses: actions/setup-node@v4
+        if: hashFiles('payload.json') != ''
+        with:
+          node-version: 20
+      - name: Avisar de resultados nuevos
+        if: hashFiles('payload.json') != ''
+        env:
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
+        run: |
+          cat payload.json
+          npm install --no-save --no-audit --no-fund web-push@3.6.7
+          node tools/send_push.js
