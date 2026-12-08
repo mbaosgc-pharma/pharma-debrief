@@ -1,0 +1,19 @@
+name: Logos
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descargar logos
+        run: python3 tools/fetch_logos.py
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add icons/logos
+          git diff --cached --quiet || git commit -m "Logos de compañías y productos"
+          git pull --rebase -q origin main && git push -q origin HEAD:main

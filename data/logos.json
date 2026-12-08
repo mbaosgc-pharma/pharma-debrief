@@ -1,0 +1,13 @@
+{
+ "_nota": "Logos para identificar compañías y productos. Se descargan de Wikipedia/Wikimedia con .github/workflows/recursos.yml (tools/fetch_logos.py).",
+ "companias": {
+  "lilly": "Eli Lilly and Company", "jnj": "Johnson & Johnson", "abbvie": "AbbVie", "roche": "Hoffmann-La Roche",
+  "merck": "Merck & Co.", "astrazeneca": "AstraZeneca", "novartis": "Novartis", "novo": "Novo Nordisk",
+  "pfizer": "Pfizer", "sanofi": "Sanofi", "amgen": "Amgen", "gilead": "Gilead Sciences",
+  "vertex": "Vertex Pharmaceuticals", "regeneron": "Regeneron Pharmaceuticals", "argenx": "Argenx",
+  "bms": "Bristol Myers Squibb", "boehringer": "Boehringer Ingelheim"
+ },
+ "productos": ["Keytruda", "Mounjaro", "Zepbound", "Eliquis", "Ozempic", "Wegovy", "Dupixent", "Skyrizi", "Rinvoq", "Darzalex",
+  "Biktarvy", "Ocrevus", "Farxiga", "Jardiance", "Cosentyx", "Gardasil", "Trikafta", "Eylea", "Vyvgart", "Prolia",
+  "Repatha", "Ibrance", "Trulicity", "Lynparza", "Imbruvica", "Opdivo", "Januvia", "Praluent", "Tagrisso", "Vabysmo"]
+}
