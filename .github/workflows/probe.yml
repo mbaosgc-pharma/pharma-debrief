@@ -1,7 +1,7 @@
 name: probe
 on:
   push:
-    branches: [probe-ctgov]
+    branches: [probe-ct3]
 jobs:
   p:
     runs-on: ubuntu-latest
