@@ -26,11 +26,12 @@
   },
   {
    "nombre": "Roche",
-   "ticker": "RHHBY",
-   "yahoo": "RHHBY",
-   "stooq": "rhhby.us",
+   "ticker": "ROP",
+   "yahoo": "ROG.SW",
+   "stooq": "",
    "producto": "Oncología y diagnóstico",
-   "logo": "roche"
+   "logo": "roche",
+   "bolsa": "SIX Swiss"
   },
   {
    "nombre": "Merck & Co.",
@@ -121,6 +122,138 @@
    "stooq": "argx.us",
    "producto": "Vyvgart (FcRn)",
    "logo": "argenx"
+  },
+  {
+   "nombre": "Moderna",
+   "ticker": "MRNA",
+   "yahoo": "MRNA",
+   "stooq": "mrna.us",
+   "producto": "Vacunas de ARNm",
+   "logo": "moderna"
+  },
+  {
+   "nombre": "BeOne Medicines",
+   "ticker": "ONC",
+   "yahoo": "ONC",
+   "stooq": "onc.us",
+   "producto": "Brukinsa (zanubrutinib)",
+   "logo": "beone"
+  },
+  {
+   "nombre": "Genmab",
+   "ticker": "GMAB",
+   "yahoo": "GMAB",
+   "stooq": "gmab.us",
+   "producto": "Epkinly, royalties de Darzalex",
+   "logo": "genmab"
+  },
+  {
+   "nombre": "Alnylam",
+   "ticker": "ALNY",
+   "yahoo": "ALNY",
+   "stooq": "alny.us",
+   "producto": "Amvuttra (ARNi)",
+   "logo": "alnylam"
+  },
+  {
+   "nombre": "Incyte",
+   "ticker": "INCY",
+   "yahoo": "INCY",
+   "stooq": "incy.us",
+   "producto": "Jakafi, Opzelura",
+   "logo": "incyte"
+  }
+ ],
+ "radar": [
+  {
+   "nombre": "Mineralys Therapeutics",
+   "ticker": "MLYS",
+   "yahoo": "MLYS",
+   "stooq": "mlys.us",
+   "producto": "Lorundrostat (hipertensión)",
+   "logo": "tk-mlys",
+   "cat": "Decisión de la FDA (PDUFA): 22 dic 2026"
+  },
+  {
+   "nombre": "Dyne Therapeutics",
+   "ticker": "DYN",
+   "yahoo": "DYN",
+   "stooq": "dyn.us",
+   "producto": "DYNE-251 (Duchenne)",
+   "logo": "tk-dyn",
+   "cat": "PDUFA: 21 ene 2027"
+  },
+  {
+   "nombre": "Praxis Precision Medicines",
+   "ticker": "PRAX",
+   "yahoo": "PRAX",
+   "stooq": "prax.us",
+   "producto": "Ulixacaltamida (temblor esencial)",
+   "logo": "tk-prax",
+   "cat": "PDUFA: 29 ene 2027"
+  },
+  {
+   "nombre": "Intellia Therapeutics",
+   "ticker": "NTLA",
+   "yahoo": "NTLA",
+   "stooq": "ntla.us",
+   "producto": "Lonvo-z, CRISPR in vivo (angioedema hereditario)",
+   "logo": "tk-ntla",
+   "cat": "PDUFA: 10 mar 2027"
+  },
+  {
+   "nombre": "Belite Bio",
+   "ticker": "BLTE",
+   "yahoo": "BLTE",
+   "stooq": "blte.us",
+   "producto": "Tinlarebant (enfermedad de Stargardt)",
+   "logo": "tk-blte",
+   "cat": "PDUFA: 12 may 2027"
+  },
+  {
+   "nombre": "IDEAYA Biosciences",
+   "ticker": "IDYA",
+   "yahoo": "IDYA",
+   "stooq": "idya.us",
+   "producto": "Darovasertib (melanoma uveal)",
+   "logo": "tk-idya",
+   "cat": "PDUFA: 30 may 2027"
+  },
+  {
+   "nombre": "Disc Medicine",
+   "ticker": "IRON",
+   "yahoo": "IRON",
+   "stooq": "iron.us",
+   "producto": "Bitopertina (protoporfiria)",
+   "logo": "tk-iron",
+   "cat": "Fase 3 APOLLO, late-breaker del ASH (15 dic)"
+  },
+  {
+   "nombre": "Denali Therapeutics",
+   "ticker": "DNLI",
+   "yahoo": "DNLI",
+   "stooq": "dnli.us",
+   "producto": "Zafinofusp alfa (Sanfilippo A)",
+   "logo": "tk-dnli",
+   "cat": "Solicitud de aprobación acelerada en 2027"
+  },
+  {
+   "nombre": "Xenon Pharmaceuticals",
+   "ticker": "XENE",
+   "yahoo": "XENE",
+   "stooq": "xene.us",
+   "producto": "Azetukalner (epilepsia focal)",
+   "logo": "tk-xene",
+   "cat": "PDUFA: 17 sep 2027"
+  },
+  {
+   "nombre": "Gossamer Bio",
+   "ticker": "GOSS",
+   "yahoo": "GOSS",
+   "stooq": "goss.us",
+   "producto": "Seralutinib (hipertensión pulmonar)",
+   "logo": "tk-goss",
+   "cat": "PDUFA: 17 sep 2027"
   }
  ]
 }
