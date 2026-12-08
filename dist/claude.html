@@ -408,7 +408,8 @@ body.menu .drawer{transform:none}
 .foot p{margin:0 0 6px}
 
 .cal{display:block!important;margin-top:6px}
-.cms{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,280px));gap:10px}
+.cms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:580px}
+@media(max-width:520px){.cms .mo h3{font-size:12.5px;padding:6px 9px}.cms .gd{padding:4px 5px 6px;gap:1px}.cms .gd span,.cms .gd button{height:22px;font-size:11.5px;border-radius:5px}.cms .gd i{font-size:9.5px}}
 .cms .mo{border-radius:12px;overflow:hidden;background:var(--sf);border:1px solid var(--line)}
 .cms .mo h3{font-size:13.5px;padding:7px 12px}
 .cms .gd{gap:2px;padding:6px 8px 8px}
@@ -429,6 +430,8 @@ body.menu .drawer{transform:none}
 .hst a b{font-size:17px!important}
 .hst .hx{display:-webkit-box!important;margin-left:0!important;text-indent:0;padding-left:1px!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;background:none!important;padding:0!important;font-size:12.5px;opacity:.92}
 @media(max-width:520px){.hst{grid-template-columns:1fr!important}.hst .hx{-webkit-line-clamp:1}}
+#main>h1+.fb{display:flex;justify-content:flex-end;margin:-40px 0 6px;pointer-events:none}
+#main>h1+.fb .fbtn{pointer-events:auto}
 </style>
 
 <script>
