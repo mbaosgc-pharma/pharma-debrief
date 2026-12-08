@@ -160,7 +160,7 @@ def page(github):
     out = out.replace("/*ACUERDOS*/null", js(mna)).replace("/*RADAR*/null", js(radar))
     out = out.replace('/*CONFIG*/{"archivo":false}', js({"archivo": github, "base": "" if github else "https://mbaosgc-pharma.github.io/pharma-debrief/"}))
     li = root / "icons" / "logos" / "index.json"
-    logos = {k: {"file": v["file"], **({"dark": v["dark"]} if v.get("dark") else {})} for k, v in json.loads(li.read_text(encoding="utf-8")).items()} if li.exists() else {}
+    logos = {k: {"file": v["file"], **({"dark": v["dark"]} if v.get("dark") else {}), **({"r": v["r"]} if v.get("r") else {})} for k, v in json.loads(li.read_text(encoding="utf-8")).items()} if li.exists() else {}
     out = out.replace("/*LOGOS*/null", js(logos))
     if github:
         out = out.replace('<meta name="viewport" content="width=device-width, initial-scale=1">\n<!--HEAD-->', HEAD)

@@ -56,7 +56,9 @@ h2::before{content:"";width:5px;height:18px;border-radius:3px;background:var(--g
 @media (prefers-color-scheme:dark){.lg .lgl{display:none}.lg .lgd{display:block}}
 :root[data-theme=light] .lg .lgl{display:block}:root[data-theme=light] .lg .lgd{display:none}
 :root[data-theme=dark] .lg .lgl{display:none}:root[data-theme=dark] .lg .lgd{display:block}
-.lg.m{width:92px;height:34px}
+.lg.m{width:84px;height:36px}
+.mk td:first-child span.lg{display:grid;font-size:inherit}
+.mk td:first-child .lg b{display:none}.mk td:first-child .lg.nl b{display:block}
 .lg img{max-width:100%;max-height:100%;object-fit:contain;display:block}
 .lg b{display:none;color:var(--ink);font-size:13px;font-weight:700;grid-area:1/1}
 .lg.nl b{display:block}
@@ -390,7 +392,10 @@ const inArea=(n,k)=>Array.isArray(n.areas)&&n.areas.includes(k);
 
 const TL={LLY:'lilly',JNJ:'jnj',ABBV:'abbvie',RHHBY:'roche',MRK:'merck',AZN:'astrazeneca',NVS:'novartis',NVO:'novo',PFE:'pfizer',SNY:'sanofi',AMGN:'amgen',GILD:'gilead',VRTX:'vertex',REGN:'regeneron',ARGX:'argenx'};
 const ini=x=>String(x||'').replace(/[^A-Za-zÀ-ÿ& ]/g,' ').split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
-const logo=(keys,alt,cls)=>{const k=[].concat(keys||[]).find(x=>LOGOS&&LOGOS[x]);const im=(f,c)=>`<img class="${c}" src="${esc((CFG.base||'')+'icons/logos/'+f)}" alt="" loading="lazy" onerror="this.parentNode.classList.add('nl');this.parentNode.querySelectorAll('img').forEach(i=>i.remove())">`;
+const logo=(keys,alt,cls)=>{const k=[].concat(keys||[]).find(x=>LOGOS&&LOGOS[x]);const B=cls==='m'?[84,36,1000]:cls==='s'?[52,24,430]:[64,40,900],r=k&&LOGOS[k].r||0;
+  let lw=0,lh=0;if(r){lh=Math.sqrt(B[2]/r);lw=r*lh;if(lw>B[0]){lw=B[0];lh=lw/r}if(lh>B[1]){lh=B[1];lw=lh*r}}
+  const st=r?` style="width:${lw.toFixed(1)}px;height:${lh.toFixed(1)}px"`:'';
+  const im=(f,c)=>`<img class="${c}"${st} src="${esc((CFG.base||'')+'icons/logos/'+f)}" alt="" loading="lazy" onerror="this.parentNode.classList.add('nl');this.parentNode.querySelectorAll('img').forEach(i=>i.remove())">`;
   return `<span class="lg${cls?' '+cls:''}${k?'':' nl'}" aria-hidden="true">${k?im(LOGOS[k].file,'lgl')+im(LOGOS[k].dark||LOGOS[k].file,'lgd'):''}<b>${esc(ini(alt))}</b></span>`};
 const NEW=new Set();
 const kwchips=n=>Array.isArray(n.keywords)&&n.keywords.length?`<div class="kws">${n.keywords.slice(0,4).map(k=>`<button type="button" data-kw="${esc(k)}">#${esc(k)}</button>`).join('')}</div>`:'';
