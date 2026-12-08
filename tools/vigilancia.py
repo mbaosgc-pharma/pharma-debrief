@@ -49,6 +49,6 @@ txt = "; ".join(problemas)
 print("PROBLEMA:", txt)
 (root / "payload.json").write_text(json.dumps({
     "title": "Pharma Debrief · aviso de vigilancia",
-    "body": ("Hoy " + txt + ". La tarea de rescate lo intentará de nuevo.")[:180],
+    "body": ("Hoy " + txt + ". Revisa las tareas programadas en Claude.")[:180],
     "url": WEB + "#hoy"}, ensure_ascii=False), encoding="utf-8")
 sys.exit(1)
