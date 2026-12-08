@@ -105,7 +105,12 @@ for key, kind, name in jobs:
             print("OK", key, src)
             time.sleep(0.4)
             continue
-        fn = infobox_logo(name) or commons_search({"lilly": "Lilly"}.get(key, name))
+        fn = None
+        for cand in spec.get("archivos", {}).get(key, []):
+            if file_info(cand)[0]:
+                fn = cand
+                break
+        fn = fn or infobox_logo(name)
         if not fn:
             fallos.append(f"{key}: sin logo encontrado")
             continue

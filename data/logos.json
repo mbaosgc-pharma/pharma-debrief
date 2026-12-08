@@ -56,5 +56,13 @@
   "gardasil": "gardasil9.com",
   "mounjaro": "https://mounjaro.lilly.com/",
   "trulicity": "https://trulicity.lilly.com/"
+ },
+ "archivos": {
+  "lilly": [
+   "Eli Lilly and Company.svg",
+   "Lilly-Logo.svg",
+   "Eli Lilly logo.svg",
+   "Eli Lilly and Company logo.svg"
+  ]
  }
 }

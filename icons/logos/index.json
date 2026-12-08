@@ -1,11 +1,4 @@
 {
- "lilly": {
-  "tipo": "compania",
-  "nombre": "Eli Lilly and Company",
-  "archivo": "Lilly Broadcasting Logo.png",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Lilly_Broadcasting_Logo.png",
-  "file": "lilly.png"
- },
  "jnj": {
   "tipo": "compania",
   "nombre": "Johnson & Johnson",
