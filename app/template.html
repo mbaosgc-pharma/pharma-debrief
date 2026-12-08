@@ -465,6 +465,12 @@ h2{font-size:17.5px;margin:20px 0 6px}
 .ctsug button{display:flex;justify-content:space-between;gap:10px;text-align:left;font:14px Figtree,sans-serif;border:0;border-radius:10px;padding:8px 12px;background:var(--sf);color:var(--ink);cursor:pointer}
 .ctsug small,.ctlist small{color:var(--mut);font-size:12px}
 .ctlist{max-height:50vh;overflow:auto}
+.cfb{display:flex;align-items:center;gap:10px;margin:10px 0 4px}
+.cfx{font:600 13px Figtree,sans-serif;border:0;background:none;color:var(--ac);cursor:pointer;text-decoration:underline}
+.cfp>b{display:block;margin:10px 0 2px;font-size:13px}
+.cft{display:grid;gap:10px;margin-top:12px}
+.cft label{display:grid;gap:4px;font-size:13px;font-weight:600}
+.cft input{font:15px Figtree,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
 .ctn{margin-left:6px;color:var(--mut);font-size:12px;font-weight:400}
 .ctx{font:13px Figtree,sans-serif;border:0;background:none;color:var(--mut);cursor:pointer;vertical-align:middle}
 h2 small{font-size:13px;color:var(--mut);font-weight:500}
@@ -694,19 +700,27 @@ V.mna=()=>{
   return s+(A.map(a=>`<article class="it deal"><div class="meta"><span class="tag">${esc(a.tipo)}</span>${a.area?`<span>${esc(a.area)}</span>`:''}<span>${fmtd(a.fecha)}</span></div><div class="val">${esc(a.importe||'')}</div><div class="who">${esc(a.comprador)} → ${esc(a.objetivo)}</div><h3 style="font-size:15.5px;font-weight:500">${a.alerta?WARN:''}${link(a.titulo,a.url)}</h3>${pts(a)}</article>`).join('')||'<p class="empty">Sin operaciones.</p>');
 };
 let CT=null,COND=/*CONDICIONES*/null,ENF=/*ENFERMEDADES*/null,ctd='',ctlab='',ctq='',cte='todos',ctaz='',CTL=null,ctseq=0;
-const CTF='NCTId,BriefTitle,Condition,LeadSponsorName,Phase,OverallStatus,ResultsFirstPostDate,StartDate,EnrollmentCount,InterventionName';
+const CTF='NCTId,BriefTitle,Condition,LeadSponsorName,Phase,OverallStatus,ResultsFirstPostDate,StartDate,EnrollmentCount,InterventionName,LocationCountry,StudyFirstPostDate';
+const CF0={sort:'rel',fase:[],tipo:'',res:false,sexo:'',edad:'',desde:'',intr:'',locn:'',spons:''};let CF=Object.assign({},CF0,{fase:[]}),cfopen=false;
+const CFO={sort:[['rel','Más relevantes'],['nuevos','Registrados más recientes'],['act','Actualizados recientemente'],['inicio','Inicio más reciente'],['res','Resultados más recientes']],
+  fase:[['0','Fase 1 temprana'],['1','Fase 1'],['2','Fase 2'],['3','Fase 3'],['4','Fase 4']],
+  tipo:[['','Todos'],['int','Intervencionales'],['obs','Observacionales']],
+  sexo:[['','Todos'],['f','Mujeres'],['m','Hombres']],edad:[['','Todas'],['child','Niños (0-17)'],['adult','Adultos (18-64)'],['older','Mayores (65+)']],
+  desde:[['','Cualquier fecha'],['1','Último año'],['2','Últimos 2 años'],['5','Últimos 5 años']]};
+const CFS={rel:'',nuevos:'StudyFirstPostDate:desc',act:'LastUpdatePostDate:desc',inicio:'StartDate:desc',res:'ResultsFirstPostDate:desc'};
+const cfN=()=>(CF.sort!=='rel')+(CF.fase.length>0)+!!CF.tipo+CF.res+!!CF.sexo+!!CF.edad+!!CF.desde+!!CF.intr+!!CF.locn+!!CF.spons;
 const CTFASE={EARLY_PHASE1:'Fase 1',PHASE1:'Fase 1',PHASE2:'Fase 2',PHASE3:'Fase 3',PHASE4:'Fase 4'};
 const CTEST={COMPLETED:'Completado',ACTIVE_NOT_RECRUITING:'Activo, sin reclutar',TERMINATED:'Terminado',RECRUITING:'Reclutando',NOT_YET_RECRUITING:'Aún sin reclutar',ENROLLING_BY_INVITATION:'Reclutando por invitación',WITHDRAWN:'Retirado',SUSPENDED:'Suspendido',UNKNOWN:'Estado desconocido',WITHHELD:'Sin publicar',NO_LONGER_AVAILABLE:'Ya no disponible',AVAILABLE:'Disponible',APPROVED_FOR_MARKETING:'Aprobado',TEMPORARILY_NOT_AVAILABLE:'No disponible temporalmente'};
-const CTE=[['todos','Todos',''],['rec','Reclutando','RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION'],['act','En curso sin reclutar','ACTIVE_NOT_RECRUITING'],['comp','Completados','COMPLETED'],['term','Terminados o retirados','TERMINATED,WITHDRAWN,SUSPENDED'],['res','Con resultados','']];
+const CTE=[['todos','Todos',''],['rec','Reclutando','RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION'],['act','En curso sin reclutar','ACTIVE_NOT_RECRUITING'],['comp','Completados','COMPLETED'],['term','Terminados o retirados','TERMINATED,WITHDRAWN,SUSPENDED']];
 const ctDate=d=>!d?'':d.length>7?fmtd(d):new Date(d+'-01T12:00').toLocaleDateString('es-ES',{month:'short',year:'numeric'});
 function ctStudy(s){const p=s.protocolSection||{},id=p.identificationModule||{},st=p.statusModule||{},sp=p.sponsorCollaboratorsModule||{},dm=p.designModule||{},am=p.armsInterventionsModule||{},cm=p.conditionsModule||{};
-  return {nct:id.nctId||'',titulo:id.briefTitle||'',fase:[...new Set((dm.phases||[]).map(x=>CTFASE[x]).filter(Boolean))].join(' / '),estado:CTEST[st.overallStatus]||st.overallStatus||'',patrocinador:(sp.leadSponsor||{}).name||'',n:(dm.enrollmentInfo||{}).count,resultados:(st.resultsFirstPostDateStruct||{}).date||'',inicio:(st.startDateStruct||{}).date||'',intervenciones:[...new Set((am.interventions||[]).map(i=>i.name).filter(Boolean))].slice(0,3),condiciones:(cm.conditions||[]).slice(0,3)}}
-const ctCard=e=>`<article class="it ct"><div class="meta">${e.fase?`<span class="tag">${esc(e.fase)}</span>`:''}${e.estado?`<span>${esc(e.estado)}</span>`:''}${e.resultados?`<span>Resultados: ${ctDate(e.resultados)}</span>`:e.inicio?`<span>Inicio: ${ctDate(e.inicio)}</span>`:''}</div><h3>${link(e.titulo,'https://clinicaltrials.gov/study/'+encodeURIComponent(e.nct))}</h3><p class="ctm">${[e.patrocinador,e.n?Number(e.n).toLocaleString('es-ES')+' pacientes':'',(e.intervenciones||[]).join(', ')].filter(Boolean).map(esc).join(' · ')}</p><p class="ctm">${esc(e.nct)}${e._enf?' · '+esc(e._enf):''}</p></article>`;
+  return {nct:id.nctId||'',titulo:id.briefTitle||'',fase:[...new Set((dm.phases||[]).map(x=>CTFASE[x]).filter(Boolean))].join(' / '),estado:CTEST[st.overallStatus]||st.overallStatus||'',patrocinador:(sp.leadSponsor||{}).name||'',n:(dm.enrollmentInfo||{}).count,resultados:(st.resultsFirstPostDateStruct||{}).date||'',inicio:(st.startDateStruct||{}).date||'',paises:[...new Set(((p.contactsLocationsModule||{}).locations||[]).map(l=>l.country).filter(Boolean))],intervenciones:[...new Set((am.interventions||[]).map(i=>i.name).filter(Boolean))].slice(0,3),condiciones:(cm.conditions||[]).slice(0,3)}}
+const ctCard=e=>`<article class="it ct"><div class="meta">${e.fase?`<span class="tag">${esc(e.fase)}</span>`:''}${e.estado?`<span>${esc(e.estado)}</span>`:''}${e.resultados?`<span>Resultados: ${ctDate(e.resultados)}</span>`:e.inicio?`<span>Inicio: ${ctDate(e.inicio)}</span>`:''}</div><h3>${link(e.titulo,'https://clinicaltrials.gov/study/'+encodeURIComponent(e.nct))}</h3><p class="ctm">${[e.patrocinador,e.n?Number(e.n).toLocaleString('es-ES')+' pacientes':'',(e.intervenciones||[]).join(', ')].filter(Boolean).map(esc).join(' · ')}</p><p class="ctm">${esc(e.nct)}${e._enf?' · '+esc(e._enf):''}${(e.paises||[]).length?' · '+esc(e.paises.slice(0,3).join(', '))+(e.paises.length>3?` y ${e.paises.length-3} ${e.paises.length===4?'país':'países'} más`:''):''}</p></article>`;
 function ctAll(){return CT?CT.enfermedades.flatMap(d=>(d.estudios||[]).map(e=>Object.assign({_enf:d.nombre},e))):[]}
 function ctLocal(q){const k=norm(q);return ctAll().filter(e=>norm([e._enf,e.titulo,(e.condiciones||[]).join(' '),(e.intervenciones||[]).join(' '),e.patrocinador].join(' ')).includes(k))}
 const ctEnf=()=>ENF||(CT&&CT.enfermedades)||[];
 const ctN=t=>{const c=COND&&COND.find(x=>norm(x[0])===norm(t));return c?c[1]:null};
-const ctUrl=t=>'https://clinicaltrials.gov/search?cond='+encodeURIComponent(t);
+const ctUrl=t=>'https://clinicaltrials.gov/search?'+new URLSearchParams(Object.assign({cond:t},CF.intr?{intr:CF.intr}:{},CF.locn?{locStr:CF.locn}:{},CF.spons?{lead:CF.spons}:{}));
 function ctSug(q){const k=norm(q.trim());if(k.length<2)return [];const out=[],seen=new Set(),add=(t,l,n)=>{if(out.length<8&&!seen.has(norm(t))){seen.add(norm(t));out.push([t,l,n])}};
   ctEnf().filter(d=>norm(d.nombre).includes(k)).forEach(d=>add(d.q,d.nombre,null));
   if(COND){COND.filter(c=>norm(c[0]).startsWith(k)).forEach(c=>add(c[0],'',c[1]));COND.filter(c=>norm(c[0]).includes(k)).forEach(c=>add(c[0],'',c[1]))}
@@ -718,22 +732,35 @@ function ctSubmit(v){v=v.trim();if(!v){ctd='';ctq='';CTL=null;render();return}
 async function ctLoad(){if(!ctd)return;const my=++ctseq;
   if(!CFG.archivo){CTL={st:'off'};render();return}
   CTL={st:'load'};render();
-  const e=CTE.find(x=>x[0]===cte)||CTE[0],p={'query.cond':ctd,countTotal:'true',pageSize:'20',fields:CTF};
-  if(e[2])p['filter.overallStatus']=e[2];if(cte==='res'){p.aggFilters='results:with';p.sort='ResultsFirstPostDate:desc'}
+  const e=CTE.find(x=>x[0]===cte)||CTE[0],p={'query.cond':ctd,countTotal:'true',pageSize:'20',fields:CTF},ag=[];
+  if(e[2])p['filter.overallStatus']=e[2];
+  if(CF.fase.length)ag.push('phase:'+CF.fase.join(' '));if(CF.tipo)ag.push('studyType:'+CF.tipo);if(CF.res)ag.push('results:with');
+  if(CF.sexo)ag.push('sex:'+CF.sexo);if(CF.edad)ag.push('ages:'+CF.edad);if(ag.length)p.aggFilters=ag.join(',');
+  if(CF.desde){const d=new Date();d.setFullYear(d.getFullYear()-+CF.desde);p['filter.advanced']=`AREA[StartDate]RANGE[${iso(d)},MAX]`}
+  if(CF.intr)p['query.intr']=CF.intr;if(CF.locn)p['query.locn']=CF.locn;if(CF.spons)p['query.spons']=CF.spons;
+  if(CFS[CF.sort])p.sort=CFS[CF.sort];
   try{const j=await fetch('https://clinicaltrials.gov/api/v2/studies?'+new URLSearchParams(p)).then(r=>{if(!r.ok)throw 0;return r.json()});if(my!==ctseq)return;CTL={st:'ok',r:(j.studies||[]).map(ctStudy),total:j.totalCount||0}}
   catch(_){if(my!==ctseq)return;CTL={st:'err'}}
   if(route==='ensayos')render()}
+function ctFilt(){const n=cfN(),ch=(k,multi)=>`<div class="chips wrap">${CFO[k].map(([v,t])=>`<button type="button" data-cf="${k}" data-cv="${v}" aria-pressed="${multi?CF[k].includes(v):CF[k]===v}">${t}</button>`).join('')}</div>`;
+  let s=`<div class="cfb"><button type="button" class="fbtn" data-cfopen aria-expanded="${cfopen}">${SLD}<span>Filtros</span>${n?`<em>${n}</em>`:''}</button>${n?`<button type="button" class="cfx" data-cfreset>Quitar filtros</button>`:''}</div>`;
+  if(!cfopen)return s;
+  return s+`<div class="fpanel cfp"><b>Ordenar</b>${ch('sort')}<b>Fase</b>${ch('fase',true)}<b>Tipo de estudio</b>${ch('tipo')}
+<b>Resultados</b><div class="chips wrap"><button type="button" data-cf="res" data-cv="1" aria-pressed="${CF.res}">Solo con resultados publicados</button></div>
+<b>Fecha de inicio</b>${ch('desde')}<b>Sexo</b>${ch('sexo')}<b>Edad</b>${ch('edad')}
+<form class="cft" data-cfform><label>Intervención o fármaco<input name="intr" value="${esc(CF.intr)}" placeholder="p. ej. deucravacitinib" autocomplete="off"></label><label>Ubicación (país o ciudad)<input name="locn" value="${esc(CF.locn)}" placeholder="p. ej. Spain, Madrid" autocomplete="off"></label><label>Patrocinador<input name="spons" value="${esc(CF.spons)}" placeholder="p. ej. Pfizer" autocomplete="off"></label><button type="submit" class="btn">Aplicar</button></form></div>`}
 function ctPanel(){if(!COND&&!ctEnf().length)return '';
   const L=COND?[...new Set(COND.map(c=>{const x=norm(c[0]).charAt(0).toUpperCase();return /[A-Z]/.test(x)?x:'#'}))].sort():[];
   const opts=[['','Destacadas']].concat(L.map(x=>[x,x]));
   let list;if(!ctaz)list=ctEnf().map(d=>`<button type="button" data-ctp="${esc(d.q)}" data-ctl="${esc(d.nombre)}">${esc(d.nombre)}</button>`).join('');
   else list=COND.filter(c=>{const x=norm(c[0]).charAt(0).toUpperCase();return ctaz==='#'?!/[A-Z]/.test(x):x===ctaz}).sort((a,b)=>a[0].localeCompare(b[0])).map(c=>`<button type="button" data-ctp="${esc(c[0])}">${esc(c[0])}<span class="ctn">${c[1].toLocaleString('es-ES')}</span></button>`).join('');
-  return fbar('ctaz',COND?`Todas las enfermedades con ensayos (${COND.length.toLocaleString('es-ES')})`:'Enfermedades',opts,ctaz,`<div class="chips wrap ctlist">${list}</div>`)}
+  return (fbar('ctaz',COND?`Todas las enfermedades con ensayos (${COND.length.toLocaleString('es-ES')})`:'Enfermedades',opts,ctaz,`<div class="chips wrap ctlist">${list}</div>`)).replace('<span>Filtrar</span>','<span>Enfermedades A-Z</span>')}
 function ctBlock(){let s=`<form class="ctf" data-ctform><input id="ctq" type="search" placeholder="Busca una enfermedad (p. ej. psoriasis)" value="${esc(ctq)}" autocomplete="off" enterkeyhint="search"><button type="submit">Buscar</button></form><div id="ctsug" class="ctsug"></div>`+ctPanel();
   if(ctd){const nm=ctlab||ctd,n=ctN(ctd);
     s+=`<h2>${esc(nm)} <button type="button" class="ctx" data-ctx aria-label="Quitar">✕</button></h2><div class="chips wrap">${CTE.map(([k,t])=>`<button type="button" data-cte="${k}" aria-pressed="${cte===k}">${t}</button>`).join('')}</div>`;
+    s+=ctFilt();
     if(!CTL||CTL.st==='load')return s+'<p class="empty">Buscando en ClinicalTrials.gov…</p>';
-    if(CTL.st==='ok')return s+`<p class="note">${CTL.total.toLocaleString('es-ES')} ensayo${CTL.total===1?'':'s'}${cte==='res'?' con resultados, los más recientes primero':', los más relevantes primero'}.</p>`+(CTL.r.length?CTL.r.map(ctCard).join(''):'<p class="empty">Ningún ensayo en esta situación.</p>')+(CTL.total>CTL.r.length?`<p class="note">${link('Ver los '+CTL.total.toLocaleString('es-ES')+' en ClinicalTrials.gov',ctUrl(ctd))}</p>`:'');
+    if(CTL.st==='ok')return s+`<p class="note">${CTL.total.toLocaleString('es-ES')} ensayo${CTL.total===1?'':'s'}${', '+(CFO.sort.find(x=>x[0]===CF.sort)||CFO.sort[0])[1].toLowerCase()+' primero'}.</p>`+(CTL.r.length?CTL.r.map(ctCard).join(''):'<p class="empty">Ningún ensayo en esta situación.</p>')+(CTL.total>CTL.r.length?`<p class="note">${link('Ver los '+CTL.total.toLocaleString('es-ES')+' en ClinicalTrials.gov',ctUrl(ctd))}</p>`:'');
     const loc=ctLocal(ctd).concat(ctlab?ctLocal(ctlab):[]).filter((e,i,a)=>a.findIndex(x=>x.nct===e.nct)===i);
     return s+`<p class="note">${n?n.toLocaleString('es-ES')+' ensayos registrados. ':''}${CTL.st==='off'?'La consulta en directo funciona en la app del móvil':'No se ha podido consultar ClinicalTrials.gov ahora'}: ${link('ver en ClinicalTrials.gov',ctUrl(ctd))}.</p>`+loc.map(ctCard).join('')}
   if(!CT)return s+`<p class="empty">${CFG.archivo?'Cargando ensayos de ClinicalTrials.gov…':'Elige una enfermedad para ver sus ensayos en ClinicalTrials.gov.'}</p>`;
@@ -925,6 +952,9 @@ document.addEventListener('click',e=>{
   const im=e.target.closest('[data-imp]');if(im){gimp=im.dataset.imp;fopen='';render();return}
   const cp=e.target.closest('[data-ctp]');if(cp){fopen='';ctPick(cp.dataset.ctp,cp.dataset.ctl);return}
   const cz=e.target.closest('[data-ctaz]');if(cz){ctaz=cz.dataset.ctaz;render();return}
+  const cfo=e.target.closest('[data-cfopen]');if(cfo){cfopen=!cfopen;render();return}
+  const cfr=e.target.closest('[data-cfreset]');if(cfr){CF=Object.assign({},CF0,{fase:[]});ctLoad();return}
+  const cfb=e.target.closest('[data-cf]');if(cfb){const k=cfb.dataset.cf,v=cfb.dataset.cv;if(k==='fase')CF.fase=CF.fase.includes(v)?CF.fase.filter(x=>x!==v):CF.fase.concat(v).sort();else if(k==='res')CF.res=!CF.res;else CF[k]=v;ctLoad();return}
   const ce=e.target.closest('[data-cte]');if(ce){cte=ce.dataset.cte;ctLoad();return}
   const cx=e.target.closest('[data-ctx]');if(cx){ctd='';ctlab='';ctq='';CTL=null;render();return}
   const mt=e.target.closest('[data-mt]');if(mt){mtab=mt.dataset.mt;render();return}
@@ -990,7 +1020,7 @@ async function refresh(){
 $('#closemenu').addEventListener('click',closeMenu);$('#scrim').addEventListener('click',closeMenu);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();closeSheet()}if(e.key==='Enter'){const t=e.target.closest&&e.target.closest('[data-tk]');if(t)openSheet(t.dataset.tk)}});
 {const sc=document.createElement('div');sc.id='shscrim';sc.className='shscrim';const sh=document.createElement('div');sh.id='sheet';sh.className='sheet';document.body.append(sc,sh)}
-document.addEventListener('submit',e=>{const f=e.target.closest&&e.target.closest('[data-ctform]');if(f){e.preventDefault();const i=f.querySelector('input');ctSubmit(i.value);i.blur()}});
+document.addEventListener('submit',e=>{const cf=e.target.closest&&e.target.closest('[data-cfform]');if(cf){e.preventDefault();['intr','locn','spons'].forEach(k=>CF[k]=cf.elements[k].value.trim());cfopen=false;ctLoad();const fb=document.querySelector('.cfb');if(fb){fb.scrollIntoView({block:'start'});scrollBy(0,-80)}return}const f=e.target.closest&&e.target.closest('[data-ctform]');if(f){e.preventDefault();const i=f.querySelector('input');ctSubmit(i.value);i.blur()}});
 document.addEventListener('input',e=>{if(e.target.id==='ctq'){ctq=e.target.value;const b=document.getElementById('ctsug');if(b)b.innerHTML=ctSugHtml(ctq);return}if(e.target.id==='sq'){sq=e.target.value;clearTimeout(window.__sqt);window.__sqt=setTimeout(drawSearch,180)}});
 window.addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(k!==route&&valid(k)){route=k;render()}});
 
