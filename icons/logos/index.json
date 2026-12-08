@@ -1,114 +1,151 @@
 {
+ "lilly": {
+  "tipo": "compania",
+  "nombre": "Eli Lilly and Company",
+  "archivo": "Lilly Broadcasting Logo.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Lilly_Broadcasting_Logo.png",
+  "file": "lilly.png"
+ },
  "jnj": {
-  "file": "jnj.png",
   "tipo": "compania",
   "nombre": "Johnson & Johnson",
   "archivo": "JNJ_Logo_New.svg",
-  "fuente": "https://commons.wikimedia.org/wiki/File:JNJ_Logo_New.svg"
+  "fuente": "https://commons.wikimedia.org/wiki/File:JNJ_Logo_New.svg",
+  "file": "jnj.png"
  },
  "abbvie": {
-  "file": "abbvie.png",
   "tipo": "compania",
   "nombre": "AbbVie",
   "archivo": "AbbVie logo.svg",
-  "fuente": "https://commons.wikimedia.org/wiki/File:AbbVie_logo.svg"
+  "fuente": "https://commons.wikimedia.org/wiki/File:AbbVie_logo.svg",
+  "file": "abbvie.png"
  },
  "roche": {
-  "file": "roche.png",
   "tipo": "compania",
   "nombre": "Hoffmann-La Roche",
   "archivo": "F. Hoffmann-La Roche 2021 logo.svg",
-  "fuente": "https://commons.wikimedia.org/wiki/File:F._Hoffmann-La_Roche_2021_logo.svg"
+  "fuente": "https://commons.wikimedia.org/wiki/File:F._Hoffmann-La_Roche_2021_logo.svg",
+  "file": "roche.png"
  },
  "merck": {
-  "file": "merck.png",
   "tipo": "compania",
   "nombre": "Merck & Co.",
   "archivo": "Merck Logo.svg",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Merck_Logo.svg"
+  "fuente": "https://commons.wikimedia.org/wiki/File:Merck_Logo.svg",
+  "file": "merck.png"
  },
  "astrazeneca": {
-  "file": "astrazeneca.png",
   "tipo": "compania",
   "nombre": "AstraZeneca",
   "archivo": "AstraZeneca.svg",
-  "fuente": "https://en.wikipedia.org/wiki/File:AstraZeneca.svg"
+  "fuente": "https://en.wikipedia.org/wiki/File:AstraZeneca.svg",
+  "file": "astrazeneca.png"
  },
  "novartis": {
-  "file": "novartis.png",
   "tipo": "compania",
   "nombre": "Novartis",
   "archivo": "Novartis-Logo-2023.svg",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Novartis-Logo-2023.svg"
+  "fuente": "https://commons.wikimedia.org/wiki/File:Novartis-Logo-2023.svg",
+  "file": "novartis.png"
  },
  "novo": {
-  "file": "novo.png",
   "tipo": "compania",
   "nombre": "Novo Nordisk",
   "archivo": "Novo - Logo.png",
-  "fuente": "https://en.wikipedia.org/wiki/File:Novo_-_Logo.png"
+  "fuente": "https://en.wikipedia.org/wiki/File:Novo_-_Logo.png",
+  "file": "novo.png"
  },
  "pfizer": {
-  "file": "pfizer.png",
   "tipo": "compania",
   "nombre": "Pfizer",
   "archivo": "Pfizer (2021).svg",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Pfizer_(2021).svg"
+  "fuente": "https://commons.wikimedia.org/wiki/File:Pfizer_(2021).svg",
+  "file": "pfizer.png"
  },
  "sanofi": {
-  "file": "sanofi.png",
   "tipo": "compania",
   "nombre": "Sanofi",
   "archivo": "Sanofi-2022.svg",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Sanofi-2022.svg"
+  "fuente": "https://commons.wikimedia.org/wiki/File:Sanofi-2022.svg",
+  "file": "sanofi.png"
  },
  "amgen": {
-  "file": "amgen.png",
   "tipo": "compania",
   "nombre": "Amgen",
   "archivo": "Amgen.svg",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Amgen.svg"
+  "fuente": "https://commons.wikimedia.org/wiki/File:Amgen.svg",
+  "file": "amgen.png"
  },
  "gilead": {
-  "file": "gilead.png",
   "tipo": "compania",
   "nombre": "Gilead Sciences",
   "archivo": "Gilead Sciences Logo.svg",
-  "fuente": "https://en.wikipedia.org/wiki/File:Gilead_Sciences_Logo.svg"
+  "fuente": "https://en.wikipedia.org/wiki/File:Gilead_Sciences_Logo.svg",
+  "file": "gilead.png"
  },
  "vertex": {
-  "file": "vertex.png",
   "tipo": "compania",
   "nombre": "Vertex Pharmaceuticals",
   "archivo": "Vertex logo.svg",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Vertex_logo.svg"
+  "fuente": "https://commons.wikimedia.org/wiki/File:Vertex_logo.svg",
+  "file": "vertex.png"
  },
  "regeneron": {
-  "file": "regeneron.png",
   "tipo": "compania",
   "nombre": "Regeneron Pharmaceuticals",
   "archivo": "Regeneron logo.svg",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Regeneron_logo.svg"
+  "fuente": "https://commons.wikimedia.org/wiki/File:Regeneron_logo.svg",
+  "file": "regeneron.png"
  },
  "argenx": {
-  "file": "argenx.png",
   "tipo": "compania",
   "nombre": "Argenx",
   "archivo": "Argenx.svg",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Argenx.svg"
+  "fuente": "https://commons.wikimedia.org/wiki/File:Argenx.svg",
+  "file": "argenx.png"
  },
  "bms": {
-  "file": "bms.png",
   "tipo": "compania",
   "nombre": "Bristol Myers Squibb",
   "archivo": "Bristol-Myers Squibb logo (2020).svg",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Bristol-Myers_Squibb_logo_(2020).svg"
+  "fuente": "https://commons.wikimedia.org/wiki/File:Bristol-Myers_Squibb_logo_(2020).svg",
+  "file": "bms.png"
  },
  "boehringer": {
-  "file": "boehringer.png",
   "tipo": "compania",
   "nombre": "Boehringer Ingelheim",
   "archivo": "Boehringer Ingelheim Logo RGB Dark Green.svg",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Boehringer_Ingelheim_Logo_RGB_Dark_Green.svg"
+  "fuente": "https://commons.wikimedia.org/wiki/File:Boehringer_Ingelheim_Logo_RGB_Dark_Green.svg",
+  "file": "boehringer.png"
+ },
+ "keytruda": {
+  "tipo": "producto",
+  "nombre": "Keytruda",
+  "fuente": "https://www.keytruda.com/apple-touch-icon.png",
+  "file": "keytruda.png"
+ },
+ "eliquis": {
+  "tipo": "producto",
+  "nombre": "Eliquis",
+  "fuente": "https://www.eliquis.com/content/dam/commercial/us/eliquisbmscustomerconnect/en/images/global/favicon.svg",
+  "file": "eliquis.svg"
+ },
+ "skyrizi": {
+  "tipo": "producto",
+  "nombre": "Skyrizi",
+  "fuente": "https://www.skyrizi.com/content/dam/skyrizi/images/icons/skyrizi_favicon.png/_jcr_content/renditions/cq5dam.thumbnail.196.196.png",
+  "file": "skyrizi.png"
+ },
+ "rinvoq": {
+  "tipo": "producto",
+  "nombre": "Rinvoq",
+  "fuente": "https://www.rinvoq.com/content/dam/rinvoq/images/common/RINVOQ_favicon_512x512.png/_jcr_content/renditions/cq5dam.thumbnail.196.196.png",
+  "file": "rinvoq.png"
+ },
+ "gardasil": {
+  "tipo": "producto",
+  "nombre": "Gardasil",
+  "fuente": "https://www.gardasil9.com/wp-content/uploads/sites/2/2023/01/apple-touch-icon.svg",
+  "file": "gardasil.svg"
  }
 }
