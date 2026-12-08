@@ -32,6 +32,16 @@
    "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html"
   },
   {
+   "fecha": "2026-12-14",
+   "fin": null,
+   "tipo": "Lectura",
+   "t": "AZD0120 (CAR-T BCMA/CD19) · primeros datos de DURGA-2 en mieloma de nuevo diagnóstico (oral en la ASH)",
+   "compania": "AstraZeneca",
+   "ticker": "AZN",
+   "url": "https://www.biopharminternational.com/view/the-biopharm-brief-car-t-in-early-myeloma-an-il-17a-fusion-and-a-china-cdmo-deal",
+   "alerta": false
+  },
+  {
    "fecha": "2026-12-15",
    "tipo": "Congreso",
    "t": "Sesión de late-breakers del ASH: CELESTIMO, MagnetisMM-32, HIBISCUS y APOLLO",
