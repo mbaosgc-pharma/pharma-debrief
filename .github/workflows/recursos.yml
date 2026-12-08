@@ -12,7 +12,7 @@ jobs:
         run: |
           pip install --quiet pillow
           python3 tools/fetch_logos.py
-          python3 tools/fit_logos.py
+          python3 tools/fit_logos.py || true
       - name: Guardar
         run: |
           git config user.name "github-actions[bot]"

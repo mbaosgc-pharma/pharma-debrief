@@ -64,5 +64,22 @@
    "Eli Lilly logo.svg",
    "Eli Lilly and Company logo.svg"
   ]
+ },
+ "iconos": {
+  "lilly": "lilly.com",
+  "jnj": "jnj.com",
+  "abbvie": "abbvie.com",
+  "roche": "roche.com",
+  "merck": "merck.com",
+  "astrazeneca": "astrazeneca.com",
+  "novartis": "novartis.com",
+  "novo": "novonordisk.com",
+  "pfizer": "pfizer.com",
+  "sanofi": "sanofi.com",
+  "amgen": "amgen.com",
+  "gilead": "gilead.com",
+  "vertex": "vrtx.com",
+  "regeneron": "regeneron.com",
+  "argenx": "argenx.com"
  }
 }

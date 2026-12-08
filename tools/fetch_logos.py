@@ -123,6 +123,20 @@ for key, kind, name in jobs:
     except Exception as e:  # sigue con el resto
         fallos.append(f"{key}: {e}")
     time.sleep(0.4)
+# iconos de las webs corporativas (versión compacta del logo), para revisar y usar en recuadros pequeños
+for key, domain in spec.get("iconos", {}).items():
+    try:
+        src = site_icon(domain)
+        path = (src or "").lower().split("?")[0]
+        if not src or path.endswith(".ico"):
+            fallos.append(f"{key}-icon: sin icono utilizable")
+            continue
+        ext = "svg" if path.endswith(".svg") else "png"
+        (out / f"{key}-icon.{ext}").write_bytes(get(src))
+        print("OK", key + "-icon", src)
+    except Exception as e:
+        fallos.append(f"{key}-icon: {e}")
+    time.sleep(0.4)
 prev = out / "index.json"
 if prev.exists():
     for k, v in json.loads(prev.read_text(encoding="utf-8")).items():
