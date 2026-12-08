@@ -162,6 +162,11 @@ def page(github):
     li = root / "icons" / "logos" / "index.json"
     logos = {k: {"file": v["file"], **({"dark": v["dark"]} if v.get("dark") else {}), **({"r": v["r"]} if v.get("r") else {})} for k, v in json.loads(li.read_text(encoding="utf-8")).items()} if li.exists() else {}
     out = out.replace("/*LOGOS*/null", js(logos))
+    enf = root / "data" / "enfermedades.json"
+    out = out.replace("/*ENFERMEDADES*/null", js(json.loads(enf.read_text(encoding="utf-8"))) if enf.exists() else "null")
+    cond = root / "data" / "condiciones.json"
+    if not github and cond.exists():  # la app de GitHub la descarga; la página de Claude no puede, va incluida
+        out = out.replace("/*CONDICIONES*/null", js(json.loads(cond.read_text(encoding="utf-8"))["c"]))
     if github:
         out = out.replace('<meta name="viewport" content="width=device-width, initial-scale=1">\n<!--HEAD-->', HEAD)
         out = out.replace("<!--PUSH-->", PUSH).replace("<!--TAIL-->", TAIL)

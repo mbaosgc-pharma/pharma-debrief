@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-08T19:28:19+00:00 -->
+<!-- build-stamp 2026-12-08T19:40:49+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -106,6 +106,7 @@ h2::before{content:"";width:5px;height:18px;border-radius:3px;background:var(--g
 .al small{color:var(--mut);font-size:13px}
 .al ul{margin:6px 0 0;padding-left:16px;font-size:14px}
 .al ul li{margin:3px 0}
+.al li.nw::marker{color:var(--al)}.al li.nw::after{content:'Nuevo';margin-left:6px;font:700 10.5px Figtree,sans-serif;color:var(--al);text-transform:uppercase;letter-spacing:.04em}
 .al .x{border:0;background:transparent;color:var(--mut);font-size:22px;line-height:1;cursor:pointer;padding:2px 6px}
 .yr{background:var(--sf);border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh);margin:10px 0;overflow:hidden}
 .yr h3{margin:0;padding:10px 14px;font-size:18px;font-weight:700;display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line)}
@@ -517,6 +518,12 @@ h2{font-size:17.5px;margin:20px 0 6px}
 .ctf button{font:600 14px Figtree,sans-serif;border:0;border-radius:999px;padding:0 16px;background:var(--ac);color:#fff;cursor:pointer}
 .it.ct h3{font-size:15.5px;margin:4px 0}
 .ctm{margin:2px 0 0;font-size:13px;color:var(--mut)}
+.ctsug{display:flex;flex-direction:column;gap:2px;margin:-4px 0 8px}.ctsug:empty{display:none}
+.ctsug button{display:flex;justify-content:space-between;gap:10px;text-align:left;font:14px Figtree,sans-serif;border:0;border-radius:10px;padding:8px 12px;background:var(--sf);color:var(--ink);cursor:pointer}
+.ctsug small,.ctlist small{color:var(--mut);font-size:12px}
+.ctlist{max-height:50vh;overflow:auto}
+.ctn{margin-left:6px;color:var(--mut);font-size:12px;font-weight:400}
+.ctx{font:13px Figtree,sans-serif;border:0;background:none;color:var(--mut);cursor:pointer;vertical-align:middle}
 h2 small{font-size:13px;color:var(--mut);font-weight:500}
 </style>
 
@@ -568,8 +575,6 @@ const CHEV='<svg class="i ch" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
 const MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
 const DIA=['dom','lun','mar','mié','jue','vie','sáb'];
 const AMB={ccaa:'Autonómico',estatal:'Nacional',europeo:'Europeo',internacional:'Internacional'};
-const AREAS={obesidad:'Obesidad y diabetes',oncologia:'Oncología y ADC',inmunologia:'Inmunología','terapia-genica':'Terapia génica y CAR-T'};
-const AREAKEY={obesidad:/obes|diabet/i,oncologia:/onco|tumor|cáncer/i,inmunologia:/inmun/i,'terapia-genica':/gén|CAR-T|celular/i};
 const P=d=>`<svg class="i" viewBox="0 0 24 24">${d}</svg>`;
 const IC={
  hoy:P('<path d="M3.5 10.5 12 4l8.5 6.5V20a1 1 0 0 1-1 1H15v-6H9v6H4.5a1 1 0 0 1-1-1z"/>'),
@@ -597,12 +602,12 @@ const IC={
  'terapia-genica':P('<path d="M9 3h6M10 3v3a5 5 0 1 0 4 0V3"/><path d="M6 21h12M12 16v5"/>')
 };
 const MENU=[
- ['Información',[['hoy','Hoy'],['noticias','Noticias'],['buscar','Buscar'],['alertas','Mis alertas'],['global','Global']]],
- ['Inversión',[['mercados','Mercados'],['catalizadores','Catalizadores'],['patentes','Patent cliff'],['mna','M&A y licencias']]],
- ['Industria',[['pipeline','Pipeline por área'],['ensayos','Ensayos clínicos'],['regulacion','Regulación y Market Access'],['safety','Safety Watch'],['radar','Radar tecnológico']]],
- ['Archivo y ajustes',[['archivo','Ediciones anteriores'],['avisos','Avisos en el móvil']]]
+ ['Información',[['hoy','Hoy'],['noticias','Noticias'],['global','Global']]],
+ ['Inversión',[['mercados','Mercados'],['catalizadores','Catalizadores'],['mna','M&A y licencias']]],
+ ['Industria',[['pipeline','Pipeline y patent cliff'],['ensayos','Ensayos clínicos'],['regulacion','Regulación y Market Access'],['safety','Safety Watch'],['radar','Radar tecnológico']]],
+ ['Herramientas',[['archivo','Ediciones anteriores'],['avisos','Avisos en el móvil'],['alertas','Mis alertas']]]
 ];
-const TITLES=Object.fromEntries(MENU.flatMap(g=>g[1]));
+const TITLES=Object.assign({buscar:'Buscar'},Object.fromEntries(MENU.flatMap(g=>g[1])));
 
 const fmtd=s=>{const m=/^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(s||'');if(!m)return esc(s||'');return (m[3]?(+m[3])+' ':'')+MES[+m[2]-1]+(m[3]?'':' '+m[1])};
 const sents=x=>String(x||'').replace(/\s+/g,' ').split(/(?<=[.;])\s+(?=[A-ZÁÉÍÓÚÑ0-9¿"«])/).map(s=>s.trim()).filter(Boolean);
@@ -614,7 +619,6 @@ const today=()=>{const f=/^(\d{4})-(\d{2})-(\d{2})$/.exec((data&&data.fecha)||''
 const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const pct=v=>(v>0?'+':'')+v.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})+' %';
 const num=x=>x==null||x===''?'s/d':esc(typeof x==='number'?x.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2}):x);
-const inArea=(n,k)=>Array.isArray(n.areas)&&n.areas.includes(k);
 
 
 const TL={ROP:'roche',ROG:'roche',LLY:'lilly',JNJ:'jnj',ABBV:'abbvie',RHHBY:'roche',MRK:'merck',AZN:'astrazeneca',NVS:'novartis',NVO:'novo',PFE:'pfizer',SNY:'sanofi',AMGN:'amgen',GILD:'gilead',VRTX:'vertex',REGN:'regeneron',ARGX:'argenx'};
@@ -685,18 +689,6 @@ const calItems=()=>((data&&data.calendario)||[]).filter(c=>String(c.fecha||'')>=
 
 function mk0(){const M=data.mercados||{},L=LIVE&&data===ED?LIVE:null,ph=(L?L.pharma:M.pharma)||[],bt=(L?L.biotech:M.biotech)||[];return {M,L,ph,bt,rows:ph.concat(bt)}}
 
-function drug(f){const d=/^(\d{4})-(\d{2})-(\d{2})$/.exec(f.pdufa||''),m=/^(\d{4})-(\d{2})$/.exec(f.pdufa||''),q=/^(\d{4})-T(\d)$/.exec(f.pdufa||'');
-  return `<div class="dr"><div class="dt">${d?(+d[3])+' '+MES[+d[2]-1]:m?MES[+m[2]-1]:q?'Q'+q[2]:''}<small>${f.pdufa_aprox?'aprox.':'PDUFA'}</small></div><div><h3>${f.alerta?WARN:''}${link(f.farmaco,f.url)}</h3><p>${esc(f.compania)} · ${esc(f.indicacion)}</p><p style="color:var(--mut)">${esc(f.por_que||'')}</p><div class="eu">UE (estimación): <b>${esc(f.ema_est||'s/d')}</b>${/Aprobado|CRL/.test(f.estado||'')?' · '+esc(f.estado):''}</div></div></div>`}
-function pdufaCal(){
-  const Pp=PIPE||{farmacos:[],trimestres:[]},qs=Pp.trimestres||[],by={};qs.forEach(q=>by[q]=[]);
-  const qOf=p=>{const m=/^(\d{4})-(?:T(\d)|(\d{2}))/.exec(p||'');if(!m)return '';return 'T'+(m[2]?+m[2]:Math.floor((+m[3]-1)/3)+1)+' '+m[1]};
-  (Pp.farmacos||[]).forEach(f=>{const q=qOf(f.pdufa);(by[q]=by[q]||[]).push(f)});
-  let s=`<h2>Calendario PDUFA ${esc(Pp.periodo||'')}</h2><p class="sub">Fármacos con más potencial de cambiar la práctica clínica, por trimestre de decisión de la FDA, con la llegada estimada a la UE.</p><div class="qs" style="--n:${qs.length||1}">${qs.map(q=>`<button type="button" data-q="${esc(q)}"><b>${esc(q.replace(/^T/,'Q'))}</b><span>${(by[q]||[]).map(f=>`<i class="${f.alerta?'a':''}"></i>`).join('')||'<em>sin fechas</em>'}</span></button>`).join('')}</div>`;
-  qs.forEach(q=>{const a=(by[q]||[]).slice().sort((x,y)=>String(x.pdufa).localeCompare(String(y.pdufa)));
-    s+=`<div class="qh" id="q-${esc(q.replace(' ','-'))}"><b>${esc(q.replace(/^T/,'Q'))}</b><span>${a.length} decisi${a.length===1?'ón':'ones'}</span></div>`+(a.length?a.map(drug).join(''):'<p class="empty">Aún no hay fechas PDUFA confirmadas.</p>')});
-  return s+`<p class="note"><b>Llegada a la UE.</b> ${esc(Pp.metodo_ema||'')}</p>`;
-}
-
 /* ---------------- vistas ---------------- */
 const V={};
 V.hoy=()=>{
@@ -732,11 +724,11 @@ V.catalizadores=()=>{
   s+=Object.keys(by).map(k=>`<div class="pyr"><b>${(m=>m[0].toUpperCase()+m.slice(1))(new Date(+k.slice(0,4),+k.slice(5,7)-1,1).toLocaleString('es-ES',{month:'long'}))} ${k.slice(0,4)}</b><span>${by[k].length}</span></div><div class="evs" style="margin-top:8px">${by[k].map(catCard).join('')}</div>`).join('')||'<p class="empty">Sin catalizadores de este tipo.</p>';
   return s+`<p class="note">Fechas publicadas por las compañías y las agencias. Las PDUFA del calendario de fármacos se incluyen automáticamente.</p>`;
 };
-V.patentes=()=>{const Pt=PAT||{},BB=Pt.blockbusters||[],OT=Pt.otros||[];
+V.pipeline=()=>{const Pt=PAT||{},BB=Pt.blockbusters||[],OT=Pt.otros||[];
   const pl=(b,cls)=>logo(b.companias||[],(b.companias||[])[0]||b.producto,cls);
   const BIO=['amgen','gilead','vertex','regeneron','argenx'],isB=b=>(b.companias||[]).some(c=>BIO.includes(c)),isP=b=>(b.companias||[]).some(c=>!BIO.includes(c));
   const fl=b=>pcg==='todas'||(pcg==='biotech'?isB(b):isP(b));
-  let s=head('patentes','Los grandes fármacos de las top 10 pharma y las top 5 biotech, y cuándo pierden la exclusividad.');
+  let s=head('pipeline','Patent cliff: los grandes fármacos de las top 10 pharma y las top 5 biotech, y cuándo pierden la exclusividad.');
   s+=`<div class="chips">${[['todas','Todas'],['pharma','Pharma'],['biotech','Biotech']].map(([k,t])=>`<button type="button" data-pcg="${k}" aria-pressed="${pcg===k}">${t}</button>`).join('')}</div>`;
   if((Pt.cifras||[]).length)s+=`<div class="figs">${Pt.cifras.map(c=>`<div><b>${esc(c.v)}</b><span>${esc(c.t)} · ${link(c.fuente,c.url)}</span></div>`).join('')}</div>`;
   const ev=BB.concat(OT).filter(fl).filter(b=>/^\d{4}/.test(b.loe||'')),yrs=[...new Set(ev.map(b=>b.loe.slice(0,4)))].sort();
@@ -757,42 +749,52 @@ V.mna=()=>{
   s+=`<div class="figs"><div><b>${A.length}</b><span>Operaciones en la lista</span></div><div><b>${tot.toLocaleString('es-ES')} M$</b><span>Valor anunciado (solo las que lo publican)</span></div></div>`;
   return s+(A.map(a=>`<article class="it deal"><div class="meta"><span class="tag">${esc(a.tipo)}</span>${a.area?`<span>${esc(a.area)}</span>`:''}<span>${fmtd(a.fecha)}</span></div><div class="val">${esc(a.importe||'')}</div><div class="who">${esc(a.comprador)} → ${esc(a.objetivo)}</div><h3 style="font-size:15.5px;font-weight:500">${a.alerta?WARN:''}${link(a.titulo,a.url)}</h3>${pts(a)}</article>`).join('')||'<p class="empty">Sin operaciones.</p>');
 };
-const areaItems=k=>{const E=data.ensayos||{};return {
-  news:(data.actualidad||[]).concat(data.aprobaciones||[]).filter(n=>inArea(n,k)),
-  trials:(E.resultados||[]).concat(E.nuevos||[]).filter(n=>inArea(n,k)),
-  drugs:((PIPE&&PIPE.farmacos)||[]).filter(f=>(f.grupos||[]).includes(k)),
-  deals:((MNA&&MNA.acuerdos)||[]).filter(a=>(a.areas||[]).includes(k)||AREAKEY[k].test(a.area||''))}};
-V.pipeline=()=>head('pipeline','Las cuatro áreas terapéuticas con más actividad: decisiones de la FDA, ensayos, noticias y operaciones.')+`<div class="tiles">${Object.keys(AREAS).map(k=>{const a=areaItems(k),n=a.news.length+a.trials.length+a.drugs.length+a.deals.length;return `<a class="tile" href="#area-${k}" data-go="area-${k}">${IC[k]}<div><b>${esc(AREAS[k])}</b><span>${n} elemento${n===1?'':'s'}</span></div></a>`}).join('')}</div>`+pdufaCal();
-function areaView(k){const a=areaItems(k);
-  let s=`<h1>${IC[k]}${esc(AREAS[k])}</h1><p class="lead"><a href="#pipeline" data-go="pipeline">← Pipeline por área</a></p>`;
-  s+=`<h2>Próximas decisiones de la FDA</h2>`+(a.drugs.length?a.drugs.map(drug).join(''):'<p class="empty">Sin fechas PDUFA en el calendario para esta área.</p>');
-  s+=`<h2>Noticias y aprobaciones</h2>`+(a.news.length?a.news.map(item).join(''):'<p class="empty">Sin novedades hoy en esta área.</p>');
-  s+=`<h2>Ensayos</h2>`+(a.trials.length?a.trials.map(trial).join(''):'<p class="empty">Sin ensayos destacados hoy en esta área.</p>');
-  if(a.deals.length)s+=`<h2>Operaciones</h2>`+a.deals.map(d=>`<article class="it"><div class="meta"><span class="tag">${esc(d.tipo)}</span><span>${esc(d.importe||'')}</span><span>${fmtd(d.fecha)}</span></div><h3>${link(d.titulo,d.url)}</h3>${pts(d)}</article>`).join('');
-  return s}
-let CT=null,ctd='todas',ctq='',CTL=null;
-const CTF='NCTId,BriefTitle,Condition,LeadSponsorName,Phase,OverallStatus,ResultsFirstPostDate,PrimaryCompletionDate,EnrollmentCount,InterventionName';
+let CT=null,COND=/*CONDICIONES*/null,ENF=[{"id": "mama", "nombre": "Cáncer de mama", "q": "breast cancer"}, {"id": "pulmon", "nombre": "Cáncer de pulmón", "q": "lung cancer"}, {"id": "prostata", "nombre": "Cáncer de próstata", "q": "prostate cancer"}, {"id": "mieloma", "nombre": "Mieloma múltiple", "q": "multiple myeloma"}, {"id": "linfoma", "nombre": "Linfoma", "q": "lymphoma"}, {"id": "leucemia", "nombre": "Leucemia", "q": "leukemia"}, {"id": "melanoma", "nombre": "Melanoma", "q": "melanoma"}, {"id": "obesidad", "nombre": "Obesidad", "q": "obesity"}, {"id": "diabetes", "nombre": "Diabetes tipo 2", "q": "type 2 diabetes"}, {"id": "alzheimer", "nombre": "Alzhéimer", "q": "Alzheimer disease"}, {"id": "parkinson", "nombre": "Párkinson", "q": "Parkinson disease"}, {"id": "ic", "nombre": "Insuficiencia cardiaca", "q": "heart failure"}, {"id": "hta", "nombre": "Hipertensión", "q": "hypertension"}, {"id": "psoriasis", "nombre": "Psoriasis", "q": "psoriasis"}, {"id": "ar", "nombre": "Artritis reumatoide", "q": "rheumatoid arthritis"}, {"id": "eii", "nombre": "Crohn y colitis ulcerosa", "q": "Crohn disease OR ulcerative colitis"}, {"id": "asma", "nombre": "Asma", "q": "asthma"}, {"id": "epoc", "nombre": "EPOC", "q": "COPD"}, {"id": "em", "nombre": "Esclerosis múltiple", "q": "multiple sclerosis"}, {"id": "ela", "nombre": "ELA", "q": "amyotrophic lateral sclerosis"}, {"id": "duchenne", "nombre": "Duchenne", "q": "Duchenne muscular dystrophy"}, {"id": "hemofilia", "nombre": "Hemofilia", "q": "hemophilia"}, {"id": "migrana", "nombre": "Migraña", "q": "migraine"}, {"id": "epilepsia", "nombre": "Epilepsia", "q": "epilepsy"}],ctd='',ctlab='',ctq='',cte='todos',ctaz='',CTL=null,ctseq=0;
+const CTF='NCTId,BriefTitle,Condition,LeadSponsorName,Phase,OverallStatus,ResultsFirstPostDate,StartDate,EnrollmentCount,InterventionName';
 const CTFASE={EARLY_PHASE1:'Fase 1',PHASE1:'Fase 1',PHASE2:'Fase 2',PHASE3:'Fase 3',PHASE4:'Fase 4'};
-const CTEST={COMPLETED:'Completado',ACTIVE_NOT_RECRUITING:'Activo, sin reclutar',TERMINATED:'Terminado',RECRUITING:'Reclutando',WITHDRAWN:'Retirado',SUSPENDED:'Suspendido'};
+const CTEST={COMPLETED:'Completado',ACTIVE_NOT_RECRUITING:'Activo, sin reclutar',TERMINATED:'Terminado',RECRUITING:'Reclutando',NOT_YET_RECRUITING:'Aún sin reclutar',ENROLLING_BY_INVITATION:'Reclutando por invitación',WITHDRAWN:'Retirado',SUSPENDED:'Suspendido',UNKNOWN:'Estado desconocido',WITHHELD:'Sin publicar',NO_LONGER_AVAILABLE:'Ya no disponible',AVAILABLE:'Disponible',APPROVED_FOR_MARKETING:'Aprobado',TEMPORARILY_NOT_AVAILABLE:'No disponible temporalmente'};
+const CTE=[['todos','Todos',''],['rec','Reclutando','RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION'],['act','En curso sin reclutar','ACTIVE_NOT_RECRUITING'],['comp','Completados','COMPLETED'],['term','Terminados o retirados','TERMINATED,WITHDRAWN,SUSPENDED'],['res','Con resultados','']];
+const ctDate=d=>!d?'':d.length>7?fmtd(d):new Date(d+'-01T12:00').toLocaleDateString('es-ES',{month:'short',year:'numeric'});
 function ctStudy(s){const p=s.protocolSection||{},id=p.identificationModule||{},st=p.statusModule||{},sp=p.sponsorCollaboratorsModule||{},dm=p.designModule||{},am=p.armsInterventionsModule||{},cm=p.conditionsModule||{};
-  return {nct:id.nctId||'',titulo:id.briefTitle||'',fase:[...new Set((dm.phases||[]).map(x=>CTFASE[x]).filter(Boolean))].join(' / '),estado:CTEST[st.overallStatus]||st.overallStatus||'',patrocinador:(sp.leadSponsor||{}).name||'',n:(dm.enrollmentInfo||{}).count,resultados:(st.resultsFirstPostDateStruct||{}).date||'',intervenciones:[...new Set((am.interventions||[]).map(i=>i.name).filter(Boolean))].slice(0,3),condiciones:(cm.conditions||[]).slice(0,3)}}
-const ctCard=e=>`<article class="it ct"><div class="meta">${e.fase?`<span class="tag">${esc(e.fase)}</span>`:''}${e.estado?`<span>${esc(e.estado)}</span>`:''}${e.resultados?`<span>Resultados: ${fmtd(e.resultados)}</span>`:''}</div><h3>${link(e.titulo,'https://clinicaltrials.gov/study/'+encodeURIComponent(e.nct))}</h3><p class="ctm">${[e.patrocinador,e.n?Number(e.n).toLocaleString('es-ES')+' pacientes':'',(e.intervenciones||[]).join(', ')].filter(Boolean).map(esc).join(' · ')}</p><p class="ctm">${esc(e.nct)}${e._enf?' · '+esc(e._enf):''}</p></article>`;
+  return {nct:id.nctId||'',titulo:id.briefTitle||'',fase:[...new Set((dm.phases||[]).map(x=>CTFASE[x]).filter(Boolean))].join(' / '),estado:CTEST[st.overallStatus]||st.overallStatus||'',patrocinador:(sp.leadSponsor||{}).name||'',n:(dm.enrollmentInfo||{}).count,resultados:(st.resultsFirstPostDateStruct||{}).date||'',inicio:(st.startDateStruct||{}).date||'',intervenciones:[...new Set((am.interventions||[]).map(i=>i.name).filter(Boolean))].slice(0,3),condiciones:(cm.conditions||[]).slice(0,3)}}
+const ctCard=e=>`<article class="it ct"><div class="meta">${e.fase?`<span class="tag">${esc(e.fase)}</span>`:''}${e.estado?`<span>${esc(e.estado)}</span>`:''}${e.resultados?`<span>Resultados: ${ctDate(e.resultados)}</span>`:e.inicio?`<span>Inicio: ${ctDate(e.inicio)}</span>`:''}</div><h3>${link(e.titulo,'https://clinicaltrials.gov/study/'+encodeURIComponent(e.nct))}</h3><p class="ctm">${[e.patrocinador,e.n?Number(e.n).toLocaleString('es-ES')+' pacientes':'',(e.intervenciones||[]).join(', ')].filter(Boolean).map(esc).join(' · ')}</p><p class="ctm">${esc(e.nct)}${e._enf?' · '+esc(e._enf):''}</p></article>`;
 function ctAll(){return CT?CT.enfermedades.flatMap(d=>(d.estudios||[]).map(e=>Object.assign({_enf:d.nombre},e))):[]}
 function ctLocal(q){const k=norm(q);return ctAll().filter(e=>norm([e._enf,e.titulo,(e.condiciones||[]).join(' '),(e.intervenciones||[]).join(' '),e.patrocinador].join(' ')).includes(k))}
-async function ctSearch(q){ctq=q.trim();if(!ctq){CTL=null;render();return}
-  const d=CT&&CT.enfermedades.find(x=>norm(x.nombre)===norm(ctq)),term=d?d.q:ctq;CTL={st:'load'};render();
-  try{const u='https://clinicaltrials.gov/api/v2/studies?'+new URLSearchParams({'query.cond':term,aggFilters:'results:with',sort:'ResultsFirstPostDate:desc',pageSize:'15',fields:CTF});
-    const j=await fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()});CTL={st:'ok',r:(j.studies||[]).map(ctStudy)}}
-  catch(_){CTL={st:'local',r:ctLocal(ctq)}}
+const ctEnf=()=>ENF||(CT&&CT.enfermedades)||[];
+const ctN=t=>{const c=COND&&COND.find(x=>norm(x[0])===norm(t));return c?c[1]:null};
+const ctUrl=t=>'https://clinicaltrials.gov/search?cond='+encodeURIComponent(t);
+function ctSug(q){const k=norm(q.trim());if(k.length<2)return [];const out=[],seen=new Set(),add=(t,l,n)=>{if(out.length<8&&!seen.has(norm(t))){seen.add(norm(t));out.push([t,l,n])}};
+  ctEnf().filter(d=>norm(d.nombre).includes(k)).forEach(d=>add(d.q,d.nombre,null));
+  if(COND){COND.filter(c=>norm(c[0]).startsWith(k)).forEach(c=>add(c[0],'',c[1]));COND.filter(c=>norm(c[0]).includes(k)).forEach(c=>add(c[0],'',c[1]))}
+  return out}
+const ctSugHtml=q=>ctSug(q).map(([t,l,n])=>{n=n||ctN(t);return `<button type="button" data-ctp="${esc(t)}" data-ctl="${esc(l)}"><span>${esc(l||t)}${l&&norm(l)!==norm(t)?` <small>${esc(t)}</small>`:''}</span>${n?`<small>${n.toLocaleString('es-ES')}</small>`:''}</button>`}).join('');
+function ctPick(t,l){ctd=t;ctlab=l||'';ctq=l||t;cte='todos';ctLoad()}
+function ctSubmit(v){v=v.trim();if(!v){ctd='';ctq='';CTL=null;render();return}
+  const d=ctEnf().find(x=>norm(x.nombre)===norm(v)),c=COND&&COND.find(x=>norm(x[0])===norm(v));ctPick(d?d.q:c?c[0]:v,d?d.nombre:'')}
+async function ctLoad(){if(!ctd)return;const my=++ctseq;
+  if(!CFG.archivo){CTL={st:'off'};render();return}
+  CTL={st:'load'};render();
+  const e=CTE.find(x=>x[0]===cte)||CTE[0],p={'query.cond':ctd,countTotal:'true',pageSize:'20',fields:CTF};
+  if(e[2])p['filter.overallStatus']=e[2];if(cte==='res'){p.aggFilters='results:with';p.sort='ResultsFirstPostDate:desc'}
+  try{const j=await fetch('https://clinicaltrials.gov/api/v2/studies?'+new URLSearchParams(p)).then(r=>{if(!r.ok)throw 0;return r.json()});if(my!==ctseq)return;CTL={st:'ok',r:(j.studies||[]).map(ctStudy),total:j.totalCount||0}}
+  catch(_){if(my!==ctseq)return;CTL={st:'err'}}
   if(route==='ensayos')render()}
-function ctBlock(){let s=`<form class="ctf" data-ctform><input id="ctq" type="search" placeholder="Busca una enfermedad (p. ej. psoriasis)" value="${esc(ctq)}" autocomplete="off" enterkeyhint="search"><button type="submit">Buscar</button></form>`;
-  if(CT&&CT.enfermedades)s+=fbar('ctd','Enfermedad',[['todas','Todas']].concat(CT.enfermedades.map(d=>[d.id,d.nombre])),ctd);
-  let rows,tt;
-  if(ctq&&CTL){if(CTL.st==='load')return s+'<p class="empty">Buscando en ClinicalTrials.gov…</p>';rows=CTL.r;tt=`Resultados para «${esc(ctq)}»`+(CTL.st==='local'?' <small>(entre las enfermedades seguidas)</small>':'')}
-  else if(!CT)return s+`<p class="empty">${CFG.archivo?'Cargando ensayos de ClinicalTrials.gov…':'El buscador de ClinicalTrials.gov funciona en la app del móvil.'}</p>`;
-  else if(ctd!=='todas'){const d=CT.enfermedades.find(x=>x.id===ctd);rows=(d?d.estudios:[]).map(e=>Object.assign({_enf:d.nombre},e));tt=esc(d?d.nombre:'')}
-  else{rows=ctAll().sort((a,b)=>String(b.resultados).localeCompare(String(a.resultados))).slice(0,12);tt='Últimos resultados publicados'}
-  return s+`<h2>${tt}</h2>`+(rows.length?rows.map(ctCard).join(''):'<p class="empty">Sin ensayos con resultados para esta búsqueda.</p>')+`<p class="note">Fuente: ClinicalTrials.gov${CT?' · actualizado '+esc(new Date(CT.actualizado).toLocaleDateString('es-ES',{day:'numeric',month:'short'})):''}. Ensayos de fase 2 a 4 con resultados publicados en el último año.</p>`}
+function ctPanel(){if(!COND&&!ctEnf().length)return '';
+  const L=COND?[...new Set(COND.map(c=>{const x=norm(c[0]).charAt(0).toUpperCase();return /[A-Z]/.test(x)?x:'#'}))].sort():[];
+  const opts=[['','Destacadas']].concat(L.map(x=>[x,x]));
+  let list;if(!ctaz)list=ctEnf().map(d=>`<button type="button" data-ctp="${esc(d.q)}" data-ctl="${esc(d.nombre)}">${esc(d.nombre)}</button>`).join('');
+  else list=COND.filter(c=>{const x=norm(c[0]).charAt(0).toUpperCase();return ctaz==='#'?!/[A-Z]/.test(x):x===ctaz}).sort((a,b)=>a[0].localeCompare(b[0])).map(c=>`<button type="button" data-ctp="${esc(c[0])}">${esc(c[0])}<span class="ctn">${c[1].toLocaleString('es-ES')}</span></button>`).join('');
+  return fbar('ctaz',COND?`Todas las enfermedades con ensayos (${COND.length.toLocaleString('es-ES')})`:'Enfermedades',opts,ctaz,`<div class="chips wrap ctlist">${list}</div>`)}
+function ctBlock(){let s=`<form class="ctf" data-ctform><input id="ctq" type="search" placeholder="Busca una enfermedad (p. ej. psoriasis)" value="${esc(ctq)}" autocomplete="off" enterkeyhint="search"><button type="submit">Buscar</button></form><div id="ctsug" class="ctsug"></div>`+ctPanel();
+  if(ctd){const nm=ctlab||ctd,n=ctN(ctd);
+    s+=`<h2>${esc(nm)} <button type="button" class="ctx" data-ctx aria-label="Quitar">✕</button></h2><div class="chips wrap">${CTE.map(([k,t])=>`<button type="button" data-cte="${k}" aria-pressed="${cte===k}">${t}</button>`).join('')}</div>`;
+    if(!CTL||CTL.st==='load')return s+'<p class="empty">Buscando en ClinicalTrials.gov…</p>';
+    if(CTL.st==='ok')return s+`<p class="note">${CTL.total.toLocaleString('es-ES')} ensayo${CTL.total===1?'':'s'}${cte==='res'?' con resultados, los más recientes primero':', los más relevantes primero'}.</p>`+(CTL.r.length?CTL.r.map(ctCard).join(''):'<p class="empty">Ningún ensayo en esta situación.</p>')+(CTL.total>CTL.r.length?`<p class="note">${link('Ver los '+CTL.total.toLocaleString('es-ES')+' en ClinicalTrials.gov',ctUrl(ctd))}</p>`:'');
+    const loc=ctLocal(ctd).concat(ctlab?ctLocal(ctlab):[]).filter((e,i,a)=>a.findIndex(x=>x.nct===e.nct)===i);
+    return s+`<p class="note">${n?n.toLocaleString('es-ES')+' ensayos registrados. ':''}${CTL.st==='off'?'La consulta en directo funciona en la app del móvil':'No se ha podido consultar ClinicalTrials.gov ahora'}: ${link('ver en ClinicalTrials.gov',ctUrl(ctd))}.</p>`+loc.map(ctCard).join('')}
+  if(!CT)return s+`<p class="empty">${CFG.archivo?'Cargando ensayos de ClinicalTrials.gov…':'Elige una enfermedad para ver sus ensayos en ClinicalTrials.gov.'}</p>`;
+  const rows=ctAll().sort((a,b)=>String(b.resultados).localeCompare(String(a.resultados))).slice(0,12);
+  return s+`<h2>Últimos resultados publicados</h2>`+rows.map(ctCard).join('')+`<p class="note">Fuente: ClinicalTrials.gov · actualizado ${esc(new Date(CT.actualizado).toLocaleDateString('es-ES',{day:'numeric',month:'short'}))}. Ensayos de fase 2 a 4 con resultados publicados en el último año, de las enfermedades destacadas.</p>`}
 V.ensayos=()=>{const E=data.ensayos||{};return head('ensayos')+ctBlock()+`<h2>Destacados de la edición</h2>`+((E.resultados||[]).map(trial).join('')||'<p class="empty">Sin resultados relevantes hoy.</p>')+`<h2>Nuevos ensayos con nuevos productos</h2>`+((E.nuevos||[]).map(trial).join('')||'<p class="empty">Sin nuevos ensayos destacados hoy.</p>')};
 V.regulacion=()=>{
   const A=(data.actualidad||[]).filter(n=>n.tema==='acceso'),R=(data.actualidad||[]).filter(n=>n.tema!=='acceso'&&(n.tema==='regulacion'||n.tipo==='norma'));
@@ -931,20 +933,28 @@ function alertHits(){const t0=iso(today()),A=getA();if(!A.length||!data)return [
     if(a.tipo==='fecha'&&a.fecha){const d=days(a.fecha);if(d>=0&&d<=7)h.push({t:(d===0?'Hoy':d===1?'Mañana':`En ${d} días`)+` (${fmtd(a.fecha)}): ${a.nota||''}`})}
     const seen=new Set();return {a,hits:h.filter(x=>!seen.has(x.t)&&seen.add(x.t))}})}
 const alabel=a=>a.tipo==='fecha'?`${fmtd(a.fecha)} · ${a.nota||''}`:a.tipo==='precio'?`${a.valor} · ±${a.umbral||3} %`:a.valor;
-function alertRow({a,hits},del){return `<div class="al"><span class="ai${hits.length?' on':''}">${AIC[a.tipo]||IC.alertas}</span><div><b>${esc(alabel(a))}</b><small>${esc(AT[a.tipo][0])}${hits.length?` · ${hits.length} coincidencia${hits.length===1?'':'s'}`:' · sin coincidencias hoy'}</small>${hits.length?`<ul>${hits.slice(0,5).map(x=>`<li>${x.go?`<a href="#${x.go}" data-go="${x.go}">${esc(x.t)}</a>`:x.url?link(x.t,x.url):esc(x.t)}</li>`).join('')}</ul>`:''}</div>${del?`<button class="x" type="button" data-adel="${esc(a.id)}" aria-label="Borrar alerta">×</button>`:''}</div>`}
-V.alertas=()=>{const H=alertHits();
+function alertRow({a,hits},del){return `<div class="al"><span class="ai${hits.length?' on':''}">${AIC[a.tipo]||IC.alertas}</span><div><b>${esc(alabel(a))}</b><small>${esc(AT[a.tipo][0])}${hits.length?` · ${hits.length} coincidencia${hits.length===1?'':'s'}`:' · sin coincidencias hoy'}</small>${hits.length?`<ul>${hits.slice(0,5).map(x=>`<li${a.id&&!AVIS.has(hkey(a,x))?' class="nw"':''}>${x.go?`<a href="#${x.go}" data-go="${x.go}">${esc(x.t)}</a>`:x.url?link(x.t,x.url):esc(x.t)}</li>`).join('')}</ul>`:''}</div>${del?`<button class="x" type="button" data-adel="${esc(a.id)}" aria-label="Borrar alerta">×</button>`:''}</div>`}
+V.alertas=()=>{const H=alertHits();AVIS=getV();
   return head('alertas','Te avisa dentro de la app cuando una noticia, fecha, resultado o movimiento en bolsa coincide con lo que sigues.')+`
 <div class="card frm"><div class="chips" style="padding:0">${Object.keys(AT).map(k=>`<button type="button" data-atipo="${k}" aria-pressed="${atipo===k}">${esc(AT[k][0])}</button>`).join('')}</div>
 ${atipo==='fecha'?`<div class="row"><input id="afecha" type="date" value="${iso(today())}"><input id="avalor" placeholder="${esc(AT.fecha[1])}"></div>`:atipo==='precio'?`<div class="row"><input id="avalor" placeholder="${esc(AT.precio[1])}"><input id="aumbral" type="number" min="1" max="30" step="0.5" value="3" aria-label="Umbral en %"></div>`:`<input id="avalor" placeholder="${esc(AT[atipo][1])}">`}
 <button class="btn" type="button" id="aadd">Añadir alerta</button></div>
 <h2>Tus alertas</h2>${H.length?`<div class="card">${H.sort((x,y)=>y.hits.length-x.hits.length).map(x=>alertRow(x,true)).join('')}</div>`:'<p class="empty">Aún no tienes alertas.</p>'}
 <p class="note">Las alertas se guardan en este dispositivo y se comprueban cada vez que abres la app o deslizas hacia abajo para actualizar. Las de resultados usan las fechas de presentación de resultados publicadas por las compañías (Catalizadores).</p>`};
-function refreshBadge(){const n=alertHits().filter(a=>a.hits.length).length,b=document.getElementById('abadge');if(b){b.hidden=!n;b.textContent=n}}
+const hkey=(a,x)=>a.id+'|'+x.t;
+const getV=()=>{try{return new Set(JSON.parse(localStorage.getItem('pd-alertas-vistas')||'[]'))}catch(_){return new Set()}};
+let AVIS=getV();
+function refreshBadge(){const H=alertHits(),b=document.getElementById('abadge');
+  if(route==='alertas'){const k=H.flatMap(({a,hits})=>hits.map(x=>hkey(a,x)));try{localStorage.setItem('pd-alertas-vistas',JSON.stringify(k))}catch(_){}}
+  const vis=getV(),n=route==='alertas'?0:H.reduce((t,{a,hits})=>t+hits.filter(x=>!vis.has(hkey(a,x))).length,0);
+  if(b){b.hidden=!n;b.textContent=n>99?'99+':n}
+  const bt=b&&b.closest('button');if(bt)bt.setAttribute('aria-label',n?`Mis alertas: ${n} novedad${n===1?'':'es'}`:'Mis alertas')}
 const foot=()=>`<div class="foot">${data.fuentes?`<p>${esc(data.fuentes)}</p>`:''}${data.actualizado?`<p>Actualizado: ${esc(data.actualizado)} (hora de Madrid).</p>`:''}</div>`;
-function menu(){$('#menulist').innerHTML=MENU.map(([g,its])=>`<div class="grp"><p>${esc(g)}</p>${its.map(([k,t])=>`<a href="#${k}" data-go="${k}" ${route===k||(k==='pipeline'&&route.startsWith('area-'))?'aria-current="page"':''}>${IC[k]}<span>${esc(t)}</span>${CHEV}</a>`).join('')}</div>`).join('')}
+function menu(){$('#menulist').innerHTML=MENU.map(([g,its])=>`<div class="grp"><p>${esc(g)}</p>${its.map(([k,t])=>`<a href="#${k}" data-go="${k}" ${route===k?'aria-current="page"':''}>${IC[k]}<span>${esc(t)}</span>${CHEV}</a>`).join('')}</div>`).join('')}
 const openMenu=()=>{menu();document.body.classList.add('menu');$('#drawer').setAttribute('aria-hidden','false')};
 const closeMenu=()=>{document.body.classList.remove('menu');$('#drawer').setAttribute('aria-hidden','true')};
-const valid=r=>!!V[r]||(r.startsWith('area-')&&!!AREAS[r.slice(5)]);
+const valid=r=>!!V[r];
+const alias=r=>r==='patentes'||String(r).startsWith('area-')?'pipeline':r;
 
 async function render(){
   if(!data){$('#main').innerHTML='<p class="empty">No hay edición disponible.</p>';return}
@@ -952,13 +962,13 @@ async function render(){
   $('#when').textContent=f?`${(data.etiqueta||'').slice(0,3)} ${+f[3]} ${MES[+f[2]-1]}${/cierre/i.test(data.tipo||'')?' · cierre':''}`:'';
   document.querySelectorAll('.tabbar [data-go]').forEach(b=>b.removeAttribute('aria-current'));
   const tb=document.querySelector(`.tabbar [data-go="${route}"]`);if(tb)tb.setAttribute('aria-current','page');
-  const h=route.startsWith('area-')?areaView(route.slice(5)):await V[route]();
+  const h=await V[route]();
   $('#main').innerHTML=h+foot();
   if(route==='buscar')drawSearch();
   refreshBadge();
   if(route==='avisos'&&window.pdPush&&CFG.archivo)window.pdPush(document.getElementById('avisosbox'));
 }
-function go(r){route=valid(r)?r:'hoy';setHash(route);closeMenu();render();scrollTo(0,0)}
+function go(r){r=alias(r);route=valid(r)?r:'hoy';setHash(route);closeMenu();render();scrollTo(0,0)}
 document.addEventListener('click',e=>{
   const g=e.target.closest('[data-go]');if(g){e.preventDefault();go(g.dataset.go);return}
   const fo=e.target.closest('[data-fopen]');if(fo){fopen=fopen===fo.dataset.fopen?'':fo.dataset.fopen;render();return}
@@ -969,7 +979,10 @@ document.addEventListener('click',e=>{
   const kw=e.target.closest('[data-kw]');if(kw){skw=skw===kw.dataset.kw?'':kw.dataset.kw;if(route!=='buscar'){sq='';go('buscar')}else drawSearch();return}
   const pg=e.target.closest('[data-pcg]');if(pg){pcg=pg.dataset.pcg;render();return}
   const im=e.target.closest('[data-imp]');if(im){gimp=im.dataset.imp;fopen='';render();return}
-  const cd=e.target.closest('[data-ctd]');if(cd){ctd=cd.dataset.ctd;ctq='';CTL=null;fopen='';render();return}
+  const cp=e.target.closest('[data-ctp]');if(cp){fopen='';ctPick(cp.dataset.ctp,cp.dataset.ctl);return}
+  const cz=e.target.closest('[data-ctaz]');if(cz){ctaz=cz.dataset.ctaz;render();return}
+  const ce=e.target.closest('[data-cte]');if(ce){cte=ce.dataset.cte;ctLoad();return}
+  const cx=e.target.closest('[data-ctx]');if(cx){ctd='';ctlab='';ctq='';CTL=null;render();return}
   const mt=e.target.closest('[data-mt]');if(mt){mtab=mt.dataset.mt;render();return}
   const cm=e.target.closest('[data-cmp]');if(cm){const t=cm.dataset.cmp;CMP=CMP.includes(t)?CMP.filter(x=>x!==t):CMP.concat(t).slice(-4);render();return}
   const tk=e.target.closest('[data-tk]');if(tk&&!e.target.closest('a')){openSheet(tk.dataset.tk);return}
@@ -1033,12 +1046,13 @@ async function refresh(){
 $('#closemenu').addEventListener('click',closeMenu);$('#scrim').addEventListener('click',closeMenu);
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();closeSheet()}if(e.key==='Enter'){const t=e.target.closest&&e.target.closest('[data-tk]');if(t)openSheet(t.dataset.tk)}});
 {const sc=document.createElement('div');sc.id='shscrim';sc.className='shscrim';const sh=document.createElement('div');sh.id='sheet';sh.className='sheet';document.body.append(sc,sh)}
-document.addEventListener('submit',e=>{const f=e.target.closest&&e.target.closest('[data-ctform]');if(f){e.preventDefault();const i=f.querySelector('input');ctSearch(i.value);i.blur()}});
-document.addEventListener('input',e=>{if(e.target.id==='sq'){sq=e.target.value;clearTimeout(window.__sqt);window.__sqt=setTimeout(drawSearch,180)}});
+document.addEventListener('submit',e=>{const f=e.target.closest&&e.target.closest('[data-ctform]');if(f){e.preventDefault();const i=f.querySelector('input');ctSubmit(i.value);i.blur()}});
+document.addEventListener('input',e=>{if(e.target.id==='ctq'){ctq=e.target.value;const b=document.getElementById('ctsug');if(b)b.innerHTML=ctSugHtml(ctq);return}if(e.target.id==='sq'){sq=e.target.value;clearTimeout(window.__sqt);window.__sqt=setTimeout(drawSearch,180)}});
 window.addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(k!==route&&valid(k)){route=k;render()}});
 
-const h0=location.hash.slice(1);if(valid(h0))route=h0;
+const h0=alias(location.hash.slice(1));if(valid(h0)){route=h0;if(h0!==location.hash.slice(1))setHash(h0)}
 const qd=new URLSearchParams(location.search).get('d');
+if(CFG.archivo&&!COND){fetch('data/condiciones.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.c){COND=j.c;if(route==='ensayos')render()}}).catch(()=>{})}
 if(CFG.archivo){fetch('data/ensayos_ct.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.enfermedades){CT=j;if(route==='ensayos')render()}}).catch(()=>{})}
 if(CFG.archivo&&!qd){fetch('data/mercados.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.pharma){LIVE=j;if(route==='mercados'||route==='hoy')render()}}).catch(()=>{})}
 if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
@@ -1049,7 +1063,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-08T19:28:19+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-08T19:40:49+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
