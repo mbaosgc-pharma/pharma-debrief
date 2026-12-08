@@ -1,0 +1,14 @@
+name: probe
+on:
+  push:
+    branches: [probe-ctgov]
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          A="https://clinicaltrials.gov/api/v2/studies?fields=NCTId,BriefTitle,Condition,LeadSponsorName,Phase,OverallStatus,ResultsFirstPostDate,StartDate,EnrollmentCount,InterventionName&pageSize=20&countTotal=true"
+          for q in "" "&filter.overallStatus=RECRUITING,NOT_YET_RECRUITING,ENROLLING_BY_INVITATION" "&filter.overallStatus=ACTIVE_NOT_RECRUITING" "&filter.overallStatus=COMPLETED" "&filter.overallStatus=TERMINATED,WITHDRAWN,SUSPENDED" "&aggFilters=results:with&sort=ResultsFirstPostDate:desc"; do
+            curl -s "$A&query.cond=Psoriasis$q" | python3 -c "import json,sys;d=json.load(sys.stdin);print('R',d.get('totalCount'),len(d.get('studies',[])),d.get('message',''))"
+          done
+          sleep 60; curl -s -o /dev/null -w "P %{http_code}\n" https://mbaosgc-pharma.github.io/pharma-debrief/data/condiciones.json
