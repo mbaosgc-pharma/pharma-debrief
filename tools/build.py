@@ -66,7 +66,7 @@ BUILD = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds
 TAIL = """<script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="%s";
+  const BUILD="%s";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
@@ -158,7 +158,10 @@ def page(github):
     out = tpl.replace("/*EDICION*/null", js(ed)).replace("/*PIPELINE*/null", js(pipe))
     out = out.replace("/*CATALIZADORES*/null", js(cat)).replace("/*PATENTES*/null", js(pat))
     out = out.replace("/*ACUERDOS*/null", js(mna)).replace("/*RADAR*/null", js(radar))
-    out = out.replace('/*CONFIG*/{"archivo":false}', js({"archivo": github}))
+    out = out.replace('/*CONFIG*/{"archivo":false}', js({"archivo": github, "base": "" if github else "https://mbaosgc-pharma.github.io/pharma-debrief/"}))
+    li = root / "icons" / "logos" / "index.json"
+    logos = {k: {"file": v["file"]} for k, v in json.loads(li.read_text(encoding="utf-8")).items()} if li.exists() else {}
+    out = out.replace("/*LOGOS*/null", js(logos))
     if github:
         out = out.replace('<meta name="viewport" content="width=device-width, initial-scale=1">\n<!--HEAD-->', HEAD)
         out = out.replace("<!--PUSH-->", PUSH).replace("<!--TAIL-->", TAIL)

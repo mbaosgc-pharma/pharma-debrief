@@ -5,6 +5,7 @@ on:
     - cron: "35 13,14 * * 1-5"  # apertura de Wall Street
     - cron: "40 15,16 * * 1-5"  # cierre de Europa
     - cron: "10 20,21 * * 1-5"  # cierre de Wall Street
+    - cron: "20,50 8-20 * * 1-5" # cada 30 min en sesión, para refrescar desde la app al deslizar
   workflow_dispatch:
 permissions:
   contents: write

@@ -72,7 +72,14 @@
      "url": "https://www.gurufocus.com/news/9243506/cogent-biosciences-cogt-shares-slide-as-fda-likely-delays-bezuclastinib-decision"
     }
    ],
-   "tema": "seguridad"
+   "tema": "seguridad",
+   "keywords": [
+    "FDA",
+    "REMS",
+    "Seguridad hepática",
+    "Cogent",
+    "Mastocitosis"
+   ]
   },
   {
    "id": "n2",
@@ -96,7 +103,14 @@
     "CAR-T y terapia celular",
     "Edición génica (CRISPR)"
    ],
-   "tema": "corporativo"
+   "tema": "corporativo",
+   "keywords": [
+    "Eli Lilly",
+    "Obesidad",
+    "Recompra de acciones",
+    "Dividendo",
+    "Innovation Day"
+   ]
   },
   {
    "id": "n3",
@@ -112,7 +126,13 @@
     "Anomalías en los controles ambientales durante la fabricación",
     "No afecta a todas las vacunas de alergia, solo a los lotes señalados"
    ],
-   "tema": "seguridad"
+   "tema": "seguridad",
+   "keywords": [
+    "AEMPS",
+    "Retirada de lotes",
+    "Vacunas",
+    "Alergia"
+   ]
   },
   {
    "id": "n4",
@@ -128,7 +148,13 @@
     "Recomendación provisional: no usar sevoflurano ni otros halogenados en portadores confirmados",
     "Evaluación europea en el PRAC, que se ampliará al resto de halogenados"
    ],
-   "tema": "seguridad"
+   "tema": "seguridad",
+   "keywords": [
+    "AEMPS",
+    "Alerta de seguridad",
+    "Sevoflurano",
+    "Anestesia"
+   ]
   },
   {
    "id": "n5",
@@ -143,7 +169,12 @@
     "Los neonatólogos españoles ya ven indicios, aún esporádicos",
     "Sin vitamina K hay riesgo de hemorragias graves, incluso intracraneales"
    ],
-   "tema": "regulacion"
+   "tema": "regulacion",
+   "keywords": [
+    "Vitamina K",
+    "Neonatos",
+    "Salud pública"
+   ]
   },
   {
    "ambito": "internacional",
@@ -157,7 +188,14 @@
     "Unos 130 puestos afectados",
     "Replimune también recorta: se quedará con el 40 % de su plantilla"
    ],
-   "tema": "corporativo"
+   "tema": "corporativo",
+   "keywords": [
+    "Novartis",
+    "Empleo",
+    "Fabricación",
+    "Biológicos",
+    "Suiza"
+   ]
   },
   {
    "ambito": "estatal",
@@ -169,6 +207,12 @@
    "puntos": [
     "Nueve farmacéuticos hospitalarios cubren el 61.º Midyear Clinical Meeting de la ASHP",
     "18.ª edición de los 'Highlights del ASHP Midyear' para los hospitales españoles"
+   ],
+   "keywords": [
+    "SEFH",
+    "Farmacia hospitalaria",
+    "ASHP",
+    "Congreso"
    ]
   }
  ],
@@ -308,7 +352,14 @@
    "areas": [
     "oncologia"
    ],
-   "tema": "regulacion"
+   "tema": "regulacion",
+   "keywords": [
+    "FDA",
+    "Aprobación",
+    "Tirabrutinib",
+    "Linfoma",
+    "SNC"
+   ]
   }
  ],
  "mercados": {
@@ -540,6 +591,13 @@
     ],
     "tecnologias": [
      "Biespecíficos"
+    ],
+    "keywords": [
+     "Elranatamab",
+     "Pfizer",
+     "Mieloma múltiple",
+     "Biespecíficos",
+     "ASH"
     ]
    },
    {
@@ -561,6 +619,13 @@
     ],
     "tecnologias": [
      "Biespecíficos"
+    ],
+    "keywords": [
+     "Mosunetuzumab",
+     "Roche",
+     "Linfoma folicular",
+     "Biespecíficos",
+     "ASH"
     ]
    },
    {
@@ -581,6 +646,13 @@
     ],
     "tecnologias": [
      "ADC"
+    ],
+    "keywords": [
+     "ADC",
+     "Nectina-4",
+     "Mabwell",
+     "Cáncer urotelial",
+     "Cáncer de cérvix"
     ]
    },
    {
@@ -595,7 +667,13 @@
      "Cumple el objetivo principal: −90 % de heparán sulfato en LCR a 49 semanas",
      "Bien tolerado; solicitud de aprobación acelerada a la FDA en 2027"
     ],
-    "significa": "Competirá con Fayuvi (Ultragenyx), el primer tratamiento aprobado para Sanfilippo."
+    "significa": "Competirá con Fayuvi (Ultragenyx), el primer tratamiento aprobado para Sanfilippo.",
+    "keywords": [
+     "Denali",
+     "Sanfilippo",
+     "Enfermedades raras",
+     "Zafinofusp alfa"
+    ]
    },
    {
     "area": "Hematología",
@@ -609,6 +687,12 @@
      "HIBISCUS: 385 pacientes de 12 a 65 años; late-breaker del ASH",
      "Tasa anual de crisis: razón 0,73; respuesta de hemoglobina 48,7 % frente a 7,2 %",
      "La fatiga no mejora de forma significativa"
+    ],
+    "keywords": [
+     "Etavopivat",
+     "Anemia falciforme",
+     "Novo Nordisk",
+     "Enfermedades raras"
     ]
    },
    {
@@ -623,6 +707,12 @@
      "APOLLO: 183 pacientes con protoporfiria eritropoyética o ligada al X",
      "+12,2 horas mensuales sin dolor fototóxico; −41 % de protoporfirina",
      "Mareo, el efecto adverso más frecuente (49,5 %)"
+    ],
+    "keywords": [
+     "Disc Medicine",
+     "Bitopertina",
+     "Protoporfiria",
+     "Enfermedades raras"
     ]
    }
   ],
@@ -641,7 +731,12 @@
     "Sería la segunda subida del año; 52 de 93 ven otra en el T1 2027",
     "Decisión y proyecciones el miércoles 9 a las 20:00 (hora de Madrid)"
    ],
-   "efecto": "Tipos más altos castigan sobre todo a las biotech sin beneficios; las grandes farmacéuticas resisten mejor."
+   "efecto": "Tipos más altos castigan sobre todo a las biotech sin beneficios; las grandes farmacéuticas resisten mejor.",
+   "keywords": [
+    "Fed",
+    "Tipos de interés",
+    "Macro"
+   ]
   },
   {
    "titulo": "Wall Street cae por segundo día por la presión sobre los chips; la salud sube en diciembre",
@@ -654,7 +749,12 @@
     "S&P 500 −1,02 % y Nasdaq −1,49 % el lunes",
     "En diciembre, el índice de salud del S&P 500 sube un 2,5 % y el S&P 500 cae un 2,5 %"
    ],
-   "efecto": "La rotación hacia valores defensivos favorece a las grandes farmacéuticas."
+   "efecto": "La rotación hacia valores defensivos favorece a las grandes farmacéuticas.",
+   "keywords": [
+    "Wall Street",
+    "Bolsa",
+    "Sector salud"
+   ]
   },
   {
    "titulo": "Diciembre llega cargado de riesgos: Oriente Medio, inflación, aranceles y el caso Nvidia",
@@ -667,6 +767,12 @@
    "puntos": [
     "Riesgos del mes: guerra en Oriente Medio, inflación, caso Nvidia y vuelta de los aranceles",
     "Sube la volatilidad en acciones y bonos"
+   ],
+   "keywords": [
+    "Oriente Medio",
+    "Inflación",
+    "Aranceles",
+    "Riesgos"
    ]
   },
   {
@@ -680,6 +786,12 @@
    "puntos": [
     "IPC de noviembre en EE. UU. el jueves 10, tras la Fed",
     "Marcará las expectativas de tipos para inicios de 2027"
+   ],
+   "keywords": [
+    "IPC",
+    "Inflación",
+    "EE. UU.",
+    "Macro"
    ]
   },
   {
@@ -693,6 +805,12 @@
    "puntos": [
     "EE. UU. aplica un 100 % de arancel a los fármacos con patente importados",
     "Exentas las compañías con acuerdo de precios MFN y fabricación en EE. UU."
+   ],
+   "keywords": [
+    "Aranceles",
+    "MFN",
+    "Precios",
+    "EE. UU."
    ]
   }
  ],

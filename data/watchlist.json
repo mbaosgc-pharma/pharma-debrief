@@ -1,21 +1,126 @@
 {
  "pharma": [
-  {"nombre": "Eli Lilly", "ticker": "LLY", "yahoo": "LLY", "stooq": "lly.us", "producto": "Obesidad y diabetes"},
-  {"nombre": "Johnson & Johnson", "ticker": "JNJ", "yahoo": "JNJ", "stooq": "jnj.us", "producto": "Oncología e inmunología"},
-  {"nombre": "AbbVie", "ticker": "ABBV", "yahoo": "ABBV", "stooq": "abbv.us", "producto": "Skyrizi, Rinvoq"},
-  {"nombre": "Roche", "ticker": "RHHBY", "yahoo": "RHHBY", "stooq": "rhhby.us", "producto": "Oncología y diagnóstico"},
-  {"nombre": "Merck & Co.", "ticker": "MRK", "yahoo": "MRK", "stooq": "mrk.us", "producto": "Keytruda"},
-  {"nombre": "AstraZeneca", "ticker": "AZN", "yahoo": "AZN", "stooq": "azn.us", "producto": "Oncología, ADC"},
-  {"nombre": "Novartis", "ticker": "NVS", "yahoo": "NVS", "stooq": "nvs.us", "producto": "Radioligandos"},
-  {"nombre": "Novo Nordisk", "ticker": "NVO", "yahoo": "NVO", "stooq": "nvo.us", "producto": "Semaglutida, CagriSema"},
-  {"nombre": "Pfizer", "ticker": "PFE", "yahoo": "PFE", "stooq": "pfe.us", "producto": "Oncología, vacunas"},
-  {"nombre": "Sanofi", "ticker": "SNY", "yahoo": "SNY", "stooq": "sny.us", "producto": "Dupixent"}
+  {
+   "nombre": "Eli Lilly",
+   "ticker": "LLY",
+   "yahoo": "LLY",
+   "stooq": "lly.us",
+   "producto": "Obesidad y diabetes",
+   "logo": "lilly"
+  },
+  {
+   "nombre": "Johnson & Johnson",
+   "ticker": "JNJ",
+   "yahoo": "JNJ",
+   "stooq": "jnj.us",
+   "producto": "Oncología e inmunología",
+   "logo": "jnj"
+  },
+  {
+   "nombre": "AbbVie",
+   "ticker": "ABBV",
+   "yahoo": "ABBV",
+   "stooq": "abbv.us",
+   "producto": "Skyrizi, Rinvoq",
+   "logo": "abbvie"
+  },
+  {
+   "nombre": "Roche",
+   "ticker": "RHHBY",
+   "yahoo": "RHHBY",
+   "stooq": "rhhby.us",
+   "producto": "Oncología y diagnóstico",
+   "logo": "roche"
+  },
+  {
+   "nombre": "Merck & Co.",
+   "ticker": "MRK",
+   "yahoo": "MRK",
+   "stooq": "mrk.us",
+   "producto": "Keytruda",
+   "logo": "merck"
+  },
+  {
+   "nombre": "AstraZeneca",
+   "ticker": "AZN",
+   "yahoo": "AZN",
+   "stooq": "azn.us",
+   "producto": "Oncología, ADC",
+   "logo": "astrazeneca"
+  },
+  {
+   "nombre": "Novartis",
+   "ticker": "NVS",
+   "yahoo": "NVS",
+   "stooq": "nvs.us",
+   "producto": "Radioligandos",
+   "logo": "novartis"
+  },
+  {
+   "nombre": "Novo Nordisk",
+   "ticker": "NVO",
+   "yahoo": "NVO",
+   "stooq": "nvo.us",
+   "producto": "Semaglutida, CagriSema",
+   "logo": "novo"
+  },
+  {
+   "nombre": "Pfizer",
+   "ticker": "PFE",
+   "yahoo": "PFE",
+   "stooq": "pfe.us",
+   "producto": "Oncología, vacunas",
+   "logo": "pfizer"
+  },
+  {
+   "nombre": "Sanofi",
+   "ticker": "SNY",
+   "yahoo": "SNY",
+   "stooq": "sny.us",
+   "producto": "Dupixent",
+   "logo": "sanofi"
+  }
  ],
  "biotech": [
-  {"nombre": "Amgen", "ticker": "AMGN", "yahoo": "AMGN", "stooq": "amgn.us", "producto": "MariTide (obesidad)"},
-  {"nombre": "Gilead", "ticker": "GILD", "yahoo": "GILD", "stooq": "gild.us", "producto": "Lenacapavir, anito-cel"},
-  {"nombre": "Vertex", "ticker": "VRTX", "yahoo": "VRTX", "stooq": "vrtx.us", "producto": "Dolor no opioide, renal"},
-  {"nombre": "Regeneron", "ticker": "REGN", "yahoo": "REGN", "stooq": "regn.us", "producto": "Dupixent, oncología"},
-  {"nombre": "argenx", "ticker": "ARGX", "yahoo": "ARGX", "stooq": "argx.us", "producto": "Vyvgart (FcRn)"}
+  {
+   "nombre": "Amgen",
+   "ticker": "AMGN",
+   "yahoo": "AMGN",
+   "stooq": "amgn.us",
+   "producto": "MariTide (obesidad)",
+   "logo": "amgen"
+  },
+  {
+   "nombre": "Gilead",
+   "ticker": "GILD",
+   "yahoo": "GILD",
+   "stooq": "gild.us",
+   "producto": "Lenacapavir, anito-cel",
+   "logo": "gilead"
+  },
+  {
+   "nombre": "Vertex",
+   "ticker": "VRTX",
+   "yahoo": "VRTX",
+   "stooq": "vrtx.us",
+   "producto": "Dolor no opioide, renal",
+   "logo": "vertex"
+  },
+  {
+   "nombre": "Regeneron",
+   "ticker": "REGN",
+   "yahoo": "REGN",
+   "stooq": "regn.us",
+   "producto": "Dupixent, oncología",
+   "logo": "regeneron"
+  },
+  {
+   "nombre": "argenx",
+   "ticker": "ARGX",
+   "yahoo": "ARGX",
+   "stooq": "argx.us",
+   "producto": "Vyvgart (FcRn)",
+   "logo": "argenx"
+  }
  ]
 }

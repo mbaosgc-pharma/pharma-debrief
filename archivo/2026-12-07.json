@@ -74,6 +74,14 @@
    ],
    "tecnologias": [
     "GLP-1 e incretinas"
+   ],
+   "keywords": [
+    "Retatrutida",
+    "Eli Lilly",
+    "Obesidad",
+    "Zepbound",
+    "GLP-1",
+    "Fase 3"
    ]
   },
   {
@@ -92,7 +100,13 @@
     "No frenan la autorización de la EMA, pero los países pueden volver a pedir los datos",
     "El HTACG lo revisa el 15 de diciembre"
    ],
-   "tema": "acceso"
+   "tema": "acceso",
+   "keywords": [
+    "JCA",
+    "HTA europea",
+    "Market Access",
+    "Evaluación"
+   ]
   },
   {
    "id": "e3",
@@ -121,7 +135,12 @@
     "+4 años de protección de datos por nueva indicación con beneficio considerable",
     "Declarar ayudas públicas a I+D en 30 días y límites a la hospitalidad en congresos"
    ],
-   "tema": "regulacion"
+   "tema": "regulacion",
+   "keywords": [
+    "Reforma farmacéutica UE",
+    "Farmacias",
+    "Regulación"
+   ]
   },
   {
    "id": "e4",
@@ -138,7 +157,12 @@
     "Sin quórum, la Agencia Estatal de Salud Pública no puede arrancar",
     "El trámite pasa previsiblemente al nuevo Gobierno; sin nueva convocatoria"
    ],
-   "tema": "regulacion"
+   "tema": "regulacion",
+   "keywords": [
+    "Agencia de Salud Pública",
+    "Ministerio de Sanidad",
+    "Regulación"
+   ]
   },
   {
    "ambito": "europeo",
@@ -159,7 +183,13 @@
     "Notificación de ciberincidentes en 24 horas vía Eudamed",
     "MedTech Europe la apoya, con ajustes"
    ],
-   "tema": "regulacion"
+   "tema": "regulacion",
+   "keywords": [
+    "Productos sanitarios",
+    "Diagnóstico in vitro",
+    "Parlamento Europeo",
+    "Regulación"
+   ]
   },
   {
    "ambito": "estatal",
@@ -174,7 +204,12 @@
     "Incorpora farmacogenómica e inteligencia artificial",
     "Obligatorio por completo desde el curso 2030-2031"
    ],
-   "tema": "regulacion"
+   "tema": "regulacion",
+   "keywords": [
+    "Universidad",
+    "Farmacogenómica",
+    "Inteligencia artificial"
+   ]
   },
   {
    "ambito": "estatal",
@@ -187,6 +222,10 @@
    "puntos": [
     "El BOE publica 82 aprobados en la oposición al Cuerpo de Farmacéuticos Titulares",
     "Pendientes del curso selectivo o prácticas para ser funcionarios"
+   ],
+   "keywords": [
+    "Farmacéuticos titulares",
+    "Oposiciones"
    ]
   },
   {
@@ -201,7 +240,12 @@
     "Objetivo europeo para España: −27 % frente a 2019 en 2030",
     "Los datos de 2025 apuntan a un descenso"
    ],
-   "tema": "regulacion"
+   "tema": "regulacion",
+   "keywords": [
+    "Castilla y León",
+    "Antibióticos",
+    "Resistencias"
+   ]
   },
   {
    "ambito": "estatal",
@@ -215,6 +259,11 @@
     "Visita del secretario de Estado de Industria a Hipra (Girona)",
     "6 centros, 109 vacunas en más de 100 países y unidad de CDMO desde 2025",
     "Uno de los 4 fabricantes de la red EU FAB de HERA"
+   ],
+   "keywords": [
+    "Hipra",
+    "Vacunas",
+    "Fabricación"
    ]
   },
   {
@@ -232,6 +281,12 @@
    ],
    "areas": [
     "oncologia"
+   ],
+   "keywords": [
+    "Oryzon",
+    "Iadademstat",
+    "Leucemia mieloide",
+    "Ensayos"
    ]
   },
   {
@@ -246,6 +301,11 @@
     "90.260 empleos en la industria productiva del medicamento (2T 2026): −20 % interanual",
     "Principios activos −40,7 %; especialidades −9,1 %",
     "Cataluña concentra el 49,6 % y Madrid el 23,1 %"
+   ],
+   "keywords": [
+    "Empleo",
+    "Industria farmacéutica española",
+    "Farmaindustria"
    ]
   },
   {
@@ -265,6 +325,12 @@
    ],
    "tecnologias": [
     "GLP-1 e incretinas"
+   ],
+   "keywords": [
+    "Mounjaro",
+    "Tirzepatida",
+    "Obesidad",
+    "Eli Lilly"
    ]
   },
   {
@@ -277,6 +343,11 @@
    "puntos": [
     "Plan de Farmaindustria: beneficios sociales (98 %), teletrabajo (89 %) y formación en IA (96 %)",
     "Los menores de 30 años, el 37,6 % de las contrataciones de 2025"
+   ],
+   "keywords": [
+    "Talento",
+    "Empleo",
+    "Industria farmacéutica española"
    ]
   },
   {
@@ -297,6 +368,13 @@
    ],
    "tecnologias": [
     "Biespecíficos"
+   ],
+   "keywords": [
+    "AbbVie",
+    "Genmab",
+    "Epcoritamab",
+    "Linfoma",
+    "Biespecíficos"
    ]
   },
   {
@@ -311,7 +389,13 @@
     "El jefe de I+D admite que Sanofi va 'por detrás' en cartera temprana",
     "La compra de Insmed no basta para compensar el vencimiento de Dupixent"
    ],
-   "tema": "corporativo"
+   "tema": "corporativo",
+   "keywords": [
+    "Sanofi",
+    "Patent cliff",
+    "Dupixent",
+    "Inversores"
+   ]
   },
   {
    "ambito": "internacional",
@@ -331,6 +415,11 @@
    ],
    "tecnologias": [
     "Terapia génica"
+   ],
+   "keywords": [
+    "Ultragenyx",
+    "Terapia génica",
+    "Startups"
    ]
   },
   {
@@ -346,7 +435,11 @@
     "Lleva el anti-PACAP bocunebart a fase 3 en migraña crónica (datos en 2028)",
     "Franquicia objetivo: 2.300 M$"
    ],
-   "tema": "corporativo"
+   "tema": "corporativo",
+   "keywords": [
+    "Lundbeck",
+    "Migraña"
+   ]
   },
   {
    "ambito": "estatal",
@@ -359,6 +452,11 @@
    "puntos": [
     "Defiende recuperar el liderazgo europeo en investigación biomédica",
     "Pide reducir la dependencia exterior en medicamentos (debate del Biotech Act)"
+   ],
+   "keywords": [
+    "Soberanía sanitaria",
+    "Unión Europea",
+    "Inteligencia artificial"
    ]
   }
  ],
@@ -452,6 +550,13 @@
    ],
    "areas": [
     "inmunologia"
+   ],
+   "keywords": [
+    "FDA",
+    "Aprobación",
+    "Gazyva",
+    "Roche",
+    "Lupus"
    ]
   },
   {
@@ -463,6 +568,14 @@
    "puntos": [
     "Sybdensi (biosimilar de Prolia) y Fidoncy (de Xgeva); Dr. Reddy's comercializa en EE. UU.",
     "Más presión sobre la franquicia de denosumab de Amgen"
+   ],
+   "keywords": [
+    "FDA",
+    "Biosimilares",
+    "Prolia",
+    "Xgeva",
+    "Alvotech",
+    "Amgen"
    ]
   }
  ],
@@ -679,6 +792,10 @@
      "Fase 3, 53 pacientes de 1 a 24 años (NMDP y CIBMTR); late-breaker del ASH",
      "Supervivencia libre de fallo al año: 87 % frente a 39 % (p<0,001)",
      "Supervivencia global igual (96 %); EICH aguda grado II-IV del 9 %"
+    ],
+    "keywords": [
+     "Anemia aplásica",
+     "Trasplante"
     ]
    },
    {
@@ -696,6 +813,11 @@
     ],
     "areas": [
      "inmunologia"
+    ],
+    "keywords": [
+     "Empasiprubart",
+     "argenx",
+     "Neuropatía motora multifocal"
     ]
    },
    {
@@ -713,6 +835,11 @@
     ],
     "areas": [
      "inmunologia"
+    ],
+    "keywords": [
+     "Litifilimab",
+     "Biogen",
+     "Lupus"
     ]
    },
    {
@@ -726,6 +853,10 @@
      "Bexicaserina (Lundbeck), ~370 pacientes con encefalopatías epilépticas",
      "Crisis motoras −47 % frente a −4 % con placebo a 15 semanas",
      "Solicitud a la FDA a mediados de 2027"
+    ],
+    "keywords": [
+     "Lundbeck",
+     "Epilepsia"
     ]
    }
   ],
@@ -742,6 +873,11 @@
     ],
     "areas": [
      "oncologia"
+    ],
+    "keywords": [
+     "CORE-1201",
+     "Cáncer urotelial",
+     "IND"
     ]
    },
    {
@@ -759,6 +895,11 @@
     ],
     "tecnologias": [
      "Terapia génica"
+    ],
+    "keywords": [
+     "Axovia",
+     "Terapia génica",
+     "Oftalmología"
     ]
    },
    {
@@ -776,6 +917,11 @@
     ],
     "tecnologias": [
      "ADC"
+    ],
+    "keywords": [
+     "Immunome",
+     "ADC",
+     "Primer paciente"
     ]
    },
    {
@@ -793,6 +939,11 @@
     ],
     "tecnologias": [
      "Terapia génica"
+    ],
+    "keywords": [
+     "GEMMABio",
+     "Terapia génica",
+     "AME"
     ]
    }
   ]
@@ -810,6 +961,11 @@
     "Última reunión de 2026 de la Fed: termina el 9 de diciembre",
     "El mercado descuenta una subida (tipos en el 3,75–4 %)",
     "Foco en las proyecciones y en Kevin Warsh por si anticipa más subidas en 2027"
+   ],
+   "keywords": [
+    "Fed",
+    "Tipos de interés",
+    "Macro"
    ]
   },
   {
@@ -823,6 +979,12 @@
    "puntos": [
     "Riesgos del mes: guerra en Oriente Medio, inflación, caso Nvidia y vuelta de los aranceles",
     "Sube la volatilidad en acciones y bonos"
+   ],
+   "keywords": [
+    "Oriente Medio",
+    "Inflación",
+    "Aranceles",
+    "Riesgos"
    ]
   },
   {
@@ -836,6 +998,12 @@
    "puntos": [
     "IPC de noviembre en EE. UU. el jueves 10, tras la Fed",
     "Marcará las expectativas de tipos para inicios de 2027"
+   ],
+   "keywords": [
+    "IPC",
+    "Inflación",
+    "EE. UU.",
+    "Macro"
    ]
   },
   {
@@ -849,6 +1017,12 @@
    "puntos": [
     "EE. UU. aplica un 100 % de arancel a los fármacos con patente importados",
     "Exentas las compañías con acuerdo de precios MFN y fabricación en EE. UU."
+   ],
+   "keywords": [
+    "Aranceles",
+    "MFN",
+    "Precios",
+    "EE. UU."
    ]
   }
  ],

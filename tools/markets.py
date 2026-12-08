@@ -52,7 +52,7 @@ for grupo in ["pharma", "biotech"]:
                 d = fn(sym); break
             except Exception as e:  # noqa: BLE001
                 print(f"{c['ticker']}: {fn.__name__} falló ({e})")
-        row = {"nombre": c["nombre"], "ticker": c["ticker"], "producto": c.get("producto", "")}
+        row = {"nombre": c["nombre"], "ticker": c["ticker"], "logo": c.get("logo", ""), "producto": c.get("producto", "")}
         if d:
             row.update(d)
             row["var"] = round((d["cierre"] / d["prev"] - 1) * 100, 2) if d.get("prev") else None

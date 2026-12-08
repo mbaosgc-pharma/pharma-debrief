@@ -75,10 +75,13 @@ def validate(d, kind="edicion"):
     AREAS = {"obesidad", "oncologia", "inmunologia", "terapia-genica"}
     TEMAS = {"acceso", "regulacion", "seguridad", "corporativo"}
     items = [("actualidad", n) for n in d.get("actualidad", [])] + [("aprobaciones", n) for n in d.get("aprobaciones", [])] \
-        + [("ensayos", n) for g in ["resultados", "nuevos"] for n in ((d.get("ensayos") or {}).get(g) or [])] + [("acuerdos", n) for n in d.get("acuerdos", [])]
+        + [("ensayos", n) for g in ["resultados", "nuevos"] for n in ((d.get("ensayos") or {}).get(g) or [])] + [("acuerdos", n) for n in d.get("acuerdos", [])] + [("global", n) for n in d.get("global", [])]
     for sec, n in items:
         if n.get("areas") is not None and (not isinstance(n["areas"], list) or not set(n["areas"]) <= AREAS):
             errs.append(f"{sec}: areas solo admite {sorted(AREAS)} ({n.get('titulo', '')[:40]})")
+        kw = n.get("keywords")
+        if kw is not None and (not isinstance(kw, list) or not all(isinstance(k, str) and 0 < len(k) <= 40 for k in kw) or len(kw) > 8):
+            errs.append(f"{sec}: keywords debe ser una lista de 1 a 8 textos cortos ({n.get('titulo', '')[:40]})")
         if n.get("tema") is not None and n["tema"] not in TEMAS:
             errs.append(f"{sec}: tema debe ser uno de {sorted(TEMAS)} ({n.get('titulo', '')[:40]})")
     for i, c in enumerate(d.get("catalizadores", []) or []):

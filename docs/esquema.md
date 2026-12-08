@@ -82,6 +82,7 @@ Reglas generales
 ```
 
 Etiquetas (secciones del menú)
+- `keywords` (en TODAS las piezas: actualidad, aprobaciones, ensayos, global y acuerdos): 3–6 palabras clave que identifiquen el tema, para el buscador y las alertas de la app. Usa nombres propios tal cual (compañías: "Eli Lilly", "Novo Nordisk"; fármacos: "Mounjaro", "Tirzepatida"; agencias: "FDA", "EMA", "AEMPS") y temas cortos en español con mayúscula inicial ("Obesidad", "Biosimilares", "Market Access", "Aranceles", "Retirada de lotes", "ADC"). Repite siempre la misma forma para el mismo tema.
 - `areas` (en actualidad, aprobaciones, ensayos y acuerdos): lista con `obesidad`, `oncologia`, `inmunologia`, `terapia-genica` si la noticia es de esa área. Alimenta "Pipeline por área".
 - `tema` (en actualidad y aprobaciones): `acceso` (precio, financiación, HTA, IPT, CIPM) → Market Access; `regulacion` (normas, reforma, agencias) → Regulación; `seguridad` (alertas AEMPS, PRAC, comunicaciones de seguridad FDA, retiradas de lotes, desabastecimientos) → Safety Watch; `corporativo`.
 - Safety Watch: revisa cada día las alertas y problemas de suministro de la AEMPS, el PRAC de la EMA y las comunicaciones de seguridad y retiradas de la FDA; lo relevante va en `actualidad` con `tema: "seguridad"`.
@@ -89,6 +90,7 @@ Etiquetas (secciones del menú)
 
 Ficheros de datos que mantiene la tarea
 - `data/catalizadores.json`: congresos y fechas que no son PDUFA (las PDUFA salen de `data/pipeline.json`). build.py añade los de la edición y borra los pasados.
+- Resultados trimestrales: cuando una de las 15 compañías de `data/watchlist.json` publique la fecha de su próxima presentación de resultados (earnings call), añádela a `catalizadores` con tipo "Resultados", `compania` y `ticker`. Las alertas de la app de tipo "Resultados" se basan en esas fechas.
 - `data/acuerdos.json`: build.py añade los de la edición (por URL) y borra los de más de 6 meses.
 - `data/patentes.json` (Patent Cliff): solo datos verificados con su fuente (`url`). Revísalo el primer día laborable de cada mes; añade un fármaco solo si hay fuente sobre la fecha de pérdida de exclusividad y `ventas` solo si las ventas están publicadas.
 
