@@ -1,9 +1,10 @@
 {
- "actualizado": "2026-12-08T08:32+00:00",
+ "actualizado": "2026-12-08T11:41+00:00",
  "pharma": [
   {
    "nombre": "Eli Lilly",
    "ticker": "LLY",
+   "logo": "lilly",
    "producto": "Obesidad y diabetes",
    "fecha": "2026-12-07",
    "apertura": 1437.0,
@@ -17,6 +18,7 @@
   {
    "nombre": "Johnson & Johnson",
    "ticker": "JNJ",
+   "logo": "jnj",
    "producto": "Oncología e inmunología",
    "fecha": "2026-12-07",
    "apertura": 270.35,
@@ -30,6 +32,7 @@
   {
    "nombre": "AbbVie",
    "ticker": "ABBV",
+   "logo": "abbvie",
    "producto": "Skyrizi, Rinvoq",
    "fecha": "2026-12-07",
    "apertura": 291.01,
@@ -43,6 +46,7 @@
   {
    "nombre": "Roche",
    "ticker": "RHHBY",
+   "logo": "roche",
    "producto": "Oncología y diagnóstico",
    "fecha": "2026-12-07",
    "apertura": 59.67,
@@ -56,6 +60,7 @@
   {
    "nombre": "Merck & Co.",
    "ticker": "MRK",
+   "logo": "merck",
    "producto": "Keytruda",
    "fecha": "2026-12-07",
    "apertura": 144.44,
@@ -69,6 +74,7 @@
   {
    "nombre": "AstraZeneca",
    "ticker": "AZN",
+   "logo": "astrazeneca",
    "producto": "Oncología, ADC",
    "fecha": "2026-12-07",
    "apertura": 189.41,
@@ -82,6 +88,7 @@
   {
    "nombre": "Novartis",
    "ticker": "NVS",
+   "logo": "novartis",
    "producto": "Radioligandos",
    "fecha": "2026-12-07",
    "apertura": 156.78,
@@ -95,6 +102,7 @@
   {
    "nombre": "Novo Nordisk",
    "ticker": "NVO",
+   "logo": "novo",
    "producto": "Semaglutida, CagriSema",
    "fecha": "2026-12-07",
    "apertura": 41.09,
@@ -108,6 +116,7 @@
   {
    "nombre": "Pfizer",
    "ticker": "PFE",
+   "logo": "pfizer",
    "producto": "Oncología, vacunas",
    "fecha": "2026-12-07",
    "apertura": 28.92,
@@ -121,6 +130,7 @@
   {
    "nombre": "Sanofi",
    "ticker": "SNY",
+   "logo": "sanofi",
    "producto": "Dupixent",
    "fecha": "2026-12-07",
    "apertura": 54.02,
@@ -136,6 +146,7 @@
   {
    "nombre": "Amgen",
    "ticker": "AMGN",
+   "logo": "amgen",
    "producto": "MariTide (obesidad)",
    "fecha": "2026-12-07",
    "apertura": 484.05,
@@ -149,6 +160,7 @@
   {
    "nombre": "Gilead",
    "ticker": "GILD",
+   "logo": "gilead",
    "producto": "Lenacapavir, anito-cel",
    "fecha": "2026-12-07",
    "apertura": 175.26,
@@ -162,6 +174,7 @@
   {
    "nombre": "Vertex",
    "ticker": "VRTX",
+   "logo": "vertex",
    "producto": "Dolor no opioide, renal",
    "fecha": "2026-12-07",
    "apertura": 539.0,
@@ -175,6 +188,7 @@
   {
    "nombre": "Regeneron",
    "ticker": "REGN",
+   "logo": "regeneron",
    "producto": "Dupixent, oncología",
    "fecha": "2026-12-07",
    "apertura": 1018.86,
@@ -188,6 +202,7 @@
   {
    "nombre": "argenx",
    "ticker": "ARGX",
+   "logo": "argenx",
    "producto": "Vyvgart (FcRn)",
    "fecha": "2026-12-07",
    "apertura": 1188.02,
