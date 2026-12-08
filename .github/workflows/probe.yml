@@ -6,12 +6,9 @@ jobs:
   p:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          A=https://clinicaltrials.gov/api/v2
-          curl -s "$A/stats/size" | head -c 400; echo
-          curl -s "$A/stats/field/values?fields=ConditionMeshTerm" | head -c 1500; echo
-          curl -s "$A/stats/field/values?fields=ConditionMeshTerm" | python3 -c "import json,sys;d=json.load(sys.stdin);[print(x['field'],x.get('uniqueValuesCount'),len(x.get('topValues',[]))) for x in d]"
-          curl -s "$A/stats/field/values?fields=Condition" | python3 -c "import json,sys;d=json.load(sys.stdin);[print(x['field'],x.get('uniqueValuesCount'),len(x.get('topValues',[]))) for x in d]"
-          curl -s -D - -o /dev/null -H "Origin: https://mbaosgc-pharma.github.io" "$A/studies?query.cond=asthma&pageSize=1"
-          curl -s "$A/studies?fields=ConditionMeshTerm,ConditionAncestorTerm&pageSize=1000&countTotal=true" -o p.json; python3 -c "import json;d=json.load(open('p.json'));print(d.get('totalCount'),len(d['studies']),'next' in d, json.dumps(d['studies'][0])[:600])"
-          time curl -s "$A/studies?fields=ConditionMeshTerm&pageSize=1000" -o /dev/null
+      - uses: actions/checkout@v4
+      - run: time python3 tools/condiciones.py && ls -la data/condiciones.json && head -c 800 data/condiciones.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cond
+          path: data/condiciones.json
