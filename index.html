@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-08T19:11:32+00:00 -->
+<!-- build-stamp 2026-12-08T19:13:20+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -489,6 +489,8 @@ body.menu .drawer{transform:none}
 .hst a b{font-size:17px!important}
 .hst .hx{display:-webkit-box!important;margin-left:0!important;text-indent:0;padding-left:1px!important;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;background:none!important;padding:0!important;font-size:12.5px;opacity:.92}
 @media(max-width:520px){.hst{grid-template-columns:1fr!important}.hst .hx{-webkit-line-clamp:1}}
+#main>h1+.fb{display:flex;justify-content:flex-end;margin:-40px 0 6px;pointer-events:none}
+#main>h1+.fb .fbtn{pointer-events:auto}
 </style>
 
 <script>
@@ -1073,7 +1075,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-08T19:11:32+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-08T19:13:20+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
