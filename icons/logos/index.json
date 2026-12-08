@@ -1,0 +1,114 @@
+{
+ "jnj": {
+  "file": "jnj.png",
+  "tipo": "compania",
+  "nombre": "Johnson & Johnson",
+  "archivo": "JNJ_Logo_New.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:JNJ_Logo_New.svg"
+ },
+ "abbvie": {
+  "file": "abbvie.png",
+  "tipo": "compania",
+  "nombre": "AbbVie",
+  "archivo": "AbbVie logo.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:AbbVie_logo.svg"
+ },
+ "roche": {
+  "file": "roche.png",
+  "tipo": "compania",
+  "nombre": "Hoffmann-La Roche",
+  "archivo": "F. Hoffmann-La Roche 2021 logo.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:F._Hoffmann-La_Roche_2021_logo.svg"
+ },
+ "merck": {
+  "file": "merck.png",
+  "tipo": "compania",
+  "nombre": "Merck & Co.",
+  "archivo": "Merck Logo.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Merck_Logo.svg"
+ },
+ "astrazeneca": {
+  "file": "astrazeneca.png",
+  "tipo": "compania",
+  "nombre": "AstraZeneca",
+  "archivo": "AstraZeneca.svg",
+  "fuente": "https://en.wikipedia.org/wiki/File:AstraZeneca.svg"
+ },
+ "novartis": {
+  "file": "novartis.png",
+  "tipo": "compania",
+  "nombre": "Novartis",
+  "archivo": "Novartis-Logo-2023.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Novartis-Logo-2023.svg"
+ },
+ "novo": {
+  "file": "novo.png",
+  "tipo": "compania",
+  "nombre": "Novo Nordisk",
+  "archivo": "Novo - Logo.png",
+  "fuente": "https://en.wikipedia.org/wiki/File:Novo_-_Logo.png"
+ },
+ "pfizer": {
+  "file": "pfizer.png",
+  "tipo": "compania",
+  "nombre": "Pfizer",
+  "archivo": "Pfizer (2021).svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Pfizer_(2021).svg"
+ },
+ "sanofi": {
+  "file": "sanofi.png",
+  "tipo": "compania",
+  "nombre": "Sanofi",
+  "archivo": "Sanofi-2022.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Sanofi-2022.svg"
+ },
+ "amgen": {
+  "file": "amgen.png",
+  "tipo": "compania",
+  "nombre": "Amgen",
+  "archivo": "Amgen.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Amgen.svg"
+ },
+ "gilead": {
+  "file": "gilead.png",
+  "tipo": "compania",
+  "nombre": "Gilead Sciences",
+  "archivo": "Gilead Sciences Logo.svg",
+  "fuente": "https://en.wikipedia.org/wiki/File:Gilead_Sciences_Logo.svg"
+ },
+ "vertex": {
+  "file": "vertex.png",
+  "tipo": "compania",
+  "nombre": "Vertex Pharmaceuticals",
+  "archivo": "Vertex logo.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Vertex_logo.svg"
+ },
+ "regeneron": {
+  "file": "regeneron.png",
+  "tipo": "compania",
+  "nombre": "Regeneron Pharmaceuticals",
+  "archivo": "Regeneron logo.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Regeneron_logo.svg"
+ },
+ "argenx": {
+  "file": "argenx.png",
+  "tipo": "compania",
+  "nombre": "Argenx",
+  "archivo": "Argenx.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Argenx.svg"
+ },
+ "bms": {
+  "file": "bms.png",
+  "tipo": "compania",
+  "nombre": "Bristol Myers Squibb",
+  "archivo": "Bristol-Myers Squibb logo (2020).svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Bristol-Myers_Squibb_logo_(2020).svg"
+ },
+ "boehringer": {
+  "file": "boehringer.png",
+  "tipo": "compania",
+  "nombre": "Boehringer Ingelheim",
+  "archivo": "Boehringer Ingelheim Logo RGB Dark Green.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Boehringer_Ingelheim_Logo_RGB_Dark_Green.svg"
+ }
+}
