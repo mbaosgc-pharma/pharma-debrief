@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T12:48+00:00",
+ "actualizado": "2026-12-08T13:59+00:00",
  "pharma": [
   {
    "nombre": "Eli Lilly",
@@ -48,14 +48,14 @@
    "ticker": "RHHBY",
    "logo": "roche",
    "producto": "Oncología y diagnóstico",
-   "fecha": "2026-12-07",
-   "apertura": 59.67,
+   "fecha": "2026-12-08",
+   "apertura": 59.38,
    "cierre": 59.73,
-   "prev": 59.75,
+   "prev": 59.73,
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "var": -0.03
+   "var": 0.0
   },
   {
    "nombre": "Merck & Co.",
