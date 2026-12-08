@@ -1,0 +1,716 @@
+{
+ "fecha": "2026-12-08",
+ "etiqueta": "Martes 8 de diciembre de 2026",
+ "tipo": "Edición diaria",
+ "actualizado": "06:58",
+ "resumen": [
+  {
+   "t": "La FDA exigirá un programa REMS por riesgo hepático a bezuclastinib, de Cogent, y su decisión se retrasará: la acción cae un 30 %",
+   "url": "https://www.investing.com/news/stock-market-news/cogent-biosciences-stock-falls-20-after-fda-requires-rems-for-bezuclastinib-5071924",
+   "alerta": true
+  },
+  {
+   "t": "ASH 2026: elranatamab (Pfizer) reduce un 59 % el riesgo de progresión en mieloma y mosunetuzumab (Roche) supera a R-lenalidomida en linfoma folicular",
+   "url": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results",
+   "alerta": true
+  },
+  {
+   "t": "Lilly aprueba recompras por 30.000 M$ y sube el dividendo un 15 % en su Innovation Day",
+   "url": "https://www.tokenpost.com/news/business/70635"
+  },
+  {
+   "t": "Denali logra una reducción superior al 90 % del biomarcador clave en Sanfilippo A y pedirá la aprobación acelerada en 2027",
+   "url": "https://www.biospace.com/drug-development/denali-details-plans-to-file-for-sanfilippo-approval-in-2027-after-positive-pivotal-readout"
+  },
+  {
+   "t": "La AEMPS retira 36 lotes de vacunas individualizadas contra la alergia por posible contaminación microbiológica",
+   "url": "https://www.eldigitaldealbacete.com/2026/12/04/sanidad-ordena-retirar-36-lotes-de-vacunas-contra-las-alergias-por-posible-contaminacion-microbiologica/"
+  }
+ ],
+ "cifras": [
+  {
+   "v": "0,41",
+   "u": "HR",
+   "t": "Riesgo de progresión o muerte con elranatamab frente a tratamiento a elección del investigador (MagnetisMM-32, 523 pacientes)"
+  },
+  {
+   "v": "30.000",
+   "u": "M$",
+   "t": "Programa de recompra de acciones aprobado por Lilly, junto a una subida del dividendo del 15 %"
+  },
+  {
+   "v": "−30",
+   "u": "%",
+   "t": "Caída de Cogent tras el cierre al conocer que la FDA exigirá un REMS a bezuclastinib"
+  },
+  {
+   "v": "36",
+   "u": "lotes",
+   "t": "Vacunas individualizadas contra la alergia retiradas por la AEMPS (alertas R_42 y R_43/2026)"
+  }
+ ],
+ "actualidad": [
+  {
+   "id": "n1",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "titulo": "La FDA exigirá un REMS a bezuclastinib por riesgo hepático y Cogent se desploma",
+   "medio": "Investing.com",
+   "fecha": "2026-12-07",
+   "url": "https://www.investing.com/news/stock-market-news/cogent-biosciences-stock-falls-20-after-fda-requires-rems-for-bezuclastinib-5071924",
+   "alerta": true,
+   "puntos": [
+    "REMS con ETASU como condición para aprobarlo en mastocitosis sistémica no avanzada",
+    "La FDA cita posibles casos de lesión hepática grave con el uso tras la comercialización",
+    "Cogent prevé que se amplíe la fecha PDUFA del 30 de diciembre",
+    "La acción cae cerca de un 30 % tras el cierre"
+   ],
+   "porque": "Un REMS con ETASU encarece y frena el lanzamiento: golpea el valor del activo principal de Cogent.",
+   "enlaces": [
+    {
+     "t": "GuruFocus",
+     "url": "https://www.gurufocus.com/news/9243506/cogent-biosciences-cogt-shares-slide-as-fda-likely-delays-bezuclastinib-decision"
+    }
+   ],
+   "tema": "seguridad"
+  },
+  {
+   "id": "n2",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "titulo": "Lilly mira más allá de la obesidad en su Innovation Day: recompras por 30.000 M$ y dividendo +15 %",
+   "medio": "TokenPost",
+   "fecha": "2026-12-07",
+   "url": "https://www.tokenpost.com/news/business/70635",
+   "puntos": [
+    "Recompra de acciones de hasta 30.000 M$ y subida del dividendo del 15 %",
+    "Brenipatida: incretina dual mensual frente a la dosis semanal de Zepbound",
+    "También inmunología, alzhéimer precoz, CAR-T in vivo y edición génica",
+    "Sin nuevos objetivos financieros; la acción cede ligeramente"
+   ],
+   "areas": [
+    "obesidad"
+   ],
+   "tecnologias": [
+    "GLP-1 e incretinas",
+    "CAR-T y terapia celular",
+    "Edición génica (CRISPR)"
+   ],
+   "tema": "corporativo"
+  },
+  {
+   "id": "n3",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "titulo": "La AEMPS ordena retirar 36 lotes de vacunas contra la alergia por posible contaminación microbiológica",
+   "medio": "El Digital de Albacete",
+   "fecha": "2026-12-04",
+   "url": "https://www.eldigitaldealbacete.com/2026/12/04/sanidad-ordena-retirar-36-lotes-de-vacunas-contra-las-alergias-por-posible-contaminacion-microbiologica/",
+   "puntos": [
+    "Alertas R_42/2026 y R_43/2026, firmadas el 3 de diciembre",
+    "33 lotes de vacunas individualizadas de Kenko Biotech",
+    "Anomalías en los controles ambientales durante la fabricación",
+    "No afecta a todas las vacunas de alergia, solo a los lotes señalados"
+   ],
+   "tema": "seguridad"
+  },
+  {
+   "id": "n4",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "titulo": "La AEMPS alerta de complicaciones neurológicas graves con sevoflurano en portadores de una variante mitocondrial",
+   "medio": "AEMPS",
+   "fecha": "2026-11-30",
+   "url": "https://www.aemps.gob.es/informa/la-aemps-informa-sobre-un-posible-riesgo-de-complicaciones-neurologicas-graves-con-sevoflurano-en-pacientes-con-ascendencia-venezolana-por-linea-materna/",
+   "puntos": [
+    "Casos aislados de encefalopatía grave en portadores de la variante m.11232T>C (MT-ND4)",
+    "Afecta sobre todo a personas con ascendencia venezolana por línea materna",
+    "Recomendación provisional: no usar sevoflurano ni otros halogenados en portadores confirmados",
+    "Evaluación europea en el PRAC, que se ampliará al resto de halogenados"
+   ],
+   "tema": "seguridad"
+  },
+  {
+   "id": "n5",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "titulo": "España detecta un \"rechazo creciente\" a la vitamina K en recién nacidos",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-08",
+   "url": "https://www.redaccionmedica.com/profesionales/sociedades-cientificas/20261208/espana-detecta-un-rechazo-creciente-la-vitamina-en-recien-nacidos-que-ya-alarma-estados-unidos/367551_0.html",
+   "puntos": [
+    "En EE. UU. el rechazo se ha duplicado en menos de una década (cerca del 7 % de los bebés)",
+    "Los neonatólogos españoles ya ven indicios, aún esporádicos",
+    "Sin vitamina K hay riesgo de hemorragias graves, incluso intracraneales"
+   ],
+   "tema": "regulacion"
+  },
+  {
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "titulo": "Novartis podría recortar unos 130 empleos en Suiza al dejar la producción de biológicos de bajo volumen en Kleinbasel",
+   "medio": "BioSpace",
+   "fecha": "2026-12-07",
+   "url": "https://www.biospace.com/biospace-layoff-tracker",
+   "puntos": [
+    "Fin de la producción de biológicos de bajo volumen en Kleinbasel (Basilea) a finales de 2027",
+    "Unos 130 puestos afectados",
+    "Replimune también recorta: se quedará con el 40 % de su plantilla"
+   ],
+   "tema": "corporativo"
+  },
+  {
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "titulo": "La SEFH traslada desde Orlando las novedades farmacoterapéuticas del encuentro ASHP",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-07",
+   "url": "https://diariofarma.com/2026/12/07/la-sefh-traslada-desde-orlando-las-novedades-farmacoterapeuticas-del-encuentro-ashp",
+   "puntos": [
+    "Nueve farmacéuticos hospitalarios cubren el 61.º Midyear Clinical Meeting de la ASHP",
+    "18.ª edición de los 'Highlights del ASHP Midyear' para los hospitales españoles"
+   ]
+  }
+ ],
+ "pildora": {
+  "numero": 4,
+  "tema": "Contratación pública",
+  "ambito": "estatal",
+  "pregunta": "Si la Administración te obliga a seguir prestando un servicio cuando el contrato ya ha vencido, ¿tiene que seguir revisando el precio?",
+  "bloques": [
+   {
+    "t": "El caso",
+    "x": "Air Liquide Healthcare prestaba terapias respiratorias domiciliarias a la Comunidad de Madrid con un contrato firmado en 2012 (cuatro años, prorrogable hasta seis). Al vencer, la Administración le exigió seguir prestando el servicio \"en las mismas condiciones\" hasta adjudicar uno nuevo. Revisó el precio una última vez hasta el 30 de junio de 2019 y después se negó, alegando que el contrato ya no existía."
+   },
+   {
+    "t": "Qué dice el tribunal",
+    "x": "Sentencia 573/2026 del Tribunal Supremo, de 6 de mayo. Si la Administración impone la continuidad del servicio con base en sus propios pliegos, debe aplicar también los criterios de revisión de precios del contrato vencido. \"Las mismas condiciones\" obligan a las dos partes; lo contrario sería un enriquecimiento injusto. Reconoce las revisiones desde el 1 de julio de 2019, con intereses."
+   },
+   {
+    "t": "La regla",
+    "x": "La continuidad forzosa no congela la economía del contrato: las cláusulas de revisión de precios siguen vigentes. El Supremo distingue los casos de contratos nulos (SSTS 1362/2025 y 1638/2025) y descarta aplicar la prohibición de indexar al IPC (Leyes 22/2013 y 2/2015) a contratos anteriores a esas normas."
+   },
+   {
+    "t": "Para la industria",
+    "x": "Afecta de lleno a terapias domiciliarias, suministros y servicios sanitarios que se prolongan mientras se licita el nuevo contrato. Conviene documentar los índices de revisión y los precios vigentes al vencimiento, y pedir por escrito cada revisión: su denegación puede recurrirse y generar intereses."
+   },
+   {
+    "t": "Concepto clave: continuidad forzosa del servicio",
+    "x": "Obligación del contratista de seguir prestando un servicio público tras el fin del contrato, hasta que empiece el nuevo, para no interrumpir un servicio esencial. Debe estar prevista en los pliegos o en la ley y se paga con arreglo a las condiciones del contrato anterior."
+   },
+   {
+    "t": "Glosario del caso",
+    "x": "Recurso de casación: recurso ante el Tribunal Supremo para unificar la interpretación de la ley. Revisión de precios: actualización periódica del precio pactado según una fórmula o índice. Enriquecimiento injusto: beneficio de una parte a costa de otra sin causa que lo justifique."
+   }
+  ],
+  "regla": "Si la Administración te obliga a seguir, te obliga en las mismas condiciones: también las que te benefician, como la revisión de precios.",
+  "fuente": "Faus Moliner, \"Continuidad forzosa del servicio: la Administración también queda obligada a revisar los precios\", cápsula nº 277, 27 oct 2026",
+  "url": "https://faus-moliner.com/continuidad-forzosa-del-servicio-la-administracion-tambien-queda-obligada-a-revisar-los-precios/",
+  "publicadas": [
+   "1. Transparencia y sanciones (STS 1198/2026).",
+   "2. IA en la publicidad de medicamentos (art. 50.4 del Reglamento de IA).",
+   "3. Respuestas vinculantes en licitaciones (Resolución 399/2026 del Tribunal Català de Contractes del Sector Públic).",
+   "4. Continuidad forzosa y revisión de precios (STS 573/2026)."
+  ]
+ },
+ "calendario": [
+  {
+   "fecha": "2026-12-08",
+   "t": "Plazo de enmiendas a los informes presupuestarios de la Comisión y agencias",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2026-12-09",
+   "t": "Decisión de tipos de la Reserva Federal (última reunión del año)",
+   "ambito": "internacional",
+   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
+  },
+  {
+   "fecha": "2026-12-09",
+   "t": "Sanofi presenta su primera actualización estratégica tras la compra de Insmed",
+   "ambito": "internacional",
+   "url": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX"
+  },
+  {
+   "fecha": "2026-12-10",
+   "t": "Cierre de la reunión de diciembre del CHMP",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2026-12-10",
+   "t": "IPC de noviembre en EE. UU.",
+   "ambito": "internacional",
+   "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings"
+  },
+  {
+   "fecha": "2026-12-11",
+   "t": "Lilly presenta la supervivencia global final de Inluriyo (EMBER-3) en cáncer de mama",
+   "ambito": "internacional",
+   "url": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX"
+  },
+  {
+   "fecha": "2026-12-12",
+   "t": "Arranca el congreso de la ASH en Nueva Orleans (12-15 de diciembre)",
+   "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+   "ambito": "internacional"
+  },
+  {
+   "fecha": "2026-12-15",
+   "t": "Reunión del Grupo de Coordinación de HTA (HTACG)",
+   "url": "https://diariofarma.com/2026/12/04/las-exigencias-documentales-de-las-jca-provocan-ya-la-suspension-de-cuatro-evaluaciones",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2026-12-16",
+   "t": "Última Comisión Interministerial de Precios del año",
+   "url": "https://www.sanidad.gob.es/en/areas/farmacia/precios/comisionInteministerial/calendario/docs/CALENDARIO_REUNIONES_enero_diciembre_2026.pdf",
+   "ambito": "estatal"
+  },
+  {
+   "fecha": "2026-12-23",
+   "t": "Constitución de las Cortes y primeras disposiciones de la reforma farmacéutica",
+   "ambito": "estatal"
+  },
+  {
+   "fecha": "2027-01-31",
+   "t": "Cierre de la consulta sobre el bono transferible de exclusividad (antimicrobianos)",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2027-03-03",
+   "t": "Nuevo plazo para la especialidad de Infecciosas",
+   "ambito": "estatal"
+  },
+  {
+   "fecha": "2027-06",
+   "aprox": true,
+   "t": "Notificación anticipada y planes antidesabastecimiento (reforma UE)",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2028-12",
+   "aprox": true,
+   "t": "Aplicación general de la reforma farmacéutica europea",
+   "ambito": "europeo"
+  }
+ ],
+ "aprobaciones": [
+  {
+   "titulo": "La FDA aprueba tirabrutinib (Velexbru), primer fármaco para el linfoma primario del sistema nervioso central",
+   "medio": "Medical Xpress",
+   "fecha": "2026-12-03",
+   "url": "https://medicalxpress.com/news/2026-12-fda-velexbru-central-nervous-lymphoma.html",
+   "puntos": [
+    "Aprobación acelerada del inhibidor oral de BTK de Deciphera en LPSNC en recaída o refractario",
+    "Fase 2 PROSPECT: respuesta del 68 % en 47 pacientes; duración mediana de 9,3 meses",
+    "Primera terapia indicada específicamente para este linfoma"
+   ],
+   "areas": [
+    "oncologia"
+   ],
+   "tema": "regulacion"
+  }
+ ],
+ "mercados": {
+  "resumen": "Sesión del lunes 7 con Wall Street a la baja (S&P 500 −1,0 %, Nasdaq −1,5 %) por la caída de los semiconductores; la salud aguanta mejor. Mejor del grupo: Regeneron (+1,61 %). Peor: Merck & Co. (−1,06 %). Fuera del panel, Cogent cae cerca de un 30 % tras el cierre por el REMS de bezuclastinib.",
+  "sesion_us": "2026-12-07",
+  "nota": "Cotizaciones con retraso (Yahoo Finance), cierre del 7 de diciembre. Roche, sin dato en esta actualización.",
+  "pharma": [
+   {
+    "nombre": "Eli Lilly",
+    "ticker": "LLY",
+    "producto": "Obesidad y diabetes",
+    "fecha": "2026-12-07",
+    "apertura": 1437.0,
+    "cierre": 1428.28,
+    "prev": 1424.07,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "var": 0.3
+   },
+   {
+    "nombre": "Johnson & Johnson",
+    "ticker": "JNJ",
+    "producto": "Oncología e inmunología",
+    "fecha": "2026-12-07",
+    "apertura": 270.35,
+    "cierre": 267.87,
+    "prev": 268.29,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "var": -0.16
+   },
+   {
+    "nombre": "AbbVie",
+    "ticker": "ABBV",
+    "producto": "Skyrizi, Rinvoq",
+    "fecha": "2026-12-07",
+    "apertura": 291.01,
+    "cierre": 289.49,
+    "prev": 289.55,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "var": -0.02
+   },
+   {
+    "nombre": "Roche",
+    "ticker": "ROG",
+    "producto": "Oncología y diagnóstico",
+    "apertura": null,
+    "cierre": null,
+    "var": null
+   },
+   {
+    "nombre": "Merck & Co.",
+    "ticker": "MRK",
+    "producto": "Keytruda",
+    "fecha": "2026-12-07",
+    "apertura": 144.44,
+    "cierre": 143.03,
+    "prev": 144.56,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "var": -1.06
+   },
+   {
+    "nombre": "AstraZeneca",
+    "ticker": "AZN",
+    "producto": "Oncología, ADC",
+    "fecha": "2026-12-07",
+    "apertura": 189.41,
+    "cierre": 189.26,
+    "prev": 189.13,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "var": 0.07
+   },
+   {
+    "nombre": "Novartis",
+    "ticker": "NVS",
+    "producto": "Radioligandos",
+    "fecha": "2026-12-07",
+    "apertura": 156.78,
+    "cierre": 157.04,
+    "prev": 156.41,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "var": 0.4
+   },
+   {
+    "nombre": "Novo Nordisk",
+    "ticker": "NVO",
+    "producto": "Semaglutida, CagriSema",
+    "fecha": "2026-12-07",
+    "apertura": 41.09,
+    "cierre": 40.92,
+    "prev": 41.23,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "var": -0.75
+   },
+   {
+    "nombre": "Pfizer",
+    "ticker": "PFE",
+    "producto": "Oncología, vacunas",
+    "fecha": "2026-12-07",
+    "apertura": 28.92,
+    "cierre": 28.9,
+    "prev": 28.86,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "var": 0.14
+   },
+   {
+    "nombre": "Sanofi",
+    "ticker": "SNY",
+    "producto": "Dupixent",
+    "fecha": "2026-12-07",
+    "apertura": 54.05,
+    "cierre": 53.92,
+    "prev": 53.77,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "var": 0.28
+   }
+  ],
+  "biotech": [
+   {
+    "nombre": "Amgen",
+    "ticker": "AMGN",
+    "producto": "MariTide (obesidad)",
+    "fecha": "2026-12-07",
+    "apertura": 484.55,
+    "cierre": 481.26,
+    "prev": 485.35,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "var": -0.84
+   },
+   {
+    "nombre": "Gilead",
+    "ticker": "GILD",
+    "producto": "Lenacapavir, anito-cel",
+    "fecha": "2026-12-07",
+    "apertura": 175.45,
+    "cierre": 173.35,
+    "prev": 174.92,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "var": -0.9
+   },
+   {
+    "nombre": "Vertex",
+    "ticker": "VRTX",
+    "producto": "Dolor no opioide, renal",
+    "fecha": "2026-12-07",
+    "apertura": 539.0,
+    "cierre": 546.05,
+    "prev": 547.34,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "var": -0.24
+   },
+   {
+    "nombre": "Regeneron",
+    "ticker": "REGN",
+    "producto": "Dupixent, oncología",
+    "fecha": "2026-12-07",
+    "apertura": 1019.91,
+    "cierre": 1035.23,
+    "prev": 1018.84,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "var": 1.61
+   },
+   {
+    "nombre": "argenx",
+    "ticker": "ARGX",
+    "producto": "Vyvgart (FcRn)",
+    "fecha": "2026-12-07",
+    "apertura": 1188.02,
+    "cierre": 1194.96,
+    "prev": 1187.72,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "var": 0.61
+   }
+  ],
+  "notas": [
+   {
+    "titulo": "Cogent Biosciences cae tras el cierre por el REMS exigido por la FDA",
+    "medio": "GuruFocus",
+    "url": "https://www.gurufocus.com/news/9243506/cogent-biosciences-cogt-shares-slide-as-fda-likely-delays-bezuclastinib-decision",
+    "texto": "La FDA pedirá un REMS con ETASU por riesgo hepático y la fecha PDUFA del 30 de diciembre se ampliará."
+   }
+  ]
+ },
+ "ensayos": {
+  "resultados": [
+   {
+    "area": "Hematología",
+    "titulo": "Elranatamab en monoterapia casi duplica la supervivencia libre de progresión en mieloma en recaída",
+    "fase": "Fase 3",
+    "medio": "Targeted Oncology",
+    "fecha": "2026-12-07",
+    "url": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results",
+    "alerta": true,
+    "nct": "NCT06152575",
+    "puntos": [
+     "MagnetisMM-32 (Pfizer): 523 pacientes expuestos a anti-CD38 y lenalidomida; late-breaker del ASH",
+     "SLP mediana no alcanzada frente a 11,4 meses (HR 0,41); a 12 meses, 74 % frente a 48 %",
+     "Respuesta completa o mejor: 42,6 % frente a 7,7 %; SLC en el 69,8 % (grado 3: 0,8 %)"
+    ],
+    "significa": "Refuerza a los biespecíficos BCMA en líneas más tempranas del mieloma.",
+    "areas": [
+     "oncologia"
+    ],
+    "tecnologias": [
+     "Biespecíficos"
+    ]
+   },
+   {
+    "area": "Hematología",
+    "titulo": "Mosunetuzumab más lenalidomida supera a R-lenalidomida en linfoma folicular en recaída",
+    "fase": "Fase 3",
+    "medio": "Targeted Oncology",
+    "fecha": "2026-12-07",
+    "url": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results",
+    "nct": "NCT04712097",
+    "puntos": [
+     "CELESTIMO (Roche): 404 pacientes; late-breaker del ASH",
+     "SLP: mediana no alcanzada frente a 41,1 meses (HR 0,70); respuesta completa 88 % frente a 64 %",
+     "Supervivencia global aún sin diferencias; más infecciones de grado 3/4 (35 % frente a 17 %)"
+    ],
+    "significa": "Abre la puerta a un régimen sin quimioterapia con biespecífico en segunda línea.",
+    "areas": [
+     "oncologia"
+    ],
+    "tecnologias": [
+     "Biespecíficos"
+    ]
+   },
+   {
+    "area": "Oncología",
+    "titulo": "El ADC anti-Nectina-4 de Mabwell cumple en dos fases 3: urotelial y cérvix",
+    "fase": "Fase 3",
+    "medio": "Mabwell",
+    "fecha": "2026-12-06",
+    "url": "https://www.prnewswire.com/news-releases/mabwells-nectin-4-targeting-adc-9mw2821-meets-primary-endpoints-in-interim-analyses-of-two-phase-iii-clinical-trials-302958615.html",
+    "puntos": [
+     "9MW2821 (bulumtatug fuvedotin) frente a quimioterapia, análisis intermedios",
+     "Urotelial pretratado: cumple SLP y supervivencia global; cérvix: cumple supervivencia global",
+     "Sin cifras publicadas; Mabwell prepara reuniones pre-BLA"
+    ],
+    "significa": "Nuevo rival chino de Padcev (Astellas/Pfizer) en cáncer urotelial.",
+    "areas": [
+     "oncologia"
+    ],
+    "tecnologias": [
+     "ADC"
+    ]
+   },
+   {
+    "area": "Enfermedades raras",
+    "titulo": "Zafinofusp alfa de Denali reduce más del 90 % el heparán sulfato cerebral en Sanfilippo A",
+    "fase": "Fase 1/2 pivotal",
+    "medio": "BioSpace",
+    "fecha": "2026-12-07",
+    "url": "https://www.biospace.com/drug-development/denali-details-plans-to-file-for-sanfilippo-approval-in-2027-after-positive-pivotal-readout",
+    "puntos": [
+     "Enzima de reemplazo que cruza la barrera hematoencefálica (DNL126)",
+     "Cumple el objetivo principal: −90 % de heparán sulfato en LCR a 49 semanas",
+     "Bien tolerado; solicitud de aprobación acelerada a la FDA en 2027"
+    ],
+    "significa": "Competirá con Fayuvi (Ultragenyx), el primer tratamiento aprobado para Sanfilippo."
+   },
+   {
+    "area": "Hematología",
+    "titulo": "Etavopivat reduce un 27 % las crisis vasooclusivas en anemia falciforme",
+    "fase": "Fase 3",
+    "medio": "Targeted Oncology",
+    "fecha": "2026-12-07",
+    "url": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results",
+    "nct": "NCT04624659",
+    "puntos": [
+     "HIBISCUS: 385 pacientes de 12 a 65 años; late-breaker del ASH",
+     "Tasa anual de crisis: razón 0,73; respuesta de hemoglobina 48,7 % frente a 7,2 %",
+     "La fatiga no mejora de forma significativa"
+    ]
+   },
+   {
+    "area": "Hematología",
+    "titulo": "Bitopertina de Disc Medicine aumenta en 12 horas al mes la exposición al sol sin dolor en protoporfiria",
+    "fase": "Fase 3",
+    "medio": "Targeted Oncology",
+    "fecha": "2026-12-07",
+    "url": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results",
+    "nct": "NCT06910358",
+    "puntos": [
+     "APOLLO: 183 pacientes con protoporfiria eritropoyética o ligada al X",
+     "+12,2 horas mensuales sin dolor fototóxico; −41 % de protoporfirina",
+     "Mareo, el efecto adverso más frecuente (49,5 %)"
+    ]
+   }
+  ],
+  "nuevos": []
+ },
+ "global": [
+  {
+   "titulo": "La Fed decide mañana con una subida de tipos prácticamente segura",
+   "region": "EE. UU.",
+   "impacto": "alto",
+   "medio": "Reuters (vía Wisevoter)",
+   "fecha": "2026-12-07",
+   "url": "https://wisevoter.com/world/2026/12/07/economists-expect-fed-rate-hike-december",
+   "puntos": [
+    "Los 93 economistas de la encuesta de Reuters esperan +25 pb, hasta el 4,00–4,25 %",
+    "Sería la segunda subida del año; 52 de 93 ven otra en el T1 2027",
+    "Decisión y proyecciones el miércoles 9 a las 20:00 (hora de Madrid)"
+   ],
+   "efecto": "Tipos más altos castigan sobre todo a las biotech sin beneficios; las grandes farmacéuticas resisten mejor."
+  },
+  {
+   "titulo": "Wall Street cae por segundo día por la presión sobre los chips; la salud sube en diciembre",
+   "region": "EE. UU.",
+   "impacto": "medio",
+   "medio": "Investing.com",
+   "fecha": "2026-12-08",
+   "url": "https://www.investing.com/news/stock-market-news/68-since-launch-ais-healthcare-strategy-keeps-climbing-as-a-fed-hike-looms-5072496",
+   "puntos": [
+    "S&P 500 −1,02 % y Nasdaq −1,49 % el lunes",
+    "En diciembre, el índice de salud del S&P 500 sube un 2,5 % y el S&P 500 cae un 2,5 %"
+   ],
+   "efecto": "La rotación hacia valores defensivos favorece a las grandes farmacéuticas."
+  },
+  {
+   "titulo": "Diciembre llega cargado de riesgos: Oriente Medio, inflación, aranceles y el caso Nvidia",
+   "region": "Global",
+   "impacto": "alto",
+   "medio": "Reuters",
+   "fecha": "2026-11-27",
+   "url": "https://www.streetinsider.com/Reuters/Take+Five%3A+A+December+to+remember/27405129.html",
+   "efecto": "El sector salud suele aguantar mejor, pero los aranceles golpean a quien fabrica fuera de EE. UU.",
+   "puntos": [
+    "Riesgos del mes: guerra en Oriente Medio, inflación, caso Nvidia y vuelta de los aranceles",
+    "Sube la volatilidad en acciones y bonos"
+   ]
+  },
+  {
+   "titulo": "Semana de datos: IPC de noviembre en EE. UU. el jueves 10",
+   "region": "EE. UU.",
+   "impacto": "medio",
+   "medio": "Finviz",
+   "fecha": "2026-12-07",
+   "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings",
+   "efecto": "Inflación alta = más subidas de tipos = presión sobre biotech pequeñas y medianas.",
+   "puntos": [
+    "IPC de noviembre en EE. UU. el jueves 10, tras la Fed",
+    "Marcará las expectativas de tipos para inicios de 2027"
+   ]
+  },
+  {
+   "titulo": "Marco vigente: arancel del 100 % a los fármacos con patente salvo acuerdos de precio (MFN)",
+   "region": "EE. UU.",
+   "impacto": "medio",
+   "medio": "Axios",
+   "fecha": "2026-04-02",
+   "url": "https://www.axios.com/2026/04/02/trump-drug-prices-tariffs",
+   "efecto": "Más expuestas las compañías que exportan a EE. UU. desde Europa o Asia sin acuerdo.",
+   "puntos": [
+    "EE. UU. aplica un 100 % de arancel a los fármacos con patente importados",
+    "Exentas las compañías con acuerdo de precios MFN y fabricación en EE. UU."
+   ]
+  }
+ ],
+ "catalizadores": [
+  {
+   "fecha": "2026-12-11",
+   "tipo": "Lectura",
+   "t": "Inluriyo (imlunestrant): supervivencia global final de EMBER-3 en cáncer de mama",
+   "compania": "Eli Lilly",
+   "ticker": "LLY",
+   "url": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX"
+  },
+  {
+   "fecha": "2026-12-15",
+   "tipo": "Congreso",
+   "t": "Sesión de late-breakers del ASH: CELESTIMO, MagnetisMM-32, HIBISCUS y APOLLO",
+   "url": "https://onlineprogram.hematology.org/session-details.aspx?sid=119600"
+  }
+ ],
+ "fuentes": "Fuentes revisadas: Redacción Médica, Diariofarma, El Global, ConSalud, AEMPS, Faus Moliner, BioPharma Dive, BioSpace, Fierce Biotech, STAT, Targeted Oncology, notas de prensa (PR Newswire, GlobeNewswire), Investing.com y prensa económica. Martes 8, festivo en España (Inmaculada): poca actividad en medios nacionales. Edición preparada fuera de la tarea automática, que no llegó a publicar."
+}

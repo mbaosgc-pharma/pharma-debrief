@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-08",
  "eventos": [
   {
    "fecha": "2026-12-07",
@@ -7,6 +7,14 @@
    "tipo": "CHMP",
    "t": "Reunión de diciembre del CHMP (EMA): opiniones sobre nuevas autorizaciones",
    "url": "https://www.ema.europa.eu/sk/events/committee-medicinal-products-human-use-chmp-07-10-december-2026"
+  },
+  {
+   "fecha": "2026-12-11",
+   "tipo": "Lectura",
+   "t": "Inluriyo (imlunestrant): supervivencia global final de EMBER-3 en cáncer de mama",
+   "compania": "Eli Lilly",
+   "ticker": "LLY",
+   "url": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX"
   },
   {
    "fecha": "2026-12-12",
@@ -22,6 +30,12 @@
    "tipo": "Congreso",
    "t": "Congreso de la ASH (hematología), Nueva Orleans",
    "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html"
+  },
+  {
+   "fecha": "2026-12-15",
+   "tipo": "Congreso",
+   "t": "Sesión de late-breakers del ASH: CELESTIMO, MagnetisMM-32, HIBISCUS y APOLLO",
+   "url": "https://onlineprogram.hematology.org/session-details.aspx?sid=119600"
   },
   {
    "fecha": "2026-12-17",
