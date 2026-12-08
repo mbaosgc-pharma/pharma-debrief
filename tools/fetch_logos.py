@@ -37,6 +37,40 @@ def commons_search(brand):
     return None
 
 
+from html.parser import HTMLParser
+
+
+class Icons(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.found = []
+
+    def handle_starttag(self, tag, a):
+        a = dict(a)
+        rel = (a.get("rel") or "").lower()
+        if tag == "link" and a.get("href") and "icon" in rel:
+            size = 0
+            m = re.search(r"(\d+)x\d+", a.get("sizes") or "")
+            if m:
+                size = int(m.group(1))
+            if "apple-touch-icon" in rel and not size:
+                size = 180
+            if a["href"].lower().split("?")[0].endswith(".svg"):
+                size = 1000
+            self.found.append((size, a["href"]))
+
+
+def site_icon(domain):
+    """Icono de marca de la web oficial del producto (SVG, apple-touch-icon o el icono más grande)."""
+    base = domain if domain.startswith("http") else f"https://www.{domain}/"
+    p = Icons()
+    p.feed(get(base).decode("utf-8", "replace"))
+    if not p.found:
+        return None
+    size, href = max(p.found)
+    return urllib.parse.urljoin(base, href) if size >= 64 else None
+
+
 def file_info(name):
     for host in ("en.wikipedia.org", "commons.wikimedia.org"):
         pg = api(host, action="query", titles="File:" + name, prop="imageinfo", iiprop="url|mime", iiurlwidth=480)["query"]["pages"][0]
@@ -49,9 +83,29 @@ def file_info(name):
 spec = json.loads((root / "data" / "logos.json").read_text(encoding="utf-8"))
 idx, fallos = {}, []
 jobs = [(k, "compania", t) for k, t in spec["companias"].items()] + [(p.lower(), "producto", p) for p in spec["productos"]]
+dom = spec.get("dominios", {})
+
+
+def save(key, data, ext, meta):
+    for old in out.glob(key + ".*"):
+        old.unlink()
+    (out / f"{key}.{ext}").write_bytes(data)
+    idx[key] = dict(meta, file=f"{key}.{ext}")
+
+
 for key, kind, name in jobs:
     try:
-        fn = infobox_logo(name) if kind == "compania" else commons_search(name)
+        if kind == "producto":
+            src = site_icon(dom.get(key, key + ".com"))
+            path = (src or "").lower().split("?")[0]
+            if not src or path.endswith(".ico"):
+                fallos.append(f"{key}: sin icono utilizable en la web oficial")
+                continue
+            save(key, get(src), "svg" if path.endswith(".svg") else "png", {"tipo": kind, "nombre": name, "fuente": src})
+            print("OK", key, src)
+            time.sleep(0.4)
+            continue
+        fn = infobox_logo(name) or commons_search({"lilly": "Lilly"}.get(key, name))
         if not fn:
             fallos.append(f"{key}: sin logo encontrado")
             continue
@@ -59,16 +113,15 @@ for key, kind, name in jobs:
         if not url:
             fallos.append(f"{key}: sin URL para {fn}")
             continue
-        svg = url.lower().endswith(".svg")
-        data = get(url if svg else (thumb or url))
-        ext = "svg" if svg else "png"
-        for old in out.glob(key + ".*"):
-            old.unlink()
-        (out / f"{key}.{ext}").write_bytes(data)
-        idx[key] = {"file": f"{key}.{ext}", "tipo": kind, "nombre": name, "archivo": fn, "fuente": page}
+        save(key, get(thumb or url), "png", {"tipo": kind, "nombre": name, "archivo": fn, "fuente": page})
         print("OK", key, fn)
     except Exception as e:  # sigue con el resto
         fallos.append(f"{key}: {e}")
     time.sleep(0.4)
+prev = out / "index.json"
+if prev.exists():
+    for k, v in json.loads(prev.read_text(encoding="utf-8")).items():
+        if k not in idx and (out / v["file"]).exists():
+            idx[k] = v
 (out / "index.json").write_text(json.dumps(idx, ensure_ascii=False, indent=1), encoding="utf-8")
 print("\n".join(fallos) or "sin fallos")
