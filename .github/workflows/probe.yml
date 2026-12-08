@@ -1,0 +1,29 @@
+name: probe
+on:
+  push:
+    branches: [probe-ct4]
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          A="https://clinicaltrials.gov/api/v2/studies?fields=NCTId,Phase,StudyType,StartDate,LocationCountry&pageSize=3&countTotal=true&query.cond=Psoriasis"
+          t(){ curl -s "$A$1" | python3 -c "import json,sys;d=json.load(sys.stdin);print('R',sys.argv[1],d.get('totalCount'),str(d.get('message',''))[:150],json.dumps([s.get('protocolSection',{}).get('designModule',{}).get('phases') for s in d.get('studies',[])]))" "$1" || echo "R $1 FAIL"; }
+          t ""
+          t "&filter.advanced=AREA%5BPhase%5DPHASE3"
+          t "&filter.advanced=AREA%5BPhase%5D(PHASE2%20OR%20PHASE3)"
+          t "&aggFilters=phase:3"
+          t "&aggFilters=phase:2%203"
+          t "&aggFilters=studyType:int"
+          t "&query.intr=deucravacitinib"
+          t "&query.locn=Spain"
+          t "&query.spons=Pfizer"
+          t "&sort=StartDate:desc"
+          t "&sort=LastUpdatePostDate:desc"
+          t "&sort=StudyFirstPostDate:desc"
+          t "&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL"
+          t "&aggFilters=sex:f"
+          t "&aggFilters=ages:child"
+          t "&filter.advanced=AREA%5BStartDate%5DRANGE%5B2025-01-01,MAX%5D"
+          t "&aggFilters=phase:3,status:rec"
+          t "&filter.advanced=AREA%5BPhase%5DPHASE3%20AND%20AREA%5BStudyType%5DINTERVENTIONAL"
