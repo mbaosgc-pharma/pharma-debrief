@@ -18,17 +18,19 @@ def yahoo(sym):
     r = j["chart"]["result"][0]
     meta, ts, q = r["meta"], r["timestamp"], r["indicators"]["quote"][0]
     tz = datetime.timezone(datetime.timedelta(seconds=meta.get("gmtoffset", 0)))
-    rows = [(datetime.datetime.fromtimestamp(t, tz).date().isoformat(), o, c) for t, o, c in zip(ts, q["open"], q["close"]) if o is not None and c is not None]
+    rows = [(datetime.datetime.fromtimestamp(t, tz).date().isoformat(), o, c, h, l) for t, o, c, h, l in zip(ts, q["open"], q["close"], q.get("high") or [None] * len(ts), q.get("low") or [None] * len(ts)) if o is not None and c is not None]
     if not rows:
         raise ValueError("sin datos")
-    fecha, op, cl = rows[-1]
+    fecha, op, cl, hi, lo = rows[-1]
     price = meta.get("regularMarketPrice") or cl
     prev = rows[-2][2] if len(rows) > 1 else meta.get("chartPreviousClose")
     per = meta.get("currentTradingPeriod", {}).get("regular", {})
     now = time.time()
     abierto = bool(per) and per.get("start", 0) <= now <= per.get("end", 0)
     return {"fecha": fecha, "apertura": round(op, 2), "cierre": round(price, 2), "prev": round(prev, 2) if prev else None,
-            "moneda": meta.get("currency", ""), "estado": "en sesión" if abierto else "cerrado", "fuente": "Yahoo Finance"}
+            "moneda": meta.get("currency", ""), "estado": "en sesión" if abierto else "cerrado", "fuente": "Yahoo Finance",
+            "max": round(hi, 2) if hi else None, "min": round(lo, 2) if lo else None,
+            }
 
 
 def stooq(sym):
@@ -41,9 +43,9 @@ def stooq(sym):
 
 
 out = {"actualizado": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes")}
-for grupo in ["pharma", "biotech"]:
+for grupo in ["pharma", "biotech", "radar"]:
     out[grupo] = []
-    for c in wl[grupo]:
+    for c in wl.get(grupo, []):
         d = None
         for fn, sym in [(yahoo, c.get("yahoo")), (stooq, c.get("stooq"))]:
             if not sym:
@@ -53,6 +55,9 @@ for grupo in ["pharma", "biotech"]:
             except Exception as e:  # noqa: BLE001
                 print(f"{c['ticker']}: {fn.__name__} falló ({e})")
         row = {"nombre": c["nombre"], "ticker": c["ticker"], "logo": c.get("logo", ""), "producto": c.get("producto", "")}
+        for k in ("cat", "bolsa"):
+            if c.get(k):
+                row[k] = c[k]
         if d:
             row.update(d)
             row["var"] = round((d["cierre"] / d["prev"] - 1) * 100, 2) if d.get("prev") else None
@@ -61,5 +66,5 @@ for grupo in ["pharma", "biotech"]:
         out[grupo].append(row)
         time.sleep(0.4)
 (root / "data" / "mercados.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
-ok = sum(1 for g in ["pharma", "biotech"] for r in out[g] if r.get("cierre") is not None)
-print(f"mercados.json: {ok} de {len(wl['pharma']) + len(wl['biotech'])} valores con dato")
+ok = sum(1 for g in ["pharma", "biotech", "radar"] for r in out[g] if r.get("cierre") is not None)
+print(f"mercados.json: {ok} de {sum(len(wl.get(g, [])) for g in ['pharma', 'biotech', 'radar'])} valores con dato")

@@ -13,8 +13,7 @@ on:
         required: false
 jobs:
   notify:
-    # solo avisa de ediciones nuevas (commits "Edición del …"), no de cambios de diseño
-    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.head_commit.message, 'Edición')
+    # avisa de cada actualización de la app: ediciones nuevas (commits "Edición del …") y cambios de diseño o de contenido
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,8 +22,8 @@ jobs:
           node-version: 20
       - name: Preparar el aviso
         env:
-          TITULO: ${{ inputs.titulo }}
-          TEXTO: ${{ inputs.texto }}
+          TITULO: ${{ inputs.titulo || (github.event_name == 'push' && !startsWith(github.event.head_commit.message, 'Edición') && 'Pharma Debrief · app actualizada' || '') }}
+          TEXTO: ${{ inputs.texto || (github.event_name == 'push' && !startsWith(github.event.head_commit.message, 'Edición') && github.event.head_commit.message || '') }}
         run: python3 tools/notify_payload.py > payload.json && cat payload.json
       - name: Enviar al iPhone
         env:

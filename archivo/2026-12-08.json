@@ -408,11 +408,22 @@
    },
    {
     "nombre": "Roche",
-    "ticker": "ROG",
+    "ticker": "ROP",
+    "bolsa": "SIX Swiss",
     "producto": "Oncología y diagnóstico",
-    "apertura": null,
-    "cierre": null,
-    "var": null
+    "fecha": "2026-12-08",
+    "hora": "17:31 CET",
+    "apertura": 404.0,
+    "cierre": 407.3,
+    "prev": 406.5,
+    "max": 407.6,
+    "min": 403.8,
+    "r52": "291,00 – 415,00",
+    "cap": "330.540 M CHF",
+    "moneda": "CHF",
+    "estado": "cerrado",
+    "fuente": "Google Finance",
+    "var": 0.2
    },
    {
     "nombre": "Merck & Co.",
