@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-08T19:40:49+00:00 -->
+<!-- build-stamp 2026-12-08T19:45:02+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -108,27 +108,28 @@ h2::before{content:"";width:5px;height:18px;border-radius:3px;background:var(--g
 .al ul li{margin:3px 0}
 .al li.nw::marker{color:var(--al)}.al li.nw::after{content:'Nuevo';margin-left:6px;font:700 10.5px Figtree,sans-serif;color:var(--al);text-transform:uppercase;letter-spacing:.04em}
 .al .x{border:0;background:transparent;color:var(--mut);font-size:22px;line-height:1;cursor:pointer;padding:2px 6px}
-.yr{background:var(--sf);border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh);margin:10px 0;overflow:hidden}
-.yr h3{margin:0;padding:10px 14px;font-size:18px;font-weight:700;display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--line)}
-.yr h3 span{font-size:12.5px;color:var(--mut);font-weight:500}
-.qg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.qg>div{border-right:1px solid var(--line);padding:8px 6px;min-height:58px}
-.qg>div:last-child{border-right:0}
-.qg i{display:block;font-style:normal;font-size:11.5px;font-weight:700;color:var(--mut);margin-bottom:4px}
-.qg>div.on i{color:var(--ac)}
-.pc{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;margin:4px 0 8px;text-decoration:none;color:var(--ink);font-size:11.5px;font-weight:600;line-height:1.2}
-.ya{display:flex;flex-wrap:wrap;gap:8px 14px;padding:8px 12px;border-top:1px dashed var(--line);font-size:12px;color:var(--mut);align-items:center}
-.ya .pc{flex-direction:row;margin:0;font-size:12.5px}
-.bb{display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 12px;padding:12px 0;border-top:1px solid var(--line);align-items:center}
+.yr2{background:var(--sf);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh);margin:12px 0;overflow:hidden}
+.yh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:14px 16px 12px}
+.yh b{font-size:26px;font-weight:700;letter-spacing:-.01em}
+.yh span{font-size:14px;color:var(--mut);text-align:right}
+.lr{display:grid;grid-template-columns:52px 88px minmax(0,1fr);gap:12px;align-items:center;padding:14px 16px;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.lr:hover{background:var(--acs)}
+.lq{font-size:15px;font-weight:700;text-align:center;padding:6px 0;border-radius:10px;background:var(--acs);color:var(--ac)}
+.lq.y{background:var(--line);color:var(--mut);font-size:13px}
+.ll{display:flex;align-items:center}
+.lt b{display:block;font-size:18px;font-weight:650;line-height:1.2}
+.lt small{display:block;font-size:13.5px;color:var(--mut);line-height:1.35;margin-top:3px}
+@media(max-width:420px){.lr{grid-template-columns:46px 72px minmax(0,1fr);gap:10px;padding:12px 14px}.lt b{font-size:17px}}
+.bb{display:grid;grid-template-columns:88px minmax(0,1fr);gap:6px 14px;padding:16px 0;border-top:1px solid var(--line);align-items:center}
 .bb:first-of-type{border-top:0}
-.bb h3{margin:0;font-size:16.5px;font-weight:650;display:flex;justify-content:space-between;gap:8px}
+.bb h3{margin:0;font-size:18px;font-weight:650;display:flex;justify-content:space-between;gap:8px}
 .bb h3 a{color:var(--ink);text-decoration:none}
-.bb h3 em{font-style:normal;font-size:14px;color:var(--ac);font-weight:700;white-space:nowrap}
-.bb .bar{grid-column:2;height:6px;border-radius:3px;background:var(--line);overflow:hidden}
+.bb h3 em{font-style:normal;font-size:16px;color:var(--ac);font-weight:700;white-space:nowrap}
+.bb .bar{grid-column:2;height:9px;border-radius:5px;background:var(--line);overflow:hidden}
 .bb .bar i{display:block;height:100%;background:var(--grad);border-radius:3px}
-.bb p{grid-column:2;margin:0;font-size:13px;color:var(--mut)}
+.bb p{grid-column:2;margin:0;font-size:14px;line-height:1.4;color:var(--mut)}
 .bb p a{color:inherit}
-.lp{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:1px 7px;background:var(--acs);color:var(--ac);margin-right:6px}
+.lp{display:inline-block;font-size:13px;font-weight:700;border-radius:7px;padding:2px 8px;background:var(--acs);color:var(--ac);margin-right:6px}
 .lp.w{background:var(--als);color:var(--al)}
 .lp.g{background:var(--line);color:var(--mut)}
 .imp{display:inline-flex;gap:1px;font:800 15px/1 Figtree,sans-serif;flex:none;min-width:1.7em}
@@ -604,7 +605,7 @@ const IC={
 const MENU=[
  ['Información',[['hoy','Hoy'],['noticias','Noticias'],['global','Global']]],
  ['Inversión',[['mercados','Mercados'],['catalizadores','Catalizadores'],['mna','M&A y licencias']]],
- ['Industria',[['pipeline','Pipeline y patent cliff'],['ensayos','Ensayos clínicos'],['regulacion','Regulación y Market Access'],['safety','Safety Watch'],['radar','Radar tecnológico']]],
+ ['Industria',[['pipeline','Pipeline y Patent Cliff'],['ensayos','Ensayos clínicos'],['regulacion','Regulación y Market Access'],['safety','Safety Watch'],['radar','Radar tecnológico']]],
  ['Herramientas',[['archivo','Ediciones anteriores'],['avisos','Avisos en el móvil'],['alertas','Mis alertas']]]
 ];
 const TITLES=Object.assign({buscar:'Buscar'},Object.fromEntries(MENU.flatMap(g=>g[1])));
@@ -728,16 +729,17 @@ V.pipeline=()=>{const Pt=PAT||{},BB=Pt.blockbusters||[],OT=Pt.otros||[];
   const pl=(b,cls)=>logo(b.companias||[],(b.companias||[])[0]||b.producto,cls);
   const BIO=['amgen','gilead','vertex','regeneron','argenx'],isB=b=>(b.companias||[]).some(c=>BIO.includes(c)),isP=b=>(b.companias||[]).some(c=>!BIO.includes(c));
   const fl=b=>pcg==='todas'||(pcg==='biotech'?isB(b):isP(b));
-  let s=head('pipeline','Patent cliff: los grandes fármacos de las top 10 pharma y las top 5 biotech, y cuándo pierden la exclusividad.');
+  let s=head('pipeline','Los grandes fármacos de las top 10 pharma y las top 5 biotech, y cuándo pierden la exclusividad en EE. UU.');
   s+=`<div class="chips">${[['todas','Todas'],['pharma','Pharma'],['biotech','Biotech']].map(([k,t])=>`<button type="button" data-pcg="${k}" aria-pressed="${pcg===k}">${t}</button>`).join('')}</div>`;
   if((Pt.cifras||[]).length)s+=`<div class="figs">${Pt.cifras.map(c=>`<div><b>${esc(c.v)}</b><span>${esc(c.t)} · ${link(c.fuente,c.url)}</span></div>`).join('')}</div>`;
   const ev=BB.concat(OT).filter(fl).filter(b=>/^\d{4}/.test(b.loe||'')),yrs=[...new Set(ev.map(b=>b.loe.slice(0,4)))].sort();
-  s+=`<h2>Calendario del patent cliff</h2><p class="sub">Trimestre aproximado de pérdida de exclusividad en EE. UU. Toca un producto para ver la fuente.</p>`;
-  s+=yrs.map(y=>{const inY=ev.filter(b=>b.loe.slice(0,4)===y),qs=[1,2,3,4].map(q=>inY.filter(b=>b.loe===`${y}-Q${q}`)),ya=inY.filter(b=>b.loe===y);
-    return `<div class="yr"><h3>${y}<span>${inY.length} producto${inY.length===1?'':'s'}</span></h3><div class="qg">${qs.map((a,q)=>`<div class="${a.length?'on':''}"><i>Q${q+1}</i>${a.map(b=>`<a class="pc" href="${url(b.url_loe)}" target="_blank" rel="noopener">${pl(b,'s')}${esc(b.producto)}</a>`).join('')}</div>`).join('')}</div>${ya.length?`<div class="ya"><span>Durante el año:</span>${ya.map(b=>`<a class="pc" href="${url(b.url_loe)}" target="_blank" rel="noopener">${pl(b,'s')}${esc(b.producto)}</a>`).join('')}</div>`:''}</div>`}).join('');
+  s+=`<h2>Calendario del Patent Cliff</h2><p class="sub">Cuándo pierde cada producto la exclusividad en EE. UU. y cuánto vendió en 2025. Toca un producto para ver la fuente.</p>`;
+  const qn=b=>/-Q(\d)$/.exec(b.loe)?+/-Q(\d)$/.exec(b.loe)[1]:5,M$=n=>n.toLocaleString('es-ES')+' M$';
+  s+=yrs.map(y=>{const inY=ev.filter(b=>b.loe.slice(0,4)===y).sort((a,b)=>qn(a)-qn(b)||(b.ventas_num||0)-(a.ventas_num||0)),tot=inY.reduce((t,b)=>t+(b.ventas_num||0),0);
+    return `<section class="yr2"><div class="yh"><b>${y}</b><span>${inY.length} producto${inY.length===1?'':'s'}${tot?` · ${M$(tot)} en ventas`:''}</span></div>${inY.map(b=>`<a class="lr" href="${url(b.url_loe)}" target="_blank" rel="noopener"><span class="lq${qn(b)===5?' y':''}">${qn(b)===5?'Año':'Q'+qn(b)}</span><span class="ll">${pl(b,'m')}</span><span class="lt"><b>${esc(b.producto)}</b><small>${[b.ventas?b.ventas+' en 2025':'',b.loe_txt||''].filter(Boolean).map(esc).join(' · ')}</small></span></a>`).join('')}</section>`}).join('');
   const mx=Math.max(1,...BB.map(b=>b.ventas_num||0));
   const bbRow=b=>{const lt=/^\d{4}-Q\d$/.test(b.loe||'')?b.loe.slice(5)+' '+b.loe.slice(0,4):/^\d{4}$/.test(b.loe||'')?b.loe:b.estado==='perdida'?'Ya sin exclusividad':'Sin fecha';
-    return `<div class="bb">${pl(b)}<h3>${link(b.producto,b.url_ventas)}<em>${esc(b.ventas)}</em></h3><div class="bar"><i style="width:${Math.max(4,(b.ventas_num||0)/mx*100)}%"></i></div><p><span class="lp${b.estado==='perdida'?' w':b.loe?'':' g'}">${esc(lt)}</span>${b.url_loe?link(b.loe_txt,b.url_loe):esc(b.loe_txt||'')}</p></div>`};
+    return `<div class="bb">${pl(b,'m')}<h3>${link(b.producto,b.url_ventas)}<em>${esc(b.ventas)}</em></h3><div class="bar"><i style="width:${Math.max(4,(b.ventas_num||0)/mx*100)}%"></i></div><p><span class="lp${b.estado==='perdida'?' w':b.loe?'':' g'}">${esc(lt)}</span>${b.url_loe?link(b.loe_txt,b.url_loe):esc(b.loe_txt||'')}</p></div>`};
   if(pcg!=='biotech')s+=`<h2>Blockbusters pharma</h2><p class="sub">Top 10 pharma. Ventas mundiales de 2025 publicadas por cada compañía.</p>`+BB.filter(isP).map(bbRow).join('');
   if(pcg!=='pharma')s+=`<h2>Blockbusters biotech</h2><p class="sub">Amgen, Gilead, Vertex, Regeneron y argenx. Ventas de 2025.</p>`+BB.filter(isB).map(bbRow).join('');
   return s+`<p class="note">${esc(Pt.nota||'')} Actualizado el ${fmtd(Pt.actualizado)}.</p>`};
@@ -1063,7 +1065,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-08T19:40:49+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-08T19:45:02+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
