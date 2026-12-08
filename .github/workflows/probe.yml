@@ -2,13 +2,15 @@ name: probe
 on:
   push:
     branches: [probe-ctgov]
+permissions:
+  contents: write
 jobs:
   p:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: time python3 tools/condiciones.py && ls -la data/condiciones.json && head -c 800 data/condiciones.json
-      - uses: actions/upload-artifact@v4
-        with:
-          name: cond
-          path: data/condiciones.json
+      - run: |
+          python3 tools/condiciones.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/condiciones.json && git commit -qm "condiciones" && git push -q origin HEAD:probe-ctgov
