@@ -9,7 +9,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Descargar logos
-        run: python3 tools/fetch_logos.py
+        run: |
+          pip install --quiet pillow
+          python3 tools/fetch_logos.py
+          python3 tools/fit_logos.py
       - name: Guardar
         run: |
           git config user.name "github-actions[bot]"

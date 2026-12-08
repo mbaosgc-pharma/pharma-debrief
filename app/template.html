@@ -50,11 +50,17 @@ h2::before{content:"";width:5px;height:18px;border-radius:3px;background:var(--g
 .grp:nth-of-type(2) a svg.i,.grp:nth-of-type(4) a svg.i{background:color-mix(in srgb,var(--bl) 12%,transparent);color:var(--bl)}
 .grp a svg.i.ch{background:none!important;padding:0;width:16px;height:16px;color:var(--mut)!important}
 .ess li>svg.warn{flex:none;width:17px;height:17px;margin:3px -4px 0 0}
-.lg{width:64px;height:40px;border-radius:10px;background:#fff;border:1px solid #e3eaea;display:grid;place-items:center;overflow:hidden;flex:none;padding:5px}
+.lg{width:64px;height:40px;display:grid;place-items:center;flex:none}
+.lg img{grid-area:1/1}
+.lg .lgd{display:none}
+@media (prefers-color-scheme:dark){.lg .lgl{display:none}.lg .lgd{display:block}}
+:root[data-theme=light] .lg .lgl{display:block}:root[data-theme=light] .lg .lgd{display:none}
+:root[data-theme=dark] .lg .lgl{display:none}:root[data-theme=dark] .lg .lgd{display:block}
+.lg.m{width:92px;height:34px}
 .lg img{max-width:100%;max-height:100%;object-fit:contain;display:block}
-.lg b{display:none;color:#13252a;font-size:13px;font-weight:700}
+.lg b{display:none;color:var(--ink);font-size:13px;font-weight:700;grid-area:1/1}
 .lg.nl b{display:block}
-.lg.s{width:46px;height:28px;border-radius:7px;padding:3px}
+.lg.s{width:52px;height:24px}
 .lg.s b{font-size:10px}
 .co{display:flex;align-items:center;gap:10px}
 .co b{font-weight:600}
@@ -384,7 +390,8 @@ const inArea=(n,k)=>Array.isArray(n.areas)&&n.areas.includes(k);
 
 const TL={LLY:'lilly',JNJ:'jnj',ABBV:'abbvie',RHHBY:'roche',MRK:'merck',AZN:'astrazeneca',NVS:'novartis',NVO:'novo',PFE:'pfizer',SNY:'sanofi',AMGN:'amgen',GILD:'gilead',VRTX:'vertex',REGN:'regeneron',ARGX:'argenx'};
 const ini=x=>String(x||'').replace(/[^A-Za-zÀ-ÿ& ]/g,' ').split(/\s+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();
-const logo=(keys,alt,cls)=>{const k=[].concat(keys||[]).find(x=>LOGOS&&LOGOS[x]);return `<span class="lg${cls?' '+cls:''}${k?'':' nl'}" aria-hidden="true">${k?`<img src="${esc((CFG.base||'')+'icons/logos/'+LOGOS[k].file)}" alt="" loading="lazy" onerror="this.parentNode.classList.add('nl');this.remove()">`:''}<b>${esc(ini(alt))}</b></span>`};
+const logo=(keys,alt,cls)=>{const k=[].concat(keys||[]).find(x=>LOGOS&&LOGOS[x]);const im=(f,c)=>`<img class="${c}" src="${esc((CFG.base||'')+'icons/logos/'+f)}" alt="" loading="lazy" onerror="this.parentNode.classList.add('nl');this.parentNode.querySelectorAll('img').forEach(i=>i.remove())">`;
+  return `<span class="lg${cls?' '+cls:''}${k?'':' nl'}" aria-hidden="true">${k?im(LOGOS[k].file,'lgl')+im(LOGOS[k].dark||LOGOS[k].file,'lgd'):''}<b>${esc(ini(alt))}</b></span>`};
 const NEW=new Set();
 const kwchips=n=>Array.isArray(n.keywords)&&n.keywords.length?`<div class="kws">${n.keywords.slice(0,4).map(k=>`<button type="button" data-kw="${esc(k)}">#${esc(k)}</button>`).join('')}</div>`:'';
 function item(n){
@@ -439,7 +446,7 @@ const calItems=()=>((data&&data.calendario)||[]).filter(c=>String(c.fecha||'')>=
 
 function mk(){const M=data.mercados||{},L=LIVE&&data===ED?LIVE:null,ph=(L?L.pharma:M.pharma)||[],bt=(L?L.biotech:M.biotech)||[];return {M,L,ph,bt,rows:ph.concat(bt)}}
 function mkTable(t,rows){if(!rows||!rows.length)return '';return `<h2>${esc(t)}</h2><table class="mk"><thead><tr><th>Compañía</th><th class="op">Apertura</th><th>Cierre</th><th>Var.</th></tr></thead><tbody>${rows.map(r=>{const v=typeof r.var==='number'?r.var:null,w=v==null?0:Math.min(Math.abs(v)*6,50);
-  return `<tr><td><div class="co">${logo(r.logo||TL[r.ticker],r.nombre)}<div><b>${r.alerta?WARN:''}${esc(r.nombre)}</b>${r.estado==='en sesión'?'<span style="color:var(--ac)">en sesión</span>':''}</div></div></td><td class="op">${num(r.apertura)}</td><td>${num(r.cierre)}</td><td class="v ${v==null?'':v>=0?'up':'dn'}">${v==null?'s/d':pct(v)}<span class="cb"><i style="${v==null?'':v>=0?`left:50%;width:${w}%;background:var(--up)`:`left:${50-w}%;width:${w}%;background:var(--dn)`}"></i></span></td></tr>`}).join('')}</tbody></table>`}
+  return `<tr><td><div class="co">${logo(r.logo||TL[r.ticker],r.nombre,'m')}<div><b>${r.alerta?WARN:''}${esc(r.nombre)}</b>${r.estado==='en sesión'?'<span style="color:var(--ac)">en sesión</span>':''}</div></div></td><td class="op">${num(r.apertura)}</td><td>${num(r.cierre)}</td><td class="v ${v==null?'':v>=0?'up':'dn'}">${v==null?'s/d':pct(v)}<span class="cb"><i style="${v==null?'':v>=0?`left:50%;width:${w}%;background:var(--up)`:`left:${50-w}%;width:${w}%;background:var(--dn)`}"></i></span></td></tr>`}).join('')}</tbody></table>`}
 
 function drug(f){const d=/^(\d{4})-(\d{2})-(\d{2})$/.exec(f.pdufa||''),m=/^(\d{4})-(\d{2})$/.exec(f.pdufa||''),q=/^(\d{4})-T(\d)$/.exec(f.pdufa||'');
   return `<div class="dr"><div class="dt">${d?(+d[3])+' '+MES[+d[2]-1]:m?MES[+m[2]-1]:q?'Q'+q[2]:''}<small>${f.pdufa_aprox?'aprox.':'PDUFA'}</small></div><div><h3>${f.alerta?WARN:''}${link(f.farmaco,f.url)}</h3><p>${esc(f.compania)} · ${esc(f.indicacion)}</p><p style="color:var(--mut)">${esc(f.por_que||'')}</p><div class="eu">UE (estimación): <b>${esc(f.ema_est||'s/d')}</b>${/Aprobado|CRL/.test(f.estado||'')?' · '+esc(f.estado):''}</div></div></div>`}
@@ -503,17 +510,21 @@ V.catalizadores=()=>{
   return s+`<p class="note">Fechas publicadas por las compañías y las agencias. Las PDUFA del calendario de fármacos se incluyen automáticamente.</p>`;
 };
 V.patentes=()=>{const Pt=PAT||{},BB=Pt.blockbusters||[],OT=Pt.otros||[];
-  const pl=(b,cls)=>logo([b.logo].concat(b.companias||[]),b.producto,cls);
-  let s=head('patentes','Los grandes fármacos de las top 10 pharma y las biotech, y cuándo pierden la exclusividad.');
+  const pl=(b,cls)=>logo(b.companias||[],(b.companias||[])[0]||b.producto,cls);
+  const BIO=['amgen','gilead','vertex','regeneron','argenx'],isB=b=>(b.companias||[]).some(c=>BIO.includes(c)),isP=b=>(b.companias||[]).some(c=>!BIO.includes(c));
+  const fl=b=>pcg==='todas'||(pcg==='biotech'?isB(b):isP(b));
+  let s=head('patentes','Los grandes fármacos de las top 10 pharma y las top 5 biotech, y cuándo pierden la exclusividad.');
+  s+=`<div class="chips">${[['todas','Todas'],['pharma','Pharma'],['biotech','Biotech']].map(([k,t])=>`<button type="button" data-pcg="${k}" aria-pressed="${pcg===k}">${t}</button>`).join('')}</div>`;
   if((Pt.cifras||[]).length)s+=`<div class="figs">${Pt.cifras.map(c=>`<div><b>${esc(c.v)}</b><span>${esc(c.t)} · ${link(c.fuente,c.url)}</span></div>`).join('')}</div>`;
-  const ev=BB.concat(OT).filter(b=>/^\d{4}/.test(b.loe||'')),yrs=[...new Set(ev.map(b=>b.loe.slice(0,4)))].sort();
+  const ev=BB.concat(OT).filter(fl).filter(b=>/^\d{4}/.test(b.loe||'')),yrs=[...new Set(ev.map(b=>b.loe.slice(0,4)))].sort();
   s+=`<h2>Calendario del patent cliff</h2><p class="sub">Trimestre aproximado de pérdida de exclusividad en EE. UU. Toca un producto para ver la fuente.</p>`;
   s+=yrs.map(y=>{const inY=ev.filter(b=>b.loe.slice(0,4)===y),qs=[1,2,3,4].map(q=>inY.filter(b=>b.loe===`${y}-Q${q}`)),ya=inY.filter(b=>b.loe===y);
     return `<div class="yr"><h3>${y}<span>${inY.length} producto${inY.length===1?'':'s'}</span></h3><div class="qg">${qs.map((a,q)=>`<div class="${a.length?'on':''}"><i>Q${q+1}</i>${a.map(b=>`<a class="pc" href="${url(b.url_loe)}" target="_blank" rel="noopener">${pl(b,'s')}${esc(b.producto)}</a>`).join('')}</div>`).join('')}</div>${ya.length?`<div class="ya"><span>Durante el año:</span>${ya.map(b=>`<a class="pc" href="${url(b.url_loe)}" target="_blank" rel="noopener">${pl(b,'s')}${esc(b.producto)}</a>`).join('')}</div>`:''}</div>`}).join('');
   const mx=Math.max(1,...BB.map(b=>b.ventas_num||0));
-  s+=`<h2>Blockbusters</h2><p class="sub">Ventas mundiales de 2025 publicadas por cada compañía.</p>`;
-  s+=BB.map(b=>{const lt=/^\d{4}-Q\d$/.test(b.loe||'')?b.loe.slice(5)+' '+b.loe.slice(0,4):/^\d{4}$/.test(b.loe||'')?b.loe:b.estado==='perdida'?'Ya sin exclusividad':'Sin fecha';
-    return `<div class="bb">${pl(b)}<h3>${link(b.producto,b.url_ventas)}<em>${esc(b.ventas)}</em></h3><div class="bar"><i style="width:${Math.max(4,(b.ventas_num||0)/mx*100)}%"></i></div><p><span class="lp${b.estado==='perdida'?' w':b.loe?'':' g'}">${esc(lt)}</span>${b.url_loe?link(b.loe_txt,b.url_loe):esc(b.loe_txt||'')}</p></div>`}).join('');
+  const bbRow=b=>{const lt=/^\d{4}-Q\d$/.test(b.loe||'')?b.loe.slice(5)+' '+b.loe.slice(0,4):/^\d{4}$/.test(b.loe||'')?b.loe:b.estado==='perdida'?'Ya sin exclusividad':'Sin fecha';
+    return `<div class="bb">${pl(b)}<h3>${link(b.producto,b.url_ventas)}<em>${esc(b.ventas)}</em></h3><div class="bar"><i style="width:${Math.max(4,(b.ventas_num||0)/mx*100)}%"></i></div><p><span class="lp${b.estado==='perdida'?' w':b.loe?'':' g'}">${esc(lt)}</span>${b.url_loe?link(b.loe_txt,b.url_loe):esc(b.loe_txt||'')}</p></div>`};
+  if(pcg!=='biotech')s+=`<h2>Blockbusters pharma</h2><p class="sub">Top 10 pharma. Ventas mundiales de 2025 publicadas por cada compañía.</p>`+BB.filter(isP).map(bbRow).join('');
+  if(pcg!=='pharma')s+=`<h2>Blockbusters biotech</h2><p class="sub">Amgen, Gilead, Vertex, Regeneron y argenx. Ventas de 2025.</p>`+BB.filter(isB).map(bbRow).join('');
   return s+`<p class="note">${esc(Pt.nota||'')} Actualizado el ${fmtd(Pt.actualizado)}.</p>`};
 V.mna=()=>{
   const A=((MNA&&MNA.acuerdos)||[]).filter(a=>dtipo==='todo'||a.tipo===dtipo).slice().sort((a,b)=>String(b.fecha).localeCompare(String(a.fecha)));
@@ -553,7 +564,7 @@ V.archivo=async()=>{let s=head('archivo','Todas las ediciones publicadas.');
 V.avisos=()=>head('avisos','Recibe un aviso con cada edición nueva; al tocarlo se abre la app en Hoy.')+`<div class="card" id="avisosbox"><p class="empty">${CFG.archivo?'Comprobando…':'Los avisos se activan en la web app instalada en el iPhone.'}</p></div>`;
 
 /* ---------- búsqueda por palabras clave (edición actual + archivo) ---------- */
-let ARCH=null,sq='',skw='';
+let ARCH=null,sq='',skw='',pcg='todas';
 const SEC={actualidad:'Noticia',aprobaciones:'Aprobación',resultados:'Ensayo',nuevos:'Nuevo ensayo',global:'Global',acuerdos:'Operación'};
 function itemsOf(e){const E=e.ensayos||{},out=[];
   [['actualidad',e.actualidad],['aprobaciones',e.aprobaciones],['resultados',E.resultados],['nuevos',E.nuevos],['global',e.global],['acuerdos',e.acuerdos]].forEach(([k,a])=>(a||[]).forEach(n=>out.push(Object.assign({_s:k,_f:e.fecha},n))));return out}
@@ -634,6 +645,7 @@ document.addEventListener('click',e=>{
   const d=e.target.closest('[data-dt]');if(d){dtipo=d.dataset.dt;render();return}
   const q=e.target.closest('[data-q]');if(q){const t=document.getElementById('q-'+q.dataset.q.replace(' ','-'));if(t)t.scrollIntoView({behavior:'smooth'});return}
   const kw=e.target.closest('[data-kw]');if(kw){skw=skw===kw.dataset.kw?'':kw.dataset.kw;if(route!=='buscar'){sq='';go('buscar')}else drawSearch();return}
+  const pg=e.target.closest('[data-pcg]');if(pg){pcg=pg.dataset.pcg;render();return}
   const at=e.target.closest('[data-atipo]');if(at){atipo=at.dataset.atipo;render();return}
   const ad=e.target.closest('[data-adel]');if(ad){setA(getA().filter(x=>x.id!==ad.dataset.adel));render();return}
   if(e.target.closest('#aadd')){const v=(document.getElementById('avalor')||{}).value||'',f=(document.getElementById('afecha')||{}).value||'',u=(document.getElementById('aumbral')||{}).value||'3';

@@ -167,9 +167,9 @@
    "ventas": "Algo más de 10.000 M$",
    "ventas_num": 10000,
    "url_ventas": "https://www.biopharmadive.com/news/vertex-earnings-casgevy-q4-2025/812243/",
-   "loe": null,
-   "loe_txt": "Sin fecha pública verificada",
-   "url_loe": null,
+   "loe": "2037-Q4",
+   "loe_txt": "EE. UU.: patentes clave hasta el 8 de diciembre de 2037",
+   "url_loe": "https://pharsight.greyb.com/ingredient/elexacaftor%2C-ivacaftor%2C-tezacaftor%3B-ivacaftor-patent-expiration",
    "estado": null
   },
   {
@@ -293,9 +293,9 @@
    "ventas": "4.151 M$",
    "ventas_num": 4151,
    "url_ventas": "https://live.euronext.com/en/products/equities/company-news/2026-02-26-argenx-reports-full-year-2025-financial-results-and",
-   "loe": null,
-   "loe_txt": "Sin fecha pública verificada",
-   "url_loe": null,
+   "loe": "2036",
+   "loe_txt": "EE. UU.: patentes de composición en 2036 (resto de países, 2034), según argenx",
+   "url_loe": "https://reports.argenx.com/2023/argenx-group/intellectual-property.html",
    "estado": null
   },
   {
@@ -324,6 +324,20 @@
    "loe": null,
    "loe_txt": "Sin fecha pública verificada",
    "url_loe": null,
+   "estado": null
+  },
+  {
+   "producto": "Eylea HD",
+   "logo": "eylea",
+   "companias": [
+    "regeneron"
+   ],
+   "ventas": "1.600 M$ (EE. UU.)",
+   "ventas_num": 1600,
+   "url_ventas": "https://investor.regeneron.com/node/31721/pdf",
+   "loe": "2039",
+   "loe_txt": "EE. UU.: patentes hasta 2039; Europa, 2042",
+   "url_loe": "https://datawrapper.dwcdn.net/d3Quk/7/",
    "estado": null
   }
  ],
@@ -400,7 +414,27 @@
    "loe": "2029",
    "loe_txt": "Posible competencia a partir de 2029",
    "url_loe": "https://www.pharmavoice.com/news/pharma-patent-cliff-merck-abbvie-dealmaking/832438/"
+  },
+  {
+   "producto": "Otezla",
+   "logo": "otezla",
+   "companias": [
+    "amgen"
+   ],
+   "loe": "2028-Q1",
+   "loe_txt": "EE. UU.: sin genéricos de Sandoz y Zydus hasta febrero de 2028",
+   "url_loe": "https://investors.amgen.com/node/33911/pdf"
+  },
+  {
+   "producto": "Enbrel",
+   "logo": "enbrel",
+   "companias": [
+    "amgen"
+   ],
+   "loe": "2029",
+   "loe_txt": "EE. UU.: patente clave hasta 2029",
+   "url_loe": "https://www.biopharmadive.com/news/patent-cliff-pharmaceuticals-top-drugs-monopoly-expiration/715062/"
   }
  ],
- "nota": "Ventas mundiales de 2025 publicadas por las compañías (Roche en francos suizos). Fechas de pérdida de exclusividad en EE. UU. salvo que se indique; pueden cambiar por litigios, acuerdos y extensiones."
+ "nota": "Ventas mundiales de 2025 publicadas por las compañías (Roche en francos suizos; Eylea y Eylea HD, solo EE. UU.). Fechas de pérdida de exclusividad en EE. UU. salvo que se indique; pueden cambiar por litigios, acuerdos y extensiones."
 }

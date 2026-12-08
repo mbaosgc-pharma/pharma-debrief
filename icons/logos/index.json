@@ -4,125 +4,143 @@
   "nombre": "Eli Lilly and Company",
   "archivo": "Eli Lilly and Company.svg",
   "fuente": "https://commons.wikimedia.org/wiki/File:Eli_Lilly_and_Company.svg",
-  "file": "lilly.png"
+  "file": "lilly.png",
+  "dark": "lilly-d.png"
  },
  "jnj": {
   "tipo": "compania",
   "nombre": "Johnson & Johnson",
   "archivo": "JNJ_Logo_New.svg",
   "fuente": "https://commons.wikimedia.org/wiki/File:JNJ_Logo_New.svg",
-  "file": "jnj.png"
+  "file": "jnj.png",
+  "dark": "jnj-d.png"
  },
  "abbvie": {
   "tipo": "compania",
   "nombre": "AbbVie",
   "archivo": "AbbVie logo.svg",
   "fuente": "https://commons.wikimedia.org/wiki/File:AbbVie_logo.svg",
-  "file": "abbvie.png"
+  "file": "abbvie.png",
+  "dark": "abbvie-d.png"
  },
  "roche": {
   "tipo": "compania",
   "nombre": "Hoffmann-La Roche",
   "archivo": "F. Hoffmann-La Roche 2021 logo.svg",
   "fuente": "https://commons.wikimedia.org/wiki/File:F._Hoffmann-La_Roche_2021_logo.svg",
-  "file": "roche.png"
+  "file": "roche.png",
+  "dark": "roche-d.png"
  },
  "merck": {
   "tipo": "compania",
   "nombre": "Merck & Co.",
   "archivo": "Merck Logo.svg",
   "fuente": "https://commons.wikimedia.org/wiki/File:Merck_Logo.svg",
-  "file": "merck.png"
+  "file": "merck.png",
+  "dark": "merck-d.png"
  },
  "astrazeneca": {
   "tipo": "compania",
   "nombre": "AstraZeneca",
   "archivo": "AstraZeneca.svg",
   "fuente": "https://en.wikipedia.org/wiki/File:AstraZeneca.svg",
-  "file": "astrazeneca.png"
+  "file": "astrazeneca.png",
+  "dark": "astrazeneca-d.png"
  },
  "novartis": {
   "tipo": "compania",
   "nombre": "Novartis",
   "archivo": "Novartis-Logo-2023.svg",
   "fuente": "https://commons.wikimedia.org/wiki/File:Novartis-Logo-2023.svg",
-  "file": "novartis.png"
+  "file": "novartis.png",
+  "dark": "novartis-d.png"
  },
  "novo": {
   "tipo": "compania",
   "nombre": "Novo Nordisk",
   "archivo": "Novo - Logo.png",
   "fuente": "https://en.wikipedia.org/wiki/File:Novo_-_Logo.png",
-  "file": "novo.png"
+  "file": "novo.png",
+  "dark": "novo-d.png"
  },
  "pfizer": {
   "tipo": "compania",
   "nombre": "Pfizer",
   "archivo": "Pfizer (2021).svg",
   "fuente": "https://commons.wikimedia.org/wiki/File:Pfizer_(2021).svg",
-  "file": "pfizer.png"
+  "file": "pfizer.png",
+  "dark": "pfizer-d.png"
  },
  "sanofi": {
   "tipo": "compania",
   "nombre": "Sanofi",
   "archivo": "Sanofi-2022.svg",
   "fuente": "https://commons.wikimedia.org/wiki/File:Sanofi-2022.svg",
-  "file": "sanofi.png"
+  "file": "sanofi.png",
+  "dark": "sanofi-d.png"
  },
  "amgen": {
   "tipo": "compania",
   "nombre": "Amgen",
   "archivo": "Amgen.svg",
   "fuente": "https://commons.wikimedia.org/wiki/File:Amgen.svg",
-  "file": "amgen.png"
+  "file": "amgen.png",
+  "dark": "amgen-d.png"
  },
  "gilead": {
   "tipo": "compania",
   "nombre": "Gilead Sciences",
   "archivo": "Gilead Sciences Logo.svg",
   "fuente": "https://en.wikipedia.org/wiki/File:Gilead_Sciences_Logo.svg",
-  "file": "gilead.png"
+  "file": "gilead.png",
+  "dark": "gilead-d.png"
  },
  "vertex": {
   "tipo": "compania",
   "nombre": "Vertex Pharmaceuticals",
   "archivo": "Vertex logo.svg",
   "fuente": "https://commons.wikimedia.org/wiki/File:Vertex_logo.svg",
-  "file": "vertex.png"
+  "file": "vertex.png",
+  "dark": "vertex-d.png"
  },
  "regeneron": {
   "tipo": "compania",
   "nombre": "Regeneron Pharmaceuticals",
   "archivo": "Regeneron logo.svg",
   "fuente": "https://commons.wikimedia.org/wiki/File:Regeneron_logo.svg",
-  "file": "regeneron.png"
+  "file": "regeneron.png",
+  "dark": "regeneron-d.png"
  },
  "argenx": {
   "tipo": "compania",
   "nombre": "Argenx",
   "archivo": "Argenx.svg",
   "fuente": "https://commons.wikimedia.org/wiki/File:Argenx.svg",
-  "file": "argenx.png"
+  "file": "argenx.png",
+  "dark": "argenx-d.png"
  },
  "bms": {
   "tipo": "compania",
   "nombre": "Bristol Myers Squibb",
   "archivo": "Bristol-Myers Squibb logo (2020).svg",
   "fuente": "https://commons.wikimedia.org/wiki/File:Bristol-Myers_Squibb_logo_(2020).svg",
-  "file": "bms.png"
+  "file": "bms.png",
+  "dark": "bms-d.png"
  },
  "boehringer": {
   "tipo": "compania",
   "nombre": "Boehringer Ingelheim",
   "archivo": "Boehringer Ingelheim Logo RGB Dark Green.svg",
   "fuente": "https://commons.wikimedia.org/wiki/File:Boehringer_Ingelheim_Logo_RGB_Dark_Green.svg",
-  "file": "boehringer.png"
+  "file": "boehringer.png",
+  "dark": "boehringer-d.png"
  },
  "keytruda": {
   "tipo": "producto",
   "nombre": "Keytruda",
   "fuente": "https://www.keytruda.com/apple-touch-icon.png",
-  "file": "keytruda.png"
+  "file": "keytruda.png",
+  "dark": "keytruda-d.png"
  },
  "eliquis": {
   "tipo": "producto",
@@ -134,13 +152,15 @@
   "tipo": "producto",
   "nombre": "Skyrizi",
   "fuente": "https://www.skyrizi.com/content/dam/skyrizi/images/icons/skyrizi_favicon.png/_jcr_content/renditions/cq5dam.thumbnail.196.196.png",
-  "file": "skyrizi.png"
+  "file": "skyrizi.png",
+  "dark": "skyrizi-d.png"
  },
  "rinvoq": {
   "tipo": "producto",
   "nombre": "Rinvoq",
   "fuente": "https://www.rinvoq.com/content/dam/rinvoq/images/common/RINVOQ_favicon_512x512.png/_jcr_content/renditions/cq5dam.thumbnail.196.196.png",
-  "file": "rinvoq.png"
+  "file": "rinvoq.png",
+  "dark": "rinvoq-d.png"
  },
  "gardasil": {
   "tipo": "producto",
