@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T16:42+00:00",
+ "actualizado": "2026-12-08T17:37+00:00",
  "pharma": [
   {
    "nombre": "Eli Lilly",
@@ -8,12 +8,12 @@
    "producto": "Obesidad y diabetes",
    "fecha": "2026-12-08",
    "apertura": 1429.95,
-   "cierre": 1431.61,
+   "cierre": 1431.05,
    "prev": 1428.54,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "var": 0.21
+   "var": 0.18
   },
   {
    "nombre": "Johnson & Johnson",
@@ -22,12 +22,12 @@
    "producto": "Oncología e inmunología",
    "fecha": "2026-12-08",
    "apertura": 265.31,
-   "cierre": 269.11,
+   "cierre": 269.0,
    "prev": 267.91,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "var": 0.45
+   "var": 0.41
   },
   {
    "nombre": "AbbVie",
@@ -36,12 +36,12 @@
    "producto": "Skyrizi, Rinvoq",
    "fecha": "2026-12-08",
    "apertura": 287.88,
-   "cierre": 289.8,
+   "cierre": 289.94,
    "prev": 289.37,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "var": 0.15
+   "var": 0.2
   },
   {
    "nombre": "Roche",
@@ -50,12 +50,12 @@
    "producto": "Oncología y diagnóstico",
    "fecha": "2026-12-08",
    "apertura": 59.38,
-   "cierre": 59.43,
+   "cierre": 59.73,
    "prev": 59.73,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "var": -0.5
+   "var": 0.0
   },
   {
    "nombre": "Merck & Co.",
@@ -64,12 +64,12 @@
    "producto": "Keytruda",
    "fecha": "2026-12-08",
    "apertura": 142.36,
-   "cierre": 144.01,
+   "cierre": 143.78,
    "prev": 143.05,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "var": 0.67
+   "var": 0.51
   },
   {
    "nombre": "AstraZeneca",
@@ -78,12 +78,12 @@
    "producto": "Oncología, ADC",
    "fecha": "2026-12-08",
    "apertura": 188.23,
-   "cierre": 188.92,
+   "cierre": 188.56,
    "prev": 189.3,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "var": -0.2
+   "var": -0.39
   },
   {
    "nombre": "Novartis",
@@ -92,12 +92,12 @@
    "producto": "Radioligandos",
    "fecha": "2026-12-08",
    "apertura": 155.72,
-   "cierre": 156.07,
+   "cierre": 155.87,
    "prev": 157.03,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "var": -0.61
+   "var": -0.74
   },
   {
    "nombre": "Novo Nordisk",
@@ -106,12 +106,12 @@
    "producto": "Semaglutida, CagriSema",
    "fecha": "2026-12-08",
    "apertura": 40.8,
-   "cierre": 40.89,
+   "cierre": 40.94,
    "prev": 40.91,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "var": -0.05
+   "var": 0.07
   },
   {
    "nombre": "Pfizer",
@@ -120,12 +120,12 @@
    "producto": "Oncología, vacunas",
    "fecha": "2026-12-08",
    "apertura": 28.84,
-   "cierre": 28.97,
+   "cierre": 28.95,
    "prev": 28.92,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "var": 0.17
+   "var": 0.1
   },
   {
    "nombre": "Sanofi",
@@ -134,12 +134,12 @@
    "producto": "Dupixent",
    "fecha": "2026-12-08",
    "apertura": 53.42,
-   "cierre": 53.75,
+   "cierre": 53.71,
    "prev": 53.92,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "var": -0.32
+   "var": -0.39
   }
  ],
  "biotech": [
@@ -150,12 +150,12 @@
    "producto": "MariTide (obesidad)",
    "fecha": "2026-12-08",
    "apertura": 479.81,
-   "cierre": 481.93,
+   "cierre": 482.15,
    "prev": 481.26,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "var": 0.14
+   "var": 0.18
   },
   {
    "nombre": "Gilead",
@@ -164,12 +164,12 @@
    "producto": "Lenacapavir, anito-cel",
    "fecha": "2026-12-08",
    "apertura": 172.56,
-   "cierre": 172.35,
+   "cierre": 171.6,
    "prev": 173.35,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "var": -0.58
+   "var": -1.01
   },
   {
    "nombre": "Vertex",
@@ -178,12 +178,12 @@
    "producto": "Dolor no opioide, renal",
    "fecha": "2026-12-08",
    "apertura": 544.66,
-   "cierre": 541.84,
+   "cierre": 539.84,
    "prev": 546.05,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "var": -0.77
+   "var": -1.14
   },
   {
    "nombre": "Regeneron",
@@ -192,12 +192,12 @@
    "producto": "Dupixent, oncología",
    "fecha": "2026-12-08",
    "apertura": 1028.83,
-   "cierre": 1045.19,
+   "cierre": 1052.2,
    "prev": 1035.23,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "var": 0.96
+   "var": 1.64
   },
   {
    "nombre": "argenx",
@@ -206,12 +206,12 @@
    "producto": "Vyvgart (FcRn)",
    "fecha": "2026-12-08",
    "apertura": 1200.01,
-   "cierre": 1184.38,
+   "cierre": 1185.11,
    "prev": 1194.96,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "var": -0.89
+   "var": -0.82
   }
  ]
 }
