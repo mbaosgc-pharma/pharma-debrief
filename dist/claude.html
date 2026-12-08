@@ -88,7 +88,9 @@ h2{font-weight:650;font-size:20px;line-height:1.2;margin:26px 0 6px}
 
 <style>
 .tabbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:color-mix(in srgb,var(--sf) 94%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
-.tabbar .col{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.tabbar .col{display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.tabbar button.spin svg{animation:pdspin .8s linear infinite}
+@keyframes pdspin{to{transform:rotate(360deg)}}
 .tabbar button{border:0;background:transparent;color:var(--mut);font:600 11.5px Figtree,sans-serif;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0 8px;cursor:pointer;min-height:56px}
 .tabbar button[aria-current=page]{color:var(--ac)}
 </style>
@@ -97,6 +99,7 @@ h2{font-weight:650;font-size:20px;line-height:1.2;margin:26px 0 6px}
   <button type="button" data-go="noticias"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="4" width="13" height="16" rx="2"/><path d="M17 8h2.5a.5.5 0 0 1 .5.5V18a2 2 0 0 1-2 2H6M7.5 8h6M7.5 12h6M7.5 16h4"/></svg>Noticias</button>
   <button type="button" data-go="mercados"><svg class="i" viewBox="0 0 24 24"><path d="M4 20h16M6 17v-4M10 17V9M14 17v-6M18 17V6"/></svg>Mercados</button>
   <button type="button" id="tabmenu"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></svg>Menú</button>
+  <button type="button" id="tabreload" aria-label="Recargar la información"><svg class="i" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg>Recargar</button>
 </div></nav>
 
 <style>
@@ -510,6 +513,12 @@ document.addEventListener('click',e=>{
   const k=e.target.closest('[data-cal]');if(k){document.querySelectorAll('.evc.hl').forEach(x=>x.classList.remove('hl'));const el=document.getElementById('c-'+k.dataset.cal);if(el){el.classList.add('hl');el.scrollIntoView({behavior:'smooth',block:'center'})}}
 });
 $('#openmenu').addEventListener('click',openMenu);$('#tabmenu').addEventListener('click',openMenu);
+$('#tabreload').addEventListener('click',e=>{
+  const b=e.currentTarget;if(b.classList.contains('spin'))return;b.classList.add('spin');
+  // Recarga manual: vuelve a pedir la última versión publicada (edición y cotizaciones) sin usar la caché
+  const q=new URLSearchParams(location.search);q.delete('v');q.delete('n');q.set('r',Date.now());
+  setTimeout(()=>location.replace(location.pathname+'?'+q.toString()+location.hash),150);
+});
 $('#closemenu').addEventListener('click',closeMenu);$('#scrim').addEventListener('click',closeMenu);
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
 window.addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(k!==route&&valid(k)){route=k;render()}});
