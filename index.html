@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-08T19:14:48+00:00 -->
+<!-- build-stamp 2026-12-08T19:18:02+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -492,6 +492,26 @@ body.menu .drawer{transform:none}
 @media(max-width:520px){.hst{grid-template-columns:1fr!important}.hst .hx{-webkit-line-clamp:1}}
 #main>h1+.fb{display:flex;justify-content:flex-end;margin:-40px 0 6px;pointer-events:none}
 #main>h1+.fb .fbtn{pointer-events:auto}
+
+@media(max-width:520px){
+h1{font-size:25px}
+h2{font-size:17.5px;margin:20px 0 6px}
+.qhd{display:none!important}
+.q{grid-template-columns:58px minmax(0,1fr) auto!important;gap:1px 10px!important;padding:10px 0!important}
+.qlg,.qn{grid-row:span 2}
+.qlg .lg,.qlg .lg.m{width:58px!important;height:26px!important}
+.qlg .lg img{max-width:58px!important;max-height:26px!important;object-fit:contain}
+.qn b{font-size:14.5px!important;line-height:1.2}
+.qn span{font-size:12px}
+.qp{grid-column:3;font-size:14.5px!important}
+.qp small.cur{font-size:10.5px}
+.qv{grid-column:3;font-size:13.5px!important}
+.qx{font-size:11.5px;gap:1px 10px;margin-top:2px}
+.qc{font-size:12px}
+.fr b{font-size:13.5px}.fr span{font-size:12.5px}
+.chips button{font-size:13px;padding:6px 11px}
+}
+@media(max-width:420px){.when{display:none}}
 </style>
 
 <script>
@@ -802,9 +822,9 @@ V.mercados=()=>{const {M,L,ph,bt}=mk(),rd=M.radar||[];
   let s=head('mercados');
   s+=fresh(M,L);
   s+=`<div class="chips" role="group" aria-label="Sección">${[['pharma','Top 10 farmacéuticas'],['biotech','Top 10 biotecnológicas'],['radar','Fuera del foco'],['cmp','Comparador']].map(([k,t])=>`<button type="button" data-mt="${k}" aria-pressed="${mtab===k}">${t}</button>`).join('')}</div>`;
-  if(mtab==='pharma')s+=`<h2>TOP 10 FARMACÉUTICAS</h2><p class="sub">Mayores farmacéuticas por capitalización. Cotizaciones en EE. UU. (NYSE y Nasdaq; las europeas y Novo, por su ADR) en dólares, salvo Roche, que se muestra en su bolsa, la suiza, en francos.</p>`+qlist(ph);
-  if(mtab==='biotech')s+=`<h2>TOP 10 BIOTECNOLÓGICAS</h2><p class="sub">Mayores biotecnológicas por capitalización. Precios en dólares.</p>`+qlist(bt);
-  if(mtab==='radar')s+=`<h2>FUERA DEL FOCO</h2><p class="sub">Biotech medianas y pequeñas, con menos cobertura mediática y un catalizador cercano: una decisión de la FDA o datos clave. No es una recomendación de inversión: son valores de alto riesgo que pueden moverse con fuerza en cada noticia.</p>`+qlist(rd);
+  if(mtab==='pharma')s+=`<h2>TOP 10 FARMACÉUTICAS</h2>`+qlist(ph);
+  if(mtab==='biotech')s+=`<h2>TOP 10 BIOTECNOLÓGICAS</h2>`+qlist(bt);
+  if(mtab==='radar')s+=`<h2>FUERA DEL FOCO</h2>`+qlist(rd);
   if(mtab==='cmp')s+=cmpView(ph.concat(bt,rd));
   if(mtab!=='radar'&&M.notas&&M.notas.length)s+=`<h2>A DESTACAR</h2>`+M.notas.map(item).join('');
 
@@ -1076,7 +1096,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-08T19:14:48+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-08T19:18:02+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
