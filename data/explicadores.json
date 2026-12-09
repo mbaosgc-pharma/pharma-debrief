@@ -1,0 +1,155 @@
+{
+ "actualizado": "2026-12-09",
+ "explicadores": [
+  {
+   "id": "mfn",
+   "corto": "MFN",
+   "titulo": "MFN: la política de precios de «nación más favorecida» de EE. UU.",
+   "match": "\\bMFN\\b|naci[oó]n m[aá]s favorecida|most.favou?red|\\bGLOBE\\b|TrumpRx",
+   "resumen": "EE. UU. quiere pagar por los medicamentos lo mismo que el país rico que menos paga.",
+   "que": "Política de la Administración Trump que liga los precios de los medicamentos en EE. UU. a los más bajos de otros países ricos. Se aplica con acuerdos con las compañías, aranceles y programas de Medicare, y se está extendiendo a la presión sobre los precios en Europa.",
+   "estado": [
+    [
+     "Arancel del 100 % a los fármacos con patente importados, salvo las compañías con acuerdo de precios MFN y fabricación en EE. UU. (abril de 2026).",
+     "Axios",
+     "https://www.axios.com/2026/04/02/trump-drug-prices-tariffs"
+    ],
+    [
+     "Medicare: el modelo GLOBE aplicará precios MFN a fármacos de alto gasto de la parte B desde el 1 de abril de 2027, durante cinco años.",
+     "Sidley",
+     "https://www.sidley.com/en/insights/newsupdates/2026/10/most-favored-nation-drug-pricing-for-medicare-part-b-significantly-narrowed-in-final-rule"
+    ],
+    [
+     "Europa: Reino Unido pactó con EE. UU. y la agencia sueca TLV advierte que el acuerdo puede encarecer sus medicamentos; Suiza aplaza a 2027 su reforma de precios por miedo a represalias.",
+     "STAT",
+     "https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/"
+    ]
+   ],
+   "afecta": [
+    "Márgenes en EE. UU., el primer mercado del mundo",
+    "Precios y lanzamientos en Europa, que pueden subir o retrasarse",
+    "Decisiones de inversión en fábricas en EE. UU."
+   ]
+  },
+  {
+   "id": "biosecure",
+   "corto": "BIOSECURE",
+   "titulo": "BIOSECURE: el veto de EE. UU. a biotecnológicas chinas",
+   "match": "BIOSECURE|WuXi",
+   "resumen": "Ley de EE. UU. que limita contratar a compañías biotecnológicas chinas consideradas de riesgo.",
+   "que": "Ley estadounidense, firmada dentro del presupuesto de Defensa, que impide a quienes reciben fondos federales trabajar con compañías biotecnológicas designadas «de riesgo», vinculadas a China. Afecta sobre todo a los fabricantes y laboratorios por contrato (CDMO).",
+   "estado": [
+    [
+     "La ley se firmó el 18 de diciembre de 2025 dentro del presupuesto de Defensa.",
+     "Wisevoter",
+     "https://wisevoter.com/world/2026/12/06/banks-urges-restrictions-wuxi-biotech-firms"
+    ],
+    [
+     "La Oficina de Presupuesto (OMB) tiene hasta el 18 de diciembre de 2026 para publicar la lista de compañías de riesgo; hasta entonces apenas se aplica.",
+     "Emerging Tech Lab",
+     "https://emerging-tech-lab.com/press/ombs-biosecure-designation-clock-runs-out-in-december-with-wuxi-apptec-already-o"
+    ],
+    [
+     "Un senador pide incluir a WuXi AppTec y WuXi Biologics en la lista.",
+     "Wisevoter",
+     "https://wisevoter.com/world/2026/12/06/banks-urges-restrictions-wuxi-biotech-firms"
+    ]
+   ],
+   "afecta": [
+    "Compañías que fabrican o investigan con CDMO chinas: cambio de proveedor, costes y retrasos",
+    "Licencias de fármacos de origen chino",
+    "Cadenas de suministro de principios activos"
+   ]
+  },
+  {
+   "id": "leymed",
+   "corto": "la Ley de los Medicamentos",
+   "titulo": "Ley de los Medicamentos y Productos Sanitarios (España)",
+   "match": "ley de (los )?medicamentos|ley del medicamento",
+   "resumen": "La gran reforma de la ley farmacéutica española, que decayó con la disolución de las Cortes.",
+   "que": "Proyecto de ley que sustituiría a la Ley de Garantías vigente (texto refundido de 2015) y regula la autorización, el precio, la financiación y la dispensación de medicamentos y productos sanitarios en España.",
+   "estado": [
+    [
+     "El Gobierno lo envió al Congreso en julio de 2026 (presentado el 24 de julio y publicado el 11 de septiembre).",
+     "Control Congreso",
+     "https://controlcongreso.com/iniciativas/congreso-aprueba-proyecto-ley-medicamentos-productos-sanitarios-121000109/"
+    ],
+    [
+     "El 2 de octubre el Congreso acordó tramitarlo por urgencia.",
+     "Diariofarma",
+     "https://diariofarma.com/2026/10/02/el-congreso-acuerda-tramitar-por-procedimiento-de-urgencia-la-ley-de-medicamentos"
+    ],
+    [
+     "Decayó con la disolución de las Cortes (5 de octubre) por las elecciones del 29 de noviembre: el nuevo Gobierno tendrá que volver a presentarlo.",
+     "Diariofarma",
+     "https://diariofarma.com/2026/10/05/29-n-la-disolucion-de-las-cortes-aboca-al-decaimiento-de-nueve-proyectos-en-sanidad"
+    ]
+   ],
+   "afecta": [
+    "Precio y financiación de los medicamentos",
+    "Genéricos, biosimilares y precios de referencia",
+    "Dispensación y venta a distancia"
+   ]
+  },
+  {
+   "id": "ets",
+   "corto": "la evaluación europea",
+   "titulo": "Evaluación de tecnologías sanitarias en la UE (Reglamento ETS)",
+   "match": "\\bETS\\b|\\bHTA\\b|\\bJCA\\b|evaluaci[oó]n de tecnolog[ií]as|evaluaci[oó]n cl[ií]nica conjunta",
+   "resumen": "La UE evalúa en común el valor clínico de los nuevos fármacos; cada país decide después su precio.",
+   "que": "El Reglamento (UE) 2021/2282 crea evaluaciones clínicas conjuntas (JCA) de los nuevos medicamentos para toda la UE. Los países siguen decidiendo precio y financiación, pero deben tener en cuenta la evaluación europea.",
+   "estado": [
+    [
+     "Se aplica desde el 12 de enero de 2025 a los nuevos medicamentos oncológicos y terapias avanzadas; a los huérfanos desde 2028 y a todos desde 2030.",
+     "EUR-Lex",
+     "https://eur-lex.europa.eu/eli/reg/2021/2282/oj"
+    ],
+    [
+     "Las exigencias documentales de las JCA ya han provocado la suspensión de cuatro evaluaciones.",
+     "Diariofarma",
+     "https://diariofarma.com/2026/12/04/las-exigencias-documentales-de-las-jca-provocan-ya-la-suspension-de-cuatro-evaluaciones"
+    ],
+    [
+     "Bruselas evalúa el Reglamento y estudia cobrar tasas por las consultas científicas conjuntas; aportaciones hasta el 18 de enero de 2027.",
+     "Diariofarma",
+     "https://diariofarma.com/2026/12/08/bruselas-evalua-el-reglamento-de-ets-y-sopesa-cobrar-tasas-a-la-industria-por-consultas"
+    ]
+   ],
+   "afecta": [
+    "Calendario y requisitos de los lanzamientos en Europa",
+    "Informes de posicionamiento y precio en España",
+    "Costes de desarrollo (consultas científicas)"
+   ]
+  },
+  {
+   "id": "patentcliff",
+   "corto": "el Patent Cliff",
+   "titulo": "Patent Cliff: la pérdida de exclusividad de los grandes fármacos",
+   "match": "patent cliff|p[eé]rdida de exclusividad|\\bLOE\\b|biosimilar",
+   "resumen": "Grandes fármacos pierden su patente y llegan genéricos y biosimilares que hunden sus ventas.",
+   "que": "Cuando un medicamento pierde la protección de patentes y datos, entran genéricos o biosimilares y sus ventas caen con rapidez. Entre 2026 y 2032 coinciden los vencimientos de muchos de los fármacos más vendidos.",
+   "estado": [
+    [
+     "Unos 99.000 millones de dólares en ventas mundiales en riesgo solo en 2028 (Evaluate).",
+     "BioPharma Dive",
+     "https://www.biopharmadive.com/news/pharma-patent-cliff-merck-abbvie-dealmaking/832700/"
+    ],
+    [
+     "Más de 500.000 millones de dólares en riesgo por competencia genérica entre 2026 y 2032 (Evaluate).",
+     "PharmaVoice",
+     "https://www.pharmavoice.com/news/pharma-patent-cliff-merck-abbvie-dealmaking/832438/"
+    ],
+    [
+     "Calendario por producto en la sección Pipeline y Patent Cliff de esta app.",
+     "Pharma Debrief",
+     "https://mbaosgc-pharma.github.io/pharma-debrief/#pipeline"
+    ]
+   ],
+   "afecta": [
+    "Compras y licencias para reponer ingresos",
+    "Cotización de las compañías más expuestas",
+    "Ahorro para los sistemas de salud con genéricos y biosimilares"
+   ]
+  }
+ ]
+}

@@ -1569,5 +1569,27 @@
    "t": "Aplicación general de la reforma farmacéutica europea",
    "ambito": "europeo"
   }
+ ],
+ "manana": [
+  {
+   "tipo": "EE. UU.",
+   "t": "Reacción de la bolsa a la decisión de la Fed (anunciada hoy a las 20:00, hora de Madrid)",
+   "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+  },
+  {
+   "tipo": "Macro",
+   "t": "IPC de noviembre en EE. UU.",
+   "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings"
+  },
+  {
+   "tipo": "CHMP (EMA)",
+   "t": "Cierre de la reunión de diciembre del CHMP: opiniones sobre nuevas autorizaciones",
+   "url": "https://www.ema.europa.eu/sk/events/committee-medicinal-products-human-use-chmp-07-10-december-2026"
+  },
+  {
+   "tipo": "EE. UU.",
+   "t": "Cuenta atrás: la financiación del Gobierno de EE. UU. vence el viernes 11",
+   "url": "https://newsweek.com/us-government-shutdown-december-deadline-12778991"
+  }
  ]
 }

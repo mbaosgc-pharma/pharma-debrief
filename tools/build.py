@@ -173,6 +173,8 @@ def page(github):
     out = out.replace("/*CATALIZADORES*/null", js(cat)).replace("/*PATENTES*/null", js(pat))
     out = out.replace("/*ACUERDOS*/null", js(mna)).replace("/*RADAR*/null", js(radar))
     out = out.replace("/*CONGRESOS*/null", js(cong))
+    out = out.replace("/*EXPLICADORES*/null", js(_load("explicadores.json", {"explicadores": []})))
+    out = out.replace("/*ENSAYOS_ES*/null", js(_load("ensayos_es.json", {"titulos": {}}).get("titulos", {})))
     out = out.replace('/*CONFIG*/{"archivo":false}', js({"archivo": github, "base": "" if github else "https://mbaosgc-pharma.github.io/pharma-debrief/"}))
     li = root / "icons" / "logos" / "index.json"
     logos = {k: {"file": v["file"], **({"dark": v["dark"]} if v.get("dark") else {}), **({"r": v["r"]} if v.get("r") else {})} for k, v in json.loads(li.read_text(encoding="utf-8")).items()} if li.exists() else {}

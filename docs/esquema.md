@@ -111,3 +111,9 @@ Avisos de problemas (notificación push de la app)
   `python3 tools/aviso.py --registrar "<tarea>" "<qué ha fallado, en una frase>"`, y después
   `git add avisos/problema.json && git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit -m "Aviso: <tarea>" -- avisos/problema.json && git -c push.negotiate=true push origin HEAD:main`.
   El workflow "Aviso de problema" lo envía al iPhone. Si el push a GitHub no funciona, el aviso se envía con PushNotification de Claude.
+
+Campos y ficheros añadidos (diciembre de 2026)
+- `confirmacion` (opcional, en actualidad, aprobaciones, global y acuerdos): "confirmado" si lo confirma la compañía o el organismo; "fuentes" si es una información no confirmada ("según fuentes", "estudia", "podría"). La app marca además como "Confirmado" las piezas de fuentes oficiales y notas de prensa, e indica el tipo de fuente (oficial, nota de prensa, agencia, agregador) a partir de la URL y el medio.
+- `manana` (lista, la escribe la actualización de cierre): 3–5 citas clave del día siguiente, `{"tipo": "CHMP (EMA)", "t": "…", "url": "https://…", "hora": "14:30" opcional}`. Si falta, la app la calcula con el calendario, los catalizadores y los congresos.
+- `data/ensayos_es.json` (`titulos`: {"NCT…": "título en español"}): cada mañana, traduce al español (titular corto y claro) los ensayos con resultados más recientes de `data/ensayos_ct.json` que aún no tengan traducción (al menos los 12 más recientes). La app muestra el título en español y el original en "Ver detalles".
+- `data/explicadores.json` (Temas clave: MFN, BIOSECURE, Ley de los Medicamentos, Reglamento ETS, Patent Cliff): si una noticia cambia el estado de uno de estos temas, actualiza su lista `estado` (frase + medio + url) y `actualizado`. Se pueden añadir temas nuevos con `id`, `corto`, `titulo`, `match` (expresión regular para enlazar noticias), `resumen`, `que`, `estado` y `afecta`.
