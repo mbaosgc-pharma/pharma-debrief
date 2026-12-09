@@ -69,7 +69,7 @@ Reglas generales
   "global": [                                          // pestaña Global: contexto mundial que afecta a las farmacéuticas y a la inversión (8–14 piezas)
     {"titulo": "…", "region": "EE. UU.", "impacto": "alto", "categoria": "Macro y tipos", "medio": "Reuters", "fecha": "2026-12-08", "url": "https://…",
      "puntos": ["Qué ha pasado", "Dato clave"], "efecto": "Cómo afecta a la inversión en farmacéuticas (una frase).", "enlaces": [], "keywords": ["Fed", "Macro"]}
-  ],                                                   // categoria: Macro y tipos | Mercados | Política EE. UU. | Política de precios | Comercio y aranceles | China y Asia | Geopolítica
+  ],                                                   // categoria: Macro y tipos | Mercados | Empresas | Política EE. UU. | Política de precios | Comercio y aranceles | China y Asia | Geopolítica | España | Tecnología y ciberseguridad
                                                        // se pueden mantener piezas de contexto de días anteriores aún vigentes (con su fecha original): la app las marca como "Contexto"
   "catalizadores": [                                   // eventos NUEVOS que mueven cotizaciones (se acumulan en data/catalizadores.json)
     {"fecha": "2027-01-15", "fin": null, "tipo": "PDUFA", "t": "Fármaco · indicación", "compania": "…", "ticker": "…", "url": "https://…", "alerta": false}

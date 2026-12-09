@@ -1169,6 +1169,75 @@
    ]
   },
   {
+   "titulo": "Accenture despide a su consejero delegado para América por una relación no comunicada con una empleada",
+   "region": "EE. UU.",
+   "impacto": "bajo",
+   "categoria": "Empresas",
+   "medio": "Al Jazeera (Reuters)",
+   "fecha": "2026-12-07",
+   "url": "https://www.aljazeera.com/economy/2026/12/7/accenture-fires-americas-ceo-over-undisclosed-employee-relationship",
+   "puntos": [
+    "John Walsh, despedido tras una revisión independiente; la empresa dice que no guarda relación con el negocio",
+    "Despido con causa: sin indemnización y pierde sus acciones pendientes, según el registro ante la SEC",
+    "Le sustituye Manish Sharma, jefe de estrategia; la acción cayó un 2,1 % el lunes"
+   ],
+   "efecto": "Caso de gobierno corporativo en una gran consultora proveedora del sector: refuerza la exigencia de declarar conflictos de interés en la alta dirección.",
+   "enlaces": [
+    {
+     "t": "Registro 8-K de Accenture ante la SEC",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000051/acn-20261206.htm"
+    }
+   ],
+   "keywords": [
+    "Accenture",
+    "Gobierno corporativo",
+    "Consultoría",
+    "Conflicto de interés"
+   ]
+  },
+  {
+   "titulo": "Huelga de 72 horas de los médicos de la sanidad pública de Madrid",
+   "region": "España",
+   "impacto": "medio",
+   "categoria": "España",
+   "medio": "El Folio",
+   "fecha": "2026-12-09",
+   "url": "https://elfolio.es/huelga-de-medicos-en-madrid-diciembre-2026",
+   "puntos": [
+    "Del miércoles 9 a las 8:00 al sábado 12 a las 8:00",
+    "Servicios mínimos de hasta el 35 % de los médicos en hospitales; SUMMA 112 al 100 %",
+    "Seguimiento provisional del 2,38 % en el turno de mañana, según la Consejería"
+   ],
+   "efecto": "Retrasa consultas y actividad hospitalaria en la mayor comunidad por gasto sanitario, con efecto en la prescripción y en los ensayos en marcha.",
+   "keywords": [
+    "Huelga de médicos",
+    "Comunidad de Madrid",
+    "Sanidad pública",
+    "CCAA"
+   ]
+  },
+  {
+   "titulo": "Reino Unido prohibirá al sector público pagar rescates por ciberataques",
+   "region": "Reino Unido",
+   "impacto": "bajo",
+   "categoria": "Tecnología y ciberseguridad",
+   "medio": "Beaumont Capital Markets (resumen de prensa británica)",
+   "fecha": "2026-12-09",
+   "url": "https://beaumont-capitalmarkets.co.uk/uk-news-today-9-december-2026/",
+   "puntos": [
+    "El Plan Nacional de Acción Cibernética incluye más de 40 medidas",
+    "Prohíbe pagar rescates de ransomware al sector público y a las infraestructuras críticas",
+    "El cibercrimen cuesta casi 15.000 millones de libras al año a las organizaciones británicas"
+   ],
+   "efecto": "La ciberseguridad gana peso regulatorio en sectores críticos como el sanitario, el mismo día en que Roche investiga un posible ciberataque.",
+   "keywords": [
+    "Ciberseguridad",
+    "Ransomware",
+    "Reino Unido",
+    "Regulación"
+   ]
+  },
+  {
    "titulo": "El petróleo ronda los 91 dólares, entre los ataques en Oriente Medio y la previsión de excedente",
    "region": "Oriente Medio",
    "impacto": "medio",
