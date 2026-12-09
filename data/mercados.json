@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T22:00+00:00",
+ "actualizado": "2026-12-09T09:06+00:00",
  "pharma": [
   {
    "nombre": "Eli Lilly",
@@ -14,7 +14,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 1451.26,
-   "min": 1421.77,
+   "min": 1421.76,
    "var": -0.31
   },
   {
@@ -29,7 +29,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 270.74,
+   "max": 270.77,
    "min": 265.01,
    "var": -0.03
   },
@@ -46,7 +46,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 291.59,
-   "min": 287.12,
+   "min": 287.11,
    "var": 0.53
   },
   {
@@ -55,16 +55,16 @@
    "logo": "roche",
    "producto": "Oncología y diagnóstico",
    "bolsa": "SIX Swiss",
-   "fecha": "2026-12-08",
-   "apertura": 404.0,
-   "cierre": 407.3,
-   "prev": 406.5,
+   "fecha": "2026-12-09",
+   "apertura": 406.3,
+   "cierre": 408.7,
+   "prev": 407.3,
    "moneda": "CHF",
-   "estado": "cerrado",
+   "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "max": 407.6,
-   "min": 403.8,
-   "var": 0.2
+   "max": 409.2,
+   "min": 406.1,
+   "var": 0.34
   },
   {
    "nombre": "Merck & Co.",
@@ -79,7 +79,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 144.58,
-   "min": 141.67,
+   "min": 141.66,
    "var": 0.56
   },
   {
@@ -111,7 +111,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 156.8,
-   "min": 155.45,
+   "min": 155.44,
    "var": -0.5
   },
   {
@@ -126,7 +126,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 41.35,
+   "max": 41.36,
    "min": 40.72,
    "var": -0.42
   },
@@ -192,7 +192,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 174.27,
+   "max": 174.28,
    "min": 170.61,
    "var": -0.94
   },
@@ -256,7 +256,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 260.11,
+   "max": 261.51,
    "min": 247.6,
    "var": -0.66
   },
@@ -304,7 +304,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 180.22,
+   "max": 180.24,
    "min": 176.27,
    "var": 0.35
   },
