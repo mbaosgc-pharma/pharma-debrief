@@ -108,6 +108,8 @@ lim = (datetime.date.fromisoformat(hoy) - datetime.timedelta(days=183)).isoforma
 mna["acuerdos"] = [a for a in mna["acuerdos"] if str(a.get("fecha", "")) >= lim[:len(str(a.get("fecha", "")))]]
 mna["actualizado"] = hoy
 pat = _load("patentes.json", {"farmacos": []})
+cong = _load("congresos.json", {"congresos": []})
+cong["congresos"] = [x for x in cong.get("congresos", []) if str(x.get("fin") or x.get("fecha", "")) >= hoy]
 if not archive_only:
     (DATA / "catalizadores.json").write_text(json.dumps(cat, ensure_ascii=False, indent=1), encoding="utf-8")
     (DATA / "acuerdos.json").write_text(json.dumps(mna, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -170,6 +172,7 @@ def page(github):
     out = tpl.replace("/*EDICION*/null", js(ed)).replace("/*PIPELINE*/null", js(pipe))
     out = out.replace("/*CATALIZADORES*/null", js(cat)).replace("/*PATENTES*/null", js(pat))
     out = out.replace("/*ACUERDOS*/null", js(mna)).replace("/*RADAR*/null", js(radar))
+    out = out.replace("/*CONGRESOS*/null", js(cong))
     out = out.replace('/*CONFIG*/{"archivo":false}', js({"archivo": github, "base": "" if github else "https://mbaosgc-pharma.github.io/pharma-debrief/"}))
     li = root / "icons" / "logos" / "index.json"
     logos = {k: {"file": v["file"], **({"dark": v["dark"]} if v.get("dark") else {}), **({"r": v["r"]} if v.get("r") else {})} for k, v in json.loads(li.read_text(encoding="utf-8")).items()} if li.exists() else {}

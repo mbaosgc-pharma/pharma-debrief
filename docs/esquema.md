@@ -93,6 +93,7 @@ Ficheros de datos que mantiene la tarea
 - `data/catalizadores.json`: congresos y fechas que no son PDUFA (las PDUFA salen de `data/pipeline.json`). build.py añade los de la edición y borra los pasados.
 - Resultados trimestrales: cuando una de las 15 compañías de `data/watchlist.json` publique la fecha de su próxima presentación de resultados (earnings call), añádela a `catalizadores` con tipo "Resultados", `compania` y `ticker`. Las alertas de la app de tipo "Resultados" se basan en esas fechas.
 - `data/acuerdos.json`: build.py añade los de la edición (por URL) y borra los de más de 6 meses.
+- `data/congresos.json`: congresos médicos y de industria para el calendario de Hoy (nombre, especialidad, fecha, fin, lugar, url). Añade los nuevos cuando se publiquen sus fechas, solo con fuente (web del congreso o fuente fiable); build.py ignora los ya pasados. Especialidades: Oncología, Hematología, Cardiología, Neumología, Endocrinología y obesidad, Neurología, Reumatología, Dermatología, Digestivo y hepatología, Nefrología, Infecciosas, Psiquiatría, Farmacia hospitalaria, Industria e inversión. Pendientes de fecha confirmada: SEOM, SEPAR, SEN y SEFH 2027, IDWeek 2027.
 - `data/patentes.json` (Patent Cliff): solo datos verificados con su fuente (`url`). Revísalo el primer día laborable de cada mes; añade un fármaco solo si hay fuente sobre la fecha de pérdida de exclusividad y `ventas` solo si las ventas están publicadas.
 
 Mercados

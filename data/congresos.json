@@ -1,0 +1,286 @@
+{
+ "actualizado": "2026-12-09",
+ "nota": "Fechas confirmadas en la web del congreso o en una fuente fiable (url). Se borran solos al pasar.",
+ "congresos": [
+  {
+   "nombre": "SABCS 2026",
+   "especialidad": "Oncología",
+   "fecha": "2026-12-08",
+   "fin": "2026-12-11",
+   "lugar": "San Antonio, Estados Unidos",
+   "url": "https://www.aacr.org/about-the-aacr/newsroom/media-advisories/reserve-housing-and-register-today-san-antonio-breast-cancer-symposium-2026-december-8-11/"
+  },
+  {
+   "nombre": "Congreso ASH 2026",
+   "especialidad": "Hematología",
+   "fecha": "2026-12-12",
+   "fin": "2026-12-15",
+   "lugar": "Nueva Orleans, Estados Unidos",
+   "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html"
+  },
+  {
+   "nombre": "J.P. Morgan Healthcare Conference 2027",
+   "especialidad": "Industria e inversión",
+   "fecha": "2027-01-11",
+   "fin": "2027-01-14",
+   "lugar": "San Francisco, Estados Unidos",
+   "url": "https://foleyhoag.com/healthcare-week-2026/"
+  },
+  {
+   "nombre": "ASCO GI 2027",
+   "especialidad": "Oncología",
+   "fecha": "2027-01-21",
+   "fin": "2027-01-23",
+   "lugar": "San Francisco, Estados Unidos",
+   "url": "https://moscone.com/events/american-society-clinical-oncology-gi-cancers-symposium-2027"
+  },
+  {
+   "nombre": "ASCO GU 2027",
+   "especialidad": "Oncología",
+   "fecha": "2027-02-11",
+   "fin": "2027-02-13",
+   "lugar": "San Francisco, Estados Unidos",
+   "url": "https://moscone.com/events/american-society-clinical-oncology-gu-cancers-symposium-2027"
+  },
+  {
+   "nombre": "Congreso ECCO 2027",
+   "especialidad": "Digestivo y hepatología",
+   "fecha": "2027-03-03",
+   "fin": "2027-03-06",
+   "lugar": "Copenhague, Dinamarca",
+   "url": "https://www.ecco-ibd.eu/ecco27"
+  },
+  {
+   "nombre": "ELCC 2027",
+   "especialidad": "Oncología",
+   "fecha": "2027-03-17",
+   "fin": "2027-03-20",
+   "lugar": "Múnich, Alemania",
+   "url": "https://oncodaily.com/societies/esmo-elcc27-621954"
+  },
+  {
+   "nombre": "Congreso AAD 2027",
+   "especialidad": "Dermatología",
+   "fecha": "2027-03-19",
+   "fin": "2027-03-23",
+   "lugar": "San Francisco, Estados Unidos",
+   "url": "https://www.aad.org/member/meetings-education/am27"
+  },
+  {
+   "nombre": "Congreso AACR 2027",
+   "especialidad": "Oncología",
+   "fecha": "2027-04-02",
+   "fin": "2027-04-07",
+   "lugar": "Orlando, Estados Unidos",
+   "url": "https://www.aacr.org/meeting/aacr-annual-meeting-2027/"
+  },
+  {
+   "nombre": "ESCMID Global 2027",
+   "especialidad": "Infecciosas",
+   "fecha": "2027-04-09",
+   "fin": "2027-04-13",
+   "lugar": "Estocolmo, Suecia",
+   "url": "https://www.escmid.org/congress-events/escmid-global/"
+  },
+  {
+   "nombre": "ACC.27",
+   "especialidad": "Cardiología",
+   "fecha": "2027-04-10",
+   "fin": "2027-04-12",
+   "lugar": "Houston, Estados Unidos",
+   "url": "https://accscientificsession.acc.org/Registration-and-Hotels"
+  },
+  {
+   "nombre": "Congreso AAN 2027",
+   "especialidad": "Neurología",
+   "fecha": "2027-05-01",
+   "fin": "2027-05-05",
+   "lugar": "Washington D. C., Estados Unidos",
+   "url": "https://www.aan.com/conferences-community/upcoming-conference-dates/"
+  },
+  {
+   "nombre": "Congreso APA 2027",
+   "especialidad": "Psiquiatría",
+   "fecha": "2027-05-01",
+   "fin": "2027-05-05",
+   "lugar": "Nueva York, Estados Unidos",
+   "url": "https://www.psychiatry.org/Psychiatrists/Meetings"
+  },
+  {
+   "nombre": "Congreso ATS 2027",
+   "especialidad": "Neumología",
+   "fecha": "2027-05-14",
+   "fin": "2027-05-19",
+   "lugar": "Nueva Orleans, Estados Unidos",
+   "url": "https://site.thoracic.org/conference/attendees/future-conferences"
+  },
+  {
+   "nombre": "DDW 2027",
+   "especialidad": "Digestivo y hepatología",
+   "fecha": "2027-05-15",
+   "fin": "2027-05-18",
+   "lugar": "Washington D. C., Estados Unidos",
+   "url": "https://www.aasld.org/digestive-disease-weekr-2027"
+  },
+  {
+   "nombre": "Congreso Europeo de Obesidad (ECO) 2027",
+   "especialidad": "Endocrinología y obesidad",
+   "fecha": "2027-05-18",
+   "fin": "2027-05-21",
+   "lugar": "Múnich, Alemania",
+   "url": "https://www.efad.org/?p=10727"
+  },
+  {
+   "nombre": "Congreso ERA 2027",
+   "especialidad": "Nefrología",
+   "fecha": "2027-06-03",
+   "fin": "2027-06-06",
+   "lugar": "Róterdam, Países Bajos",
+   "url": "https://www.era-online.org/events/rotterdam-2027/scientific-programme/"
+  },
+  {
+   "nombre": "Congreso ASCO 2027",
+   "especialidad": "Oncología",
+   "fecha": "2027-06-04",
+   "fin": "2027-06-08",
+   "lugar": "Chicago, Estados Unidos",
+   "url": "https://conferences.asco.org/am/dates-know"
+  },
+  {
+   "nombre": "BIO International Convention 2027",
+   "especialidad": "Industria e inversión",
+   "fecha": "2027-06-07",
+   "fin": "2027-06-10",
+   "lugar": "Filadelfia, Estados Unidos",
+   "url": "https://convention.bio.org/landing"
+  },
+  {
+   "nombre": "Congreso EULAR 2027",
+   "especialidad": "Reumatología",
+   "fecha": "2027-06-09",
+   "fin": "2027-06-12",
+   "lugar": "Berlín, Alemania",
+   "url": "https://congress.eular.org/about"
+  },
+  {
+   "nombre": "Congreso EHA 2027",
+   "especialidad": "Hematología",
+   "fecha": "2027-06-10",
+   "fin": "2027-06-13",
+   "lugar": "Barcelona, España",
+   "url": "https://ehaweb.org/connect-network/eha2027-congress"
+  },
+  {
+   "nombre": "Congreso EASL 2027",
+   "especialidad": "Digestivo y hepatología",
+   "fecha": "2027-06-16",
+   "fin": "2027-06-19",
+   "lugar": "Londres, Reino Unido",
+   "url": "https://easl.eu/easl-congress/future-easl-congress-dates/"
+  },
+  {
+   "nombre": "Congreso ADA 2027",
+   "especialidad": "Endocrinología y obesidad",
+   "fecha": "2027-06-18",
+   "fin": "2027-06-21",
+   "lugar": "Washington D. C., Estados Unidos",
+   "url": "https://professional.diabetes.org/sites/dpro/files/2026-08/SS27-Visa-Invitation-Letter.pdf"
+  },
+  {
+   "nombre": "Congreso ESC 2027",
+   "especialidad": "Cardiología",
+   "fecha": "2027-08-27",
+   "fin": "2027-08-30",
+   "lugar": "Milán, Italia",
+   "url": "https://www.escardio.org/events/congresses/esc-congress/future-destinations/"
+  },
+  {
+   "nombre": "Congreso ERS 2027",
+   "especialidad": "Neumología",
+   "fecha": "2027-09-11",
+   "fin": "2027-09-14",
+   "lugar": "Milán, Italia",
+   "url": "https://www.ersnet.org/congress-and-events/congress"
+  },
+  {
+   "nombre": "Congreso ESMO 2027",
+   "especialidad": "Oncología",
+   "fecha": "2027-09-17",
+   "fin": "2027-09-21",
+   "lugar": "Barcelona, España",
+   "url": "https://oncodaily.com/event/esmo-congress-2027-417485"
+  },
+  {
+   "nombre": "Congreso EASD 2027",
+   "especialidad": "Endocrinología y obesidad",
+   "fecha": "2027-09-21",
+   "fin": "2027-09-24",
+   "lugar": "Budapest, Hungría",
+   "url": "https://www.easd.org/annual-meeting.html"
+  },
+  {
+   "nombre": "Congreso EADV 2027",
+   "especialidad": "Dermatología",
+   "fecha": "2027-09-22",
+   "fin": "2027-09-25",
+   "lugar": "Ámsterdam, Países Bajos",
+   "url": "https://eadv.org/congress/about/the-venue/"
+  },
+  {
+   "nombre": "Congreso ECNP 2027",
+   "especialidad": "Psiquiatría",
+   "fecha": "2027-09-25",
+   "fin": "2027-09-28",
+   "lugar": "Barcelona, España",
+   "url": "https://www.ecnp.eu/meetings/ecnp-congresses"
+  },
+  {
+   "nombre": "Congreso ECTRIMS 2027",
+   "especialidad": "Neurología",
+   "fecha": "2027-10-05",
+   "fin": "2027-10-08",
+   "lugar": "Viena, Austria",
+   "url": "https://ectrims.eu/events-ectrims-congress"
+  },
+  {
+   "nombre": "ASN Kidney Week 2027",
+   "especialidad": "Nefrología",
+   "fecha": "2027-10-27",
+   "fin": "2027-10-31",
+   "lugar": "San Diego, Estados Unidos",
+   "url": "https://www.asn-online.org/education/kidneyweek/archives/future.aspx"
+  },
+  {
+   "nombre": "Congreso SEC 2027",
+   "especialidad": "Cardiología",
+   "fecha": "2027-10-28",
+   "fin": "2027-10-30",
+   "lugar": "Valencia, España",
+   "url": "https://secardiologia.es/agenda/3551-congreso-sec-2027-congreso-de-la-salud-cardiovascular"
+  },
+  {
+   "nombre": "ACR Convergence 2027",
+   "especialidad": "Reumatología",
+   "fecha": "2027-10-29",
+   "fin": "2027-11-03",
+   "lugar": "San Francisco, Estados Unidos",
+   "url": "https://rheumatology.org/meetings/acr-convergence"
+  },
+  {
+   "nombre": "Congreso AHA 2027",
+   "especialidad": "Cardiología",
+   "fecha": "2027-11-05",
+   "fin": "2027-11-08",
+   "lugar": "Boston, Estados Unidos",
+   "url": "https://www.professional.heart.org/professional/EducationMeetings/MeetingsLiveCME/UCM_475321_Meetings.jsp"
+  },
+  {
+   "nombre": "ObesityWeek 2027",
+   "especialidad": "Endocrinología y obesidad",
+   "fecha": "2027-11-07",
+   "fin": "2027-11-10",
+   "lugar": "Orlando, Estados Unidos",
+   "url": "https://obesityweek.org/abstract-submissions/"
+  }
+ ]
+}

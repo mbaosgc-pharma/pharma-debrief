@@ -751,6 +751,7 @@ const CAT=/*CATALIZADORES*/null;
 const PAT=/*PATENTES*/null;
 const MNA=/*ACUERDOS*/null;
 const RADAR=/*RADAR*/null;
+const CONG=/*CONGRESOS*/null;
 const CFG=/*CONFIG*/{"archivo":false};
 if(ED&&ED.mercados){const nd=(nombre,ticker,producto)=>({nombre,ticker,producto,apertura:null,cierre:null,prev:null,var:null});
  if(!(ED.mercados.biotech||[]).some(r=>r.ticker==='MRNA'))ED.mercados.biotech=(ED.mercados.biotech||[]).concat([nd('Moderna','MRNA','Vacunas de ARNm'),nd('BeOne Medicines','ONC','Brukinsa (zanubrutinib)'),nd('Genmab','GMAB','Epkinly, royalties de Darzalex'),nd('Alnylam','ALNY','Amvuttra (ARNi)'),nd('Incyte','INCY','Jakafi, Opzelura')]);
@@ -948,6 +949,35 @@ function calendar(C){
   if(later.length)s+=`<h2>Más adelante</h2><div class="evs">${later.map(card).join('')}</div>`;
   return s;
 }
+
+/* ---------- calendario de Hoy: agenda institucional + congresos médicos, con nube ---------- */
+let hmo=0,hesp='todo',hjump=false;
+function bigCal(all,off,nav){const pad=n=>String(n).padStart(2,'0'),t=today(),y0=t.getFullYear(),m0=t.getMonth(),T0=iso(t);
+  const lastF=all.map(e=>String(e.fin||e.fecha)).sort().pop()||T0,nM=Math.max(1,Math.min(12,(+lastF.slice(0,4)-y0)*12+(+lastF.slice(5,7)-1-m0)+1));
+  off=Math.max(0,Math.min(off,nM-1));
+  const Y=y0+Math.floor((m0+off)/12),M=(m0+off)%12,K=`${Y}-${pad(M+1)}`,byDay={},loose=[];
+  all.forEach(e=>{const f=String(e.fecha);
+    if(/^\d{4}-\d{2}-\d{2}$/.test(f)){const end=/^\d{4}-\d{2}-\d{2}$/.test(e.fin||'')?e.fin:f;const d=new Date(f+'T12:00:00'),de=new Date(end+'T12:00:00');for(let g=0;d<=de&&g<45;g++){const k=iso(d);(byDay[k]=byDay[k]||[]).push(e);d.setDate(d.getDate()+1)}}
+    else if(f.slice(0,7)===K)loose.push(e)});
+  CALEV={};
+  const first=(new Date(Y,M,1).getDay()+6)%7,days=new Date(Y,M+1,0).getDate();
+  let g=['L','M','X','J','V','S','D'].map(w=>`<i>${w}</i>`).join('')+'<span></span>'.repeat(first);
+  for(let d=1;d<=days;d++){const k=`${K}-${pad(d)}`,E=byDay[k]||[],cls=['cd',k===T0?'td':'',k<T0?'ps':''].filter(Boolean).join(' ');
+    if(E.length){CALEV[k]=E;g+=`<button type="button" class="${cls}" data-cday="${k}" aria-label="${d} de ${MES[M]}: ${esc(E.map(e=>e.t).join('; '))}"><b>${d}</b></button>`}
+    else g+=`<span class="${cls}"><b>${d}</b></span>`}
+  const inM=all.filter(e=>String(e.fecha).slice(0,7)<=K&&String(e.fin||e.fecha).slice(0,7)>=K);
+  let h=`<div class="bcal"><div class="bch"><button type="button" data-${nav}="-1" ${off?'':'disabled'} aria-label="Mes anterior">‹</button><b>${new Date(Y,M,1).toLocaleString('es-ES',{month:'long'})} ${Y}</b><button type="button" data-${nav}="1" ${off<nM-1?'':'disabled'} aria-label="Mes siguiente">›</button></div><div class="bgd">${g}</div>`;
+  h+=`<div class="blg"><span>${inM.length?inM.length+' evento'+(inM.length>1?'s':'')+' este mes':'Sin eventos este mes'}</span></div>`;
+  if(loose.length)h+=`<div class="bls"><span>Sin día fijo este mes:</span>${loose.map((e,i)=>{const k='m'+i;CALEV[k]=[e];return `<button type="button" class="tkc" data-cday="${k}">${esc(String(e.t).slice(0,34))}</button>`}).join('')}</div>`;
+  return {h:h+`</div>`,off,n:inM.length,nM}}
+function hoyCal(){const A=calItems().map(c=>({tipo:AMB[c.ambito]?'Agenda · '+AMB[c.ambito]:'Agenda',t:c.t,url:c.url,fecha:c.fecha,fin:c.fin,aprox:c.aprox,_g:'agenda'}));
+  const C=((CONG&&CONG.congresos)||[]).filter(c=>String(c.fin||c.fecha)>=iso(today())).map(c=>({tipo:'Congreso · '+c.especialidad,t:c.nombre,url:c.url,fecha:c.fecha,fin:c.fin,compania:c.lugar,_g:'congreso',_e:c.especialidad}));
+  const all=A.concat(C),esp=[...new Set(C.map(c=>c._e))].sort((a,b)=>a.localeCompare(b,'es'));
+  const ok=e=>hesp==='todo'||(hesp==='agenda'&&e._g==='agenda')||(hesp==='congresos'&&e._g==='congreso')||e._e===hesp;
+  const opts=[['todo',`Todo · ${all.length}`],['agenda',`Agenda institucional · ${A.length}`],['congresos',`Todos los congresos · ${C.length}`]].concat(esp.map(k=>[k,`${k} · ${C.filter(c=>c._e===k).length}`]));
+  const F=all.filter(ok);if(hjump){hjump=false;const f0=F.map(e=>String(e.fin||e.fecha)).filter(x=>x>=iso(today())).map(x=>x).sort()[0],t=today();if(f0){const fs=F.filter(e=>String(e.fin||e.fecha)===f0)[0];const st=String(fs.fecha)<iso(t)?iso(t):String(fs.fecha);hmo=(+st.slice(0,4)-t.getFullYear())*12+(+st.slice(5,7)-1-t.getMonth())}}
+  const r=bigCal(F,hmo,'hmo');hmo=r.off;
+  return `<p class="sub">Agenda institucional y congresos médicos. Los días con un punto tienen eventos: tócalos o pasa el cursor para verlos.</p>`+fbar('hesp','Mostrar',opts,hesp)+r.h+(r.n?'':`<p class="empty">Sin eventos con este filtro este mes.${r.off<r.nM-1?' Prueba con el mes siguiente.':''}</p>`)}
 const calItems=()=>((data&&data.calendario)||[]).filter(c=>String(c.fecha||'')>=iso(today()).slice(0,String(c.fecha||'').length)).slice().sort((a,b)=>String(a.fecha).localeCompare(String(b.fecha)));
 
 function mk0(){const M=data.mercados||{},L=LIVE&&data===ED?LIVE:null,ph=(L?L.pharma:M.pharma)||[],bt=(L?L.biotech:M.biotech)||[];return {M,L,ph,bt,rows:ph.concat(bt)}}
@@ -976,7 +1006,7 @@ V.hoy=()=>{
   sec.catalizadores=()=>{const t7=today();t7.setDate(t7.getDate()+7);const wk=allCats().filter(e=>/^\d{4}-\d{2}-\d{2}$/.test(e.fecha)&&e.fecha<=iso(t7));
     return `<h2>Catalizadores de la semana</h2>`+(wk.length?`<div class="evs">${wk.map(catCard).join('')}</div>`:'<p class="empty">Sin catalizadores en los próximos 7 días.</p>')+`<p style="margin:10px 0 0"><a href="#catalizadores" data-go="catalizadores">Ver todos los catalizadores</a></p>`};
   sec.pildora=()=>data.pildora?`<h2>Píldora jurídica</h2><p class="sub">Un caso real explicado para entender cómo funciona.</p>`+pilBlock():'';
-  sec.calendario=()=>{const C=calItems();return C.length?`<h2>Calendario</h2><p class="sub">Fechas importantes. Toca un día marcado para ver su evento.</p>`+calendar(C):''};
+  sec.calendario=()=>`<h2>Calendario</h2>`+hoyCal();
   const order=['alertas','semana','esencial','foco','pulso','cifras','catalizadores','pildora','calendario'];
   return s+order.map(k=>sec[k]?sec[k]():'').join('');
 };
@@ -1370,6 +1400,8 @@ document.addEventListener('click',e=>{
   if(e.target.closest('[data-popx]')){popClose();return}
   if(POPK&&!e.target.closest('#pop'))popClose();
   const cmb=e.target.closest('[data-cmo]');if(cmb){cmo+=+cmb.dataset.cmo;render();return}
+  const hmb=e.target.closest('[data-hmo]');if(hmb){const y=scrollY;hmo+=+hmb.dataset.hmo;render().then(()=>scrollTo(0,y));return}
+  const hsp=e.target.closest('[data-hesp]');if(hsp){const y=scrollY;hesp=hsp.dataset.hesp;hmo=0;hjump=true;fopen='';render().then(()=>scrollTo(0,y));return}
   const c=e.target.closest('[data-ct]');if(c){ctipo=c.dataset.ct;fopen='';render();return}
   const d=e.target.closest('[data-dt]');if(d){dtipo=d.dataset.dt;render();return}
   const q=e.target.closest('[data-q]');if(q){const t=document.getElementById('q-'+q.dataset.q.replace(' ','-'));if(t)t.scrollIntoView({behavior:'smooth'});return}
