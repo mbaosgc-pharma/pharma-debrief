@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-09",
  "acuerdos": [
   {
    "fecha": "2026-12-01",
@@ -90,6 +90,29 @@
     "Valor potencial total superior a 1.000 M$"
    ],
    "url": "https://www.rttnews.com/3716299/innogen-pharmaceuticals-signs-licensing-deal-with-arcera-for-efsubaglutide-alfa.aspx"
+  },
+  {
+   "fecha": "2026-12-08",
+   "tipo": "Licencia",
+   "comprador": "Medison",
+   "objetivo": "Cytokinetics",
+   "titulo": "Cytokinetics licencia a Medison MYQORZO (aficamten) en los mercados fuera de EE. UU., Europa y Japón",
+   "importe": "100 M$ + hasta 485 M$",
+   "valor_musd": 585,
+   "area": "Cardiología",
+   "puntos": [
+    "100 M$ por adelantado, hasta 485 M$ en hitos regulatorios y comerciales, más royalties",
+    "Medison comercializará en la miocardiopatía hipertrófica obstructiva y futuras indicaciones",
+    "Cytokinetics conserva EE. UU., ciertos países europeos y sus alianzas en China y Japón"
+   ],
+   "keywords": [
+    "Cytokinetics",
+    "Medison",
+    "Aficamten",
+    "Licencia",
+    "Cardiología"
+   ],
+   "url": "https://ir.cytokinetics.com/press-releases/press-release-details/2026/Cytokinetics-and-Medison-Announce-Transformative-Commercialization-Collaboration-to-Bring-MYQORZO-aficamten-to-Patients-Across-Global-Markets/default.aspx"
   }
  ]
 }
