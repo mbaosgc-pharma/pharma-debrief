@@ -1,7 +1,7 @@
 name: Vigilancia
 on:
   schedule:
-    - cron: "40 7 * * 1-5"    # mañana: 08:40 en invierno / 09:40 en verano (hora de Madrid)
+    - cron: "5 7 * * 1-5"     # mañana: 08:05 en invierno / 09:05 en verano (hora de Madrid), tras la hora límite de las 08:00
     - cron: "45 22 * * 1-5"   # noche: 23:45 en invierno / 00:45 en verano
   workflow_dispatch:
     inputs:

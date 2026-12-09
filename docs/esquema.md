@@ -102,3 +102,10 @@ Calendario de fármacos (`data/pipeline.json`)
 - Fármacos con más potencial de cambiar la práctica clínica y su fecha PDUFA, de T4 2026 a T4 2027 (`trimestres`). Al empezar un trimestre nuevo, quita el pasado y añade el siguiente.
 - Cuando haya una aprobación, CRL, retraso o nueva fecha PDUFA de un fármaco relevante, actualiza su entrada (o añádela) y la fecha `actualizado`. Aprobado: `estado: "Aprobado (fecha)"`; rechazado: `estado: "CRL (fecha)"`.
 - `ema_est`: aplica el método de `metodo_ema`. Si la compañía anuncia la solicitud en la EMA, cambia `ema_estado` y recalcula.
+
+Avisos de problemas (notificación push de la app)
+- GitHub Actions avisa al iPhone si falla la descarga de cotizaciones (como mucho un aviso al día) o de ensayos clínicos, y la Vigilancia (08:05 y 23:45, hora de Madrid en invierno) si falta la edición de hoy, la actualización de cierre o hay datos desactualizados.
+- Las tareas programadas de Claude avisan de cualquier problema al cargar o publicar información con un único aviso por ejecución:
+  `python3 tools/aviso.py --registrar "<tarea>" "<qué ha fallado, en una frase>"`, y después
+  `git add avisos/problema.json && git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit -m "Aviso: <tarea>" -- avisos/problema.json && git -c push.negotiate=true push origin HEAD:main`.
+  El workflow "Aviso de problema" lo envía al iPhone. Si el push a GitHub no funciona, el aviso se envía con PushNotification de Claude.

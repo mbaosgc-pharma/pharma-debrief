@@ -17,6 +17,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Fecha
+        id: d
+        run: echo "hoy=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+      - name: ¿Ya se avisó hoy de un problema?
+        id: c
+        uses: actions/cache/restore@v4
+        with:
+          path: .avisado
+          key: aviso-cotizaciones-${{ steps.d.outputs.hoy }}
       - name: Descargar cotizaciones
         run: python3 tools/markets.py
       - name: Guardar
@@ -27,3 +36,25 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -m "Cotizaciones $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+      - name: Fallo inesperado
+        if: failure() && hashFiles('aviso.json') == ''
+        run: python3 tools/aviso.py "cotizaciones" "La actualización automática de cotizaciones ha fallado en GitHub Actions; revisa la ejecución ${{ github.run_id }}." > aviso.json
+      - uses: actions/setup-node@v4
+        if: always() && hashFiles('aviso.json') != '' && steps.c.outputs.cache-hit != 'true'
+        with:
+          node-version: 20
+      - name: Avisar del problema al iPhone
+        if: always() && hashFiles('aviso.json') != '' && steps.c.outputs.cache-hit != 'true'
+        env:
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
+        run: |
+          cp aviso.json payload.json && cat payload.json
+          npm install --no-save --no-audit --no-fund web-push@3.6.7
+          node tools/send_push.js
+          mkdir -p .avisado && date -u > .avisado/fecha
+      - name: Recordar el aviso de hoy (como mucho uno al día)
+        if: always() && hashFiles('.avisado/fecha') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .avisado
+          key: aviso-cotizaciones-${{ steps.d.outputs.hoy }}

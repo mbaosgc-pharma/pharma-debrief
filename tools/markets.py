@@ -68,3 +68,9 @@ for grupo in ["pharma", "biotech", "radar"]:
 (root / "data" / "mercados.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 ok = sum(1 for g in ["pharma", "biotech", "radar"] for r in out[g] if r.get("cierre") is not None)
 print(f"mercados.json: {ok} de {sum(len(wl.get(g, [])) for g in ['pharma', 'biotech', 'radar'])} valores con dato")
+faltan = [r["ticker"] for g in ["pharma", "biotech", "radar"] for r in out[g] if r.get("cierre") is None]
+if faltan:  # aviso al iPhone (el workflow lo envía como mucho una vez al día)
+    (root / "aviso.json").write_text(json.dumps({
+        "title": "Pharma Debrief · problema: cotizaciones",
+        "body": (f"Sin cotización para {len(faltan)} valor{'es' if len(faltan) > 1 else ''}: " + ", ".join(faltan))[:180],
+        "url": "https://mbaosgc-pharma.github.io/pharma-debrief/#mercados"}, ensure_ascii=False), encoding="utf-8")

@@ -43,6 +43,7 @@ prev = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"enferm
 vistos = {e["nct"] for d in prev.get("enfermedades", []) for e in d.get("estudios", [])}
 out = {"actualizado": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"), "fuente": "ClinicalTrials.gov", "enfermedades": []}
 nuevos = []
+fallidas = []
 for d in ENF:
     base = {"query.cond": d["q"], "fields": FIELDS, "pageSize": 12, "sort": "ResultsFirstPostDate:desc", "format": "json"}
     intentos = [dict(base, **{"filter.advanced": f"AREA[ResultsFirstPostDate]RANGE[{desde},MAX] AND (AREA[Phase]PHASE2 OR AREA[Phase]PHASE3 OR AREA[Phase]PHASE4)"}),
@@ -56,6 +57,7 @@ for d in ENF:
             print(f"{d['id']}: falló ({e})")
     prev_d = next((x for x in prev.get("enfermedades", []) if x.get("id") == d["id"]), None)
     if est is None:
+        fallidas.append(d["nombre"])
         est = prev_d.get("estudios", []) if prev_d else []
     else:
         for e in est:
@@ -70,3 +72,8 @@ if nuevos:
     body = f"{n}: {e['titulo']}" + (f" (y {len(nuevos) - 1} más)" if len(nuevos) > 1 else "")
     (root / "payload.json").write_text(json.dumps({"title": f"Ensayos clínicos · {len(nuevos)} resultado{'s' if len(nuevos) > 1 else ''} nuevo{'s' if len(nuevos) > 1 else ''}",
                                                     "body": body[:180], "url": "https://mbaosgc-pharma.github.io/pharma-debrief/#ensayos"}, ensure_ascii=False), encoding="utf-8")
+if fallidas:  # aviso al iPhone: se mantienen los datos anteriores de esas enfermedades
+    (root / "aviso.json").write_text(json.dumps({
+        "title": "Pharma Debrief · problema: ensayos clínicos",
+        "body": (f"ClinicalTrials.gov no respondió para {len(fallidas)} de {len(out['enfermedades'])} enfermedades ({', '.join(fallidas)}); se mantienen los datos anteriores.")[:180],
+        "url": "https://mbaosgc-pharma.github.io/pharma-debrief/#ensayos"}, ensure_ascii=False), encoding="utf-8")

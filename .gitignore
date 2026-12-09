@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 node_modules/
 payload.json
+aviso.json
+payload.json
+.avisado/

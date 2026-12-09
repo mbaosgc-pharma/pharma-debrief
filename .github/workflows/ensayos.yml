@@ -43,3 +43,19 @@ jobs:
           cat payload.json
           npm install --no-save --no-audit --no-fund web-push@3.6.7
           node tools/send_push.js
+      - name: Fallo inesperado
+        if: failure() && hashFiles('aviso.json') == ''
+        run: python3 tools/aviso.py "ensayos clínicos" "La actualización automática de ensayos clínicos ha fallado en GitHub Actions; revisa la ejecución ${{ github.run_id }}." > aviso.json
+      - uses: actions/setup-node@v4
+        if: always() && hashFiles('aviso.json') != ''
+        with:
+          node-version: 20
+      - name: Avisar del problema al iPhone
+        if: always() && hashFiles('aviso.json') != ''
+        env:
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
+        run: |
+          cp aviso.json payload.json && cat payload.json
+          npm install --no-save --no-audit --no-fund web-push@3.6.7
+          node tools/send_push.js
+          mkdir -p .avisado && date -u > .avisado/fecha

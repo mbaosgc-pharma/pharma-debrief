@@ -42,6 +42,16 @@ try:
 except Exception as e:  # noqa: BLE001
     problemas.append(f"no se pueden leer las cotizaciones ({e.__class__.__name__})")
 
+# 4. Ensayos de ClinicalTrials.gov (los actualiza GitHub Actions cada día)
+try:
+    ct = json.loads((root / "data" / "ensayos_ct.json").read_text(encoding="utf-8"))
+    act = datetime.datetime.fromisoformat(ct["actualizado"].replace("Z", "+00:00"))
+    horas = (datetime.datetime.now(datetime.timezone.utc) - act).total_seconds() / 3600
+    if horas > 30:
+        problemas.append(f"ensayos clínicos sin actualizar desde hace {int(horas)} h")
+except Exception as e:  # noqa: BLE001
+    problemas.append(f"no se pueden leer los ensayos clínicos ({e.__class__.__name__})")
+
 if not problemas:
     print(f"OK {hoy} ({modo}): web, archivo y cotizaciones al día")
     sys.exit(0)

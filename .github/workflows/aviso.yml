@@ -1,0 +1,23 @@
+name: Aviso de problema
+on:
+  push:
+    branches: [main]
+    paths: [avisos/problema.json]
+  workflow_dispatch:
+jobs:
+  avisar:
+    # las tareas programadas de Claude registran aquí cualquier problema al cargar o publicar información
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Preparar el aviso
+        run: python3 tools/aviso.py --desde avisos/problema.json > payload.json && cat payload.json
+      - name: Enviar al iPhone
+        env:
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
+        run: |
+          npm install --no-save --no-audit --no-fund web-push@3.6.7
+          node tools/send_push.js
