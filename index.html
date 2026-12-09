@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-09T17:36:26+00:00 -->
+<!-- build-stamp 2026-12-09T17:40:09+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -723,7 +723,7 @@ details.tc>summary::-webkit-details-marker{display:none}
 .wel h1{font-size:28px;margin:6px 0 4px;display:block}
 .wel .sub{margin:0 0 16px}
 .pfs{gap:8px}
-.pf{grid-template-columns:38px minmax(0,1fr) 16px;padding:12px 14px;border-radius:14px;box-shadow:none}
+.pf{grid-template-columns:38px minmax(0,1fr) auto;padding:12px 14px;border-radius:14px;box-shadow:none}
 .pf .pi{width:38px;height:38px;border-radius:11px}
 .pf .pi svg{width:21px;height:21px}
 .pf b{font-size:16px}
@@ -887,6 +887,7 @@ details.fold[open]>summary{border-bottom:1px solid var(--line)}
 .shm2 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;color:var(--ac)}
 .uim{display:inline-flex}.uim.l3{color:var(--al)}.uim.l2{color:var(--navt)}.uim.l1{color:var(--mut)}
 .uim .imp{font-size:14px}
+.pfl{font-size:11.5px;font-weight:700;color:var(--ac);background:var(--acs);border-radius:999px;padding:2px 8px;white-space:nowrap}
 .ctog{font-size:12.5px;color:var(--mut);margin:4px 0 0}
 </style>
 <script>
@@ -991,9 +992,9 @@ let PERFIL=null;
 try{let q=new URLSearchParams(location.search).get('perfil');q=POLD[q]||q;if(q&&PERF[q]){PERFIL=q;localStorage.setItem('pd-perfil',q)}else{let v=localStorage.getItem('pd-perfil');v=POLD[v]||v;if(v&&PERF[v])PERFIL=v}}catch(_){}
 const PF=()=>PERF[PERFIL||'general'];
 const GEN=()=>!PERFIL||PERFIL==='general';
-function setPerfil(k){if(!PERF[k])return;PERFIL=k;try{localStorage.setItem('pd-perfil',k)}catch(_){}const w=document.getElementById('wel');if(w){w.hidden=true;w.innerHTML=''}document.body.style.overflow='';render();scrollTo(0,0);toast('Noticias ordenadas para: '+PERF[k].n)}
+function setPerfil(k){if(!PERF[k])return;PERFIL=k;try{localStorage.setItem('pd-perfil',k)}catch(_){}const w=document.getElementById('wel');if(w){w.hidden=true;w.innerHTML=''}document.body.style.overflow='';route='hoy';setHash('hoy');render();scrollTo(0,0)}
 function showWelcome(){const w=document.getElementById('wel');if(!w)return;closeMenu();
-  w.innerHTML=`<div class="col"><p class="welk">Pharma Debrief</p><h1>¿Qué te interesa?</h1><p class="sub">Elige un perfil y ordenaremos las noticias para ti. Puedes cambiarlo cuando quieras.</p><div class="pfs">${Object.entries(PERF).map(([k,p])=>`<button type="button" class="pf" data-perfil="${k}" aria-pressed="${PERFIL===k}"><span class="pi">${IC[p.ic]||IC.hoy}</span><span class="pt"><b>${esc(p.n)}</b><span>${esc(p.d)}</span></span>${CHEV}</button>`).join('')}</div></div>`;
+  w.innerHTML=`<div class="col"><p class="welk">Pharma Debrief</p><h1>¿Qué te interesa hoy?</h1><p class="sub">Elige un perfil y te mostraremos primero lo más relevante para ti.</p><div class="pfs">${Object.entries(PERF).map(([k,p])=>`<button type="button" class="pf" data-perfil="${k}" aria-pressed="${PERFIL===k}"><span class="pi">${IC[p.ic]||IC.hoy}</span><span class="pt"><b>${esc(p.n)}</b><span>${esc(p.d)}</span></span>${PERFIL===k?'<span class="pfl">Último</span>':CHEV}</button>`).join('')}</div></div>`;
   w.hidden=false;document.body.style.overflow='hidden';w.scrollTop=0}
 function tabbar(){const c=document.querySelector('.tabbar .col');if(!c)return;c.innerHTML=TABS.map(k=>`<button type="button" data-go="${k}">${IC[k]}${TABL[k]}</button>`).join('');const tb=c.querySelector(`[data-go="${route}"]`);if(tb)tb.setAttribute('aria-current','page')}
 /* relevancia de cada pieza para el perfil */
@@ -1191,12 +1192,12 @@ V.hoy=()=>{
   let s=`<section class="hero"><p>${esc(data.etiqueta||'')}${cie&&data.actualizado?' · actualizado al cierre, '+esc(data.actualizado):''}</p><h1>Hoy</h1><div class="hst">${heroT()}</div><button type="button" class="pchip" data-perfil-open>${IC.hoy.replace('class="i"','class="i" style="width:14px;height:14px"')}Perfil: ${esc(P.c)} · cambiar</button></section>`;
   if(NEWV.size||NEW.size)s+=`<div class="nvb"><i></i><div><b>${NEWV.size+NEW.size} novedad${NEWV.size+NEW.size>1?'es':''} desde tu última visita</b><span>Marcadas con un punto azul y la etiqueta «Nuevo».</span></div></div>`;
   if(AH.length)s+=`<h2>Tus alertas</h2><div class="card">${AH.slice(0,4).map(alertRow).join('')}<a class="go" href="#alertas" data-go="alertas" style="margin-top:8px"><span>Ver todas</span>${CHEV}</a></div>`;
-  const RS=(()=>{const R=data.resumen||[],pool=itemsOf(data),sc=r=>{const m=pool.find(n=>n.url&&n.url===r.url);return m?(inCart(m)?100:0)+(GEN()?0:rel(m,m._s)):0};return R.map((r,i)=>[r,i,sc(r)]).sort((a,b)=>b[2]-a[2]||a[1]-b[1]).map(x=>x[0])})();
-  s+=`<h2>Lo esencial</h2><ul class="ess">${RS.map(r=>`<li>${r.alerta?WARN:''}${r.url?link(r.t,r.url):esc(r.t)}</li>`).join('')||'<li>Sin resumen en esta edición.</li>'}</ul>`;
   const CI=CART.length?itemsOf(data).filter(inCart):[];
   if(CI.length)s+=`<h2>Tu cartera hoy</h2><p class="sub">${CI.length} pieza${CI.length>1?'s':''} sobre lo que sigues.</p>`+CI.slice(0,3).map(n=>ucard(n,{sec:n._s,label:n._s==='global'?gcatOf(n):undefined})).join('')+`<p style="margin:10px 0 0"><a href="#cartera" data-go="cartera">Ver mi cartera</a></p>`;
   const F=focoItems().filter(([n])=>!CI.some(c=>c.url&&c.url===n.url));
   s+=`<h2>${GEN()?'Lo más importante, explicado':'Destacado para ti'}</h2><p class="sub">${GEN()?'Las noticias clave del día, con los términos técnicos explicados.':'Selección de hoy para el perfil '+esc(P.n)+'.'}</p>`+(F.length?F.slice(0,4).map(([n,k])=>ucard(n,{sec:k,label:k==='global'?gcatOf(n):undefined})).join(''):'<p class="empty">Hoy no hay novedades destacadas para tu perfil.</p>')+`<p style="margin:10px 0 0"><a href="#noticias" data-go="noticias">Ver todas las noticias</a>${F.length>4?` · ${F.length-4} más para ti`:''}</p>`;
+  const RS=(()=>{const R=data.resumen||[],pool=itemsOf(data),sc=r=>{const m=pool.find(n=>n.url&&n.url===r.url);return m?(inCart(m)?100:0)+(GEN()?0:rel(m,m._s)):0};return R.map((r,i)=>[r,i,sc(r)]).sort((a,b)=>b[2]-a[2]||a[1]-b[1]).map(x=>x[0])})();
+  s+=`<h2>Lo esencial</h2><ul class="ess">${RS.map(r=>`<li>${r.alerta?WARN:''}${r.url?link(r.t,r.url):esc(r.t)}</li>`).join('')||'<li>Sin resumen en esta edición.</li>'}</ul>`;
   const MN=manana();
   if(MN.it.length)s+=`<h2>Qué vigilar mañana</h2><p class="sub">${MN.d?DIA[MN.d.getDay()][0].toUpperCase()+DIA[MN.d.getDay()].slice(1)+' '+MN.d.getDate()+' '+MES[MN.d.getMonth()]:'Las citas clave del próximo día'}.</p><div class="mnn">${MN.it.map(m=>`<div><small>${esc(m.hora||m.tipo||'')}</small><span>${m.url?link(m.t,m.url):esc(m.t)}</span></div>`).join('')}</div>`;
   const W=data.semana||[];
@@ -1732,7 +1733,7 @@ async function refresh(){
     refresh().finally(reset)});
 }
 $('#closemenu').addEventListener('click',closeMenu);$('#scrim').addEventListener('click',closeMenu);
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();closeSheet();popClose();if(PERFIL){const w=document.getElementById('wel');if(w&&!w.hidden){w.hidden=true;document.body.style.overflow=''}}}if(e.key==='Enter'){const t=e.target.closest&&e.target.closest('[data-tk]');if(t)openSheet(t.dataset.tk)}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();closeSheet();popClose();}if(e.key==='Enter'){const t=e.target.closest&&e.target.closest('[data-tk]');if(t)openSheet(t.dataset.tk)}});
 {const pp=document.createElement('div');pp.id='pop';pp.className='pop';pp.hidden=true;pp.setAttribute('role','tooltip');document.body.appendChild(pp);
   if(matchMedia('(hover:hover)').matches){
     document.addEventListener('mouseover',e=>{if(POPK==='share')return;const c=e.target.closest('[data-cday]');if(c){clearTimeout(popT);if(POPK!==c.dataset.cday)popOpen(c);return}
@@ -1746,7 +1747,8 @@ document.addEventListener('input',e=>{if(e.target.id==='ctq'){ctq=e.target.value
 window.addEventListener('hashchange',()=>{const k=alias(location.hash.slice(1));if(k!==route&&valid(k)){route=k;render()}});
 
 const h0=alias(location.hash.slice(1));if(valid(h0)){route=h0;if(h0!==location.hash.slice(1))setHash(h0)}
-tabbar();if(!PERFIL)setTimeout(showWelcome,0);aplicaApariencia();
+tabbar();setTimeout(showWelcome,0);
+{let hid=0;document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>30*60*1000){hid=0;showWelcome()}})}aplicaApariencia();
 try{const raw=localStorage.getItem('pd-vistos'),cur=itemsOf(data||{}).map(n=>n.url).filter(Boolean);if(raw){const seen=new Set(JSON.parse(raw));cur.forEach(u=>{if(!seen.has(u))NEWV.add(u)});cur.forEach(u=>seen.add(u));localStorage.setItem('pd-vistos',JSON.stringify([...seen].slice(-900)))}else localStorage.setItem('pd-vistos',JSON.stringify(cur))}catch(_){}
 const qd=new URLSearchParams(location.search).get('d');
 if(CFG.archivo&&!COND){fetch('data/condiciones.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.c){COND=j.c;if(route==='ensayos')render()}}).catch(()=>{})}
@@ -1760,7 +1762,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-09T17:36:26+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-09T17:40:09+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
