@@ -42,6 +42,7 @@ def yahoo(sym):
     return {"fecha": fecha, "apertura": round(op, 2), "cierre": round(price, 2), "prev": round(prev, 2) if prev else None,
             "moneda": meta.get("currency", ""), "estado": "en sesión" if abierto else "cerrado", "fuente": "Yahoo Finance",
             "max": round(hi, 2) if hi else None, "min": round(lo, 2) if lo else None,
+            "serie": [round(r[2], 2) for r in rows][-5:],
             }
 
 
