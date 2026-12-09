@@ -827,6 +827,8 @@ details.fold[open]>summary{border-bottom:1px solid var(--line)}
 .shm2{display:grid;gap:6px;padding:4px 0}
 .shm2 button{display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:var(--sf);color:var(--ink);border-radius:12px;padding:10px 12px;font:600 14.5px Figtree,sans-serif;cursor:pointer;text-align:left}
 .shm2 svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;color:var(--ac)}
+.uim{display:inline-flex}.uim.l3{color:var(--al)}.uim.l2{color:var(--navt)}.uim.l1{color:var(--mut)}
+.uim .imp{font-size:14px}
 .ctog{font-size:12.5px;color:var(--mut);margin:4px 0 0}
 </style>
 <script>
@@ -912,12 +914,11 @@ const IC={
  'terapia-genica':P('<path d="M9 3h6M10 3v3a5 5 0 1 0 4 0V3"/><path d="M6 21h12M12 16v5"/>')
 };
 const MENU=[
- ['Información',[['hoy','Hoy'],['noticias','Noticias'],['global','Global'],['temas','Temas clave']]],
- ['Inversión',[['mercados','Mercados'],['catalizadores','Catalizadores'],['mna','M&A y licencias']]],
+ ['Inversión',[['catalizadores','Catalizadores'],['mna','M&A y licencias']]],
  ['Industria',[['pipeline','Pipeline y Patent Cliff'],['ensayos','Ensayos clínicos'],['regulacion','Regulación y Market Access'],['vigilancia','Seguridad y tecnología']]],
- ['Herramientas',[['cartera','Mi cartera'],['archivo','Ediciones anteriores'],['avisos','Avisos en el móvil'],['alertas','Mis alertas']]]
+ ['Herramientas',[['cartera','Mi cartera'],['temas','Temas clave'],['archivo','Ediciones anteriores'],['avisos','Avisos en el móvil'],['alertas','Mis alertas']]]
 ];
-const TITLES=Object.assign({buscar:'Buscar'},Object.fromEntries(MENU.flatMap(g=>g[1])));
+const TITLES=Object.assign({buscar:'Buscar',hoy:'Hoy',noticias:'Noticias',global:'Global',mercados:'Mercados'},Object.fromEntries(MENU.flatMap(g=>g[1])));
 
 /* ---------- perfiles: adaptan el contenido, no la interfaz (sin registro: se guarda en este dispositivo) ---------- */
 const PERF={
@@ -1002,8 +1003,8 @@ const inCartRow=r=>{const re=cartRe();return !!re&&re.test((r.nombre||'')+' · '
 const NEWV=new Set();
 const isNew=n=>!!n&&!!n.url&&(NEWV.has(n.url)||NEW.has(n.url));
 const SRCI={Oficial:P('<path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M2.5 10 12 4l9.5 6z"/>').replace('class="i"',''),'Nota de prensa':P('<path d="M4 10v4h3l6 4V6L7 10zM16 9a4 4 0 0 1 0 6"/>').replace('class="i"',''),Agencia:P('<path d="M12 12v9M8 21h8"/><circle cx="12" cy="10" r="2"/><path d="M7.5 5.5a6.5 6.5 0 0 0 0 9M16.5 5.5a6.5 6.5 0 0 1 0 9"/>').replace('class="i"',''),Agregador:P('<path d="M12 3 3 8l9 5 9-5zM3 13l9 5 9-5"/>').replace('class="i"','')};
-function srcType(n){const u=String(n.url||'').toLowerCase(),m=String(n.medio||'');
-  if(/\.gob\.es|boe\.es|fda\.gov|ema\.europa\.eu|ec\.europa\.eu|eur-lex|europa\.eu\/|sec\.gov|congreso\.es|senado\.es|federalregister|who\.int|nih\.gov|cms\.gov|aemps|sanidad|consilium/.test(u))return 'Oficial';
+function srcType(n){const u=String(n.url||'').toLowerCase(),m=String(n.medio||''),h=(()=>{try{return new URL(u).hostname}catch(_){return ''}})();
+  if(/(\.gob\.es|\.gov|\.europa\.eu|boe\.es|congreso\.es|senado\.es|who\.int|aemps\.es)$/.test(h))return 'Oficial';
   if(/prnewswire|globenewswire|businesswire|\/\/ir\.|investors?\.|\/investors\/|press-release|newsroom\.|\/media\/news|sanofi\.com|lilly\.com|novartis\.com|roche\.com|pfizer\.com|astrazeneca\.com|gsk\.com|novonordisk\.com|merck\.com|abbvie\.com|jnj\.com/.test(u))return 'Nota de prensa';
   if(/reuters|europa press|\befe\b|bloomberg|associated press|\bap\b|agencia|infosalus/i.test(m))return 'Agencia';
   if(/substack|wisevoter|stocktwits|tradingpedia|beaumont|unusualwhales|casrai|kalkine|investing\.com|digg\.com|menafn|emerging-tech-lab|freshcalendars|tipranks|benzinga|riotimes|finviz|kiplinger|yahoo\.com|marketbeat|seekingalpha/.test(u))return 'Agregador';
@@ -1015,19 +1016,18 @@ function temaOf(n){const X=(EXPL&&EXPL.explicadores)||[];if(!X.length)return nul
 const ICSH='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
 const ICQ='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h6"/></svg>';
 const SHR=[];
-function ucard(n,o){o=o||{};const sec=o.sec||n._s||'actualidad',sid=SHR.push(n)-1,st=srcType(n),cf=conf(n),L=o.impact?lvl(n):0,P0=n.puntos||[];
+function ucard(n,o){o=o||{};const full=!!o.full;const sec=o.sec||n._s||'actualidad',sid=SHR.push(n)-1,st=srcType(n),cf=conf(n),L=o.impact?lvl(n):0,P0=n.puntos||[];
   const label=o.label!==undefined?o.label:(n.ambito?AMB[n.ambito]:SEC[sec])||'';
   const tipoN=n.tipo==='norma'?'Norma':n.tipo==='jurisprudencia'?'Jurisprudencia':'';
   const key=o.key!==undefined?o.key:(P0[0]||n.significa||'');
   const rest=o.rest!==undefined?o.rest:P0.filter(x=>x!==key);
   const why=o.why!==undefined?o.why:(n.porque?['Por qué importa',n.porque]:(n.significa&&key!==n.significa)?['Qué significa',n.significa]:null);
   const tm=temaOf(n),badges=(isNew(n)?'<span class="tag nwb">Nuevo</span>':'')+(inCart(n)?'<span class="tag cart">En tu cartera</span>':'')+ptag(n,sec)+(n.cierre?'<span class="tag">Añadido al cierre</span>':'')+(cf?`<span class="tag">${cf}</span>`:'')+(o.ctx?'<span class="tag ctx">Contexto</span>':'');
-  const det=(rest.length?`<ul class="pts">${rest.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')+(why?`<p class="why"><b>${why[0]}.</b> ${esc(why[1])}</p>`:'')+(o.extra||'')+more(n.enlaces)+glos(n)+kwchips(n);
-  return `<article class="uc${L?' l'+L:''}${isNew(n)?' nw':''}"${n.id?` id="${esc(n.id)}"`:''}><div class="um"><span class="ul">${esc(label)}${tipoN?' · '+tipoN:''}</span>${st!=='Medio'?`<span class="usrc" title="Tipo de fuente: ${esc(st)}">${SRCI[st]||''}${esc(st)}</span>`:''}<span>${esc(n.medio||n.promotor||'')}${n.fecha?' · '+fmtd(n.fecha):''}</span></div>`
+  const det=(!full&&key?`<p class="uk">${esc(key)}</p>`:'')+(!full&&!o.compact?tkchips(n):'')+(rest.length?`<ul class="pts">${rest.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:'')+(why?`<p class="why"><b>${why[0]}.</b> ${esc(why[1])}</p>`:'')+(o.extra||'')+more(n.enlaces)+glos(n)+kwchips(n);
+  return `<article class="uc${L?' l'+L:''}${isNew(n)?' nw':''}"${n.id?` id="${esc(n.id)}"`:''}><div class="um">${L?`<span class="uim l${L}" title="Impacto ${['','bajo','medio','alto'][L]} en el sector farma">${bars(L)}</span>`:''}<span class="ul">${esc(label)}${tipoN?' · '+tipoN:''}</span>${st!=='Medio'?`<span class="usrc" title="Tipo de fuente: ${esc(st)}">${SRCI[st]||''}${esc(st)}</span>`:''}<span>${esc(n.medio||n.promotor||'')}${n.fecha?' · '+fmtd(n.fecha):''}</span></div>`
    +`<button type="button" class="ush" data-share="${sid}" aria-label="Compartir">${ICSH}</button>`+(badges?`<div class="ub">${badges}</div>`:'')+(o.top||'')
-   +`<h3>${n.alerta?WARN:''}${link(n.titulo,n.url)}</h3>`+(o.compact?'':tkchips(n))
-   +(L?`<div class="gi"><span class="gil">Impacto en el sector farma</span><span class="gib">${bars(L)}<b>${['','Bajo','Medio','Alto'][L]}</b></span></div>`:'')
-   +(!o.compact&&key?`<p class="uk">${esc(key)}</p>`:'')+(tm&&!o.compact?`<div class="uf"><button type="button" class="tq" data-tema="${esc(tm.id)}">${ICQ}¿Qué es ${esc(tm.corto)}?</button></div>`:'')
+   +`<h3>${n.alerta?WARN:''}${link(n.titulo,n.url)}</h3>`+(full&&!o.compact?tkchips(n):'')
+   +(full&&!o.compact&&key?`<p class="uk">${esc(key)}</p>`:'')+(tm&&!o.compact?`<div class="uf"><button type="button" class="tq" data-tema="${esc(tm.id)}">${ICQ}¿Qué es ${esc(tm.corto)}?</button></div>`:'')
    +(!o.compact&&det?`<details class="udt"><summary>Ver detalles</summary>${det}</details>`:'')+`</article>`}
 const kwchips=n=>Array.isArray(n.keywords)&&n.keywords.length?`<div class="kws">${n.keywords.slice(0,4).map(k=>`<button type="button" data-kw="${esc(k)}">#${esc(k)}</button>`).join('')}</div>`:'';
 function item(n){return ucard(n,{sec:'actualidad'})}
@@ -1153,20 +1153,18 @@ V.hoy=()=>{
   s+=fold('cal','Calendario y congresos','Agenda institucional y congresos médicos',hoyCal());
   return s;
 };
-let ntema='todos',ncomp=false;try{ncomp=localStorage.getItem('pd-titulares')==='1'}catch(_){}
-const TEMAS=[['todos','Todos los temas'],['acceso','Market Access'],['regulacion','Regulación'],['seguridad','Seguridad'],['corporativo','Corporativo']];
-V.noticias=()=>{
-  const A=data.actualidad||[],cA=k=>A.filter(n=>k==='todo'||n.ambito===k).length;
-  let s=head('noticias');
-  s+=`<div class="nbar"><span class="sub" style="margin:0">${A.length} piezas</span><div class="seg" role="group" aria-label="Vista"><button type="button" data-ncomp="0" aria-pressed="${!ncomp}">Completo</button><button type="button" data-ncomp="1" aria-pressed="${ncomp}">Titulares</button></div></div>`;
-  s+=`<div class="chips" role="group" aria-label="Nivel">${[['todo','Todos'],['ccaa','Autonómico'],['estatal','Nacional'],['europeo','Europeo'],['internacional','Internacional']].map(([k,t])=>`<button type="button" data-amb="${k}" aria-pressed="${amb===k}">${t}<em>${cA(k)}</em></button>`).join('')}</div>`;
-  const byA=A.filter(n=>amb==='todo'||n.ambito===amb),cT=k=>byA.filter(n=>k==='todos'||n.tema===k).length;
-  s+=`<div class="chips" role="group" aria-label="Tema">${TEMAS.filter(([k])=>k==='todos'||cT(k)).map(([k,t])=>`<button type="button" data-ntema="${k}" aria-pressed="${ntema===k}">${t}<em>${cT(k)}</em></button>`).join('')}</div>`;
-  const f=sortRel(byA.filter(n=>ntema==='todos'||n.tema===ntema),'actualidad');
-  if(!GEN())s+=`<p class="note" style="margin:0 0 6px">Ordenadas para el perfil ${esc(PF().n)}: primero las marcadas «Para ti».</p>`;
-  s+=f.length?(ncomp?f.map(n=>ucard(n,{sec:'actualidad',compact:true})).join(''):f.map(item).join('')):amb==='ccaa'?'<p class="empty">Sin noticias autonómicas en esta edición. Aquí aparecerán las más importantes de cada comunidad: nombramientos, creación de comisiones, planes y decisiones de las consejerías de Sanidad.</p>':'<p class="empty">Sin novedades con este filtro.</p>';
-  return s;
-};
+let ntema='todos',nq='';
+const TEMAS=[['todos','Todos'],['acceso','Market Access'],['regulacion','Regulación'],['seguridad','Seguridad'],['corporativo','Corporativo']];
+const AMBS=[['todo','Todos'],['ccaa','Autonómico'],['estatal','Nacional'],['europeo','Europeo'],['internacional','Internacional']];
+function nlist(){const A=data.actualidad||[],terms=norm(nq).trim().split(/\s+/).filter(Boolean);
+  const f=sortRel(A.filter(n=>(amb==='todo'||n.ambito===amb)&&(ntema==='todos'||n.tema===ntema)&&(!terms.length||terms.every(t=>hay(n).includes(t)))),'actualidad');
+  return `<p class="note" style="margin:2px 0 6px">${f.length} de ${A.length} noticias${GEN()?'':', primero las de tu perfil'}.</p>`+(f.length?f.map(item).join(''):'<p class="empty">Ninguna noticia con estos filtros.</p>')}
+V.noticias=()=>{const A=data.actualidad||[],cA=k=>A.filter(n=>k==='todo'||n.ambito===k).length,cT=k=>A.filter(n=>(amb==='todo'||n.ambito===amb)&&(k==='todos'||n.tema===k)).length,nA=(amb!=='todo')+(ntema!=='todos')+!!nq.trim();
+  let s=head('noticias')+`<div class="fb"><button type="button" class="fbtn" data-fopen="news" aria-expanded="${fopen==='news'}">${SLD}<span>Filtrar</span>${nA?`<em>${nA}</em>`:''}</button>${nA&&fopen!=='news'?`<button type="button" class="lnk" data-nclr>Quitar filtros</button>`:''}</div>`;
+  if(fopen==='news')s+=`<div class="fpanel"><b>Buscar por palabras:</b><input id="nq" class="gq" type="search" placeholder="Ej.: AEMPS, biosimilares, Madrid" value="${esc(nq)}" autocomplete="off" enterkeyhint="search">
+    <b>Ámbito:</b><div class="chips wrap" style="padding-bottom:8px">${AMBS.map(([k,t])=>`<button type="button" data-amb="${k}" aria-pressed="${amb===k}">${t}<em>${cA(k)}</em></button>`).join('')}</div>
+    <b>Tema:</b><div class="chips wrap" style="padding-bottom:8px">${TEMAS.filter(([k])=>k==='todos'||cT(k)).map(([k,t])=>`<button type="button" data-ntema="${k}" aria-pressed="${ntema===k}">${t}<em>${cT(k)}</em></button>`).join('')}</div>${nA?`<p style="margin:0 0 10px"><button type="button" class="lnk" data-nclr>Quitar filtros</button></p>`:''}</div>`;
+  return s+`<div id="nlist">${nlist()}</div>`};
 let cmo=0,CALEV={},POPK=null,popT=null;
 const CTY={PDUFA:['Decisión FDA','ty-p'],CHMP:['CHMP (EMA)','ty-c'],Congreso:['Congreso','ty-g'],Lectura:['Lectura de datos','ty-l'],Resultados:['Resultados','ty-r']};
 const cty=t=>CTY[t]||[t||'Evento','ty-x'];
@@ -1461,11 +1459,11 @@ const IMPD=['','Contexto de fondo: efecto indirecto o lejano en las farmacéutic
 function gsorted(){return (data.global||[]).slice().sort((a,b)=>lvl(b)-lvl(a)||(inCart(b)-inCart(a))||(GEN()?0:rel(b,'global')-rel(a,'global'))||String(b.fecha).localeCompare(String(a.fecha)))}
 function glist(){const G=gsorted(),old=new Date(today());old.setDate(old.getDate()-3);const O=iso(old),terms=norm(gq).trim().split(/\s+/).filter(Boolean);
   const f=G.filter(n=>(gimp==='todas'||lvl(n)===+gimp)&&(gcat==='todas'||gcatOf(n)===gcat)&&(!terms.length||terms.every(t=>hay(n).includes(t)||norm(gcatOf(n)+' '+(n.region||'')).includes(t))));
-  const IMN=['','Bajo','Medio','Alto'],card=n=>ucard(n,{sec:'global',impact:true,label:gcatOf(n),key:n.efecto||'',rest:n.puntos||[],why:null,ctx:String(n.fecha||'')<O}),cardOld=n=>{const L=lvl(n);return `<article class="gc l${L}"><div class="gm"><span>${esc(gcatOf(n))}</span>${String(n.fecha||'')<O?'<span class="tag ctx">Contexto</span>':''}${ptag(n,'global')}<span class="gs">${esc(n.medio||'')}${n.fecha?' · '+fmtd(n.fecha):''}</span></div><h3>${link(n.titulo,n.url)}</h3>
+  const IMN=['','Bajo','Medio','Alto'],card=n=>ucard(n,{sec:'global',impact:true,full:true,label:gcatOf(n),key:n.efecto||'',rest:n.puntos||[],why:null,ctx:String(n.fecha||'')<O}),cardOld=n=>{const L=lvl(n);return `<article class="gc l${L}"><div class="gm"><span>${esc(gcatOf(n))}</span>${String(n.fecha||'')<O?'<span class="tag ctx">Contexto</span>':''}${ptag(n,'global')}<span class="gs">${esc(n.medio||'')}${n.fecha?' · '+fmtd(n.fecha):''}</span></div><h3>${link(n.titulo,n.url)}</h3>
     <div class="gi"><span class="gil">Impacto en el sector farma</span><span class="gib">${bars(L)}<b>${IMN[L]}</b></span></div>${n.efecto?`<p class="ge">${esc(n.efecto)}</p>`:''}
     ${(n.puntos||[]).length||(n.enlaces||[]).length?`<details class="gdt"><summary>Ver detalles</summary>${pts(n)}${more(n.enlaces)}${glos(n)}${kwchips(n)}</details>`:''}</article>`};
   if(!f.length)return '<p class="empty">Ninguna noticia con estos filtros.</p>';
-  return `<p class="note" style="margin:2px 0 6px">${f.length} de ${G.length} noticias, ordenadas por su impacto en el sector farma.</p>`+[3,2,1].map(L=>{const g=f.filter(n=>lvl(n)===L);return g.length?`<div class="gh l${L}"><span>${bars(L)}Impacto ${IMN[L].toLowerCase()}</span><em>${g.length}</em></div><p class="ghd">${esc(IMPD[L])}</p>`+g.map(card).join(''):''}).join('')}
+  return `<p class="note" style="margin:2px 0 6px">${f.length} de ${G.length} noticias, de mayor a menor impacto en el sector farma (${bars(3)} alto · ${bars(2)} medio · ${bars(1)} bajo).</p>`+f.map(card).join('')}
 V.global=()=>{const G=gsorted(),c=k=>G.filter(n=>lvl(n)===k).length,cc=k=>G.filter(n=>gcatOf(n)===k).length,nA=(gcat!=='todas')+(gimp!=='todas')+!!gq.trim();
   let s=head('global')+`<p class="sub">El contexto en el que se mueven las farmacéuticas: economía, empresas, política, aranceles, precios y geopolítica, y cómo afecta a la inversión.</p>`;
   s+=`<div class="fb"><button type="button" class="fbtn" data-fopen="glob" aria-expanded="${fopen==='glob'}">${SLD}<span>Filtrar</span>${nA?`<em>${nA}</em>`:''}</button>${nA&&fopen!=='glob'?`<button type="button" class="lnk" data-gclr>Quitar filtros</button>`:''}</div>`;
@@ -1585,9 +1583,9 @@ document.addEventListener('click',e=>{
   const pf=e.target.closest('[data-perfil]');if(pf){setPerfil(pf.dataset.perfil);return}
   const jm=e.target.closest('[data-jump]');if(jm){e.preventDefault();const t=document.getElementById(jm.dataset.jump);if(t){t.scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>scrollBy(0,-70),400)}return}
   if(e.target.closest('[data-perfil-open]')){showWelcome();return}
-  const nc=e.target.closest('[data-ncomp]');if(nc){ncomp=nc.dataset.ncomp==='1';try{localStorage.setItem('pd-titulares',ncomp?'1':'0')}catch(_){}render();return}
   const nt=e.target.closest('[data-ntema]');if(nt){ntema=nt.dataset.ntema;render();return}
-  const a=e.target.closest('[data-amb]');if(a){amb=a.dataset.amb;ntema='todos';fopen='';render();return}
+  const a=e.target.closest('[data-amb]');if(a){amb=a.dataset.amb;ntema='todos';render();return}
+  if(e.target.closest('[data-nclr]')){amb='todo';ntema='todos';nq='';render();return}
   const cdy=e.target.closest('[data-cday]');if(cdy){if(POPK===cdy.dataset.cday)popClose();else popOpen(cdy);return}
   if(e.target.closest('[data-popx]')){popClose();return}
   const shx=e.target.closest('[data-shtxt],[data-shimg]');if(shx){const n=SHCUR;popClose();if(n){if(shx.dataset.shtxt!==undefined)shareText(n);else shareImg(n)}return}
@@ -1686,7 +1684,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();closeSh
 {const sc=document.createElement('div');sc.id='shscrim';sc.className='shscrim';const sh=document.createElement('div');sh.id='sheet';sh.className='sheet';document.body.append(sc,sh)}
 document.addEventListener('submit',e=>{const cfm=e.target.closest&&e.target.closest('[data-cform]');if(cfm){e.preventDefault();const v=(cfm.querySelector('input').value||'').trim();if(v&&!CART.some(c=>c.toLowerCase()===v.toLowerCase())){setCart(CART.concat(v));toast('Añadido a tu cartera: '+v)}render();return}const cf=e.target.closest&&e.target.closest('[data-cfform]');if(cf){e.preventDefault();['intr','locn','spons'].forEach(k=>CF[k]=cf.elements[k].value.trim());cfopen=false;ctLoad();const fb=document.querySelector('.cfb');if(fb){fb.scrollIntoView({block:'start'});scrollBy(0,-80)}return}const f=e.target.closest&&e.target.closest('[data-ctform]');if(f){e.preventDefault();const i=f.querySelector('input');ctSubmit(i.value);i.blur()}});
 document.addEventListener('toggle',e=>{const d=e.target;if(d&&d.dataset&&d.dataset.fold){if(d.open)FOLD.add(d.dataset.fold);else FOLD.delete(d.dataset.fold)}},true);
-document.addEventListener('input',e=>{if(e.target.id==='ctq'){ctq=e.target.value;const b=document.getElementById('ctsug');if(b)b.innerHTML=ctSugHtml(ctq);return}if(e.target.id==='gq'){gq=e.target.value;clearTimeout(window.__gqt);window.__gqt=setTimeout(()=>{const l=document.getElementById('glist');if(l)l.innerHTML=glist();const b=document.querySelector('[data-fopen="glob"] em'),n=(gcat!=='todas')+(gimp!=='todas')+!!gq.trim();if(b)b.textContent=n},150);return}if(e.target.id==='sq'){sq=e.target.value;clearTimeout(window.__sqt);window.__sqt=setTimeout(drawSearch,180)}});
+document.addEventListener('input',e=>{if(e.target.id==='ctq'){ctq=e.target.value;const b=document.getElementById('ctsug');if(b)b.innerHTML=ctSugHtml(ctq);return}if(e.target.id==='nq'){nq=e.target.value;clearTimeout(window.__nqt);window.__nqt=setTimeout(()=>{const l=document.getElementById('nlist');if(l)l.innerHTML=nlist()},150);return}if(e.target.id==='gq'){gq=e.target.value;clearTimeout(window.__gqt);window.__gqt=setTimeout(()=>{const l=document.getElementById('glist');if(l)l.innerHTML=glist();const b=document.querySelector('[data-fopen="glob"] em'),n=(gcat!=='todas')+(gimp!=='todas')+!!gq.trim();if(b)b.textContent=n},150);return}if(e.target.id==='sq'){sq=e.target.value;clearTimeout(window.__sqt);window.__sqt=setTimeout(drawSearch,180)}});
 window.addEventListener('hashchange',()=>{const k=alias(location.hash.slice(1));if(k!==route&&valid(k)){route=k;render()}});
 
 const h0=alias(location.hash.slice(1));if(valid(h0)){route=h0;if(h0!==location.hash.slice(1))setHash(h0)}
