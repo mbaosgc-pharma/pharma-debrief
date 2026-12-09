@@ -13,8 +13,20 @@ def get(url):
         return r.read().decode("utf-8")
 
 
+def yahoo_json(sym):
+    # Yahoo a veces corta la conexión (timeouts de TLS): reintenta y prueba sus dos servidores
+    err = None
+    for host in ["query1", "query2", "query1"]:
+        try:
+            return json.loads(get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{sym}?range=5d&interval=1d"))
+        except Exception as e:  # noqa: BLE001
+            err = e
+            time.sleep(2)
+    raise err
+
+
 def yahoo(sym):
-    j = json.loads(get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=5d&interval=1d"))
+    j = yahoo_json(sym)
     r = j["chart"]["result"][0]
     meta, ts, q = r["meta"], r["timestamp"], r["indicators"]["quote"][0]
     tz = datetime.timezone(datetime.timedelta(seconds=meta.get("gmtoffset", 0)))
@@ -42,6 +54,11 @@ def stooq(sym):
             "prev": round(float(p["Close"]), 2), "moneda": "USD", "estado": "cerrado", "fuente": "Stooq"}
 
 
+try:  # datos anteriores, para no dejar huecos si una descarga falla puntualmente
+    previo = {r["ticker"]: r for g in ["pharma", "biotech", "radar"]
+              for r in json.loads((root / "data" / "mercados.json").read_text(encoding="utf-8")).get(g, [])}
+except Exception:  # noqa: BLE001
+    previo = {}
 out = {"actualizado": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes")}
 for grupo in ["pharma", "biotech", "radar"]:
     out[grupo] = []
@@ -62,15 +79,23 @@ for grupo in ["pharma", "biotech", "radar"]:
             row.update(d)
             row["var"] = round((d["cierre"] / d["prev"] - 1) * 100, 2) if d.get("prev") else None
         else:
-            row.update({"apertura": None, "cierre": None, "var": None})
+            ant = previo.get(c["ticker"]) or {}
+            if ant.get("cierre") is not None:  # se mantiene el último dato bueno y se cuenta el fallo
+                row.update({k: v for k, v in ant.items() if k not in row})
+                row["fuente"] = str(ant.get("fuente", "")).split(" · ")[0] + " · último dato disponible"
+            else:
+                row.update({"apertura": None, "cierre": None, "var": None})
+            row["fallos"] = int(ant.get("fallos", 0)) + 1
         out[grupo].append(row)
         time.sleep(0.4)
 (root / "data" / "mercados.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
-ok = sum(1 for g in ["pharma", "biotech", "radar"] for r in out[g] if r.get("cierre") is not None)
+ok = sum(1 for g in ["pharma", "biotech", "radar"] for r in out[g] if r.get("cierre") is not None and not r.get("fallos"))
 print(f"mercados.json: {ok} de {sum(len(wl.get(g, [])) for g in ['pharma', 'biotech', 'radar'])} valores con dato")
-faltan = [r["ticker"] for g in ["pharma", "biotech", "radar"] for r in out[g] if r.get("cierre") is None]
+# solo es un problema si un valor no tiene dato o lleva dos descargas seguidas fallando (no por un corte puntual)
+faltan = [r["ticker"] for g in ["pharma", "biotech", "radar"] for r in out[g] if r.get("cierre") is None or r.get("fallos", 0) >= 2]
 if faltan:  # aviso al iPhone (el workflow lo envía como mucho una vez al día)
     (root / "aviso.json").write_text(json.dumps({
         "title": "Pharma Debrief · problema: cotizaciones",
-        "body": (f"Sin cotización para {len(faltan)} valor{'es' if len(faltan) > 1 else ''}: " + ", ".join(faltan))[:180],
+        "body": (f"Yahoo Finance no da cotización para {len(faltan)} valor{'es' if len(faltan) > 1 else ''}: " + ", ".join(faltan)
+                 + (". La app muestra el último dato disponible." if all(r.get("cierre") is not None for g in ["pharma", "biotech", "radar"] for r in out[g] if r["ticker"] in faltan) else ". La app los muestra sin dato."))[:180],
         "url": "https://mbaosgc-pharma.github.io/pharma-debrief/#mercados"}, ensure_ascii=False), encoding="utf-8")
