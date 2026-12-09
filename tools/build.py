@@ -133,24 +133,36 @@ for f in sorted((root / "archivo").glob("*.json")):
     eds.append(json.loads(f.read_text(encoding="utf-8")) if f.stem != hoy else ed)
 if not any(e.get("fecha") == hoy for e in eds):
     eds.append(ed)
-radar = {"dias": 30, "ediciones": len(eds), "tecnologias": []}
+radar = {"dias": 30, "ediciones": len(eds), "desde": min((e.get("fecha", hoy) for e in eds), default=hoy), "tecnologias": []}
+_hoy = datetime.date.fromisoformat(hoy)
+_d = lambda k: (_hoy - datetime.timedelta(days=k)).isoformat()
+_pool = []
+for e in sorted(eds, key=lambda x: x.get("fecha", ""), reverse=True):
+    en = e.get("ensayos") or {}
+    for sec, tipo in (("actualidad", "noticia"), ("aprobaciones", "noticia")):
+        _pool += [(n, e.get("fecha", ""), tipo) for n in (e.get(sec) or [])]
+    _pool += [(n, e.get("fecha", ""), "ensayo") for n in (en.get("resultados") or []) + (en.get("nuevos") or [])]
+_pool += [(a, str(a.get("fecha", "")), "operacion") for a in mna["acuerdos"] if str(a.get("fecha", "")) >= win[:len(str(a.get("fecha", "")))]]
 for name, rx in TECH:
     pat_rx = _re.compile(rx, _re.I)
-    hits, seen = [], set()
-    pool = []
-    for e in sorted(eds, key=lambda x: x.get("fecha", ""), reverse=True):
-        en = e.get("ensayos") or {}
-        pool += (e.get("actualidad") or []) + (e.get("aprobaciones") or []) + (en.get("resultados") or []) + (en.get("nuevos") or [])
-    pool += [a for a in mna["acuerdos"] if str(a.get("fecha", "")) >= win[:len(str(a.get("fecha", "")))]]
-    for e in [None]:
-        for n in pool:
-            txt = " ".join([str(n.get("titulo", "")), " ".join(map(str, n.get("puntos") or [])), str(n.get("texto", "")), str(n.get("modalidad", "")), " ".join(n.get("tecnologias") or [])])
-            if (name in (n.get("tecnologias") or [])) or pat_rx.search(txt):
-                if n.get("url") in seen:
-                    continue
-                seen.add(n.get("url"))
-                hits.append({"t": n.get("titulo", ""), "url": n.get("url", "")})
-    radar["tecnologias"].append({"nombre": name, "n": len(hits), "ultimas": hits[:3]})
+    hits, seen, kw = [], set(), {}
+    for n, f, tipo in _pool:
+        txt = " ".join([str(n.get("titulo", "")), " ".join(map(str, n.get("puntos") or [])), str(n.get("texto", "")), str(n.get("modalidad", "")), " ".join(n.get("tecnologias") or [])])
+        if not ((name in (n.get("tecnologias") or [])) or pat_rx.search(txt)):
+            continue
+        key = n.get("url") or n.get("titulo")
+        if key in seen:
+            continue
+        seen.add(key)
+        hits.append({"t": n.get("titulo", ""), "url": n.get("url", ""), "fecha": f[:10], "tipo": tipo})
+        for k in (n.get("keywords") or []) + [x for x in (n.get("compania"), n.get("comprador"), n.get("objetivo")) if x]:
+            if not pat_rx.search(str(k)) and len(str(k)) <= 30:
+                kw[k] = kw.get(k, 0) + 1
+    hits.sort(key=lambda h: h["fecha"], reverse=True)
+    sem = [sum(1 for h in hits if _d(7 * (w + 1)) < h["fecha"] <= _d(7 * w)) for w in (3, 2, 1, 0)]
+    tipos = {t: sum(1 for h in hits if h["tipo"] == t) for t in ("noticia", "ensayo", "operacion")}
+    radar["tecnologias"].append({"nombre": name, "n": len(hits), "n7": sem[3], "p7": sem[2], "semanas": sem, "tipos": tipos,
+                                 "kws": [k for k, _ in sorted(kw.items(), key=lambda x: -x[1])[:6]], "ultimas": hits[:5]})
 radar["tecnologias"].sort(key=lambda t: -t["n"])
 
 
