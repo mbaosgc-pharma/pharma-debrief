@@ -132,6 +132,32 @@
     "Cardiología"
    ],
    "url": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/"
+  },
+  {
+   "fecha": "2026-12-09",
+   "tipo": "Adquisición",
+   "comprador": "Roche",
+   "objetivo": "Progentos Therapeutics",
+   "titulo": "Roche compra Progentos por hasta 1.450 M$ para regenerar la mielina en la esclerosis múltiple",
+   "importe": "Hasta 1.450 M$ (pago inicial no revelado + hitos)",
+   "valor_musd": 1450,
+   "area": "Neurología",
+   "puntos": [
+    "PRO-1562 busca reparar la mielina, no solo frenar recaídas e inflamación",
+    "Fase 1/2a de dosis única ascendente; primer paciente dosificado en noviembre de 2026",
+    "Progentos, de Massachusetts, contaba con Forbion y Mission BioCapital"
+   ],
+   "keywords": [
+    "Roche",
+    "Progentos",
+    "Esclerosis múltiple",
+    "Remielinización",
+    "Adquisición"
+   ],
+   "url": "https://finance.yahoo.com/news/roche-looks-broaden-ms-legacy-173209521.html",
+   "confirmacion": "confirmado",
+   "alerta": false,
+   "cierre": true
   }
  ]
 }

@@ -1,17 +1,21 @@
 {
  "fecha": "2026-12-09",
  "etiqueta": "Miércoles 9 de diciembre de 2026",
- "tipo": "Edición diaria · actualizada a las 10:50",
- "actualizado": "10:50",
+ "tipo": "Edición diaria · actualizada al cierre",
+ "actualizado": "22:17",
  "resumen": [
   {
-   "t": "La Fed decide hoy (20:00, hora de Madrid) con una subida de 25 pb casi descontada, hasta el 4,00–4,25 %; el IPC llega mañana",
-   "url": "https://unusualwhales.com/news/fed-decision-preview-quarter-point-hike-odds-dot-plot-2026-12-08",
+   "t": "La Fed sube los tipos 25 pb, hasta el 4,00–4,25 %, por unanimidad y anticipa dos subidas más en 2027",
+   "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
    "alerta": true
   },
   {
-   "t": "J&J prevé crecer solo un 5–6 % en 2027, por debajo del consenso, pero promete un 7–9 % anual hasta 2032",
-   "url": "https://www.biopharmadive.com/news/johnson-johnson-2027-pharmaceutical-sales-revenue-outlook/876666/"
+   "t": "Sanofi recorta su cartera de 77 a 61 proyectos y deja de iniciar programas en oncología y neurología no rara para centrarse en inmunología, enfermedades raras y vacunas",
+   "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/"
+  },
+  {
+   "t": "Roche compra Progentos por hasta 1.450 M$ para entrar en la remielinización en esclerosis múltiple",
+   "url": "https://finance.yahoo.com/news/roche-looks-broaden-ms-legacy-173209521.html"
   },
   {
    "t": "Golpes en el pipeline: vidofludimus (Immunic) fracasa en dos fases 3 de esclerosis múltiple e Inventiva retrasa NATiV3 en MASH por biopsias no interpretables",
@@ -19,37 +23,299 @@
    "alerta": true
   },
   {
-   "t": "Suiza aplaza a 2027 su reforma de precios de medicamentos por miedo a represalias comerciales de EE. UU.",
-   "url": "https://swissinfo.ch/eng/switzerland-to-delay-drug-pricing-decision-over-us-trade-fears/92500690"
-  },
-  {
-   "t": "La industria farmacéutica innovadora suma 63.025 empleos en España y una de cada cinco contrataciones ya llega desde la FP",
-   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261209/la-industria-farmaceutica-se-reinventa-mas-alla-del-medico-el-farmaceutico-con-nuevos-graduados-pero-tambien-fp/367437_0.html"
+   "t": "La RedETS sube la referencia de coste-efectividad a 27.000–34.000 € por AVAC y prioriza la perspectiva del financiador",
+   "url": "https://diariofarma.com/2026/12/09/redets-armoniza-las-revisiones-y-el-impacto-presupuestario-en-tecnologias-sanitarias"
   }
  ],
  "cifras": [
   {
-   "v": "5–6",
+   "v": "4,00–4,25",
    "u": "%",
-   "t": "Crecimiento de ventas que J&J prevé para 2027, por debajo de lo que esperaba Wall Street"
+   "t": "Nuevo rango de tipos de la Fed tras subir 25 pb; el 'dot plot' apunta al 4,6 % a final de 2027"
   },
   {
-   "v": "0,88",
-   "u": "HR",
-   "t": "Efecto de vidofludimus sobre el tiempo hasta la primera recaída en ENSURE-1, sin significación estadística"
+   "v": "34.000",
+   "u": "€/AVAC",
+   "t": "Techo de la nueva referencia de coste-efectividad de la RedETS (25.000 € en 2015)"
   },
   {
-   "v": "63.025",
-   "u": "empleos",
-   "t": "Empleo directo de la industria farmacéutica innovadora en España a cierre de 2025 (+11,9 % frente a 2023)"
+   "v": "61",
+   "u": "proyectos",
+   "t": "Cartera clínica de Sanofi tras el recorte (77 a principios de 2026)"
   },
   {
-   "v": "98",
+   "v": "10,6",
    "u": "%",
-   "t": "Probabilidad que da Polymarket a una subida de 25 pb de la Fed hoy"
+   "t": "Pérdida de peso a 12 semanas con MBX 4291, candidato de dosis mensual contra la obesidad (placebo: 0,3 %)"
   }
  ],
  "actualidad": [
+  {
+   "id": "c1",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "cierre": true,
+   "alerta": false,
+   "titulo": "Sanofi recorta su cartera de I+D en un 'reinicio': fuera la nueva oncología y la neurología no rara",
+   "medio": "BioPharma Dive",
+   "fecha": "2026-12-09",
+   "url": "https://www.biopharmadive.com/news/sanofi-research-strategy-pipeline-cuts-neuroscience-cancer/876808/",
+   "puntos": [
+    "La cartera clínica baja de 77 a 61 proyectos; ~80 % de la inversión, a inmunología, enfermedades raras y vacunas",
+    "No iniciará nuevos proyectos en oncología ni en alzhéimer o párkinson",
+    "Meta 50/50 entre innovación interna y externa, con 4–5 veces más activos licenciados de China",
+    "BPA de negocio ligeramente a la baja en 2027 por la deuda de la compra de Insmed; crecerá de 2028 a 2030"
+   ],
+   "porque": "Más demanda de licencias chinas en inmunología y menos competencia de Sanofi por activos oncológicos.",
+   "tema": "corporativo",
+   "areas": [
+    "inmunologia",
+    "oncologia"
+   ],
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Sanofi",
+    "Insmed",
+    "I+D",
+    "Estrategia",
+    "China",
+    "Dupixent"
+   ],
+   "enlaces": [
+    {
+     "t": "Nota de prensa de Sanofi",
+     "url": "https://www.sanofi.com/en/media-room/press-releases/2026/2026-12-09-12-30-00-3418115"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "cierre": true,
+   "alerta": false,
+   "titulo": "La RedETS eleva el umbral de coste por AVAC a 34.000 € y prioriza la visión del financiador",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-09",
+   "url": "https://diariofarma.com/2026/12/09/redets-armoniza-las-revisiones-y-el-impacto-presupuestario-en-tecnologias-sanitarias",
+   "puntos": [
+    "Nueva guía de evaluación económica: referencia de 27.000 a 34.000 € por AVAC, frente a 25.000 € en 2015",
+    "Da prioridad a la perspectiva del financiador sobre la social",
+    "Documento de 198 páginas en el marco del Real Decreto 415/2026 de evaluación de tecnologías sanitarias",
+    "España sigue sin un umbral oficial de coste-efectividad"
+   ],
+   "porque": "Marca el listón económico con el que se evaluarán los nuevos fármacos ante precio y financiación.",
+   "tema": "acceso",
+   "keywords": [
+    "RedETS",
+    "Evaluación económica",
+    "AVAC",
+    "Market Access",
+    "Evaluación de tecnologías sanitarias"
+   ]
+  },
+  {
+   "id": "c3",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "cierre": true,
+   "titulo": "La AEMPS difunde las ampliaciones de indicación del CHMP de noviembre: del VIH al cáncer",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-09",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261209/la-aemps-amplia-las-indicaciones-de-farmacos-del-vih-al-cancer/367887_0.html",
+   "puntos": [
+    "Tres opiniones positivas para nuevos medicamentos: Aumseqa, Baxfendy y Zybrivo",
+    "Sunlenca (lenacapavir), puente oral en VIH-1 multirresistente; Dovato baja a 20 kg el peso mínimo pediátrico",
+    "Más indicaciones para Talzenna, Welireg, Gazyvaro (lupus), Cosentyx (hidradenitis desde 12 años), Bexsero y Enflonsia"
+   ],
+   "tema": "regulacion",
+   "areas": [
+    "oncologia",
+    "inmunologia"
+   ],
+   "keywords": [
+    "AEMPS",
+    "CHMP",
+    "EMA",
+    "Nuevas indicaciones",
+    "Lenacapavir"
+   ]
+  },
+  {
+   "id": "c4",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "cierre": true,
+   "titulo": "La AEMPS publica el IPT de retifanlimab para el carcinoma de células de Merkel avanzado",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-09",
+   "url": "https://diariofarma.com/2026/12/09/la-aemps-publica-el-ipt-de-retifanlimab-para-carcinoma-de-celulas-de-merkel-avanzado",
+   "puntos": [
+    "Zynyz en monoterapia, primera línea de Merkel metastásico o localmente avanzado sin opción de cirugía o radioterapia",
+    "Base: fase 2 POD1UM-201 de un solo brazo (101 pacientes): respuesta del 54,5 % y SLP mediana de 16 meses",
+    "Sin comparación directa; el comparador autorizado es avelumab"
+   ],
+   "tema": "acceso",
+   "areas": [
+    "oncologia"
+   ],
+   "keywords": [
+    "AEMPS",
+    "IPT",
+    "Retifanlimab",
+    "Incyte",
+    "Carcinoma de Merkel"
+   ]
+  },
+  {
+   "id": "c5",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "cierre": true,
+   "titulo": "El consumo de hipnosedantes y opioides marca máximos históricos en España",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-09",
+   "url": "https://diariofarma.com/2026/12/09/el-consumo-de-hipnosedantes-y-opioides-marca-maximos-historicos-en-espana-en-2026",
+   "puntos": [
+    "Encuesta EDADES 2026 (26.708 personas de 15 a 64 años), presentada por Sanidad",
+    "Hipnosedantes: del 12,0 % en 2024 al 13,3 %; analgésicos opioides, del 6,6 % al 8,9 %",
+    "Bajan alcohol, tabaco, cannabis (del 12,6 % al 8,1 %) y cocaína"
+   ],
+   "porque": "Anticipa más presión regulatoria sobre la prescripción de benzodiacepinas y opioides.",
+   "tema": "seguridad",
+   "keywords": [
+    "Ministerio de Sanidad",
+    "EDADES",
+    "Opioides",
+    "Hipnosedantes",
+    "Uso racional"
+   ]
+  },
+  {
+   "id": "c6",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "cierre": true,
+   "titulo": "Aeseg pide al nuevo Gobierno evaluar el impacto de la directiva de aguas en los genéricos",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-09",
+   "url": "https://diariofarma.com/2026/12/09/aeseg-insta-al-nuevo-gobierno-a-evaluar-el-impacto-de-la-directiva-de-aguas-en-los-genericos",
+   "puntos": [
+    "La directiva carga al menos el 80 % del coste del tratamiento de aguas a medicamentos y cosméticos",
+    "Grecia estima la contribución de los fármacos en ~7 %, frente al 66 % de la Comisión",
+    "Aeseg cifra en 580 los medicamentos en riesgo en España; transposición hasta el 31 de julio de 2027"
+   ],
+   "tema": "regulacion",
+   "enlaces": [
+    {
+     "t": "Redacción Médica",
+     "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261209/el-generico-insta-al-gobierno-seguir-los-ejemplos-de-grecia-suecia-para-evaluar-el-impacto-la-directiva-aguas/367915_0.html"
+    }
+   ],
+   "keywords": [
+    "Aeseg",
+    "Genéricos",
+    "Directiva de Aguas",
+    "Responsabilidad ampliada del productor",
+    "Desabastecimiento"
+   ]
+  },
+  {
+   "id": "c7",
+   "ambito": "ccaa",
+   "tipo": "noticia",
+   "cierre": true,
+   "titulo": "Cataluña consolida sus acuerdos innovadores de financiación y prepara mejoras en su gestión",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-09",
+   "url": "https://diariofarma.com/2026/12/09/cataluna-consolida-sus-acuerdos-innovadores-de-financiacion-y-disena-mejoras-en-su-gestion",
+   "puntos": [
+    "CatSalut suma 15 años de acuerdos de pago por resultados, desde el primero en 2011",
+    "Prepara un repositorio que extraerá datos de la historia clínica: primeros avances en meses, completo en 2–3 años",
+    "Los expertos piden acuerdos más flexibles y más participación de pacientes"
+   ],
+   "tema": "acceso",
+   "keywords": [
+    "CatSalut",
+    "Cataluña",
+    "Acuerdos de riesgo compartido",
+    "Pago por resultados",
+    "Market Access"
+   ]
+  },
+  {
+   "id": "c8",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "cierre": true,
+   "titulo": "Enara capta 117 M$ con Novartis para llevar a la clínica sus fármacos contra el 'genoma oscuro' del cáncer",
+   "medio": "BioPharma Dive",
+   "fecha": "2026-12-09",
+   "url": "https://www.biopharmadive.com/news/enara-t-cell-engager-dark-genome-series-c/876701/",
+   "puntos": [
+    "Serie C codirigida por Novartis Venture Fund y Schroders Capital",
+    "ENA101, activador de linfocitos T contra un péptido ligado a FOXM1, entrará en clínica como tarde en el T1 2027",
+    "Pulmón escamoso, mama triple negativo y cabeza y cuello; Boehringer ya usa su plataforma"
+   ],
+   "tema": "corporativo",
+   "areas": [
+    "oncologia"
+   ],
+   "keywords": [
+    "Enara",
+    "Novartis",
+    "Financiación",
+    "Biespecíficos",
+    "Oncología"
+   ]
+  },
+  {
+   "id": "c9",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "cierre": true,
+   "titulo": "Source Bio debuta con 38 M$ y una terapia génica de FGF21 para la MASH",
+   "medio": "BioPharma Dive",
+   "fecha": "2026-12-09",
+   "url": "https://www.biopharmadive.com/news/source-bio-gene-therapy-mash-fgf21/876771/",
+   "puntos": [
+    "Serie A liderada por Playground Global, con la Fundación Gates entre los inversores",
+    "AAV subcutáneo para que la grasa produzca FGF21 de forma continua; fabricación por menos de 100 $ por paciente",
+    "Sin datos clínicos: va años por detrás de sus competidores en MASH"
+   ],
+   "tema": "corporativo",
+   "areas": [
+    "terapia-genica"
+   ],
+   "keywords": [
+    "Source Bio",
+    "Terapia génica",
+    "MASH",
+    "FGF21",
+    "Financiación"
+   ]
+  },
+  {
+   "id": "c10",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "cierre": true,
+   "titulo": "Farmaindustria y el Pacto Mundial de la ONU firman un acuerdo de sostenibilidad",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-09",
+   "url": "https://diariofarma.com/2026/12/09/farmaindustria-y-el-pacto-mundial-de-la-onu-firman-un-acuerdo-sobre-sostenibilidad-esg",
+   "puntos": [
+    "Convenio voluntario que servirá de base para un plan de actuación ESG del sector",
+    "El 82 % de las farmacéuticas tiene estrategia de economía circular y el 62 % calcula su huella de carbono"
+   ],
+   "tema": "corporativo",
+   "keywords": [
+    "Farmaindustria",
+    "Pacto Mundial",
+    "ESG",
+    "Sostenibilidad"
+   ]
+  },
   {
    "id": "n1",
    "ambito": "estatal",
@@ -549,58 +815,58 @@
   }
  ],
  "mercados": {
-  "resumen": "Sesión del martes 8, a la espera de la Fed. Mejor: Regeneron (+2,44 %). Peor: Incyte (−2,72 %); Vertex cede un 1,11 %. Ningún valor del panel se mueve más de un ±5 %. Wall Street sube (S&P 500 +0,48 %, Nasdaq +0,84 %) con el bono a 10 años en el 5,01 %.",
-  "sesion_us": "2026-12-08",
-  "sesion_eu": "2026-12-08",
-  "nota": "Cotizaciones con retraso (Yahoo Finance), cierre del 8 de diciembre. La app las actualiza durante la sesión.",
+  "resumen": "Sesión del miércoles 9, marcada por la subida de tipos de la Fed. Mejor: Novo Nordisk (+1,96 %). Peor: Moderna (−2,46 %). Ningún valor del panel se mueve más de un ±5 %. Wall Street cede ligeramente tras la Fed y el bono a 10 años baja al entorno del 4,97 %; fuera del panel, MBX Biosciences sube cerca de un 30 % por sus datos en obesidad.",
+  "sesion_us": "2026-12-09",
+  "sesion_eu": "2026-12-09",
+  "nota": "Cotizaciones con retraso (Yahoo Finance), cierre del 9 de diciembre. La app las actualiza durante la sesión.",
   "pharma": [
    {
     "nombre": "Eli Lilly",
     "ticker": "LLY",
     "logo": "lilly",
     "producto": "Obesidad y diabetes",
-    "fecha": "2026-12-08",
-    "apertura": 1429.95,
-    "cierre": 1424.1,
-    "prev": 1428.54,
+    "fecha": "2026-12-09",
+    "apertura": 1415.0,
+    "cierre": 1407.56,
+    "prev": 1424.1,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 1451.26,
-    "min": 1421.76,
-    "var": -0.31
+    "max": 1429.0,
+    "min": 1405.71,
+    "var": -1.16
    },
    {
     "nombre": "Johnson & Johnson",
     "ticker": "JNJ",
     "logo": "jnj",
     "producto": "Oncología e inmunología",
-    "fecha": "2026-12-08",
-    "apertura": 265.31,
-    "cierre": 267.84,
-    "prev": 267.91,
+    "fecha": "2026-12-09",
+    "apertura": 267.27,
+    "cierre": 266.58,
+    "prev": 267.84,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 270.77,
-    "min": 265.01,
-    "var": -0.03
+    "max": 268.1,
+    "min": 263.12,
+    "var": -0.47
    },
    {
     "nombre": "AbbVie",
     "ticker": "ABBV",
     "logo": "abbvie",
     "producto": "Skyrizi, Rinvoq",
-    "fecha": "2026-12-08",
-    "apertura": 287.88,
-    "cierre": 290.91,
-    "prev": 289.37,
+    "fecha": "2026-12-09",
+    "apertura": 289.25,
+    "cierre": 291.48,
+    "prev": 290.91,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 291.59,
-    "min": 287.11,
-    "var": 0.53
+    "max": 292.08,
+    "min": 287.27,
+    "var": 0.2
    },
    {
     "nombre": "Roche",
@@ -610,110 +876,110 @@
     "bolsa": "SIX Swiss",
     "fecha": "2026-12-09",
     "apertura": 406.3,
-    "cierre": 408.7,
+    "cierre": 406.4,
     "prev": 407.3,
     "moneda": "CHF",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 409.2,
+    "max": 410.0,
     "min": 406.1,
-    "var": 0.34
+    "var": -0.22
    },
    {
     "nombre": "Merck & Co.",
     "ticker": "MRK",
     "logo": "merck",
     "producto": "Keytruda",
-    "fecha": "2026-12-08",
-    "apertura": 142.36,
-    "cierre": 143.85,
-    "prev": 143.05,
+    "fecha": "2026-12-09",
+    "apertura": 143.09,
+    "cierre": 141.94,
+    "prev": 143.85,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 144.58,
-    "min": 141.66,
-    "var": 0.56
+    "max": 144.07,
+    "min": 141.54,
+    "var": -1.33
    },
    {
     "nombre": "AstraZeneca",
     "ticker": "AZN",
     "logo": "astrazeneca",
     "producto": "Oncología, ADC",
-    "fecha": "2026-12-08",
-    "apertura": 188.23,
-    "cierre": 188.16,
-    "prev": 189.3,
+    "fecha": "2026-12-09",
+    "apertura": 189.24,
+    "cierre": 188.5,
+    "prev": 188.16,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 189.32,
-    "min": 187.44,
-    "var": -0.6
+    "max": 189.93,
+    "min": 187.28,
+    "var": 0.18
    },
    {
     "nombre": "Novartis",
     "ticker": "NVS",
     "logo": "novartis",
     "producto": "Radioligandos",
-    "fecha": "2026-12-08",
-    "apertura": 155.72,
-    "cierre": 156.25,
-    "prev": 157.03,
+    "fecha": "2026-12-09",
+    "apertura": 156.23,
+    "cierre": 156.57,
+    "prev": 156.25,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 156.8,
-    "min": 155.44,
-    "var": -0.5
+    "max": 157.04,
+    "min": 155.47,
+    "var": 0.2
    },
    {
     "nombre": "Novo Nordisk",
     "ticker": "NVO",
     "logo": "novo",
     "producto": "Semaglutida, CagriSema",
-    "fecha": "2026-12-08",
-    "apertura": 40.8,
-    "cierre": 40.74,
-    "prev": 40.91,
+    "fecha": "2026-12-09",
+    "apertura": 41.04,
+    "cierre": 41.54,
+    "prev": 40.74,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 41.36,
-    "min": 40.72,
-    "var": -0.42
+    "max": 41.63,
+    "min": 40.92,
+    "var": 1.96
    },
    {
     "nombre": "Pfizer",
     "ticker": "PFE",
     "logo": "pfizer",
     "producto": "Oncología, vacunas",
-    "fecha": "2026-12-08",
-    "apertura": 28.84,
-    "cierre": 28.73,
-    "prev": 28.92,
+    "fecha": "2026-12-09",
+    "apertura": 28.65,
+    "cierre": 28.38,
+    "prev": 28.73,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 29.4,
-    "min": 28.7,
-    "var": -0.66
+    "max": 28.81,
+    "min": 28.22,
+    "var": -1.22
    },
    {
     "nombre": "Sanofi",
     "ticker": "SNY",
     "logo": "sanofi",
     "producto": "Dupixent",
-    "fecha": "2026-12-08",
-    "apertura": 53.42,
-    "cierre": 53.72,
-    "prev": 53.92,
+    "fecha": "2026-12-09",
+    "apertura": 53.61,
+    "cierre": 53.97,
+    "prev": 53.72,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 53.97,
-    "min": 53.26,
-    "var": -0.37
+    "max": 54.19,
+    "min": 53.42,
+    "var": 0.47
    }
   ],
   "biotech": [
@@ -722,173 +988,205 @@
     "ticker": "AMGN",
     "logo": "amgen",
     "producto": "MariTide (obesidad)",
-    "fecha": "2026-12-08",
-    "apertura": 479.81,
-    "cierre": 481.12,
-    "prev": 481.26,
+    "fecha": "2026-12-09",
+    "apertura": 480.93,
+    "cierre": 481.92,
+    "prev": 481.12,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 484.05,
-    "min": 477.2,
-    "var": -0.03
+    "max": 487.24,
+    "min": 477.0,
+    "var": 0.17
    },
    {
     "nombre": "Gilead",
     "ticker": "GILD",
     "logo": "gilead",
     "producto": "Lenacapavir, anito-cel",
-    "fecha": "2026-12-08",
-    "apertura": 172.56,
-    "cierre": 171.72,
-    "prev": 173.35,
+    "fecha": "2026-12-09",
+    "apertura": 171.38,
+    "cierre": 171.57,
+    "prev": 171.72,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 174.28,
-    "min": 170.61,
-    "var": -0.94
+    "max": 173.24,
+    "min": 169.8,
+    "var": -0.09
    },
    {
     "nombre": "Vertex",
     "ticker": "VRTX",
     "logo": "vertex",
     "producto": "Dolor no opioide, renal",
-    "fecha": "2026-12-08",
-    "apertura": 544.66,
-    "cierre": 540.0,
-    "prev": 546.05,
+    "fecha": "2026-12-09",
+    "apertura": 540.71,
+    "cierre": 541.07,
+    "prev": 540.0,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 544.66,
-    "min": 533.0,
-    "var": -1.11
+    "max": 548.29,
+    "min": 536.22,
+    "var": 0.2
    },
    {
     "nombre": "Regeneron",
     "ticker": "REGN",
     "logo": "regeneron",
     "producto": "Dupixent, oncología",
-    "fecha": "2026-12-08",
-    "apertura": 1029.44,
-    "cierre": 1060.48,
-    "prev": 1035.23,
+    "fecha": "2026-12-09",
+    "apertura": 1055.0,
+    "cierre": 1052.01,
+    "prev": 1060.48,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 1061.95,
-    "min": 1024.34,
-    "var": 2.44
+    "max": 1068.0,
+    "min": 1041.73,
+    "var": -0.8
    },
    {
     "nombre": "argenx",
     "ticker": "ARGX",
     "logo": "argenx",
     "producto": "Vyvgart (FcRn)",
-    "fecha": "2026-12-08",
-    "apertura": 1200.01,
-    "cierre": 1186.07,
-    "prev": 1194.96,
+    "fecha": "2026-12-09",
+    "apertura": 1178.06,
+    "cierre": 1191.43,
+    "prev": 1186.07,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 1206.15,
-    "min": 1180.1,
-    "var": -0.74
+    "max": 1204.99,
+    "min": 1171.13,
+    "var": 0.45
    },
    {
     "nombre": "Moderna",
     "ticker": "MRNA",
     "logo": "moderna",
     "producto": "Vacunas de ARNm",
-    "fecha": "2026-12-08",
-    "apertura": 259.8,
-    "cierre": 256.68,
-    "prev": 258.39,
+    "fecha": "2026-12-09",
+    "apertura": 258.71,
+    "cierre": 250.36,
+    "prev": 256.68,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 261.51,
-    "min": 247.6,
-    "var": -0.66
+    "max": 271.39,
+    "min": 248.1,
+    "var": -2.46
    },
    {
     "nombre": "BeOne Medicines",
     "ticker": "ONC",
     "logo": "beone",
     "producto": "Brukinsa (zanubrutinib)",
-    "fecha": "2026-12-08",
-    "apertura": 450.06,
-    "cierre": 448.76,
-    "prev": 452.62,
+    "fecha": "2026-12-09",
+    "apertura": 441.4,
+    "cierre": 449.35,
+    "prev": 448.76,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 457.8,
-    "min": 447.33,
-    "var": -0.85
+    "max": 451.78,
+    "min": 439.07,
+    "var": 0.13
    },
    {
     "nombre": "Genmab",
     "ticker": "GMAB",
     "logo": "genmab",
     "producto": "Epkinly, royalties de Darzalex",
-    "fecha": "2026-12-08",
-    "apertura": 56.4,
-    "cierre": 56.67,
-    "prev": 56.25,
+    "fecha": "2026-12-09",
+    "apertura": 56.7,
+    "cierre": 57.23,
+    "prev": 56.67,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 57.15,
-    "min": 55.29,
-    "var": 0.75
+    "max": 57.77,
+    "min": 56.61,
+    "var": 0.99
    },
    {
     "nombre": "Alnylam",
     "ticker": "ALNY",
     "logo": "alnylam",
     "producto": "Amvuttra (ARNi)",
-    "fecha": "2026-12-08",
-    "apertura": 176.27,
-    "cierre": 178.15,
-    "prev": 177.53,
+    "fecha": "2026-12-09",
+    "apertura": 179.8,
+    "cierre": 179.55,
+    "prev": 178.15,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 180.24,
-    "min": 176.27,
-    "var": 0.35
+    "max": 182.66,
+    "min": 177.89,
+    "var": 0.79
    },
    {
     "nombre": "Incyte",
     "ticker": "INCY",
     "logo": "incyte",
     "producto": "Jakafi, Opzelura",
-    "fecha": "2026-12-08",
-    "apertura": 120.09,
-    "cierre": 116.84,
-    "prev": 120.11,
+    "fecha": "2026-12-09",
+    "apertura": 114.98,
+    "cierre": 118.8,
+    "prev": 116.84,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 120.65,
-    "min": 116.7,
-    "var": -2.72
+    "max": 119.07,
+    "min": 114.98,
+    "var": 1.68
    }
   ],
   "notas": [
    {
-    "titulo": "Wall Street cierra al alza antes de la decisión de la Fed",
-    "medio": "CEO Economy",
-    "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-08",
-    "texto": "S&P 500 +0,48 %, Nasdaq +0,84 % y Dow +0,63 %; el bono a 10 años se mantiene en el 5,01 %."
+    "titulo": "Wall Street cede ligeramente tras la subida de tipos de la Fed",
+    "medio": "AP vía BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/markets/2026/12/09/stocks-dip-modestly-after-the-us-federal-reserve-hikes-interest-rates-and-indicates-more-to-come/",
+    "texto": "La Fed sube 25 pb y anticipa más alzas en 2027; los índices cierran entre planos y con ligeras pérdidas, y el bono a 10 años cae al 4,97 %."
+   },
+   {
+    "titulo": "MBX Biosciences sube cerca de un 30 % por sus datos de MBX 4291 en obesidad",
+    "medio": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/healthcare/articles/mbx-biosciences-shares-rise-30-143630355.html",
+    "texto": "Pérdida de peso de hasta el 10,6 % a 12 semanas con un candidato de dosis mensual."
    }
   ]
  },
  "ensayos": {
   "resultados": [
+   {
+    "area": "Obesidad",
+    "titulo": "MBX 4291 logra hasta un 10,6 % de pérdida de peso a 12 semanas y apunta a dosis mensual",
+    "fase": "Fase 1",
+    "medio": "MBX Biosciences",
+    "fecha": "2026-12-09",
+    "url": "https://www.globenewswire.com/news-release/2026/12/09/3418083/0/en/mbx-biosciences-reports-positive-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-supporting-potential-for-once-monthly-dosing.html",
+    "cierre": true,
+    "puntos": [
+     "Profármaco agonista GLP-1/GIP; 54 adultos con obesidad (41 activos, 13 placebo)",
+     "Semana 12: −10,1 % (C1), −7,4 % (C2a) y −10,6 % (C2b) frente a −0,3 % con placebo",
+     "Sin eventos graves ni abandonos por efectos digestivos; vida media de 26–28 días",
+     "Fase 2b prevista en el segundo semestre de 2027; la acción sube cerca de un 30 %"
+    ],
+    "significa": "Suma un candidato más a la carrera por los incretínicos de dosis mensual.",
+    "areas": [
+     "obesidad"
+    ],
+    "keywords": [
+     "MBX Biosciences",
+     "MBX 4291",
+     "Obesidad",
+     "GLP-1",
+     "Dosis mensual"
+    ]
+   },
    {
     "area": "Neurología",
     "titulo": "Vidofludimus calcio fracasa en las dos fases 3 de esclerosis múltiple recurrente",
@@ -1017,24 +1315,33 @@
  },
  "global": [
   {
-   "titulo": "Día de Fed: subida de 25 pb casi segura y todas las miradas en el 'dot plot' de 2027",
+   "titulo": "La Fed sube los tipos al 4,00–4,25 % y prevé dos subidas más en 2027",
    "region": "EE. UU.",
    "impacto": "alto",
-   "medio": "Unusual Whales",
-   "fecha": "2026-12-08",
-   "url": "https://unusualwhales.com/news/fed-decision-preview-quarter-point-hike-odds-dot-plot-2026-12-08",
+   "categoria": "Macro y tipos",
+   "medio": "Stock Analysis",
+   "fecha": "2026-12-09",
+   "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+   "cierre": true,
    "puntos": [
-    "Decisión hoy a las 20:00 (hora de Madrid) y rueda de prensa de Warsh a las 20:30",
-    "Polymarket da un 98 % a +25 pb, del 3,75–4,00 % al 4,00–4,25 %",
-    "PCE de octubre: 3,8 % general y 3,3 % subyacente; IPC de noviembre, mañana"
+    "Subida de 25 pb por unanimidad (12–0), la segunda en tres reuniones",
+    "Mediana del 'dot plot': 4,6 % a final de 2027; 17 de 18 miembros esperan tipos más altos",
+    "PCE previsto para 2026: 3,7 %; próxima reunión, el 27 de enero",
+    "Wall Street cede ligeramente y el bono a 10 años baja al entorno del 4,97 %"
    ],
-   "efecto": "Si Warsh deja la puerta abierta a más subidas, sufrirán sobre todo las biotech sin beneficios.",
+   "efecto": "Tipos altos más tiempo encarecen la financiación de las biotech sin beneficios; las grandes farmas defensivas resisten mejor.",
+   "enlaces": [
+    {
+     "t": "AP vía BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/markets/2026/12/09/stocks-dip-modestly-after-the-us-federal-reserve-hikes-interest-rates-and-indicates-more-to-come/"
+    }
+   ],
    "keywords": [
     "Fed",
     "Tipos de interés",
-    "Macro"
-   ],
-   "categoria": "Macro y tipos"
+    "Macro",
+    "Warsh"
+   ]
   },
   {
    "titulo": "Suiza aplaza a 2027 su decisión sobre precios de medicamentos por miedo a represalias de EE. UU.",
@@ -1390,6 +1697,32 @@
  ],
  "acuerdos": [
   {
+   "fecha": "2026-12-09",
+   "tipo": "Adquisición",
+   "comprador": "Roche",
+   "objetivo": "Progentos Therapeutics",
+   "titulo": "Roche compra Progentos por hasta 1.450 M$ para regenerar la mielina en la esclerosis múltiple",
+   "importe": "Hasta 1.450 M$ (pago inicial no revelado + hitos)",
+   "valor_musd": 1450,
+   "area": "Neurología",
+   "puntos": [
+    "PRO-1562 busca reparar la mielina, no solo frenar recaídas e inflamación",
+    "Fase 1/2a de dosis única ascendente; primer paciente dosificado en noviembre de 2026",
+    "Progentos, de Massachusetts, contaba con Forbion y Mission BioCapital"
+   ],
+   "keywords": [
+    "Roche",
+    "Progentos",
+    "Esclerosis múltiple",
+    "Remielinización",
+    "Adquisición"
+   ],
+   "url": "https://finance.yahoo.com/news/roche-looks-broaden-ms-legacy-173209521.html",
+   "confirmacion": "confirmado",
+   "alerta": false,
+   "cierre": true
+  },
+  {
    "fecha": "2026-12-08",
    "tipo": "Licencia",
    "comprador": "Gilead",
@@ -1449,26 +1782,8 @@
    "url": "https://www.novartis.com/investors/event-calendar"
   }
  ],
- "fuentes": "Fuentes revisadas: Redacción Médica, Diariofarma, Gaceta Médica, ConSalud, Infosalus, Médicos y Pacientes, AEMPS, EMA, FDA, Faus Moliner, BioPharma Dive, BioSpace, STAT, notas de prensa (GlobeNewswire, PR Newswire, Business Wire), Swissinfo, Reuters y prensa financiera. Diariofarma y Médicos y Pacientes sin novedades desde el festivo del día 8. Periódico de Baleares es un medio generalista: la alerta PS 48/2026 conviene contrastarla en la web de la AEMPS. No accesibles: BOE del día (sin respuesta), El Global, Fierce Pharma y Fierce Biotech (copias desactualizadas), Endpoints, Diario Médico. Actualización de las 10:50: añadidas la actualización estratégica de Sanofi, AstraZeneca en la ASH, la entrevista sobre migraña y el robot de dosis unitarias de Alicante.",
+ "fuentes": "Fuentes revisadas: Redacción Médica, Diariofarma, Gaceta Médica, ConSalud, Infosalus, Médicos y Pacientes, AEMPS, EMA, FDA, Faus Moliner, BioPharma Dive, BioSpace, STAT, notas de prensa (GlobeNewswire, PR Newswire, Business Wire), Swissinfo, Reuters y prensa financiera. Diariofarma y Médicos y Pacientes sin novedades desde el festivo del día 8. Periódico de Baleares es un medio generalista: la alerta PS 48/2026 conviene contrastarla en la web de la AEMPS. No accesibles: BOE del día (sin respuesta), El Global, Fierce Pharma y Fierce Biotech (copias desactualizadas), Endpoints, Diario Médico. Actualización de las 10:50: añadidas la actualización estratégica de Sanofi, AstraZeneca en la ASH, la entrevista sobre migraña y el robot de dosis unitarias de Alicante. Actualización de cierre (22:17): Fed (Stock Analysis, AP), Sanofi (nota de prensa y BioPharma Dive), Roche-Progentos (Pharmaceutical Technology vía Yahoo Finance; Bloomberg no accesible), MBX Biosciences, Diariofarma y Redacción Médica. No accesibles por la tarde: CNBC, Benzinga, The Pharma Letter, Endpoints y Fierce.",
  "calendario": [
-  {
-   "fecha": "2026-12-09",
-   "t": "Decisión de tipos de la Reserva Federal (última reunión del año)",
-   "ambito": "internacional",
-   "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
-  },
-  {
-   "fecha": "2026-12-09",
-   "t": "Sanofi presenta su primera actualización estratégica tras la compra de Insmed",
-   "ambito": "internacional",
-   "url": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX"
-  },
-  {
-   "fecha": "2026-12-09",
-   "t": "MBX Biosciences publica datos de 12 semanas de MBX 4291 en obesidad (fase 1)",
-   "ambito": "internacional",
-   "url": "https://www.globenewswire.com/news-release/2026/12/08/3417760/0/en/mbx-biosciences-to-report-topline-12-week-results-from-ongoing-phase-1-trial-of-mbx-4291-in-adults-with-obesity-on-wednesday-december-9.html"
-  },
   {
    "fecha": "2026-12-10",
    "t": "Cierre de la reunión de diciembre del CHMP",
@@ -1535,6 +1850,12 @@
    "url": "https://diariofarma.com/2026/12/08/bruselas-evalua-el-reglamento-de-ets-y-sopesa-cobrar-tasas-a-la-industria-por-consultas"
   },
   {
+   "fecha": "2027-01-27",
+   "t": "Próxima decisión de tipos de la Reserva Federal",
+   "ambito": "internacional",
+   "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+  },
+  {
    "fecha": "2027-01-31",
    "t": "Cierre de la consulta sobre el bono transferible de exclusividad (antimicrobianos)",
    "ambito": "europeo"
@@ -1564,6 +1885,12 @@
    "ambito": "europeo"
   },
   {
+   "fecha": "2027-07-31",
+   "t": "Fin del plazo de transposición de la directiva de aguas residuales (responsabilidad ampliada del productor)",
+   "ambito": "europeo",
+   "url": "https://diariofarma.com/2026/12/09/aeseg-insta-al-nuevo-gobierno-a-evaluar-el-impacto-de-la-directiva-de-aguas-en-los-genericos"
+  },
+  {
    "fecha": "2028-12",
    "aprox": true,
    "t": "Aplicación general de la reforma farmacéutica europea",
@@ -1572,14 +1899,10 @@
  ],
  "manana": [
   {
-   "tipo": "EE. UU.",
-   "t": "Reacción de la bolsa a la decisión de la Fed (anunciada hoy a las 20:00, hora de Madrid)",
-   "url": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
-  },
-  {
    "tipo": "Macro",
-   "t": "IPC de noviembre en EE. UU.",
-   "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings"
+   "t": "IPC de noviembre en EE. UU., primer dato tras la subida de la Fed",
+   "url": "https://finviz.com/news/429896/the-week-ahead-fed-meeting-broadcom-earnings",
+   "hora": "14:30"
   },
   {
    "tipo": "CHMP (EMA)",
@@ -1590,6 +1913,11 @@
    "tipo": "EE. UU.",
    "t": "Cuenta atrás: la financiación del Gobierno de EE. UU. vence el viernes 11",
    "url": "https://newsweek.com/us-government-shutdown-december-deadline-12778991"
+  },
+  {
+   "tipo": "Congreso",
+   "t": "Víspera de la ASH (12–15 de diciembre) y de la supervivencia global de Inluriyo (Lilly) el día 11",
+   "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html"
   }
  ]
 }
