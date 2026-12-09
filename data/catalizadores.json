@@ -88,12 +88,27 @@
    "url": "https://catalystalert.io/pdufa"
   },
   {
+   "fecha": "2027-01-11",
+   "fin": null,
+   "tipo": "Congreso",
+   "t": "J.P. Morgan Healthcare Conference, San Francisco",
+   "url": "https://www.novartis.com/investors/event-calendar"
+  },
+  {
    "fecha": "2027-02-02",
    "tipo": "PDUFA",
    "t": "Lenacapavir (Yeztugo) en comprimidos para la PrEP del VIH",
    "compania": "Gilead",
    "ticker": "GILD",
    "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027"
+  },
+  {
+   "fecha": "2027-02-03",
+   "tipo": "Resultados",
+   "t": "Novartis: resultados del T4 y del año 2026",
+   "compania": "Novartis",
+   "ticker": "NVS",
+   "url": "https://www.novartis.com/investors/event-calendar"
   }
  ]
 }
