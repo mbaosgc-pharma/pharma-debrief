@@ -688,6 +688,42 @@ h3.vs{font-size:15px;font-weight:700;margin:18px 0 6px;color:var(--mut);text-tra
 details.vd{margin:8px 0}
 details.vd>summary{cursor:pointer;font-weight:650;font-size:15px;padding:8px 0;color:var(--ac)}
 </style>
+<style>
+/* ---- azul oscuro para lo seleccionado ---- */
+:root{--nav:#1c3557;--nav2:#2a5285;--navt:#1c3557}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--nav:#2a5285;--nav2:#3a6db0;--navt:#9cc3f2}}
+:root[data-theme=dark]{--nav:#2a5285;--nav2:#3a6db0;--navt:#9cc3f2}
+.tabbar button{gap:6px!important;padding:10px 0 10px!important;min-height:66px!important}
+.tabbar button svg{padding:7px 20px;border-radius:999px;box-sizing:content-box;width:22px;height:22px;margin:0!important;transition:background .2s}
+.tabbar button[aria-current=page]{color:var(--navt)!important;font-weight:700}
+.tabbar button[aria-current=page] svg{background:linear-gradient(135deg,var(--nav),var(--nav2))!important;color:#fff!important;padding:7px 20px!important;width:22px!important;border-radius:999px!important;box-shadow:0 4px 12px rgba(28,53,87,.28)}
+.grp a{padding:10px 8px!important}
+.grp a[aria-current=page]{background:linear-gradient(135deg,var(--nav),var(--nav2))!important;color:#fff!important}
+.grp a[aria-current=page] svg.i{background:rgba(255,255,255,.16)!important;color:#fff!important}
+.grp a[aria-current=page] svg.i.ch{background:none!important;color:rgba(255,255,255,.7)!important}
+.chips button[aria-pressed=true],.seg button[aria-pressed=true]{background:var(--nav)!important;border-color:var(--nav)!important;color:#fff!important}
+.fbtn[aria-expanded=true]{border-color:var(--nav)!important;color:var(--navt)!important}
+.fbtn em{background:var(--nav)!important;color:#fff!important}
+.tag.pti{background:var(--nav)!important;color:#fff!important}
+/* ---- calendario minimalista ---- */
+button.cd{background:transparent!important;box-shadow:none!important}
+button.cd b{font-weight:700;color:var(--ink)}
+button.cd::after{content:"";position:absolute;bottom:9px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--navt)}
+button.cd:hover{background:var(--acs)!important}
+button.cd.on{background:linear-gradient(135deg,var(--nav),var(--nav2))!important}
+button.cd.on b{color:#fff}button.cd.on::after{background:#fff}
+.cd .dots,.cd em{display:none!important}
+.bls .tkc{font-weight:600}
+.poi small.pty{display:block;font-size:11.5px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.05em;margin:0 0 2px}
+.poi b{margin-top:0}
+/* ---- Global por categorías ---- */
+.gcat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:8px 0 12px}
+.gcat button{display:flex;justify-content:space-between;align-items:center;gap:8px;border:1px solid var(--line);background:var(--sf);color:var(--ink);border-radius:12px;padding:9px 12px;font:600 13.5px Figtree,sans-serif;cursor:pointer;text-align:left}
+.gcat button b{font-size:15px;color:var(--navt)}
+.gcat button[aria-pressed=true]{background:linear-gradient(135deg,var(--nav),var(--nav2));border-color:var(--nav);color:#fff}
+.gcat button[aria-pressed=true] b{color:#fff}
+.tag.ctx{background:var(--line);color:var(--mut)}
+</style>
 <script>
 {
 let ED=/*EDICION*/null;
@@ -959,19 +995,19 @@ V.catalizadores=()=>{
       g+=`<button type="button" class="${cls}" data-cday="${k}" aria-label="${d} de ${MES[M]}: ${esc(E.map(e=>cty(e.tipo)[0]+', '+e.t).join('; '))}"><b>${d}</b><span class="dots">${tys.map(ty=>`<i class="${cty(ty)[1]}"></i>`).join('')}</span>${E.length>1?`<em>${E.length}</em>`:''}</button>`}
     else g+=`<span class="${cls}"><b>${d}</b></span>`}
   const inM=all.filter(e=>String(e.fecha).slice(0,7)<=K&&String(e.fin||e.fecha).slice(0,7)>=K),cnt={};inM.forEach(e=>cnt[e.tipo]=(cnt[e.tipo]||0)+1);
-  let s=head('catalizadores')+`<p class="sub">Decisiones regulatorias, lecturas de datos, resultados y congresos que pueden mover las cotizaciones. Toca un día marcado (o pasa el cursor) para ver qué ocurre.</p>`;
-  s+=`<div class="chips">${T.map(k=>`<button type="button" data-ct="${k}" aria-pressed="${ctipo===k}">${k==='todos'?'Todos':esc(cty(k)[0])}</button>`).join('')}</div>`;
+  let s=head('catalizadores')+`<p class="sub">Decisiones regulatorias, lecturas de datos, resultados y congresos que pueden mover las cotizaciones. Los días con un punto tienen eventos: tócalos o pasa el cursor para verlos.</p>`;
+  s+=fbar('ct','Tipo de evento',T.map(k=>[k,k==='todos'?'Todos':cty(k)[0]]),ctipo);
   s+=`<div class="bcal"><div class="bch"><button type="button" data-cmo="-1" ${cmo?'':'disabled'} aria-label="Mes anterior">‹</button><b>${new Date(Y,M,1).toLocaleString('es-ES',{month:'long'})} ${Y}</b><button type="button" data-cmo="1" ${cmo<nM-1?'':'disabled'} aria-label="Mes siguiente">›</button></div><div class="bgd">${g}</div>`;
-  s+=`<div class="blg">${Object.keys(CTY).map(k=>`<span class="${cnt[k]?'':'off'}"><i class="${CTY[k][1]}"></i>${esc(CTY[k][0])}${cnt[k]?` <b>${cnt[k]}</b>`:''}</span>`).join('')}<span><i class="hotk"></i>Destacado</span></div>`;
-  if(loose.length)s+=`<div class="bls"><span>Sin día fijo este mes:</span>${loose.map((e,i)=>{const k='m'+i;CALEV[k]=[e];return `<button type="button" class="tkc" data-cday="${k}"><i class="${cty(e.tipo)[1]}"></i>${esc(String(e.compania||e.t).slice(0,30))}</button>`}).join('')}</div>`;
+  s+=`<div class="blg"><span>${inM.length?inM.length+' evento'+(inM.length>1?'s':'')+' este mes':'Sin eventos este mes'}</span></div>`;
+  if(loose.length)s+=`<div class="bls"><span>Sin día fijo este mes:</span>${loose.map((e,i)=>{const k='m'+i;CALEV[k]=[e];return `<button type="button" class="tkc" data-cday="${k}">${esc(String(e.compania||e.t).slice(0,30))}</button>`}).join('')}</div>`;
   s+=`</div>`;
   if(!inM.length)s+=`<p class="empty">Sin catalizadores${ctipo==='todos'?'':' de este tipo'} este mes.${cmo<nM-1?' Prueba con el mes siguiente.':''}</p>`;
-  return s+`<p class="note">Fechas publicadas por las compañías y las agencias; las decisiones de la FDA (PDUFA) salen del calendario de fármacos. Un recuadro naranja marca los eventos destacados.</p>`;
+  return s+`<p class="note">Fechas publicadas por las compañías y las agencias; las decisiones de la FDA (PDUFA) salen del calendario de fármacos.</p>`;
 };
 function popOpen(el){const k=el.dataset.cday,E=CALEV[k],p=document.getElementById('pop');if(!E||!p)return;popClose();
   const d=/^\d{4}-\d{2}-\d{2}$/.test(k)?new Date(k+'T12:00:00'):null;
   const sub=e=>[e.compania?e.compania+(e.ticker?' ('+e.ticker+')':''):'',e.fin&&e.fin!==e.fecha?'Del '+fmtd(e.fecha)+' al '+fmtd(e.fin):'',e.aprox||!/^\d{4}-\d{2}-\d{2}$/.test(String(e.fecha))?'Fecha aproximada':''].filter(Boolean).join(' · ');
-  p.innerHTML=`<div class="poh"><span>${d?`${DIA[d.getDay()]} ${d.getDate()} ${MES[d.getMonth()]} ${d.getFullYear()}`:'Fecha aproximada'}</span><button type="button" data-popx aria-label="Cerrar">×</button></div>`+E.map(e=>`<div class="poi"><span class="tyb ${cty(e.tipo)[1]}">${esc(cty(e.tipo)[0])}</span><b>${e.alerta?WARN:''}${link(e.t,e.url)}</b>${sub(e)?`<small>${esc(sub(e))}</small>`:''}</div>`).join('');
+  p.innerHTML=`<div class="poh"><span>${d?`${DIA[d.getDay()]} ${d.getDate()} ${MES[d.getMonth()]} ${d.getFullYear()}`:'Fecha aproximada'}</span><button type="button" data-popx aria-label="Cerrar">×</button></div>`+E.map(e=>`<div class="poi"><small class="pty">${esc(cty(e.tipo)[0])}</small><b>${link(e.t,e.url)}</b>${sub(e)?`<small>${esc(sub(e))}</small>`:''}</div>`).join('');
   p.hidden=false;const r=el.getBoundingClientRect(),W=Math.min(330,innerWidth-24);p.style.width=W+'px';
   const x=Math.max(12,Math.min(r.left+r.width/2-W/2,innerWidth-W-12));p.style.left=(x+scrollX)+'px';p.style.setProperty('--ax',(r.left+r.width/2-x)+'px');
   const h=p.offsetHeight,up=r.bottom+10+h>innerHeight-76&&r.top-h-10>64;p.classList.toggle('up',up);p.style.top=((up?r.top-h-10:r.bottom+10)+scrollY)+'px';
@@ -1195,11 +1231,17 @@ const SLD='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6h17M3.5 12
 function fbar(kind,label,opts,cur,extra){const sel=opts.find(o=>o[0]===cur),on=cur!==opts[0][0];
   return `<div class="fb"><button type="button" class="fbtn" data-fopen="${kind}" aria-expanded="${fopen===kind}">${SLD}<span>Filtrar</span>${on&&sel?`<em>${sel[2]?sel[2]+' ':''}${esc(sel[1])}</em>`:''}</button></div>`+
   (fopen===kind?`<div class="fpanel"><b>${esc(label)}:</b><div class="chips wrap" style="padding-bottom:8px">${opts.map(([k,t,ic])=>`<button type="button" data-${kind}="${k}" aria-pressed="${cur===k}">${ic||''}${esc(t)}</button>`).join('')}</div>${extra||''}</div>`:'')}
+let gcat='todas';
+const GCAT=['Macro y tipos','Mercados','Política EE. UU.','Política de precios','Comercio y aranceles','China y Asia','Geopolítica'];
+const gcatOf=n=>n.categoria||(/fed|bce|tipos|inflaci|ipc|bono/i.test(n.titulo)?'Macro y tipos':/arancel|comerci/i.test(n.titulo)?'Comercio y aranceles':/china|india|biosecure/i.test(n.titulo)?'China y Asia':/precio|mfn/i.test(n.titulo)?'Política de precios':/wall street|bolsa|accion/i.test(n.titulo)?'Mercados':'Geopolítica');
 V.global=()=>{const G=(data.global||[]).slice().sort((a,b)=>(GEN()?0:rel(b,'global')-rel(a,'global'))||lvl(b)-lvl(a)||String(b.fecha).localeCompare(String(a.fecha))),c=k=>G.filter(n=>lvl(n)===k).length;
-  const f=G.filter(n=>gimp==='todas'||lvl(n)===+gimp);
-  let s=head('global','Guerras, suministros, aranceles y decisiones políticas que pueden mover el mercado y a las farmacéuticas, ordenadas por importancia.');
+  const old=new Date(today());old.setDate(old.getDate()-3);const O=iso(old);
+  const cc=k=>G.filter(n=>gcatOf(n)===k).length;
+  const f=G.filter(n=>(gimp==='todas'||lvl(n)===+gimp)&&(gcat==='todas'||gcatOf(n)===gcat));
+  let s=head('global')+`<p class="sub">El contexto mundial en el que se mueven las farmacéuticas: tipos, bolsa, política, aranceles, precios y geopolítica, y cómo afecta a la inversión.</p>`;
+  s+=`<div class="gcat" role="group" aria-label="Categoría"><button type="button" data-gcat="todas" aria-pressed="${gcat==='todas'}"><span>Todo</span><b>${G.length}</b></button>${GCAT.filter(cc).map(k=>`<button type="button" data-gcat="${esc(k)}" aria-pressed="${gcat===k}"><span>${esc(k)}</span><b>${cc(k)}</b></button>`).join('')}</div>`;
   s+=fbar('imp','Importancia',[['todas',`Todas · ${G.length}`],['3',`Alta · ${c(3)}`,bars(3)],['2',`Media · ${c(2)}`,bars(2)],['1',`Baja · ${c(1)}`,bars(1)]],gimp,`<div class="impl">${[3,2,1].map(k=>`<span>${bars(k)}${['','Baja: contexto de fondo que conviene tener presente.','Media: afecta a costes, precios o regulación a medio plazo.','Alta: puede mover el sector o cotizaciones concretas en días.'][k]}</span>`).join('')}</div>`);
-  return s+(f.map(n=>`<article class="it"><div class="meta">${bars(lvl(n))}<span class="tag${lvl(n)===3?' a':''}">${esc(n.region||'Global')}</span><span>${esc(n.medio||'')}${n.fecha?' · '+fmtd(n.fecha):''}</span>${ptag(n,'global')}</div><h3>${link(n.titulo,n.url)}</h3>${pts(n)}${n.efecto?`<p class="why"><b>Efecto en pharma.</b> ${esc(n.efecto)}</p>`:''}${glos(n)}${kwchips(n)}</article>`).join('')||'<p class="empty">Sin noticias con esta importancia.</p>')};
+  return s+(f.map(n=>`<article class="it"><div class="meta">${bars(lvl(n))}<span class="tag${lvl(n)===3?' a':''}">${esc(gcatOf(n))}</span>${String(n.fecha||'')<O?'<span class="tag ctx">Contexto</span>':''}<span>${esc(n.region||'Global')} · ${esc(n.medio||'')}${n.fecha?' · '+fmtd(n.fecha):''}</span>${ptag(n,'global')}</div><h3>${link(n.titulo,n.url)}</h3>${pts(n)}${n.efecto?`<p class="why"><b>Efecto en la inversión.</b> ${esc(n.efecto)}</p>`:''}${more(n.enlaces)}${glos(n)}${kwchips(n)}</article>`).join('')||'<p class="empty">Sin noticias con esta importancia.</p>')};
 V.avisos=()=>head('avisos','Recibe un aviso con cada edición nueva; al tocarlo se abre la app en Hoy.')+`<div class="card" id="avisosbox"><p class="empty">${CFG.archivo?'Comprobando…':'Los avisos se activan en la web app instalada en el iPhone.'}</p></div>`;
 
 /* ---------- búsqueda por palabras clave (edición actual + archivo) ---------- */
@@ -1300,12 +1342,13 @@ document.addEventListener('click',e=>{
   if(e.target.closest('[data-popx]')){popClose();return}
   if(POPK&&!e.target.closest('#pop'))popClose();
   const cmb=e.target.closest('[data-cmo]');if(cmb){cmo+=+cmb.dataset.cmo;render();return}
-  const c=e.target.closest('[data-ct]');if(c){ctipo=c.dataset.ct;render();return}
+  const c=e.target.closest('[data-ct]');if(c){ctipo=c.dataset.ct;fopen='';render();return}
   const d=e.target.closest('[data-dt]');if(d){dtipo=d.dataset.dt;render();return}
   const q=e.target.closest('[data-q]');if(q){const t=document.getElementById('q-'+q.dataset.q.replace(' ','-'));if(t)t.scrollIntoView({behavior:'smooth'});return}
   const kw=e.target.closest('[data-kw]');if(kw){skw=skw===kw.dataset.kw?'':kw.dataset.kw;if(route!=='buscar'){sq='';go('buscar')}else drawSearch();return}
   const pg=e.target.closest('[data-pcg]');if(pg){pcg=pg.dataset.pcg;render();return}
   const im=e.target.closest('[data-imp]');if(im){gimp=im.dataset.imp;fopen='';render();return}
+  const gc=e.target.closest('[data-gcat]');if(gc){gcat=gc.dataset.gcat;render();return}
   const cp=e.target.closest('[data-ctp]');if(cp){fopen='';ctPick(cp.dataset.ctp,cp.dataset.ctl);return}
   const cz=e.target.closest('[data-ctaz]');if(cz){ctaz=cz.dataset.ctaz;render();return}
   const cfo=e.target.closest('[data-cfopen]');if(cfo){cfopen=!cfopen;render();return}

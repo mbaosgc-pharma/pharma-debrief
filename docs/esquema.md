@@ -66,10 +66,11 @@ Reglas generales
     "nuevos":     [ {"modalidad": "Edición génica", "titulo": "Candidato · promotor · indicación", "fase": "Fase 1",
                      "promotor": "…", "url": "https://…", "puntos": ["Diseño del estudio", "Por qué es novedoso"], "nct": "NCT01234567"} ]
   },
-  "global": [                                          // pestaña Global: política mundial que mueve mercados (muy alto nivel)
-    {"titulo": "…", "region": "EE. UU.", "impacto": "alto", "medio": "Reuters", "fecha": "2026-12-08", "url": "https://…",
-     "puntos": ["Qué ha pasado", "Dato clave"], "efecto": "Cómo puede afectar a las farmacéuticas en bolsa (una frase)."}
-  ],
+  "global": [                                          // pestaña Global: contexto mundial que afecta a las farmacéuticas y a la inversión (8–14 piezas)
+    {"titulo": "…", "region": "EE. UU.", "impacto": "alto", "categoria": "Macro y tipos", "medio": "Reuters", "fecha": "2026-12-08", "url": "https://…",
+     "puntos": ["Qué ha pasado", "Dato clave"], "efecto": "Cómo afecta a la inversión en farmacéuticas (una frase).", "enlaces": [], "keywords": ["Fed", "Macro"]}
+  ],                                                   // categoria: Macro y tipos | Mercados | Política EE. UU. | Política de precios | Comercio y aranceles | China y Asia | Geopolítica
+                                                       // se pueden mantener piezas de contexto de días anteriores aún vigentes (con su fecha original): la app las marca como "Contexto"
   "catalizadores": [                                   // eventos NUEVOS que mueven cotizaciones (se acumulan en data/catalizadores.json)
     {"fecha": "2027-01-15", "fin": null, "tipo": "PDUFA", "t": "Fármaco · indicación", "compania": "…", "ticker": "…", "url": "https://…", "alerta": false}
   ],                                                   // tipo: PDUFA | CHMP | Congreso | Lectura (datos de ensayo anunciados) | Resultados (trimestrales)

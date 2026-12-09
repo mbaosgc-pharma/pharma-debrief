@@ -1033,7 +1033,8 @@
     "Fed",
     "Tipos de interés",
     "Macro"
-   ]
+   ],
+   "categoria": "Macro y tipos"
   },
   {
    "titulo": "Suiza aplaza a 2027 su decisión sobre precios de medicamentos por miedo a represalias de EE. UU.",
@@ -1055,7 +1056,8 @@
     "Aranceles",
     "Roche",
     "Novartis"
-   ]
+   ],
+   "categoria": "Política de precios"
   },
   {
    "titulo": "Las restricciones de EE. UU. y China frenan el auge de las operaciones con biotech chinas",
@@ -1074,7 +1076,8 @@
     "BIOSECURE",
     "Licencias",
     "Geopolítica"
-   ]
+   ],
+   "categoria": "China y Asia"
   },
   {
    "titulo": "Wall Street rebota antes de la Fed impulsado por la tecnología",
@@ -1092,7 +1095,228 @@
     "Wall Street",
     "Bolsa",
     "Bonos"
+   ],
+   "categoria": "Mercados"
+  },
+  {
+   "titulo": "EE. UU. tiene hasta el viernes 11 para evitar otro cierre del Gobierno",
+   "region": "EE. UU.",
+   "impacto": "alto",
+   "categoria": "Política EE. UU.",
+   "medio": "Newsweek",
+   "fecha": "2026-11-30",
+   "url": "https://newsweek.com/us-government-shutdown-december-deadline-12778991",
+   "puntos": [
+    "La prórroga presupuestaria vigente vence el 11 de diciembre; el cierre empezaría el 12",
+    "Ninguno de los 12 presupuestos del año fiscal 2027 está aprobado",
+    "La Casa Blanca propone prorrogar hasta el 31 de marzo; parte de los demócratas, hasta febrero"
+   ],
+   "efecto": "Un cierre puede ralentizar el trabajo de agencias como la FDA y añade volatilidad a la bolsa en plena semana de la Fed.",
+   "enlaces": [
+    {
+     "t": "WJLA: el Congreso, ante el plazo del 11 de diciembre",
+     "url": "https://wjla.com/news/local/story/congress-government-shutdown-deadling-holidays-capitol-hill-extension-funding-gap-givernment-operations-defense-spending-iran-military-washington-dc-local-maryland"
+    }
+   ],
+   "keywords": [
+    "Cierre del Gobierno",
+    "EE. UU.",
+    "Presupuestos",
+    "Congreso"
    ]
+  },
+  {
+   "titulo": "BIOSECURE: EE. UU. debe publicar antes del 18 de diciembre la lista de biotech chinas vetadas",
+   "region": "EE. UU. / China",
+   "medio": "Emerging Tech Lab",
+   "fecha": "2026-12-08",
+   "url": "https://emerging-tech-lab.com/press/ombs-biosecure-designation-clock-runs-out-in-december-with-wuxi-apptec-already-o",
+   "puntos": [
+    "La Oficina de Presupuesto (OMB) tiene hasta el 18 de diciembre para publicar la lista de «compañías biotecnológicas de riesgo»",
+    "Hasta entonces, la ley apenas se aplica a la mayoría de fabricantes por contrato chinos",
+    "WuXi AppTec ya está en la lista 1260H del Pentágono desde el 8 de junio y lo ha recurrido"
+   ],
+   "efecto": "Las compañías que fabrican o investigan con CDMO chinas pueden tener que cambiar de proveedor, con costes y retrasos.",
+   "keywords": [
+    "BIOSECURE",
+    "China",
+    "WuXi",
+    "CDMO",
+    "Suministro"
+   ],
+   "impacto": "alto",
+   "categoria": "China y Asia"
+  },
+  {
+   "titulo": "La salud, refugio frente a la caída de los chips: sus índices bursátiles marcan récord",
+   "region": "Global",
+   "impacto": "medio",
+   "categoria": "Mercados",
+   "medio": "Reuters (vía Hargreaves Lansdown)",
+   "fecha": "2026-12-07",
+   "url": "https://www.hl.co.uk/news/healthcare-stocks-prove-an-antidote-to-tech-tremors",
+   "puntos": [
+    "Los índices de salud del S&P 500 y del STOXX suben un 20 % desde junio, hasta máximos; los semiconductores caen un 30 %",
+    "LSEG prevé que los beneficios de la salud crezcan un 22 % en 2027, frente a menos del 3 % este año",
+    "El sector cotiza a unas 20 veces beneficios, frente a 17,1 del S&P 500"
+   ],
+   "efecto": "La rotación hacia farma sostiene las cotizaciones, pero tras la subida el sector está más caro y es más sensible a cualquier decepción.",
+   "keywords": [
+    "Bolsa",
+    "Sector salud",
+    "Rotación sectorial",
+    "Valoración"
+   ]
+  },
+  {
+   "titulo": "El petróleo ronda los 91 dólares, entre los ataques en Oriente Medio y la previsión de excedente",
+   "region": "Oriente Medio",
+   "impacto": "medio",
+   "categoria": "Geopolítica",
+   "medio": "Reuters (vía Khaleej Times)",
+   "fecha": "2026-12-07",
+   "url": "https://www.khaleejtimes.com/business/oil-slips-in-choppy-session-on-mixed-supply-outlook",
+   "puntos": [
+    "Brent a 91,13 dólares el lunes 7 (−0,55 %); WTI a 82,42",
+    "El paso por Ormuz sigue en el 53 % del nivel de antes de la guerra (Kpler, semana al 1 de diciembre)",
+    "La AIE espera excedente este trimestre; Aramco recorta sus precios a Asia al mínimo desde al menos 2003"
+   ],
+   "efecto": "Un crudo caro encarece transporte y materias primas y alimenta la inflación que presiona los tipos y las valoraciones biotech.",
+   "enlaces": [
+    {
+     "t": "Dow Jones: la semana del petróleo",
+     "url": "https://www.morningstar.com/news/dow-jones/202612045861/the-week-in-oil-crude-between-surplus-prospects-middle-east-attacks"
+    }
+   ],
+   "keywords": [
+    "Petróleo",
+    "Oriente Medio",
+    "Inflación",
+    "Materias primas"
+   ]
+  },
+  {
+   "titulo": "EE. UU. propone aranceles de hasta el 15 % a Suiza y cita las ayudas a su industria farmacéutica",
+   "region": "Suiza / EE. UU.",
+   "medio": "Swissinfo",
+   "fecha": "2026-11-25",
+   "url": "https://www.swissinfo.ch/eng/global-trade/washington-announces-customs-duties-of-up-to-15-per-cent-for-switzerland/92438071",
+   "puntos": [
+    "La Oficina del Representante Comercial (USTR) amenaza con aranceles adicionales de hasta el 15 %",
+    "Entre los motivos, el apoyo público y fiscal de Suiza al sector farmacéutico",
+    "Berna rechaza las acusaciones y estudia su respuesta"
+   ],
+   "efecto": "Riesgo directo para Roche, Novartis y la fabricación por contrato en Suiza (Lonza).",
+   "keywords": [
+    "Aranceles",
+    "Suiza",
+    "Roche",
+    "Novartis"
+   ],
+   "impacto": "alto",
+   "categoria": "Comercio y aranceles"
+  },
+  {
+   "titulo": "EE. UU. propone aranceles de hasta el 25 % a India por exceso de capacidad, también en farmacia",
+   "region": "India / EE. UU.",
+   "medio": "China Biotech Brief",
+   "fecha": "2026-11-25",
+   "url": "https://chinabiotechbrief.substack.com/p/beijing-releases-biomanufacturing",
+   "puntos": [
+    "El USTR cita exceso de capacidad en varios sectores, entre ellos el farmacéutico",
+    "India es el gran proveedor de genéricos de EE. UU."
+   ],
+   "efecto": "Aranceles sobre genéricos indios pueden provocar subidas de precio y desabastecimientos en EE. UU.",
+   "keywords": [
+    "Aranceles",
+    "India",
+    "Genéricos",
+    "Suministro"
+   ],
+   "impacto": "alto",
+   "categoria": "Comercio y aranceles"
+  },
+  {
+   "titulo": "China aprueba su primer plan quinquenal de biomanufactura y quiere duplicar el sector en 2030",
+   "region": "China",
+   "medio": "China Biotech Brief",
+   "fecha": "2026-11-30",
+   "url": "https://chinabiotechbrief.substack.com/p/beijing-releases-biomanufacturing",
+   "puntos": [
+    "Objetivo: duplicar el valor de la industria desde 1,1 billones de yuanes (2025)",
+    "Prioriza principios activos por biosíntesis, péptidos, ácidos nucleicos y terapia celular y génica",
+    "Protección escalonada de datos biológicos como secuencias genéticas"
+   ],
+   "efecto": "Más competencia china en péptidos (GLP-1) y fabricación avanzada, justo cuando EE. UU. restringe a sus proveedores.",
+   "keywords": [
+    "China",
+    "Biomanufactura",
+    "Péptidos",
+    "Política industrial"
+   ],
+   "impacto": "medio",
+   "categoria": "China y Asia"
+  },
+  {
+   "titulo": "Marco vigente: arancel del 100 % a los fármacos con patente salvo acuerdos de precio (MFN)",
+   "region": "EE. UU.",
+   "medio": "Axios",
+   "fecha": "2026-04-02",
+   "url": "https://www.axios.com/2026/04/02/trump-drug-prices-tariffs",
+   "puntos": [
+    "EE. UU. aplica un 100 % de arancel a los fármacos con patente importados",
+    "Exentas las compañías con acuerdo de precios MFN y fabricación en EE. UU."
+   ],
+   "efecto": "Más expuestas las compañías que exportan a EE. UU. desde Europa o Asia sin acuerdo.",
+   "keywords": [
+    "Aranceles",
+    "MFN",
+    "Precios",
+    "EE. UU."
+   ],
+   "impacto": "medio",
+   "categoria": "Política de precios"
+  },
+  {
+   "titulo": "Precios MFN en Medicare: el modelo GLOBE arrancará el 1 de abril de 2027",
+   "region": "EE. UU.",
+   "medio": "Sidley",
+   "fecha": "2026-10-02",
+   "url": "https://www.sidley.com/en/insights/newsupdates/2026/10/most-favored-nation-drug-pricing-for-medicare-part-b-significantly-narrowed-in-final-rule",
+   "puntos": [
+    "Regla final publicada el 2 de octubre; retrasa el inicio previsto para el 1 de octubre de 2026",
+    "Cinco años (abril 2027–marzo 2032) para fármacos de alto gasto de la parte B de Medicare",
+    "Excluye fármacos solo huérfanos, terapias celulares y génicas y hemoderivados"
+   ],
+   "efecto": "Presión sobre precios de biológicos hospitalarios (oncología, inmunología) en EE. UU.",
+   "keywords": [
+    "MFN",
+    "Medicare",
+    "Precios",
+    "GLOBE"
+   ],
+   "impacto": "medio",
+   "categoria": "Política de precios"
+  },
+  {
+   "titulo": "La UE cierra la Ley de Medicamentos Críticos para fabricar más cerca de casa",
+   "region": "UE",
+   "medio": "EMA",
+   "fecha": "2026-05-12",
+   "url": "https://www.ema.europa.eu/en/news/ema-welcomes-political-agreement-critical-medicines-act",
+   "puntos": [
+    "Acuerdo provisional entre Parlamento y Consejo del 12 de mayo de 2026",
+    "Busca reducir la dependencia de Asia en medicamentos esenciales y premiar la producción europea en las compras públicas"
+   ],
+   "efecto": "Favorece a fabricantes con plantas en Europa en licitaciones de medicamentos críticos.",
+   "keywords": [
+    "UE",
+    "Medicamentos críticos",
+    "Suministro",
+    "Soberanía"
+   ],
+   "impacto": "bajo",
+   "categoria": "Comercio y aranceles"
   }
  ],
  "acuerdos": [
