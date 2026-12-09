@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T21:14+00:00",
+ "actualizado": "2026-12-09T21:19+00:00",
  "pharma": [
   {
    "nombre": "Eli Lilly",
@@ -8,7 +8,7 @@
    "producto": "Obesidad y diabetes",
    "fecha": "2026-12-09",
    "apertura": 1415.0,
-   "cierre": 1407.56,
+   "cierre": 1407.69,
    "prev": 1424.1,
    "moneda": "USD",
    "estado": "cerrado",
@@ -20,9 +20,9 @@
     1424.07,
     1428.54,
     1424.1,
-    1407.56
+    1407.69
    ],
-   "var": -1.16
+   "var": -1.15
   },
   {
    "nombre": "Johnson & Johnson",
@@ -54,7 +54,7 @@
    "producto": "Skyrizi, Rinvoq",
    "fecha": "2026-12-09",
    "apertura": 289.25,
-   "cierre": 291.48,
+   "cierre": 291.54,
    "prev": 290.91,
    "moneda": "USD",
    "estado": "cerrado",
@@ -66,9 +66,9 @@
     289.55,
     289.37,
     290.91,
-    291.48
+    291.54
    ],
-   "var": 0.2
+   "var": 0.22
   },
   {
    "nombre": "Roche",
@@ -101,7 +101,7 @@
    "producto": "Keytruda",
    "fecha": "2026-12-09",
    "apertura": 143.09,
-   "cierre": 141.94,
+   "cierre": 141.91,
    "prev": 143.85,
    "moneda": "USD",
    "estado": "cerrado",
@@ -113,9 +113,9 @@
     144.56,
     143.05,
     143.85,
-    141.94
+    141.91
    ],
-   "var": -1.33
+   "var": -1.35
   },
   {
    "nombre": "AstraZeneca",
@@ -124,7 +124,7 @@
    "producto": "Oncología, ADC",
    "fecha": "2026-12-09",
    "apertura": 189.24,
-   "cierre": 188.5,
+   "cierre": 188.46,
    "prev": 188.16,
    "moneda": "USD",
    "estado": "cerrado",
@@ -136,9 +136,9 @@
     189.13,
     189.3,
     188.16,
-    188.5
+    188.46
    ],
-   "var": 0.18
+   "var": 0.16
   },
   {
    "nombre": "Novartis",
@@ -147,7 +147,7 @@
    "producto": "Radioligandos",
    "fecha": "2026-12-09",
    "apertura": 156.23,
-   "cierre": 156.57,
+   "cierre": 156.54,
    "prev": 156.25,
    "moneda": "USD",
    "estado": "cerrado",
@@ -159,9 +159,9 @@
     156.41,
     157.03,
     156.25,
-    156.57
+    156.54
    ],
-   "var": 0.2
+   "var": 0.19
   },
   {
    "nombre": "Novo Nordisk",
@@ -170,7 +170,7 @@
    "producto": "Semaglutida, CagriSema",
    "fecha": "2026-12-09",
    "apertura": 41.04,
-   "cierre": 41.54,
+   "cierre": 41.51,
    "prev": 40.74,
    "moneda": "USD",
    "estado": "cerrado",
@@ -182,9 +182,9 @@
     41.23,
     40.91,
     40.74,
-    41.54
+    41.51
    ],
-   "var": 1.96
+   "var": 1.89
   },
   {
    "nombre": "Pfizer",
@@ -193,7 +193,7 @@
    "producto": "Oncología, vacunas",
    "fecha": "2026-12-09",
    "apertura": 28.65,
-   "cierre": 28.38,
+   "cierre": 28.37,
    "prev": 28.73,
    "moneda": "USD",
    "estado": "cerrado",
@@ -205,9 +205,9 @@
     28.86,
     28.92,
     28.73,
-    28.38
+    28.37
    ],
-   "var": -1.22
+   "var": -1.25
   },
   {
    "nombre": "Sanofi",
@@ -240,7 +240,7 @@
    "logo": "amgen",
    "producto": "MariTide (obesidad)",
    "fecha": "2026-12-09",
-   "apertura": 480.93,
+   "apertura": 481.08,
    "cierre": 481.92,
    "prev": 481.12,
    "moneda": "USD",
@@ -263,7 +263,7 @@
    "logo": "gilead",
    "producto": "Lenacapavir, anito-cel",
    "fecha": "2026-12-09",
-   "apertura": 171.38,
+   "apertura": 170.96,
    "cierre": 171.57,
    "prev": 171.72,
    "moneda": "USD",
@@ -332,7 +332,7 @@
    "logo": "argenx",
    "producto": "Vyvgart (FcRn)",
    "fecha": "2026-12-09",
-   "apertura": 1178.06,
+   "apertura": 1179.18,
    "cierre": 1191.43,
    "prev": 1186.07,
    "moneda": "USD",
@@ -401,7 +401,7 @@
    "logo": "genmab",
    "producto": "Epkinly, royalties de Darzalex",
    "fecha": "2026-12-09",
-   "apertura": 56.7,
+   "apertura": 56.75,
    "cierre": 57.23,
    "prev": 56.67,
    "moneda": "USD",
@@ -447,7 +447,7 @@
    "logo": "incyte",
    "producto": "Jakafi, Opzelura",
    "fecha": "2026-12-09",
-   "apertura": 114.98,
+   "apertura": 115.44,
    "cierre": 118.8,
    "prev": 116.84,
    "moneda": "USD",
