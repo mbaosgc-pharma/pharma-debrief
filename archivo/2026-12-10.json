@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-10",
  "etiqueta": "Jueves 10 de diciembre de 2026",
- "tipo": "Edición diaria · actualizada a las 17:53",
- "actualizado": "17:53",
+ "tipo": "Edición diaria · actualizada a las 19:53",
+ "actualizado": "19:53",
  "resumen": [
   {
    "t": "Sobi licencia hasta seis programas de ARNi de la china Suzhou Ribo por 100 M$ por adelantado y hasta 4.400 M$ en total",
@@ -19,8 +19,8 @@
    "url": "https://www.sec.gov/Archives/edgar/data/0001690585/000169058526000051/dnth-ex99_2.htm"
   },
   {
-   "t": "IPC de EE. UU. de noviembre: 3,7 % interanual y subyacente 2,9 %, en línea con lo previsto; el Congreso apura el plazo para evitar el cierre del Gobierno el sábado",
-   "url": "https://axios.com/2026/12/10/cpi-inflation-november-fed"
+   "t": "Wall Street se desploma (Dow −1.324 puntos, −2,6 %) por el temor a la financiación de la IA y a más subidas de la Fed; las farmacéuticas del panel ceden un 2–3 % y Moderna un 5,5 %",
+   "url": "https://qz.com/dow-drops-1324-points-ai-buildout-inflation-121026"
   },
   {
    "t": "Novo Nordisk lanza la Wegovy oral en Dinamarca el 21 de diciembre y en Suecia el 24, al mismo precio que la inyección",
@@ -50,6 +50,32 @@
   }
  ],
  "actualidad": [
+  {
+   "id": "u29",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "titulo": "La 'toolbox' española de acceso coordinado gana apoyos en un EPSCO dividido por la ampliación de los CCP",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-10",
+   "url": "https://diariofarma.com/2026/12/10/la-toolbox-espanola-gana-respaldo-en-un-epsco-dividido-por-la-ampliacion-de-los-ccp",
+   "puntos": [
+    "Mónica García pide incluir en la Biotech Act una 'European Coordinated Market Access Toolbox': grupo de autoridades de precio, instrumentos coordinados y adhesión voluntaria",
+    "Apoyan Portugal y Eslovenia (Malta, sus objetivos); Bélgica, Francia y Luxemburgo piden más trabajo; las conclusiones de la presidencia irlandesa no la mencionan",
+    "Ampliación de 12 meses de los CCP, ligada a ensayos y fabricación: la impulsan Italia, Francia y Dinamarca; la rechazan Polonia, Hungría, Letonia, Bulgaria y Estonia",
+    "Várhelyi la llama 'el menor precio que podemos pagar'; Alemania pide antes una evaluación de impacto más sólida"
+   ],
+   "porque": "La extensión de los CCP retrasaría genéricos y biosimilares; el reparto de apoyos anticipa una negociación larga en el Consejo.",
+   "confirmacion": "confirmado",
+   "keywords": [
+    "EPSCO",
+    "Biotech Act",
+    "CCP",
+    "Market Access",
+    "Consejo de la UE",
+    "Mónica García"
+   ]
+  },
   {
    "id": "u8",
    "ambito": "internacional",
@@ -757,7 +783,7 @@
  },
  "aprobaciones": [],
  "mercados": {
-  "resumen": "Sesión del miércoles 9, el día de la subida de la Fed. Mejor: Novo Nordisk (+1,89 %). Peor: Moderna (−2,46 %). Ningún valor del panel se mueve más de un ±5 %. Wall Street llegó a caer un 1,4 % tras la Fed y cerró casi plano; fuera del panel, MBX Biosciences (+64 %) y Dianthus (+21 %) se disparan por sus datos clínicos. Hoy, IPC de noviembre en EE. UU.",
+  "resumen": "Jueves 10, en sesión: el panel cae en bloque con Wall Street (Dow −2,6 %). Peor: Moderna (−5,5 %), sin noticia propia identificada; le siguen Roche (−2,9 %) y Alnylam (−3,0 %). Mejor: Pfizer (−0,1 %). Miércoles 9: Novo Nordisk (+1,89 %) lideró y Moderna (−2,46 %) cerró a la cola.",
   "sesion_us": "2026-12-09",
   "sesion_eu": "2026-12-09",
   "nota": "Cotizaciones con retraso (Yahoo Finance), cierre del 9 de diciembre. La app las actualiza durante la sesión.",
@@ -769,21 +795,21 @@
     "producto": "Obesidad y diabetes",
     "fecha": "2026-12-10",
     "apertura": 1396.5,
-    "cierre": 1386.14,
+    "cierre": 1378.43,
     "prev": 1407.69,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 1413.68,
-    "min": 1383.59,
+    "min": 1378.43,
     "serie": [
      1424.07,
      1428.54,
      1424.1,
      1407.69,
-     1386.15
+     1378.43
     ],
-    "var": -1.53
+    "var": -2.08
    },
    {
     "nombre": "Johnson & Johnson",
@@ -792,7 +818,7 @@
     "producto": "Oncología e inmunología",
     "fecha": "2026-12-10",
     "apertura": 264.3,
-    "cierre": 261.5,
+    "cierre": 260.39,
     "prev": 266.58,
     "moneda": "USD",
     "estado": "en sesión",
@@ -804,9 +830,9 @@
      267.91,
      267.84,
      266.58,
-     261.5
+     260.39
     ],
-    "var": -1.91
+    "var": -2.32
    },
    {
     "nombre": "AbbVie",
@@ -815,7 +841,7 @@
     "producto": "Skyrizi, Rinvoq",
     "fecha": "2026-12-10",
     "apertura": 290.3,
-    "cierre": 289.42,
+    "cierre": 289.67,
     "prev": 291.54,
     "moneda": "USD",
     "estado": "en sesión",
@@ -827,9 +853,9 @@
      289.37,
      290.91,
      291.54,
-     289.42
+     289.67
     ],
-    "var": -0.73
+    "var": -0.64
    },
    {
     "nombre": "Roche",
@@ -839,10 +865,10 @@
     "bolsa": "SIX Swiss",
     "fecha": "2026-12-10",
     "apertura": 401.1,
-    "cierre": 398.7,
+    "cierre": 394.5,
     "prev": 406.4,
     "moneda": "CHF",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 402.4,
     "min": 394.2,
@@ -851,9 +877,9 @@
      406.5,
      407.3,
      406.4,
-     398.7
+     394.5
     ],
-    "var": -1.89
+    "var": -2.93
    },
    {
     "nombre": "Merck & Co.",
@@ -862,21 +888,21 @@
     "producto": "Keytruda",
     "fecha": "2026-12-10",
     "apertura": 140.8,
-    "cierre": 140.41,
+    "cierre": 140.08,
     "prev": 141.91,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 141.94,
-    "min": 140.34,
+    "min": 139.8,
     "serie": [
      144.56,
      143.05,
      143.85,
      141.91,
-     140.4
+     140.08
     ],
-    "var": -1.06
+    "var": -1.29
    },
    {
     "nombre": "AstraZeneca",
@@ -885,21 +911,21 @@
     "producto": "Oncología, ADC",
     "fecha": "2026-12-10",
     "apertura": 187.54,
-    "cierre": 185.54,
+    "cierre": 184.62,
     "prev": 188.46,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 188.96,
-    "min": 185.51,
+    "min": 184.34,
     "serie": [
      189.13,
      189.3,
      188.16,
      188.46,
-     185.54
+     184.62
     ],
-    "var": -1.55
+    "var": -2.04
    },
    {
     "nombre": "Novartis",
@@ -908,7 +934,7 @@
     "producto": "Radioligandos",
     "fecha": "2026-12-10",
     "apertura": 154.92,
-    "cierre": 153.41,
+    "cierre": 153.51,
     "prev": 156.54,
     "moneda": "USD",
     "estado": "en sesión",
@@ -920,9 +946,9 @@
      157.03,
      156.25,
      156.54,
-     153.41
+     153.51
     ],
-    "var": -2.0
+    "var": -1.94
    },
    {
     "nombre": "Novo Nordisk",
@@ -931,21 +957,21 @@
     "producto": "Semaglutida, CagriSema",
     "fecha": "2026-12-10",
     "apertura": 41.69,
-    "cierre": 41.19,
+    "cierre": 41.02,
     "prev": 41.51,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 42.1,
-    "min": 41.19,
+    "min": 41.01,
     "serie": [
      41.23,
      40.91,
      40.74,
      41.51,
-     41.19
+     41.02
     ],
-    "var": -0.77
+    "var": -1.18
    },
    {
     "nombre": "Pfizer",
@@ -954,21 +980,21 @@
     "producto": "Oncología, vacunas",
     "fecha": "2026-12-10",
     "apertura": 28.71,
-    "cierre": 28.39,
+    "cierre": 28.35,
     "prev": 28.37,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 28.97,
-    "min": 28.37,
+    "min": 28.25,
     "serie": [
      28.86,
      28.92,
      28.73,
      28.37,
-     28.39
+     28.35
     ],
-    "var": 0.07
+    "var": -0.07
    },
    {
     "nombre": "Sanofi",
@@ -977,21 +1003,21 @@
     "producto": "Dupixent",
     "fecha": "2026-12-10",
     "apertura": 53.27,
-    "cierre": 52.61,
+    "cierre": 52.55,
     "prev": 53.97,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 53.5,
-    "min": 52.53,
+    "min": 52.46,
     "serie": [
      53.77,
      53.92,
      53.72,
      53.97,
-     52.61
+     52.56
     ],
-    "var": -2.52
+    "var": -2.63
    }
   ],
   "biotech": [
@@ -1002,21 +1028,21 @@
     "producto": "MariTide (obesidad)",
     "fecha": "2026-12-10",
     "apertura": 474.28,
-    "cierre": 471.79,
+    "cierre": 471.2,
     "prev": 481.92,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 480.1,
-    "min": 471.34,
+    "min": 471.0,
     "serie": [
      485.35,
      481.26,
      481.12,
      481.92,
-     471.79
+     471.2
     ],
-    "var": -2.1
+    "var": -2.22
    },
    {
     "nombre": "Gilead",
@@ -1025,21 +1051,21 @@
     "producto": "Lenacapavir, anito-cel",
     "fecha": "2026-12-10",
     "apertura": 169.91,
-    "cierre": 169.74,
+    "cierre": 169.31,
     "prev": 171.57,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 170.55,
-    "min": 169.42,
+    "min": 169.23,
     "serie": [
      174.92,
      173.35,
      171.72,
      171.57,
-     169.74
+     169.31
     ],
-    "var": -1.07
+    "var": -1.32
    },
    {
     "nombre": "Vertex",
@@ -1048,21 +1074,21 @@
     "producto": "Dolor no opioide, renal",
     "fecha": "2026-12-10",
     "apertura": 533.36,
-    "cierre": 531.05,
+    "cierre": 529.73,
     "prev": 541.07,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 540.0,
-    "min": 529.85,
+    "min": 528.72,
     "serie": [
      547.34,
      546.05,
      540.0,
      541.07,
-     531.05
+     529.72
     ],
-    "var": -1.85
+    "var": -2.1
    },
    {
     "nombre": "Regeneron",
@@ -1071,7 +1097,7 @@
     "producto": "Dupixent, oncología",
     "fecha": "2026-12-10",
     "apertura": 1043.57,
-    "cierre": 1043.08,
+    "cierre": 1041.94,
     "prev": 1052.01,
     "moneda": "USD",
     "estado": "en sesión",
@@ -1083,9 +1109,9 @@
      1035.23,
      1060.48,
      1052.01,
-     1043.08
+     1041.94
     ],
-    "var": -0.85
+    "var": -0.96
    },
    {
     "nombre": "argenx",
@@ -1094,21 +1120,21 @@
     "producto": "Vyvgart (FcRn)",
     "fecha": "2026-12-10",
     "apertura": 1187.16,
-    "cierre": 1162.35,
+    "cierre": 1158.44,
     "prev": 1191.43,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 1189.11,
-    "min": 1161.25,
+    "min": 1157.61,
     "serie": [
      1187.72,
      1194.96,
      1186.07,
      1191.43,
-     1162.35
+     1158.44
     ],
-    "var": -2.44
+    "var": -2.77
    },
    {
     "nombre": "Moderna",
@@ -1117,21 +1143,21 @@
     "producto": "Vacunas de ARNm",
     "fecha": "2026-12-10",
     "apertura": 247.0,
-    "cierre": 240.72,
+    "cierre": 236.67,
     "prev": 250.36,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 252.3,
-    "min": 240.61,
+    "min": 236.16,
     "serie": [
      253.34,
      258.39,
      256.68,
      250.36,
-     240.72
+     236.67
     ],
-    "var": -3.85
+    "var": -5.47
    },
    {
     "nombre": "BeOne Medicines",
@@ -1140,21 +1166,21 @@
     "producto": "Brukinsa (zanubrutinib)",
     "fecha": "2026-12-10",
     "apertura": 443.76,
-    "cierre": 439.04,
+    "cierre": 440.06,
     "prev": 449.35,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 445.15,
-    "min": 438.86,
+    "min": 438.85,
     "serie": [
      451.11,
      452.62,
      448.76,
      449.35,
-     439.04
+     440.06
     ],
-    "var": -2.29
+    "var": -2.07
    },
    {
     "nombre": "Genmab",
@@ -1163,21 +1189,21 @@
     "producto": "Epkinly, royalties de Darzalex",
     "fecha": "2026-12-10",
     "apertura": 57.22,
-    "cierre": 57.2,
+    "cierre": 56.88,
     "prev": 57.23,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 57.71,
-    "min": 56.85,
+    "min": 56.81,
     "serie": [
      56.87,
      56.25,
      56.67,
      57.23,
-     57.2
+     56.88
     ],
-    "var": -0.05
+    "var": -0.61
    },
    {
     "nombre": "Alnylam",
@@ -1186,21 +1212,21 @@
     "producto": "Amvuttra (ARNi)",
     "fecha": "2026-12-10",
     "apertura": 177.06,
-    "cierre": 175.7,
+    "cierre": 174.24,
     "prev": 179.55,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 178.1,
-    "min": 173.62,
+    "min": 173.14,
     "serie": [
      176.68,
      177.53,
      178.15,
      179.55,
-     175.7
+     174.24
     ],
-    "var": -2.14
+    "var": -2.96
    },
    {
     "nombre": "Incyte",
@@ -1209,7 +1235,7 @@
     "producto": "Jakafi, Opzelura",
     "fecha": "2026-12-10",
     "apertura": 117.98,
-    "cierre": 117.11,
+    "cierre": 116.78,
     "prev": 118.8,
     "moneda": "USD",
     "estado": "en sesión",
@@ -1221,12 +1247,18 @@
      120.11,
      116.84,
      118.8,
-     117.11
+     116.78
     ],
-    "var": -1.42
+    "var": -1.7
    }
   ],
   "notas": [
+   {
+    "titulo": "Wall Street se desploma por el temor a la financiación de la IA y a nuevas subidas de tipos",
+    "medio": "Quartz",
+    "url": "https://qz.com/dow-drops-1324-points-ai-buildout-inflation-121026",
+    "texto": "El Dow pierde 1.324 puntos (−2,6 %), el S&P 500 un 2,3 % y el Nasdaq un 2,2 %; caen los 11 sectores y el VIX supera 25. Moderna (−5,5 %) se hunde con el mercado sin noticia propia identificada."
+   },
    {
     "titulo": "Wall Street oscila con fuerza por los tipos y acaba casi donde empezó",
     "medio": "AP (vía WPTF)",
@@ -1243,6 +1275,27 @@
  },
  "ensayos": {
   "resultados": [
+   {
+    "area": "Neurología",
+    "titulo": "Voyager abandona VY7523, su anticuerpo anti-tau, tras fallar en frenar la acumulación de tau en alzhéimer",
+    "fase": "Fase 1b",
+    "medio": "Psychiatric Times",
+    "fecha": "2026-12-10",
+    "url": "https://www.psychiatrictimes.com/view/vy7523-for-alzheimer-disease-fails-to-meet-key-secondary-endpoint-development-discontinued",
+    "puntos": [
+     "Ensayo de dosis múltiples ascendentes frente a placebo en alzhéimer temprano: 56 pacientes, 3 cohortes, infusión IV mensual",
+     "Buena tolerancia, sin ARIA ni anticuerpos antifármaco; reduce más de un 70 % la MTBR-tau en LCR",
+     "Falla el objetivo secundario clave: no frena la acumulación de tau patológica en el PET"
+    ],
+    "significa": "Voyager se centra en VY1706, una terapia génica que reduce la producción de tau, con IND ya autorizado.",
+    "keywords": [
+     "Voyager Therapeutics",
+     "VY7523",
+     "Alzheimer",
+     "Tau",
+     "Neurología"
+    ]
+   },
    {
     "area": "Oncología",
     "titulo": "Alisertib logra respuestas del 25 % en cáncer de mama HR+/HER2– tras CDK4/6 y alcanza 9,3 meses de SLP con c-Myc alto",
@@ -1477,6 +1530,36 @@
   ]
  },
  "global": [
+  {
+   "titulo": "Wall Street se desploma: el Dow cae 1.324 puntos por el temor a la financiación de la IA y a más subidas de tipos",
+   "region": "EE. UU.",
+   "impacto": "alto",
+   "categoria": "Mercados",
+   "medio": "Quartz",
+   "fecha": "2026-12-10",
+   "url": "https://qz.com/dow-drops-1324-points-ai-buildout-inflation-121026",
+   "puntos": [
+    "Dow −2,6 %, S&P 500 −2,3 % y Nasdaq −2,2 %; caen los 11 sectores del S&P y el VIX supera 25",
+    "Detonante: Nscale para su campus de centros de datos en Virginia Occidental por falta de financiación; Nvidia −4 %, Caterpillar −6 %",
+    "Los inversores elevan las apuestas por una subida de la Fed en enero tras la del miércoles",
+    "Las grandes farmacéuticas no hacen de refugio: Lilly, J&J, Roche o Sanofi ceden entre un 2 % y un 3 %"
+   ],
+   "efecto": "La salud deja de actuar como refugio: una corrección amplia con tipos al alza encarece la financiación biotech y presiona también a las grandes farmacéuticas.",
+   "enlaces": [
+    {
+     "t": "TipRanks: la inflación y la financiación de la IA hunden Wall Street",
+     "url": "https://www.tipranks.com/news/u-s-stocks-tumble-as-inflation-and-ai-financing-concerns-hit-wall-street"
+    }
+   ],
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Wall Street",
+    "Mercados",
+    "Inteligencia artificial",
+    "Fed",
+    "Volatilidad"
+   ]
+  },
   {
    "titulo": "El IPC de noviembre en EE. UU. cae un 0,1 % en el mes y deja la tasa anual en el 3,7 %, en línea con lo previsto",
    "region": "EE. UU.",
