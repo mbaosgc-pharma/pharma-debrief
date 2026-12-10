@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T12:11+01:00",
+ "actualizado": "2026-12-10T12:13+01:00",
  "cipm": {
   "docs": [
    {
@@ -585,7 +585,7 @@
    {
     "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en octubre",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-octubre-2026/",
-    "v": 3,
+    "v": 4,
     "fecha": "2026-11-16",
     "chmp": "octubre",
     "nuevos": [
@@ -602,7 +602,7 @@
    {
     "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en septiembre",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-septiembre-2026/",
-    "v": 3,
+    "v": 4,
     "fecha": "2026-10-26",
     "chmp": "septiembre",
     "nuevos": [
@@ -615,8 +615,7 @@
      "Zeydovio (glepaglutide) – Zealand Pharma A/S: Zeydovio está indicado para el tratamiento de adultos con síndrome del intestino corto (SIC). Los pacientes deben encontrarse estables tras un periodo de adaptación intestinal después de la intervención quirúrgica."
     ],
     "extensiones": [
-     "Cosentyx (secukinumab)",
-     "Polimialgia reumática (PMR): Cosentyx está indicado para el tratamiento de la polimialgia reumática en adultos que no han tenido una respuesta adecuada al tratamiento con glucocorticoides o que experimentan una recaída durante la reducción gradual de los glucocorticoides.",
+     "Cosentyx (secukinumab): Polimialgia reumática (PMR); Cosentyx está indicado para el tratamiento de la polimialgia reumática en adultos que no han tenido una respuesta adecuada al tratamiento con glucocorticoides o que experimentan una recaída durante la reducción gradual de los glucocorticoides.",
      "Enhertu (trastuzumab deruxtecan): Cáncer de mama temprano; Enhertu en monoterapia está indicado para el tratamiento adyuvante de pacientes adultos con cáncer de mama HER2-positivo resecado que presenten enfermedad invasiva residual después de un tratamiento neoadyuvante a base de basado en taxanos y tratamiento dirigido a HER-2 (para la selección de pacientes basada en biomarcadores, ver sección 4",
      "Jyseleca (filgotinib): Espondiloartritis axial",
      "Espondiloartritis axial no radiográfica (EspAax-nr): Jyseleca está indicado para el tratamiento de la espondiloartritis axial no radiográfica activa en pacientes adultos con signos objetivos de inflamación según indica la proteína C reactiva (PCR) elevada y/o la resonancia magnética (RM) que no han respondido adecuadamente a antiinflamatorios no esteroideos (AINEs).",
@@ -629,7 +628,7 @@
    {
     "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en julio",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-julio-2026/",
-    "v": 3,
+    "v": 4,
     "fecha": "2026-10-22",
     "chmp": "julio",
     "nuevos": [
@@ -653,7 +652,7 @@
    {
     "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en junio",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-junio-2026/",
-    "v": 3,
+    "v": 4,
     "fecha": "2026-07-23",
     "chmp": "junio",
     "nuevos": [
@@ -672,7 +671,7 @@
    {
     "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en mayo",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-mayo-2026/",
-    "v": 3,
+    "v": 4,
     "fecha": "2026-07-23",
     "chmp": "mayo",
     "nuevos": [
@@ -694,7 +693,7 @@
    {
     "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en abril",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-abril-2/",
-    "v": 3,
+    "v": 4,
     "fecha": "2026-05-28",
     "chmp": "abril",
     "nuevos": [
@@ -710,7 +709,7 @@
    {
     "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en marzo",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-marzo-2/",
-    "v": 3,
+    "v": 4,
     "fecha": "2026-05-06",
     "chmp": "marzo",
     "nuevos": [
@@ -721,23 +720,19 @@
     ],
     "extensiones": [
      "Besponsa (inotuzumab ozogamicina) – Nueva indicación (en negrita ): Besponsa está indicado en monoterapia para el tratamiento en pacientes pediátricos a partir de 1 año de edad con leucemia linfoblástica aguda (LLA) de precursores de linfocitos B positivos para CD22: en primera recaída tras un trasplante alogénico de progenitores hematopoyéticos (TPH); tras cualquier primera recaída en pacientes c",
-     "Hetronifly (serplulimab) – Nueva indicación (en negrita )",
-     "Cáncer de pulmón no microcítico (CPNM): Hetronifly en combinación con carboplatino y pemetrexed está indicado para el tratamiento de primera línea de pacientes adultos con CPNM no escamoso sin mutaciones positivas de EGFR, ALK o ROS1 y que presentan:; CPNM localmente avanzado que no son candidatos a cirugía o radioterapia, o CPNM metastásico.",
-     "Hetronifly (serplulimab) – Nueva indicación (en negrita )",
-     "Carcinoma esofágico de células escamosas (CECE): Hetronifly en combinación con quimioterapia basada en fluoropirimidina y platino está indicado para el tratamiento de primera línea de pacientes adultos con carcinoma esofágico de células escamosas irresecable, localmente avanzado, recurrente o metastásico cuyos tumores expresan PD-L1 con un CPS ≥ 5.",
+     "Hetronifly (serplulimab) – Nueva indicación (en negrita ): Cáncer de pulmón no microcítico (CPNM); Hetronifly en combinación con carboplatino y pemetrexed está indicado para el tratamiento de primera línea de pacientes adultos con CPNM no escamoso sin mutaciones positivas de EGFR, ALK o ROS1 y que presentan:; CPNM localmente avanzado que no son candidatos a cirugía o radioterapia, o CPNM metastási",
+     "Hetronifly (serplulimab) – Nueva indicación (en negrita ): Carcinoma esofágico de células escamosas (CECE); Hetronifly en combinación con quimioterapia basada en fluoropirimidina y platino está indicado para el tratamiento de primera línea de pacientes adultos con carcinoma esofágico de células escamosas irresecable, localmente avanzado, recurrente o metastásico cuyos tumores expresan PD-L1 con un",
      "Hympavzi (mastarcimab): Hympavzi está indicado para la profilaxis rutinaria de episodios hemorrágicos en pacientes de 12 años de edad o mayores y un peso de al menos 35 kg con:; Hemofilia A grave (deficiencia congénita del factor VIII, FVIII ):; S s in inhibidores del factor VIII, o que presenten enfermedad grave (FVIII; Con inhibidores del factor VIII.; Hemofilia B grave (deficiencia congénita de",
      "Imcivree (setmelanotida) – Nueva indicación (en negrita ): Imcivree está indicado para el tratamiento de la obesidad y el control del hambre en adultos y niños mayores de 4 años con obesidad hipotalámica adquirida debida a una lesión o alteración hipotalámica.",
-     "Mekinist (trametinib) – Nueva indicación (en negrita )",
-     "Cáncer diferenciado de tiroides (CDT): Trametinib en combinación con dabrafenib está indicado para el tratamiento de pacientes adultos con cáncer diferenciado de tiroides localmente avanzado o metastásico con mutación BRAF V600E, refractario o no elegible a yodo radiactivo (RAI, por sus siglas en inglés), que ha progresado durante o después de un tratamiento sistémico previo.",
+     "Mekinist (trametinib) – Nueva indicación (en negrita ): Cáncer diferenciado de tiroides (CDT); Trametinib en combinación con dabrafenib está indicado para el tratamiento de pacientes adultos con cáncer diferenciado de tiroides localmente avanzado o metastásico con mutación BRAF V600E, refractario o no elegible a yodo radiactivo (RAI, por sus siglas en inglés), que ha progresado durante o después d",
      "Sotyktu (deucravacitinib) – Nueva indicación (en negrita ): Artritis psoriásica; Sotyktu, solo o en combinación con metotrexato (MTX), está indicado para el tratamiento de la artritis psoriásica (APs) activa en adultos que han presentado una respuesta inadecuada o intolerancia a un tratamiento anterior con fármacos antirreumáticos modificadores de la enfermedad (FAME).",
-     "Tafinlar (dabrafenib) – Nueva indicación (en negrita )",
-     "Cáncer diferenciado de tiroides (CDT): Dabrafenib en combinación con trametinib está indicado para el tratamiento de pacientes adultos con cáncer diferenciado de tiroides localmente avanzado o metastásico con mutación BRAF V600E, refractario o no elegible a yodo radiactivo (RAI, por sus siglas en inglés), que ha progresado durante o después de un tratamiento sistémico previo."
+     "Tafinlar (dabrafenib) – Nueva indicación (en negrita ): Cáncer diferenciado de tiroides (CDT); Dabrafenib en combinación con trametinib está indicado para el tratamiento de pacientes adultos con cáncer diferenciado de tiroides localmente avanzado o metastásico con mutación BRAF V600E, refractario o no elegible a yodo radiactivo (RAI, por sus siglas en inglés), que ha progresado durante o después d"
     ]
    },
    {
     "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en febrero",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-febrero/",
-    "v": 3,
+    "v": 4,
     "fecha": "2026-03-23",
     "chmp": "febrero",
     "nuevos": [
