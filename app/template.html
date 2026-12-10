@@ -1195,15 +1195,16 @@ function regForm(ctx){const A=AREAS||[],sel=A.filter(a=>FD.areas.includes(a.id))
   ${ctx==='wel'&&pushOk()?`<label class="ytg"><input type="checkbox" id="f-push"${FD.push!==false?' checked':''}><span>Recibir avisos en este móvil<span>Cada edición nueva y lo que toca a tu perfil.</span></span></label>`:''}
   <p class="ferr" id="f-err" hidden></p>
   <button type="button" class="ybtn big" data-fsave>${ctx==='wel'?'Continuar':'Guardar cambios'}</button></div>`}
+const enfAreas=e=>[e.a].concat(e.x||[],e.r?['raras']:[]).filter(Boolean);
 function enfSug(q){const k=norm(q).trim(),L=(ENFL||[]),seen=new Set(FD.enf.map(norm)),my=new Set(FD.areas||[]);
-  const an=Object.fromEntries((AREAS||[]).map(a=>[a.id,a.n]));
-  const row=e=>`<button type="button" data-fenadd="${esc(e.n)}"><span>${esc(e.n)}</span>${e.r?'<em>Rara</em>':e.a&&an[e.a]?`<small${my.has(e.a)?' class="mine"':''}>${esc(an[e.a].split(/[ ,]/)[0])}</small>`:''}</button>`;
-  if(k.length<2){if(!my.size)return '';const mine=L.filter(e=>my.has(e.a)&&!seen.has(norm(e.n))).slice(0,10);
+  const an=Object.fromEntries((AREAS||[]).map(a=>[a.id,a.n])),inMy=e=>enfAreas(e).some(a=>my.has(a));
+  const row=e=>{const ma=enfAreas(e).find(a=>my.has(a)),sh=ma||e.a;return `<button type="button" data-fenadd="${esc(e.n)}"><span>${esc(e.n)}</span>${ma&&an[ma]?`<small class="mine">${esc(an[ma].split(/[ ,]/)[0])}</small>`:e.r?'<em>Rara</em>':sh&&an[sh]?`<small>${esc(an[sh].split(/[ ,]/)[0])}</small>`:''}</button>`};
+  if(k.length<2){if(!my.size)return '';const mine=L.filter(e=>inMy(e)&&!seen.has(norm(e.n))).slice(0,10);
     return mine.length?`<p class="enh">De tus áreas de interés · escribe para buscar en todas</p>`+mine.map(row).join(''):''}
   let out=[];
   L.forEach(e=>{const n=norm(e.n);if(!seen.has(n)&&(n.includes(k)||(e.s||[]).some(x=>norm(x).includes(k)))){out.push(e);seen.add(n)}});
   (ENF||[]).forEach(e=>{const n=norm(e.nombre);if(!seen.has(n)&&n.includes(k)){out.push({n:e.nombre,a:''});seen.add(n)}});
-  out=out.map((e,i)=>[e,i]).sort((x,y)=>(my.has(y[0].a)-my.has(x[0].a))||x[1]-y[1]).map(x=>x[0]).slice(0,8);
+  out=out.map((e,i)=>[e,i]).sort((x,y)=>(inMy(y[0])-inMy(x[0]))||x[1]-y[1]).map(x=>x[0]).slice(0,8);
   const exact=out.some(e=>norm(e.n)===k);
   return out.map(row).join('')+(exact?'':`<button type="button" class="add" data-fenadd="${esc(q.trim())}">Añadir «${esc(q.trim())}»</button>`)}
 function fRead(){const g=id=>{const el=document.getElementById(id);return el?el.value.trim():null};

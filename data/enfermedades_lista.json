@@ -1,11 +1,15 @@
 {
-"nota": "Enfermedades del registro personal: n = nombre, a = área (data/areas.json), r = 1 si es enfermedad rara, s = sinónimos que también cuentan al buscar noticias.",
+"nota": "Enfermedades del registro personal: n = nombre, a = área (data/areas.json), r = 1 si es enfermedad rara, s = sinónimos que también cuentan al buscar noticias; x = otras áreas a las que también pertenece (el buscador del registro muestra primero las enfermedades de las áreas elegidas; las raras, r = 1, cuentan además en «Enfermedades raras»).",
 "enfermedades": [
 {
 "n": "Cáncer de mama",
 "a": "oncologia",
 "s": [
 "breast cancer"
+],
+"x": [
+"precision",
+"mujer"
 ]
 },
 {
@@ -17,6 +21,10 @@
 "cáncer de pulmón microcítico",
 "lung cancer",
 "nsclc"
+],
+"x": [
+"precision",
+"respiratorio"
 ]
 },
 {
@@ -24,6 +32,10 @@
 "a": "oncologia",
 "s": [
 "prostate cancer"
+],
+"x": [
+"precision",
+"urologia"
 ]
 },
 {
@@ -33,6 +45,10 @@
 "cáncer de colon",
 "cáncer de recto",
 "colorectal cancer"
+],
+"x": [
+"precision",
+"digestivo"
 ]
 },
 {
@@ -42,6 +58,9 @@
 "cáncer de estómago",
 "adenocarcinoma gástrico",
 "unión gastroesofágica"
+],
+"x": [
+"digestivo"
 ]
 },
 {
@@ -49,6 +68,9 @@
 "a": "oncologia",
 "s": [
 "esophageal cancer"
+],
+"x": [
+"digestivo"
 ]
 },
 {
@@ -57,6 +79,9 @@
 "s": [
 "adenocarcinoma de páncreas",
 "pancreatic cancer"
+],
+"x": [
+"digestivo"
 ]
 },
 {
@@ -65,6 +90,9 @@
 "s": [
 "hepatocarcinoma",
 "carcinoma hepatocelular"
+],
+"x": [
+"digestivo"
 ]
 },
 {
@@ -73,6 +101,9 @@
 "r": 1,
 "s": [
 "colangiocarcinoma"
+],
+"x": [
+"precision"
 ]
 },
 {
@@ -80,6 +111,10 @@
 "a": "oncologia",
 "s": [
 "ovarian cancer"
+],
+"x": [
+"precision",
+"mujer"
 ]
 },
 {
@@ -87,6 +122,9 @@
 "a": "oncologia",
 "s": [
 "cáncer de útero"
+],
+"x": [
+"mujer"
 ]
 },
 {
@@ -94,6 +132,9 @@
 "a": "oncologia",
 "s": [
 "cáncer de cérvix"
+],
+"x": [
+"mujer"
 ]
 },
 {
@@ -102,6 +143,9 @@
 "s": [
 "carcinoma urotelial",
 "cáncer urotelial"
+],
+"x": [
+"urologia"
 ]
 },
 {
@@ -110,6 +154,9 @@
 "s": [
 "carcinoma de células renales",
 "carcinoma renal"
+],
+"x": [
+"urologia"
 ]
 },
 {
@@ -125,7 +172,11 @@
 },
 {
 "n": "Melanoma",
-"a": "oncologia"
+"a": "oncologia",
+"x": [
+"precision",
+"dermatologia"
+]
 },
 {
 "n": "Carcinoma cutáneo de células escamosas",
@@ -133,6 +184,9 @@
 "s": [
 "cccE",
 "carcinoma basocelular"
+],
+"x": [
+"dermatologia"
 ]
 },
 {
@@ -143,6 +197,10 @@
 "glioma",
 "astrocitoma",
 "oligodendroglioma"
+],
+"x": [
+"precision",
+"neurologia"
 ]
 },
 {
@@ -158,32 +216,51 @@
 {
 "n": "Mesotelioma",
 "a": "oncologia",
-"r": 1
+"r": 1,
+"x": [
+"respiratorio"
+]
 },
 {
 "n": "Tumores neuroendocrinos",
 "a": "oncologia",
-"r": 1
+"r": 1,
+"x": [
+"precision"
+]
 },
 {
 "n": "Cáncer de testículo",
-"a": "oncologia"
+"a": "oncologia",
+"x": [
+"urologia"
+]
 },
 {
 "n": "Neuroblastoma",
 "a": "oncologia",
-"r": 1
+"r": 1,
+"x": [
+"pediatria"
+]
 },
 {
 "n": "Mieloma múltiple",
 "a": "hematologia",
 "s": [
 "multiple myeloma"
+],
+"x": [
+"terapia-genica",
+"oncologia"
 ]
 },
 {
 "n": "Linfoma de Hodgkin",
-"a": "hematologia"
+"a": "hematologia",
+"x": [
+"oncologia"
+]
 },
 {
 "n": "Linfoma no Hodgkin",
@@ -193,6 +270,10 @@
 "linfoma folicular",
 "linfoma de células del manto",
 "lbdcg"
+],
+"x": [
+"terapia-genica",
+"oncologia"
 ]
 },
 {
@@ -201,6 +282,11 @@
 "r": 1,
 "s": [
 "lla"
+],
+"x": [
+"terapia-genica",
+"pediatria",
+"oncologia"
 ]
 },
 {
@@ -209,6 +295,10 @@
 "r": 1,
 "s": [
 "lma"
+],
+"x": [
+"precision",
+"oncologia"
 ]
 },
 {
@@ -216,6 +306,10 @@
 "a": "hematologia",
 "s": [
 "llc"
+],
+"x": [
+"terapia-genica",
+"oncologia"
 ]
 },
 {
@@ -223,6 +317,9 @@
 "a": "hematologia",
 "s": [
 "lmc"
+],
+"x": [
+"oncologia"
 ]
 },
 {
@@ -232,6 +329,9 @@
 "s": [
 "smd",
 "mielodisplasia"
+],
+"x": [
+"oncologia"
 ]
 },
 {
@@ -240,6 +340,9 @@
 "r": 1,
 "s": [
 "neoplasias mieloproliferativas"
+],
+"x": [
+"oncologia"
 ]
 },
 {
@@ -256,6 +359,9 @@
 "betatalasemia",
 "talasemia beta",
 "thalassemia"
+],
+"x": [
+"terapia-genica"
 ]
 },
 {
@@ -266,6 +372,9 @@
 "drepanocitosis",
 "enfermedad de células falciformes",
 "sickle cell"
+],
+"x": [
+"terapia-genica"
 ]
 },
 {
@@ -274,6 +383,9 @@
 "r": 1,
 "s": [
 "hemofilia"
+],
+"x": [
+"terapia-genica"
 ]
 },
 {
@@ -282,6 +394,9 @@
 "r": 1,
 "s": [
 "hemofilia"
+],
+"x": [
+"terapia-genica"
 ]
 },
 {
@@ -303,6 +418,9 @@
 "s": [
 "trombocitopenia inmune",
 "pti"
+],
+"x": [
+"inmunologia"
 ]
 },
 {
@@ -323,6 +441,9 @@
 "a": "hematologia",
 "s": [
 "déficit de hierro"
+],
+"x": [
+"interna"
 ]
 },
 {
@@ -331,6 +452,9 @@
 "r": 1,
 "s": [
 "amiloidosis"
+],
+"x": [
+"cardiovascular"
 ]
 },
 {
@@ -338,6 +462,9 @@
 "a": "metabolismo",
 "s": [
 "diabetes mellitus tipo 1"
+],
+"x": [
+"pediatria"
 ]
 },
 {
@@ -346,6 +473,9 @@
 "s": [
 "diabetes mellitus tipo 2",
 "diabetes"
+],
+"x": [
+"interna"
 ]
 },
 {
@@ -354,6 +484,9 @@
 "s": [
 "sobrepeso",
 "control del peso"
+],
+"x": [
+"interna"
 ]
 },
 {
@@ -363,6 +496,10 @@
 "dislipemia",
 "colesterol ldl",
 "hipercolesterolemia familiar"
+],
+"x": [
+"interna",
+"metabolismo"
 ]
 },
 {
@@ -370,6 +507,9 @@
 "a": "cardiovascular",
 "s": [
 "síndrome de quilomicronemia familiar"
+],
+"x": [
+"metabolismo"
 ]
 },
 {
@@ -377,6 +517,9 @@
 "a": "cardiovascular",
 "s": [
 "lp(a)"
+],
+"x": [
+"metabolismo"
 ]
 },
 {
@@ -387,11 +530,17 @@
 "nash",
 "hígado graso",
 "masld"
+],
+"x": [
+"metabolismo"
 ]
 },
 {
 "n": "Hipotiroidismo",
-"a": "metabolismo"
+"a": "metabolismo",
+"x": [
+"interna"
+]
 },
 {
 "n": "Hipertiroidismo",
@@ -406,12 +555,19 @@
 "r": 1,
 "s": [
 "ghd"
+],
+"x": [
+"pediatria"
 ]
 },
 {
 "n": "Acondroplasia",
 "a": "metabolismo",
-"r": 1
+"r": 1,
+"x": [
+"pediatria",
+"trauma"
+]
 },
 {
 "n": "Síndrome de Cushing",
@@ -430,7 +586,13 @@
 },
 {
 "n": "Osteoporosis",
-"a": "reumatologia"
+"a": "reumatologia",
+"x": [
+"geriatria",
+"interna",
+"mujer",
+"trauma"
+]
 },
 {
 "n": "Fenilcetonuria",
@@ -438,12 +600,18 @@
 "r": 1,
 "s": [
 "pku"
+],
+"x": [
+"pediatria"
 ]
 },
 {
 "n": "Hipofosfatasia",
 "a": "metabolismo",
-"r": 1
+"r": 1,
+"x": [
+"reumatologia"
+]
 },
 {
 "n": "Raquitismo hipofosfatémico ligado al X",
@@ -463,6 +631,10 @@
 "a": "cardiovascular",
 "s": [
 "heart failure"
+],
+"x": [
+"geriatria",
+"interna"
 ]
 },
 {
@@ -470,11 +642,18 @@
 "a": "cardiovascular",
 "s": [
 "hipertensión"
+],
+"x": [
+"interna"
 ]
 },
 {
 "n": "Fibrilación auricular",
-"a": "cardiovascular"
+"a": "cardiovascular",
+"x": [
+"geriatria",
+"interna"
+]
 },
 {
 "n": "Cardiopatía isquémica",
@@ -498,6 +677,10 @@
 "attr",
 "amiloidosis cardiaca",
 "polineuropatía amiloidótica familiar"
+],
+"x": [
+"terapia-genica",
+"neurologia"
 ]
 },
 {
@@ -507,6 +690,9 @@
 "s": [
 "hap",
 "hipertensión pulmonar"
+],
+"x": [
+"cardiovascular"
 ]
 },
 {
@@ -514,6 +700,11 @@
 "a": "cardiovascular",
 "s": [
 "tromboembolismo venoso"
+],
+"x": [
+"interna",
+"hematologia",
+"intensiva"
 ]
 },
 {
@@ -522,6 +713,11 @@
 "s": [
 "accidente cerebrovascular",
 "ictus isquémico"
+],
+"x": [
+"geriatria",
+"cardiovascular",
+"intensiva"
 ]
 },
 {
@@ -530,6 +726,9 @@
 "s": [
 "alzheimer",
 "demencia"
+],
+"x": [
+"geriatria"
 ]
 },
 {
@@ -537,6 +736,9 @@
 "a": "neurologia",
 "s": [
 "parkinson"
+],
+"x": [
+"geriatria"
 ]
 },
 {
@@ -544,6 +746,9 @@
 "a": "neurologia",
 "s": [
 "em"
+],
+"x": [
+"inmunologia"
 ]
 },
 {
@@ -560,6 +765,9 @@
 "a": "neurologia",
 "s": [
 "cefalea"
+],
+"x": [
+"dolor"
 ]
 },
 {
@@ -568,6 +776,9 @@
 "s": [
 "síndrome de dravet",
 "síndrome de lennox-gastaut"
+],
+"x": [
+"pediatria"
 ]
 },
 {
@@ -577,6 +788,10 @@
 "s": [
 "ame",
 "sma"
+],
+"x": [
+"terapia-genica",
+"pediatria"
 ]
 },
 {
@@ -585,6 +800,10 @@
 "r": 1,
 "s": [
 "duchenne"
+],
+"x": [
+"terapia-genica",
+"pediatria"
 ]
 },
 {
@@ -593,6 +812,9 @@
 "r": 1,
 "s": [
 "miastenia gravis generalizada"
+],
+"x": [
+"inmunologia"
 ]
 },
 {
@@ -601,12 +823,18 @@
 "r": 1,
 "s": [
 "huntington"
+],
+"x": [
+"terapia-genica"
 ]
 },
 {
 "n": "Ataxia de Friedreich",
 "a": "neurologia",
-"r": 1
+"r": 1,
+"x": [
+"terapia-genica"
+]
 },
 {
 "n": "Neuromielitis óptica",
@@ -614,6 +842,10 @@
 "r": 1,
 "s": [
 "nmosd"
+],
+"x": [
+"inmunologia",
+"oftalmologia"
 ]
 },
 {
@@ -623,16 +855,25 @@
 "s": [
 "pdic",
 "cidp"
+],
+"x": [
+"inmunologia"
 ]
 },
 {
 "n": "Neuropatía periférica",
-"a": "neurologia"
+"a": "neurologia",
+"x": [
+"dolor"
+]
 },
 {
 "n": "Narcolepsia",
 "a": "neurologia",
-"r": 1
+"r": 1,
+"x": [
+"psiquiatria"
+]
 },
 {
 "n": "Depresión",
@@ -640,6 +881,10 @@
 "s": [
 "trastorno depresivo mayor",
 "depresión resistente"
+],
+"x": [
+"geriatria",
+"interna"
 ]
 },
 {
@@ -655,6 +900,9 @@
 "a": "psiquiatria",
 "s": [
 "ansiedad"
+],
+"x": [
+"interna"
 ]
 },
 {
@@ -662,6 +910,9 @@
 "a": "psiquiatria",
 "s": [
 "trastorno por déficit de atención"
+],
+"x": [
+"pediatria"
 ]
 },
 {
@@ -669,6 +920,9 @@
 "a": "psiquiatria",
 "s": [
 "autismo"
+],
+"x": [
+"pediatria"
 ]
 },
 {
@@ -681,7 +935,11 @@
 },
 {
 "n": "Insomnio",
-"a": "psiquiatria"
+"a": "psiquiatria",
+"x": [
+"geriatria",
+"interna"
+]
 },
 {
 "n": "Trastorno de estrés postraumático",
@@ -692,6 +950,10 @@
 "a": "respiratorio",
 "s": [
 "enfermedad pulmonar obstructiva crónica"
+],
+"x": [
+"geriatria",
+"interna"
 ]
 },
 {
@@ -699,6 +961,12 @@
 "a": "respiratorio",
 "s": [
 "asma grave"
+],
+"x": [
+"pediatria",
+"interna",
+"inmunologia",
+"alergologia"
 ]
 },
 {
@@ -713,7 +981,11 @@
 {
 "n": "Fibrosis quística",
 "a": "respiratorio",
-"r": 1
+"r": 1,
+"x": [
+"pediatria",
+"precision"
+]
 },
 {
 "n": "Bronquiectasias",
@@ -722,7 +994,10 @@
 {
 "n": "Déficit de alfa-1 antitripsina",
 "a": "respiratorio",
-"r": 1
+"r": 1,
+"x": [
+"digestivo"
+]
 },
 {
 "n": "Virus respiratorio sincitial",
@@ -730,6 +1005,11 @@
 "s": [
 "vrs",
 "rsv"
+],
+"x": [
+"vacunas",
+"pediatria",
+"respiratorio"
 ]
 },
 {
@@ -738,6 +1018,11 @@
 "s": [
 "covid",
 "sars-cov-2"
+],
+"x": [
+"vacunas",
+"respiratorio",
+"intensiva"
 ]
 },
 {
@@ -745,6 +1030,11 @@
 "a": "infecciosas",
 "s": [
 "influenza"
+],
+"x": [
+"vacunas",
+"respiratorio",
+"intensiva"
 ]
 },
 {
@@ -756,20 +1046,34 @@
 },
 {
 "n": "Hepatitis B",
-"a": "infecciosas"
+"a": "infecciosas",
+"x": [
+"vacunas",
+"digestivo"
+]
 },
 {
 "n": "Hepatitis C",
-"a": "infecciosas"
+"a": "infecciosas",
+"x": [
+"digestivo"
+]
 },
 {
 "n": "Hepatitis D",
 "a": "infecciosas",
-"r": 1
+"r": 1,
+"x": [
+"digestivo"
+]
 },
 {
 "n": "Tuberculosis",
-"a": "infecciosas"
+"a": "infecciosas",
+"x": [
+"vacunas",
+"respiratorio"
+]
 },
 {
 "n": "Infecciones bacterianas resistentes",
@@ -777,6 +1081,9 @@
 "s": [
 "resistencia antimicrobiana",
 "superbacterias"
+],
+"x": [
+"intensiva"
 ]
 },
 {
@@ -786,6 +1093,9 @@
 "s": [
 "aspergilosis",
 "candidiasis invasiva"
+],
+"x": [
+"intensiva"
 ]
 },
 {
@@ -793,28 +1103,45 @@
 "a": "infecciosas",
 "s": [
 "cmv"
+],
+"x": [
+"vacunas"
 ]
 },
 {
 "n": "Clostridioides difficile",
-"a": "infecciosas"
+"a": "infecciosas",
+"x": [
+"vacunas",
+"digestivo"
+]
 },
 {
 "n": "Malaria",
 "a": "infecciosas",
 "s": [
 "paludismo"
+],
+"x": [
+"vacunas"
 ]
 },
 {
 "n": "Dengue",
-"a": "infecciosas"
+"a": "infecciosas",
+"x": [
+"vacunas"
+]
 },
 {
 "n": "Enfermedad neumocócica",
 "a": "infecciosas",
 "s": [
 "neumococo"
+],
+"x": [
+"vacunas",
+"respiratorio"
 ]
 },
 {
@@ -822,6 +1149,9 @@
 "a": "infecciosas",
 "s": [
 "meningococo"
+],
+"x": [
+"vacunas"
 ]
 },
 {
@@ -829,19 +1159,34 @@
 "a": "infecciosas",
 "s": [
 "vph"
+],
+"x": [
+"vacunas",
+"mujer"
 ]
 },
 {
 "n": "Herpes zóster",
-"a": "infecciosas"
+"a": "infecciosas",
+"x": [
+"vacunas",
+"geriatria",
+"dermatologia"
+]
 },
 {
 "n": "Artritis reumatoide",
-"a": "reumatologia"
+"a": "reumatologia",
+"x": [
+"inmunologia"
+]
 },
 {
 "n": "Artritis psoriásica",
-"a": "reumatologia"
+"a": "reumatologia",
+"x": [
+"inmunologia"
+]
 },
 {
 "n": "Espondiloartritis axial",
@@ -856,20 +1201,35 @@
 "s": [
 "lupus",
 "nefritis lúpica"
+],
+"x": [
+"terapia-genica",
+"inmunologia",
+"nefrologia",
+"dermatologia"
 ]
 },
 {
 "n": "Gota",
-"a": "reumatologia"
+"a": "reumatologia",
+"x": [
+"interna"
+]
 },
 {
 "n": "Artritis idiopática juvenil",
 "a": "reumatologia",
-"r": 1
+"r": 1,
+"x": [
+"pediatria"
+]
 },
 {
 "n": "Polimialgia reumática",
-"a": "reumatologia"
+"a": "reumatologia",
+"x": [
+"geriatria"
+]
 },
 {
 "n": "Vasculitis",
@@ -878,6 +1238,10 @@
 "s": [
 "vasculitis asociada a anca",
 "arteritis de células gigantes"
+],
+"x": [
+"inmunologia",
+"nefrologia"
 ]
 },
 {
@@ -886,17 +1250,28 @@
 "r": 1,
 "s": [
 "esclerodermia"
+],
+"x": [
+"inmunologia"
 ]
 },
 {
 "n": "Síndrome de Sjögren",
-"a": "reumatologia"
+"a": "reumatologia",
+"x": [
+"inmunologia"
+]
 },
 {
 "n": "Artrosis",
 "a": "trauma",
 "s": [
 "osteoartritis"
+],
+"x": [
+"geriatria",
+"reumatologia",
+"dolor"
 ]
 },
 {
@@ -904,6 +1279,9 @@
 "a": "dermatologia",
 "s": [
 "psoriasis en placas"
+],
+"x": [
+"inmunologia"
 ]
 },
 {
@@ -911,31 +1289,52 @@
 "a": "dermatologia",
 "s": [
 "eccema"
+],
+"x": [
+"pediatria",
+"inmunologia",
+"alergologia"
 ]
 },
 {
 "n": "Hidradenitis supurativa",
-"a": "dermatologia"
+"a": "dermatologia",
+"x": [
+"inmunologia"
+]
 },
 {
 "n": "Urticaria crónica",
 "a": "dermatologia",
 "s": [
 "urticaria crónica espontánea"
+],
+"x": [
+"inmunologia",
+"alergologia"
 ]
 },
 {
 "n": "Vitíligo",
-"a": "dermatologia"
+"a": "dermatologia",
+"x": [
+"inmunologia"
+]
 },
 {
 "n": "Alopecia areata",
-"a": "dermatologia"
+"a": "dermatologia",
+"x": [
+"inmunologia"
+]
 },
 {
 "n": "Epidermólisis bullosa",
 "a": "dermatologia",
-"r": 1
+"r": 1,
+"x": [
+"terapia-genica"
+]
 },
 {
 "n": "Acné",
@@ -943,7 +1342,10 @@
 },
 {
 "n": "Prurigo nodular",
-"a": "dermatologia"
+"a": "dermatologia",
+"x": [
+"inmunologia"
+]
 },
 {
 "n": "Enfermedad de Crohn",
@@ -951,6 +1353,9 @@
 "s": [
 "crohn",
 "enfermedad inflamatoria intestinal"
+],
+"x": [
+"inmunologia"
 ]
 },
 {
@@ -958,6 +1363,9 @@
 "a": "digestivo",
 "s": [
 "enfermedad inflamatoria intestinal"
+],
+"x": [
+"inmunologia"
 ]
 },
 {
@@ -965,11 +1373,18 @@
 "a": "digestivo",
 "s": [
 "celiaquía"
+],
+"x": [
+"pediatria"
 ]
 },
 {
 "n": "Esofagitis eosinofílica",
-"a": "digestivo"
+"a": "digestivo",
+"x": [
+"inmunologia",
+"alergologia"
+]
 },
 {
 "n": "Cirrosis hepática",
@@ -1005,6 +1420,11 @@
 "a": "nefrologia",
 "s": [
 "insuficiencia renal crónica"
+],
+"x": [
+"geriatria",
+"interna",
+"urologia"
 ]
 },
 {
@@ -1013,6 +1433,9 @@
 "r": 1,
 "s": [
 "nefropatía iga"
+],
+"x": [
+"inmunologia"
 ]
 },
 {
@@ -1029,6 +1452,9 @@
 "r": 1,
 "s": [
 "shua"
+],
+"x": [
+"hematologia"
 ]
 },
 {
@@ -1051,6 +1477,9 @@
 "a": "oftalmologia",
 "s": [
 "dmae"
+],
+"x": [
+"geriatria"
 ]
 },
 {
@@ -1070,6 +1499,9 @@
 "r": 1,
 "s": [
 "distrofias hereditarias de retina"
+],
+"x": [
+"terapia-genica"
 ]
 },
 {
@@ -1086,6 +1518,9 @@
 "r": 1,
 "s": [
 "orbitopatía tiroidea"
+],
+"x": [
+"inmunologia"
 ]
 },
 {
@@ -1113,13 +1548,19 @@
 },
 {
 "n": "Hiperplasia benigna de próstata",
-"a": "urologia"
+"a": "urologia",
+"x": [
+"geriatria"
+]
 },
 {
 "n": "Vejiga hiperactiva",
 "a": "urologia",
 "s": [
 "incontinencia urinaria"
+],
+"x": [
+"geriatria"
 ]
 },
 {
@@ -1128,15 +1569,24 @@
 },
 {
 "n": "Dolor crónico",
-"a": "dolor"
+"a": "dolor",
+"x": [
+"interna"
+]
 },
 {
 "n": "Dolor neuropático",
-"a": "dolor"
+"a": "dolor",
+"x": [
+"neurologia"
+]
 },
 {
 "n": "Fibromialgia",
-"a": "dolor"
+"a": "dolor",
+"x": [
+"reumatologia"
+]
 },
 {
 "n": "Anafilaxia",
@@ -1147,21 +1597,35 @@
 "a": "alergologia",
 "s": [
 "alergia al cacahuete"
+],
+"x": [
+"pediatria"
 ]
 },
 {
 "n": "Rinitis alérgica",
-"a": "alergologia"
+"a": "alergologia",
+"x": [
+"otorrino",
+"respiratorio"
+]
 },
 {
 "n": "Angioedema hereditario",
 "a": "alergologia",
-"r": 1
+"r": 1,
+"x": [
+"terapia-genica",
+"inmunologia"
+]
 },
 {
 "n": "Inmunodeficiencias primarias",
 "a": "inmunologia",
-"r": 1
+"r": 1,
+"x": [
+"terapia-genica"
+]
 },
 {
 "n": "Sepsis",
@@ -1176,6 +1640,13 @@
 "r": 1,
 "s": [
 "fabry"
+],
+"x": [
+"terapia-genica",
+"neurologia",
+"metabolismo",
+"cardiovascular",
+"nefrologia"
 ]
 },
 {
@@ -1184,6 +1655,10 @@
 "r": 1,
 "s": [
 "gaucher"
+],
+"x": [
+"metabolismo",
+"hematologia"
 ]
 },
 {
@@ -1192,6 +1667,11 @@
 "r": 1,
 "s": [
 "pompe"
+],
+"x": [
+"terapia-genica",
+"neurologia",
+"metabolismo"
 ]
 },
 {
@@ -1202,37 +1682,63 @@
 "mps",
 "síndrome de hunter",
 "síndrome de hurler"
+],
+"x": [
+"metabolismo"
 ]
 },
 {
 "n": "Enfermedad de Niemann-Pick",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"metabolismo"
+]
 },
 {
 "n": "Leucodistrofia metacromática",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"terapia-genica",
+"neurologia"
+]
 },
 {
 "n": "Adrenoleucodistrofia",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"terapia-genica",
+"neurologia"
+]
 },
 {
 "n": "Síndrome de Prader-Willi",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"pediatria",
+"metabolismo"
+]
 },
 {
 "n": "Síndrome de Rett",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"pediatria",
+"neurologia"
+]
 },
 {
 "n": "Síndrome X frágil",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"pediatria",
+"psiquiatria"
+]
 },
 {
 "n": "Neurofibromatosis",
@@ -1240,12 +1746,19 @@
 "r": 1,
 "s": [
 "neurofibromatosis tipo 1"
+],
+"x": [
+"neurologia",
+"oncologia"
 ]
 },
 {
 "n": "Esclerosis tuberosa",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"neurologia"
+]
 },
 {
 "n": "Porfiria aguda hepática",
@@ -1253,61 +1766,107 @@
 "r": 1,
 "s": [
 "porfiria"
+],
+"x": [
+"metabolismo",
+"digestivo"
 ]
 },
 {
 "n": "Hipercolesterolemia familiar homocigota",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"terapia-genica",
+"metabolismo",
+"cardiovascular"
+]
 },
 {
 "n": "Síndrome de Alport",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"nefrologia"
+]
 },
 {
 "n": "Cistinosis",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"nefrologia"
+]
 },
 {
 "n": "Enfermedad de Wilson",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"metabolismo",
+"digestivo"
+]
 },
 {
 "n": "Hemocromatosis",
-"a": "raras"
+"a": "raras",
+"x": [
+"metabolismo",
+"hematologia"
+]
 },
 {
 "n": "Osteogénesis imperfecta",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"pediatria",
+"reumatologia",
+"trauma"
+]
 },
 {
 "n": "Fibrodisplasia osificante progresiva",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"reumatologia"
+]
 },
 {
 "n": "Síndrome de Marfan",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"cardiovascular"
+]
 },
 {
 "n": "Enfermedad de Castleman",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"hematologia"
+]
 },
 {
 "n": "Mastocitosis sistémica",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"hematologia",
+"oncologia",
+"dermatologia"
+]
 },
 {
 "n": "Hiperoxaluria primaria",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"metabolismo",
+"nefrologia"
+]
 },
 {
 "n": "Acidemias orgánicas",
@@ -1316,37 +1875,60 @@
 "s": [
 "acidemia propiónica",
 "acidemia metilmalónica"
+],
+"x": [
+"metabolismo"
 ]
 },
 {
 "n": "Trastornos del ciclo de la urea",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"metabolismo"
+]
 },
 {
 "n": "Síndrome de Angelman",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"pediatria",
+"neurologia"
+]
 },
 {
 "n": "Distrofia miotónica",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"neurologia"
+]
 },
 {
 "n": "Enfermedad de Charcot-Marie-Tooth",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"neurologia"
+]
 },
 {
 "n": "Atrofia óptica hereditaria de Leber",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"terapia-genica",
+"oftalmologia"
+]
 },
 {
 "n": "Enfermedad de Stargardt",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"oftalmologia"
+]
 },
 {
 "n": "Lipofuscinosis neuronal ceroidea",
@@ -1354,27 +1936,45 @@
 "r": 1,
 "s": [
 "enfermedad de batten"
+],
+"x": [
+"neurologia"
 ]
 },
 {
 "n": "Síndrome de Dravet",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"pediatria",
+"neurologia"
+]
 },
 {
 "n": "Enfermedad de Erdheim-Chester",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"hematologia",
+"oncologia"
+]
 },
 {
 "n": "Histiocitosis de células de Langerhans",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"hematologia",
+"oncologia"
+]
 },
 {
 "n": "Síndrome de Ehlers-Danlos",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"reumatologia"
+]
 },
 {
 "n": "Miopatías mitocondriales",
@@ -1382,22 +1982,36 @@
 "r": 1,
 "s": [
 "enfermedad mitocondrial"
+],
+"x": [
+"neurologia"
 ]
 },
 {
 "n": "Deficiencia de lipasa ácida lisosomal",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"metabolismo",
+"digestivo"
+]
 },
 {
 "n": "Síndrome de quilomicronemia familiar",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"metabolismo",
+"cardiovascular"
+]
 },
 {
 "n": "Hipofosfatemia",
 "a": "raras",
-"r": 1
+"r": 1,
+"x": [
+"metabolismo"
+]
 },
 {
 "n": "Enfermedad de injerto contra huésped",
@@ -1405,6 +2019,9 @@
 "r": 1,
 "s": [
 "eich"
+],
+"x": [
+"inmunologia"
 ]
 },
 {
@@ -1412,6 +2029,9 @@
 "a": "nefrologia",
 "s": [
 "rechazo del trasplante"
+],
+"x": [
+"inmunologia"
 ]
 }
 ]
