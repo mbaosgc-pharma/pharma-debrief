@@ -1883,10 +1883,8 @@ V.acceso=()=>{const C=(ACC&&ACC.cipm)||{},D=C.docs||[],N=lastNota(),nx=cipmNext(
   s+=`<p class="note">Se revisa solo tres veces al día laborable${ACC.actualizado?' (última: '+fmtd(ACC.actualizado.slice(0,10))+', '+esc(ACC.actualizado.slice(11,16))+')':''}.</p>`;
   return s};
 function bifSearch(q){q=String(q||'').trim();if(!q){toast('Escribe un medicamento o un principio activo');return}
-  const f=document.createElement('form');f.method='post';f.action=BIFU;f.target='_blank';f.acceptCharset='ISO-8859-1';
-  const add=(n,v)=>{const i=document.createElement('input');i.type='hidden';i.name=n;i.value=v;f.appendChild(i)};
-  add('priact_uno',bifk==='principio'?q:'');add('nombre_cn',bifk==='nombre'?q:'');
-  document.body.appendChild(f);f.submit();setTimeout(()=>f.remove(),1000)}
+  const u='https://www.sanidad.gob.es/farmacia/medicamentos.do?'+new URLSearchParams({metodo:'buscarMedicamentos',priact_uno:bifk==='principio'?q:'',nombre_cn:bifk==='nombre'?q:'',financiado:'',buscar:'Buscar'});
+  const a=document.createElement('a');a.href=u;a.target='_blank';a.rel='noopener';document.body.appendChild(a);a.click();setTimeout(()=>a.remove(),500)}
 /* ---------- visor de PDF dentro de la app (PDF.js) ---------- */
 let PDFJS=null,PDFZ=1,PDFCUR=null;
 function loadPdfJs(){if(PDFJS)return PDFJS;PDFJS=new Promise((ok,ko)=>{const sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js';sc.onload=()=>{try{window.pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';ok(window.pdfjsLib)}catch(e){ko(e)}};sc.onerror=()=>{PDFJS=null;ko(new Error('pdf.js'))};document.head.appendChild(sc)});return PDFJS}
