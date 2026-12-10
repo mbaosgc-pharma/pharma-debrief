@@ -1,0 +1,15 @@
+{
+ "nota": "Laboratorio titular de cada medicamento que aparece en las notas de la CIPM y los IPT (nombre comercial -> [compañía, clave de logo en data/logos.json o null]). La app muestra el logo; si falta, las iniciales. Añade los que falten.",
+ "medicamentos": {
+  "Alyftrek": ["Vertex", "vertex"], "Amvuttra": ["Alnylam", null], "Aspaveli": ["Sobi", null], "Besponsa": ["Pfizer", "pfizer"],
+  "Blenrep": ["GSK", null], "Cabometyx": ["Ipsen", null], "Calquence": ["AstraZeneca", "astrazeneca"], "Dupixent": ["Sanofi", "sanofi"],
+  "Enflonsia": ["MSD", "merck"], "Enhertu": ["Daiichi Sankyo", null], "Enrylaze": ["Jazz Pharmaceuticals", null], "Exdensur": ["GSK", null],
+  "Fabhalta": ["Novartis", "novartis"], "Imbruvica": ["Janssen (J&J)", "jnj"], "Imfinzi": ["AstraZeneca", "astrazeneca"], "Itovebi": ["Roche", "roche"],
+  "Jaypirca": ["Eli Lilly", "lilly"], "Kayfanda": ["Ipsen", null], "Kisqali": ["Novartis", "novartis"], "Libtayo": ["Regeneron", "regeneron"],
+  "Livmarli": ["Mirum Pharmaceuticals", null], "Mounjaro": ["Eli Lilly", "lilly"], "Myalepta": ["Chiesi", null], "Nemluvio": ["Galderma", null],
+  "Nucala": ["GSK", null], "Opdivo": ["Bristol Myers Squibb", "bms"], "Orserdu": ["Menarini", null], "Polivy": ["Roche", "roche"],
+  "Sarclisa": ["Sanofi", "sanofi"], "Sogroya": ["Novo Nordisk", "novo"], "Tevimbra": ["BeOne Medicines", null], "Tremfya": ["Janssen (J&J)", "jnj"],
+  "Truqap": ["AstraZeneca", "astrazeneca"], "Uplizna": ["Amgen", "amgen"], "Veoza": ["Astellas", null], "Voranigo": ["Servier", null],
+  "Vyjuvek": ["Krystal Biotech", null], "Vyloy": ["Astellas", null], "Welireg": ["MSD", "merck"], "Galliapharm": ["Eckert & Ziegler", null]
+ }
+}

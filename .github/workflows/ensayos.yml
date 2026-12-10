@@ -42,7 +42,7 @@ jobs:
         run: |
           cat payload.json
           npm install --no-save --no-audit --no-fund web-push@3.6.7
-          node tools/send_push.js
+          node tools/send_push.js payload.json
       - name: Fallo inesperado
         if: failure() && hashFiles('aviso.json') == ''
         run: python3 tools/aviso.py "ensayos clínicos" "La actualización automática de ensayos clínicos ha fallado en GitHub Actions; revisa la ejecución ${{ github.run_id }}." > aviso.json
@@ -57,5 +57,5 @@ jobs:
         run: |
           cp aviso.json payload.json && cat payload.json
           npm install --no-save --no-audit --no-fund web-push@3.6.7
-          node tools/send_push.js
+          node tools/send_push.js payload.json
           mkdir -p .avisado && date -u > .avisado/fecha

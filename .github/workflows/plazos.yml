@@ -11,7 +11,9 @@ jobs:
       - name: Preparar el aviso
         env:
           PUSH_PERFIL: ${{ secrets.PUSH_PERFIL }}
-        run: python3 tools/plazos.py > payload.json && cat payload.json
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
+          REG_CLAVE: ${{ secrets.REG_CLAVE }}
+        run: python3 tools/plazos.py
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -19,6 +21,6 @@ jobs:
         env:
           PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
         run: |
-          grep -q '"title"' payload.json || { echo "Sin fechas para hoy ni mañana."; exit 0; }
+          grep -q '"title"' envios.json || { echo "Sin fechas para hoy ni mañana."; exit 0; }
           npm install --no-save --no-audit --no-fund web-push@3.6.7
-          node tools/send_push.js
+          node tools/send_push.js envios.json

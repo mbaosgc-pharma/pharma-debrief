@@ -1,0 +1,1418 @@
+{
+"nota": "Enfermedades del registro personal: n = nombre, a = área (data/areas.json), r = 1 si es enfermedad rara, s = sinónimos que también cuentan al buscar noticias.",
+"enfermedades": [
+{
+"n": "Cáncer de mama",
+"a": "oncologia",
+"s": [
+"breast cancer"
+]
+},
+{
+"n": "Cáncer de pulmón",
+"a": "oncologia",
+"s": [
+"cpnm",
+"cáncer de pulmón no microcítico",
+"cáncer de pulmón microcítico",
+"lung cancer",
+"nsclc"
+]
+},
+{
+"n": "Cáncer de próstata",
+"a": "oncologia",
+"s": [
+"prostate cancer"
+]
+},
+{
+"n": "Cáncer colorrectal",
+"a": "oncologia",
+"s": [
+"cáncer de colon",
+"cáncer de recto",
+"colorectal cancer"
+]
+},
+{
+"n": "Cáncer gástrico",
+"a": "oncologia",
+"s": [
+"cáncer de estómago",
+"adenocarcinoma gástrico",
+"unión gastroesofágica"
+]
+},
+{
+"n": "Cáncer de esófago",
+"a": "oncologia",
+"s": [
+"esophageal cancer"
+]
+},
+{
+"n": "Cáncer de páncreas",
+"a": "oncologia",
+"s": [
+"adenocarcinoma de páncreas",
+"pancreatic cancer"
+]
+},
+{
+"n": "Cáncer de hígado",
+"a": "oncologia",
+"s": [
+"hepatocarcinoma",
+"carcinoma hepatocelular"
+]
+},
+{
+"n": "Cáncer de vías biliares",
+"a": "oncologia",
+"r": 1,
+"s": [
+"colangiocarcinoma"
+]
+},
+{
+"n": "Cáncer de ovario",
+"a": "oncologia",
+"s": [
+"ovarian cancer"
+]
+},
+{
+"n": "Cáncer de endometrio",
+"a": "oncologia",
+"s": [
+"cáncer de útero"
+]
+},
+{
+"n": "Cáncer de cuello uterino",
+"a": "oncologia",
+"s": [
+"cáncer de cérvix"
+]
+},
+{
+"n": "Cáncer de vejiga",
+"a": "oncologia",
+"s": [
+"carcinoma urotelial",
+"cáncer urotelial"
+]
+},
+{
+"n": "Cáncer de riñón",
+"a": "oncologia",
+"s": [
+"carcinoma de células renales",
+"carcinoma renal"
+]
+},
+{
+"n": "Cáncer de tiroides",
+"a": "oncologia"
+},
+{
+"n": "Cáncer de cabeza y cuello",
+"a": "oncologia",
+"s": [
+"carcinoma de células escamosas de cabeza y cuello"
+]
+},
+{
+"n": "Melanoma",
+"a": "oncologia"
+},
+{
+"n": "Carcinoma cutáneo de células escamosas",
+"a": "oncologia",
+"s": [
+"cccE",
+"carcinoma basocelular"
+]
+},
+{
+"n": "Glioblastoma",
+"a": "oncologia",
+"r": 1,
+"s": [
+"glioma",
+"astrocitoma",
+"oligodendroglioma"
+]
+},
+{
+"n": "Sarcoma",
+"a": "oncologia",
+"r": 1,
+"s": [
+"sarcoma de tejidos blandos",
+"tumor del estroma gastrointestinal",
+"gist"
+]
+},
+{
+"n": "Mesotelioma",
+"a": "oncologia",
+"r": 1
+},
+{
+"n": "Tumores neuroendocrinos",
+"a": "oncologia",
+"r": 1
+},
+{
+"n": "Cáncer de testículo",
+"a": "oncologia"
+},
+{
+"n": "Neuroblastoma",
+"a": "oncologia",
+"r": 1
+},
+{
+"n": "Mieloma múltiple",
+"a": "hematologia",
+"s": [
+"multiple myeloma"
+]
+},
+{
+"n": "Linfoma de Hodgkin",
+"a": "hematologia"
+},
+{
+"n": "Linfoma no Hodgkin",
+"a": "hematologia",
+"s": [
+"linfoma b difuso de células grandes",
+"linfoma folicular",
+"linfoma de células del manto",
+"lbdcg"
+]
+},
+{
+"n": "Leucemia linfoblástica aguda",
+"a": "hematologia",
+"r": 1,
+"s": [
+"lla"
+]
+},
+{
+"n": "Leucemia mieloide aguda",
+"a": "hematologia",
+"r": 1,
+"s": [
+"lma"
+]
+},
+{
+"n": "Leucemia linfocítica crónica",
+"a": "hematologia",
+"s": [
+"llc"
+]
+},
+{
+"n": "Leucemia mieloide crónica",
+"a": "hematologia",
+"s": [
+"lmc"
+]
+},
+{
+"n": "Síndromes mielodisplásicos",
+"a": "hematologia",
+"r": 1,
+"s": [
+"smd",
+"mielodisplasia"
+]
+},
+{
+"n": "Mielofibrosis",
+"a": "hematologia",
+"r": 1,
+"s": [
+"neoplasias mieloproliferativas"
+]
+},
+{
+"n": "Policitemia vera",
+"a": "hematologia",
+"r": 1
+},
+{
+"n": "Talasemia",
+"a": "hematologia",
+"r": 1,
+"s": [
+"beta talasemia",
+"betatalasemia",
+"talasemia beta",
+"thalassemia"
+]
+},
+{
+"n": "Anemia falciforme",
+"a": "hematologia",
+"r": 1,
+"s": [
+"drepanocitosis",
+"enfermedad de células falciformes",
+"sickle cell"
+]
+},
+{
+"n": "Hemofilia A",
+"a": "hematologia",
+"r": 1,
+"s": [
+"hemofilia"
+]
+},
+{
+"n": "Hemofilia B",
+"a": "hematologia",
+"r": 1,
+"s": [
+"hemofilia"
+]
+},
+{
+"n": "Enfermedad de von Willebrand",
+"a": "hematologia",
+"r": 1
+},
+{
+"n": "Hemoglobinuria paroxística nocturna",
+"a": "hematologia",
+"r": 1,
+"s": [
+"hpn"
+]
+},
+{
+"n": "Púrpura trombocitopénica inmune",
+"a": "hematologia",
+"s": [
+"trombocitopenia inmune",
+"pti"
+]
+},
+{
+"n": "Púrpura trombótica trombocitopénica",
+"a": "hematologia",
+"r": 1,
+"s": [
+"ptt"
+]
+},
+{
+"n": "Anemia aplásica",
+"a": "hematologia",
+"r": 1
+},
+{
+"n": "Anemia ferropénica",
+"a": "hematologia",
+"s": [
+"déficit de hierro"
+]
+},
+{
+"n": "Amiloidosis AL",
+"a": "hematologia",
+"r": 1,
+"s": [
+"amiloidosis"
+]
+},
+{
+"n": "Diabetes tipo 1",
+"a": "metabolismo",
+"s": [
+"diabetes mellitus tipo 1"
+]
+},
+{
+"n": "Diabetes tipo 2",
+"a": "metabolismo",
+"s": [
+"diabetes mellitus tipo 2",
+"diabetes"
+]
+},
+{
+"n": "Obesidad",
+"a": "metabolismo",
+"s": [
+"sobrepeso",
+"control del peso"
+]
+},
+{
+"n": "Hipercolesterolemia",
+"a": "cardiovascular",
+"s": [
+"dislipemia",
+"colesterol ldl",
+"hipercolesterolemia familiar"
+]
+},
+{
+"n": "Hipertrigliceridemia",
+"a": "cardiovascular",
+"s": [
+"síndrome de quilomicronemia familiar"
+]
+},
+{
+"n": "Lipoproteína(a) elevada",
+"a": "cardiovascular",
+"s": [
+"lp(a)"
+]
+},
+{
+"n": "Esteatohepatitis (MASH)",
+"a": "digestivo",
+"s": [
+"mash",
+"nash",
+"hígado graso",
+"masld"
+]
+},
+{
+"n": "Hipotiroidismo",
+"a": "metabolismo"
+},
+{
+"n": "Hipertiroidismo",
+"a": "metabolismo",
+"s": [
+"enfermedad de graves"
+]
+},
+{
+"n": "Déficit de hormona de crecimiento",
+"a": "metabolismo",
+"r": 1,
+"s": [
+"ghd"
+]
+},
+{
+"n": "Acondroplasia",
+"a": "metabolismo",
+"r": 1
+},
+{
+"n": "Síndrome de Cushing",
+"a": "metabolismo",
+"r": 1
+},
+{
+"n": "Acromegalia",
+"a": "metabolismo",
+"r": 1
+},
+{
+"n": "Hipoparatiroidismo",
+"a": "metabolismo",
+"r": 1
+},
+{
+"n": "Osteoporosis",
+"a": "reumatologia"
+},
+{
+"n": "Fenilcetonuria",
+"a": "metabolismo",
+"r": 1,
+"s": [
+"pku"
+]
+},
+{
+"n": "Hipofosfatasia",
+"a": "metabolismo",
+"r": 1
+},
+{
+"n": "Raquitismo hipofosfatémico ligado al X",
+"a": "metabolismo",
+"r": 1,
+"s": [
+"xlh"
+]
+},
+{
+"n": "Lipodistrofia",
+"a": "metabolismo",
+"r": 1
+},
+{
+"n": "Insuficiencia cardiaca",
+"a": "cardiovascular",
+"s": [
+"heart failure"
+]
+},
+{
+"n": "Hipertensión arterial",
+"a": "cardiovascular",
+"s": [
+"hipertensión"
+]
+},
+{
+"n": "Fibrilación auricular",
+"a": "cardiovascular"
+},
+{
+"n": "Cardiopatía isquémica",
+"a": "cardiovascular",
+"s": [
+"infarto de miocardio",
+"síndrome coronario agudo",
+"enfermedad coronaria"
+]
+},
+{
+"n": "Miocardiopatía hipertrófica",
+"a": "cardiovascular",
+"r": 1
+},
+{
+"n": "Amiloidosis por transtiretina",
+"a": "cardiovascular",
+"r": 1,
+"s": [
+"attr",
+"amiloidosis cardiaca",
+"polineuropatía amiloidótica familiar"
+]
+},
+{
+"n": "Hipertensión arterial pulmonar",
+"a": "respiratorio",
+"r": 1,
+"s": [
+"hap",
+"hipertensión pulmonar"
+]
+},
+{
+"n": "Trombosis venosa y embolia pulmonar",
+"a": "cardiovascular",
+"s": [
+"tromboembolismo venoso"
+]
+},
+{
+"n": "Ictus",
+"a": "neurologia",
+"s": [
+"accidente cerebrovascular",
+"ictus isquémico"
+]
+},
+{
+"n": "Enfermedad de Alzheimer",
+"a": "neurologia",
+"s": [
+"alzheimer",
+"demencia"
+]
+},
+{
+"n": "Enfermedad de Parkinson",
+"a": "neurologia",
+"s": [
+"parkinson"
+]
+},
+{
+"n": "Esclerosis múltiple",
+"a": "neurologia",
+"s": [
+"em"
+]
+},
+{
+"n": "Esclerosis lateral amiotrófica",
+"a": "neurologia",
+"r": 1,
+"s": [
+"ela",
+"als"
+]
+},
+{
+"n": "Migraña",
+"a": "neurologia",
+"s": [
+"cefalea"
+]
+},
+{
+"n": "Epilepsia",
+"a": "neurologia",
+"s": [
+"síndrome de dravet",
+"síndrome de lennox-gastaut"
+]
+},
+{
+"n": "Atrofia muscular espinal",
+"a": "neurologia",
+"r": 1,
+"s": [
+"ame",
+"sma"
+]
+},
+{
+"n": "Distrofia muscular de Duchenne",
+"a": "neurologia",
+"r": 1,
+"s": [
+"duchenne"
+]
+},
+{
+"n": "Miastenia gravis",
+"a": "neurologia",
+"r": 1,
+"s": [
+"miastenia gravis generalizada"
+]
+},
+{
+"n": "Enfermedad de Huntington",
+"a": "neurologia",
+"r": 1,
+"s": [
+"huntington"
+]
+},
+{
+"n": "Ataxia de Friedreich",
+"a": "neurologia",
+"r": 1
+},
+{
+"n": "Neuromielitis óptica",
+"a": "neurologia",
+"r": 1,
+"s": [
+"nmosd"
+]
+},
+{
+"n": "Polineuropatía desmielinizante inflamatoria crónica",
+"a": "neurologia",
+"r": 1,
+"s": [
+"pdic",
+"cidp"
+]
+},
+{
+"n": "Neuropatía periférica",
+"a": "neurologia"
+},
+{
+"n": "Narcolepsia",
+"a": "neurologia",
+"r": 1
+},
+{
+"n": "Depresión",
+"a": "psiquiatria",
+"s": [
+"trastorno depresivo mayor",
+"depresión resistente"
+]
+},
+{
+"n": "Esquizofrenia",
+"a": "psiquiatria"
+},
+{
+"n": "Trastorno bipolar",
+"a": "psiquiatria"
+},
+{
+"n": "Trastornos de ansiedad",
+"a": "psiquiatria",
+"s": [
+"ansiedad"
+]
+},
+{
+"n": "TDAH",
+"a": "psiquiatria",
+"s": [
+"trastorno por déficit de atención"
+]
+},
+{
+"n": "Trastorno del espectro autista",
+"a": "psiquiatria",
+"s": [
+"autismo"
+]
+},
+{
+"n": "Adicciones",
+"a": "psiquiatria",
+"s": [
+"trastorno por consumo de alcohol",
+"opioides"
+]
+},
+{
+"n": "Insomnio",
+"a": "psiquiatria"
+},
+{
+"n": "Trastorno de estrés postraumático",
+"a": "psiquiatria"
+},
+{
+"n": "EPOC",
+"a": "respiratorio",
+"s": [
+"enfermedad pulmonar obstructiva crónica"
+]
+},
+{
+"n": "Asma",
+"a": "respiratorio",
+"s": [
+"asma grave"
+]
+},
+{
+"n": "Fibrosis pulmonar idiopática",
+"a": "respiratorio",
+"r": 1,
+"s": [
+"fpi",
+"fibrosis pulmonar"
+]
+},
+{
+"n": "Fibrosis quística",
+"a": "respiratorio",
+"r": 1
+},
+{
+"n": "Bronquiectasias",
+"a": "respiratorio"
+},
+{
+"n": "Déficit de alfa-1 antitripsina",
+"a": "respiratorio",
+"r": 1
+},
+{
+"n": "Virus respiratorio sincitial",
+"a": "infecciosas",
+"s": [
+"vrs",
+"rsv"
+]
+},
+{
+"n": "Covid-19",
+"a": "infecciosas",
+"s": [
+"covid",
+"sars-cov-2"
+]
+},
+{
+"n": "Gripe",
+"a": "infecciosas",
+"s": [
+"influenza"
+]
+},
+{
+"n": "VIH",
+"a": "infecciosas",
+"s": [
+"sida"
+]
+},
+{
+"n": "Hepatitis B",
+"a": "infecciosas"
+},
+{
+"n": "Hepatitis C",
+"a": "infecciosas"
+},
+{
+"n": "Hepatitis D",
+"a": "infecciosas",
+"r": 1
+},
+{
+"n": "Tuberculosis",
+"a": "infecciosas"
+},
+{
+"n": "Infecciones bacterianas resistentes",
+"a": "infecciosas",
+"s": [
+"resistencia antimicrobiana",
+"superbacterias"
+]
+},
+{
+"n": "Infecciones fúngicas invasivas",
+"a": "infecciosas",
+"r": 1,
+"s": [
+"aspergilosis",
+"candidiasis invasiva"
+]
+},
+{
+"n": "Infección por citomegalovirus",
+"a": "infecciosas",
+"s": [
+"cmv"
+]
+},
+{
+"n": "Clostridioides difficile",
+"a": "infecciosas"
+},
+{
+"n": "Malaria",
+"a": "infecciosas",
+"s": [
+"paludismo"
+]
+},
+{
+"n": "Dengue",
+"a": "infecciosas"
+},
+{
+"n": "Enfermedad neumocócica",
+"a": "infecciosas",
+"s": [
+"neumococo"
+]
+},
+{
+"n": "Meningitis meningocócica",
+"a": "infecciosas",
+"s": [
+"meningococo"
+]
+},
+{
+"n": "Virus del papiloma humano",
+"a": "infecciosas",
+"s": [
+"vph"
+]
+},
+{
+"n": "Herpes zóster",
+"a": "infecciosas"
+},
+{
+"n": "Artritis reumatoide",
+"a": "reumatologia"
+},
+{
+"n": "Artritis psoriásica",
+"a": "reumatologia"
+},
+{
+"n": "Espondiloartritis axial",
+"a": "reumatologia",
+"s": [
+"espondilitis anquilosante"
+]
+},
+{
+"n": "Lupus eritematoso sistémico",
+"a": "reumatologia",
+"s": [
+"lupus",
+"nefritis lúpica"
+]
+},
+{
+"n": "Gota",
+"a": "reumatologia"
+},
+{
+"n": "Artritis idiopática juvenil",
+"a": "reumatologia",
+"r": 1
+},
+{
+"n": "Polimialgia reumática",
+"a": "reumatologia"
+},
+{
+"n": "Vasculitis",
+"a": "reumatologia",
+"r": 1,
+"s": [
+"vasculitis asociada a anca",
+"arteritis de células gigantes"
+]
+},
+{
+"n": "Esclerosis sistémica",
+"a": "reumatologia",
+"r": 1,
+"s": [
+"esclerodermia"
+]
+},
+{
+"n": "Síndrome de Sjögren",
+"a": "reumatologia"
+},
+{
+"n": "Artrosis",
+"a": "trauma",
+"s": [
+"osteoartritis"
+]
+},
+{
+"n": "Psoriasis",
+"a": "dermatologia",
+"s": [
+"psoriasis en placas"
+]
+},
+{
+"n": "Dermatitis atópica",
+"a": "dermatologia",
+"s": [
+"eccema"
+]
+},
+{
+"n": "Hidradenitis supurativa",
+"a": "dermatologia"
+},
+{
+"n": "Urticaria crónica",
+"a": "dermatologia",
+"s": [
+"urticaria crónica espontánea"
+]
+},
+{
+"n": "Vitíligo",
+"a": "dermatologia"
+},
+{
+"n": "Alopecia areata",
+"a": "dermatologia"
+},
+{
+"n": "Epidermólisis bullosa",
+"a": "dermatologia",
+"r": 1
+},
+{
+"n": "Acné",
+"a": "dermatologia"
+},
+{
+"n": "Prurigo nodular",
+"a": "dermatologia"
+},
+{
+"n": "Enfermedad de Crohn",
+"a": "digestivo",
+"s": [
+"crohn",
+"enfermedad inflamatoria intestinal"
+]
+},
+{
+"n": "Colitis ulcerosa",
+"a": "digestivo",
+"s": [
+"enfermedad inflamatoria intestinal"
+]
+},
+{
+"n": "Enfermedad celíaca",
+"a": "digestivo",
+"s": [
+"celiaquía"
+]
+},
+{
+"n": "Esofagitis eosinofílica",
+"a": "digestivo"
+},
+{
+"n": "Cirrosis hepática",
+"a": "digestivo",
+"s": [
+"cirrosis"
+]
+},
+{
+"n": "Colangitis biliar primaria",
+"a": "digestivo",
+"r": 1,
+"s": [
+"cbp"
+]
+},
+{
+"n": "Colangitis esclerosante primaria",
+"a": "digestivo",
+"r": 1
+},
+{
+"n": "Síndrome de intestino corto",
+"a": "digestivo",
+"r": 1
+},
+{
+"n": "Síndrome de intestino irritable",
+"a": "digestivo"
+},
+{
+"n": "Enfermedad renal crónica",
+"a": "nefrologia",
+"s": [
+"insuficiencia renal crónica"
+]
+},
+{
+"n": "Nefropatía por IgA",
+"a": "nefrologia",
+"r": 1,
+"s": [
+"nefropatía iga"
+]
+},
+{
+"n": "Glomerulonefritis",
+"a": "nefrologia",
+"r": 1,
+"s": [
+"glomeruloesclerosis focal y segmentaria"
+]
+},
+{
+"n": "Síndrome hemolítico urémico atípico",
+"a": "nefrologia",
+"r": 1,
+"s": [
+"shua"
+]
+},
+{
+"n": "Poliquistosis renal",
+"a": "nefrologia",
+"r": 1,
+"s": [
+"enfermedad renal poliquística"
+]
+},
+{
+"n": "Hiperpotasemia",
+"a": "nefrologia",
+"s": [
+"hiperkalemia"
+]
+},
+{
+"n": "Degeneración macular asociada a la edad",
+"a": "oftalmologia",
+"s": [
+"dmae"
+]
+},
+{
+"n": "Edema macular diabético",
+"a": "oftalmologia",
+"s": [
+"retinopatía diabética"
+]
+},
+{
+"n": "Glaucoma",
+"a": "oftalmologia"
+},
+{
+"n": "Retinosis pigmentaria",
+"a": "oftalmologia",
+"r": 1,
+"s": [
+"distrofias hereditarias de retina"
+]
+},
+{
+"n": "Uveítis",
+"a": "oftalmologia"
+},
+{
+"n": "Ojo seco",
+"a": "oftalmologia"
+},
+{
+"n": "Enfermedad ocular tiroidea",
+"a": "oftalmologia",
+"r": 1,
+"s": [
+"orbitopatía tiroidea"
+]
+},
+{
+"n": "Endometriosis",
+"a": "mujer"
+},
+{
+"n": "Síntomas de la menopausia",
+"a": "mujer",
+"s": [
+"menopausia",
+"sofocos"
+]
+},
+{
+"n": "Síndrome de ovario poliquístico",
+"a": "mujer"
+},
+{
+"n": "Infertilidad",
+"a": "mujer",
+"s": [
+"fertilidad"
+]
+},
+{
+"n": "Hiperplasia benigna de próstata",
+"a": "urologia"
+},
+{
+"n": "Vejiga hiperactiva",
+"a": "urologia",
+"s": [
+"incontinencia urinaria"
+]
+},
+{
+"n": "Disfunción eréctil",
+"a": "urologia"
+},
+{
+"n": "Dolor crónico",
+"a": "dolor"
+},
+{
+"n": "Dolor neuropático",
+"a": "dolor"
+},
+{
+"n": "Fibromialgia",
+"a": "dolor"
+},
+{
+"n": "Anafilaxia",
+"a": "alergologia"
+},
+{
+"n": "Alergia alimentaria",
+"a": "alergologia",
+"s": [
+"alergia al cacahuete"
+]
+},
+{
+"n": "Rinitis alérgica",
+"a": "alergologia"
+},
+{
+"n": "Angioedema hereditario",
+"a": "alergologia",
+"r": 1
+},
+{
+"n": "Inmunodeficiencias primarias",
+"a": "inmunologia",
+"r": 1
+},
+{
+"n": "Sepsis",
+"a": "intensiva",
+"s": [
+"shock séptico"
+]
+},
+{
+"n": "Enfermedad de Fabry",
+"a": "raras",
+"r": 1,
+"s": [
+"fabry"
+]
+},
+{
+"n": "Enfermedad de Gaucher",
+"a": "raras",
+"r": 1,
+"s": [
+"gaucher"
+]
+},
+{
+"n": "Enfermedad de Pompe",
+"a": "raras",
+"r": 1,
+"s": [
+"pompe"
+]
+},
+{
+"n": "Mucopolisacaridosis",
+"a": "raras",
+"r": 1,
+"s": [
+"mps",
+"síndrome de hunter",
+"síndrome de hurler"
+]
+},
+{
+"n": "Enfermedad de Niemann-Pick",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Leucodistrofia metacromática",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Adrenoleucodistrofia",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Síndrome de Prader-Willi",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Síndrome de Rett",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Síndrome X frágil",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Neurofibromatosis",
+"a": "raras",
+"r": 1,
+"s": [
+"neurofibromatosis tipo 1"
+]
+},
+{
+"n": "Esclerosis tuberosa",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Porfiria aguda hepática",
+"a": "raras",
+"r": 1,
+"s": [
+"porfiria"
+]
+},
+{
+"n": "Hipercolesterolemia familiar homocigota",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Síndrome de Alport",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Cistinosis",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Enfermedad de Wilson",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Hemocromatosis",
+"a": "raras"
+},
+{
+"n": "Osteogénesis imperfecta",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Fibrodisplasia osificante progresiva",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Síndrome de Marfan",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Enfermedad de Castleman",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Mastocitosis sistémica",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Hiperoxaluria primaria",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Acidemias orgánicas",
+"a": "raras",
+"r": 1,
+"s": [
+"acidemia propiónica",
+"acidemia metilmalónica"
+]
+},
+{
+"n": "Trastornos del ciclo de la urea",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Síndrome de Angelman",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Distrofia miotónica",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Enfermedad de Charcot-Marie-Tooth",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Atrofia óptica hereditaria de Leber",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Enfermedad de Stargardt",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Lipofuscinosis neuronal ceroidea",
+"a": "raras",
+"r": 1,
+"s": [
+"enfermedad de batten"
+]
+},
+{
+"n": "Síndrome de Dravet",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Enfermedad de Erdheim-Chester",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Histiocitosis de células de Langerhans",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Síndrome de Ehlers-Danlos",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Miopatías mitocondriales",
+"a": "raras",
+"r": 1,
+"s": [
+"enfermedad mitocondrial"
+]
+},
+{
+"n": "Deficiencia de lipasa ácida lisosomal",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Síndrome de quilomicronemia familiar",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Hipofosfatemia",
+"a": "raras",
+"r": 1
+},
+{
+"n": "Enfermedad de injerto contra huésped",
+"a": "hematologia",
+"r": 1,
+"s": [
+"eich"
+]
+},
+{
+"n": "Trasplante de órganos (rechazo)",
+"a": "nefrologia",
+"s": [
+"rechazo del trasplante"
+]
+}
+]
+}

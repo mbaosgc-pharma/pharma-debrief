@@ -50,7 +50,7 @@ jobs:
         run: |
           cp aviso.json payload.json && cat payload.json
           npm install --no-save --no-audit --no-fund web-push@3.6.7
-          node tools/send_push.js
+          node tools/send_push.js payload.json
           mkdir -p .avisado && date -u > .avisado/fecha
       - name: Recordar el aviso de hoy (como mucho uno al día)
         if: always() && hashFiles('.avisado/fecha') != ''

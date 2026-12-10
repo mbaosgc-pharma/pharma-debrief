@@ -28,10 +28,12 @@ jobs:
           TEXTO: ${{ inputs.texto }}
           COMMIT: ${{ github.event.head_commit.message }}
           PUSH_PERFIL: ${{ secrets.PUSH_PERFIL }}
-        run: python3 tools/notify_payload.py > payload.json && cat payload.json
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
+          REG_CLAVE: ${{ secrets.REG_CLAVE }}
+        run: python3 tools/notify_payload.py
       - name: Enviar al iPhone
         env:
           PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
         run: |
           npm install --no-save --no-audit --no-fund web-push@3.6.7
-          node tools/send_push.js
+          node tools/send_push.js envios.json

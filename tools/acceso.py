@@ -3,7 +3,7 @@
 para verlos dentro de la app), calendario de reuniones de la CIPM e IPT iniciados por la AEMPS.
 
 Lo ejecuta .github/workflows/acceso.yml. Escribe data/acceso.json; si encuentra documentos nuevos deja el aviso en
-acceso_push.json y, si no puede leer las fuentes dos veces seguidas, deja un aviso de problema en aviso.json.
+envios.json y, si no puede leer las fuentes dos veces seguidas, deja un aviso de problema en aviso.json.
 """
 import datetime, html, io, json, pathlib, re, sys, time, unicodedata, urllib.parse, urllib.request
 from zoneinfo import ZoneInfo
@@ -298,13 +298,14 @@ def main():
         print("ERROR", e)
 
     # avisos de documentos nuevos (solo si ya había una ficha anterior, para no avisar de todo la primera vez)
-    p = PF.cargar()
-    av = []
-    if pc.get("docs") and PF.quiere(p, "acceso"):
-        viejos = {d["url"] for d in pc["docs"]}
-        for d in res["cipm"].get("docs", []):
-            if d["url"] in viejos:
-                continue
+    nuevos_docs = [d for d in res["cipm"].get("docs", []) if pc.get("docs") and d["url"] not in {x["url"] for x in pc["docs"]}]
+    nuevos_ipt = [x for x in res["ipt"].get("iniciados", []) if prev.get("ipt", {}).get("iniciados") and x["url"] not in {y["url"] for y in prev["ipt"]["iniciados"]}]
+
+    def avisos(p, owner):
+        if not PF.quiere(p, "acceso"):
+            return []
+        av = []
+        for d in nuevos_docs:
             if d["tipo"] == "nota":
                 ns = d.get("nuevos", []) + d.get("indicaciones", [])
                 mios = [x["nombre"] for x in ns if p and (PF.interes({"titulo": x["nombre"], "indicacion": x["indicacion"], "keywords": [x["principio"]]}, p) != ([], [], []))]
@@ -316,16 +317,15 @@ def main():
                     cuerpo += ": " + ", ".join(x["nombre"] for x in ns[:5])
                 av.append({"title": "CIPM · nueva nota informativa", "body": cuerpo[:180], "url": APP + "#acceso", "tag": "pd-acceso"})
             else:
-                av.append({"title": f"CIPM · publicados los {d['titulo']}", "body": "Ábrelos en Acceso al mercado para ver el PDF dentro de la app.", "url": APP + "#acceso", "tag": "pd-acceso"})
-    if prev.get("ipt", {}).get("iniciados") and PF.quiere(p, "acceso"):
-        viejos = {x["url"] for x in prev["ipt"]["iniciados"]}
-        for x in res["ipt"].get("iniciados", []):
-            if x["url"] not in viejos:
-                meds = [re.split(r"[(\-–:]", s)[0].strip() for s in x.get("nuevos", [])][:5]
-                av.append({"title": "AEMPS · nuevos IPT iniciados", "body": (f"Tras el CHMP de {x.get('chmp', '')}: " + ", ".join(meds))[:180] if meds else x["titulo"][:180],
-                           "url": APP + "#acceso", "tag": "pd-acceso"})
-    if av:
-        (root / "acceso_push.json").write_text(json.dumps(av[:3], ensure_ascii=False), encoding="utf-8")
+                av.append({"title": f"CIPM · publicados los {d['titulo']}", "body": "Ábrelos en Market Access España para ver el PDF dentro de la app.", "url": APP + "#acceso", "tag": "pd-acceso"})
+        for x in nuevos_ipt:
+            meds = [re.split(r"[(\-–:]", s)[0].strip() for s in x.get("nuevos", [])][:5]
+            av.append({"title": "AEMPS · nuevos IPT iniciados", "body": (f"Tras el CHMP de {x.get('chmp', '')}: " + ", ".join(meds))[:180] if meds else x["titulo"][:180],
+                       "url": APP + "#acceso", "tag": "pd-acceso"})
+        return av[:3]
+
+    if nuevos_docs or nuevos_ipt:
+        PF.escribir(avisos)
     if errores and res["fallos"] >= 2:
         (root / "aviso.json").write_text(json.dumps({"title": "Pharma Debrief · problema: Acceso al mercado", "body": ("No se pudo actualizar: " + "; ".join(errores))[:180],
                                                      "url": APP + "#acceso"}, ensure_ascii=False), encoding="utf-8")
