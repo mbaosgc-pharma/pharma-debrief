@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "acuerdos": [
   {
    "fecha": "2026-12-01",
@@ -158,6 +158,31 @@
    "confirmacion": "confirmado",
    "alerta": false,
    "cierre": true
+  },
+  {
+   "fecha": "2026-12-09",
+   "tipo": "Licencia",
+   "comprador": "Sobi",
+   "objetivo": "Suzhou Ribo Life Science",
+   "titulo": "Sobi licencia hasta seis programas de ARNi de la china Suzhou Ribo por hasta 4.400 M$",
+   "importe": "100 M$ por adelantado + opciones e hitos, hasta 4.400 M$",
+   "valor_musd": 4400,
+   "area": "Enfermedades raras (ARNi)",
+   "puntos": [
+    "Derechos sobre hasta seis programas, entre ellos nefrología y trastornos de la coagulación",
+    "Sobi elige cada programa tras hitos tempranos; Ribo financia el desarrollo hasta entonces",
+    "Ribo conserva China para dos activos cardiometabólicos, como SR122 en lípidos"
+   ],
+   "keywords": [
+    "Sobi",
+    "Suzhou Ribo",
+    "ARNi",
+    "China",
+    "Licencias"
+   ],
+   "url": "https://finance.yahoo.com/healthcare/articles/chinas-suzhou-ribo-signs-4-233818740.html",
+   "confirmacion": "confirmado",
+   "alerta": false
   }
  ]
 }

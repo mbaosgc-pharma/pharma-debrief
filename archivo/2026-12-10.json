@@ -1,0 +1,1713 @@
+{
+ "fecha": "2026-12-10",
+ "etiqueta": "Jueves 10 de diciembre de 2026",
+ "tipo": "Edición diaria",
+ "actualizado": "06:29",
+ "resumen": [
+  {
+   "t": "Sobi licencia hasta seis programas de ARNi de la china Suzhou Ribo por 100 M$ por adelantado y hasta 4.400 M$ en total",
+   "url": "https://finance.yahoo.com/healthcare/articles/chinas-suzhou-ribo-signs-4-233818740.html",
+   "alerta": true
+  },
+  {
+   "t": "Dianthus gana en fase 2 en neuropatía motora multifocal: 1 de 31 pacientes empeora con claseprubart frente a 9 de 15 con placebo; la acción sube un 21 %",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001690585/000169058526000051/dnth-ex99_2.htm"
+  },
+  {
+   "t": "España, ante el reto de los ensayos clínicos: la reforma europea recorta la evaluación a 75 días, pero la industria señala a los hospitales como el verdadero cuello de botella",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261209/espana-se-juega-en-sus-lentos-hospitales-la-hegemonia-ensayos-clinicos-frente-gigantes-como-eeuu-china/367416_0.html"
+  },
+  {
+   "t": "Hoy, IPC de noviembre en EE. UU. (14:30 h), primer dato tras la subida de la Fed; mañana vence la financiación del Gobierno federal",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+  },
+  {
+   "t": "Novo Nordisk lanza la Wegovy oral en Dinamarca el 21 de diciembre y en Suecia el 24, al mismo precio que la inyección",
+   "url": "https://investing.com/news/stock-market-news/novo-nordisk-to-launch-wegovy-pill-in-denmark-on-dec-21-93CH-5070067"
+  }
+ ],
+ "cifras": [
+  {
+   "v": "4.400",
+   "u": "M$",
+   "t": "Valor máximo del acuerdo de Sobi con Suzhou Ribo (100 M$ por adelantado)"
+  },
+  {
+   "v": "75",
+   "u": "días",
+   "t": "Plazo legal máximo de evaluación de ensayos clínicos con la reforma europea (106 hoy)"
+  },
+  {
+   "v": "200",
+   "u": "M$",
+   "t": "Precio medio de un bono de revisión prioritaria (PRV) de la FDA en 2026 (160 M$ en 2025)"
+  },
+  {
+   "v": "254.213",
+   "u": "$",
+   "t": "Precio mediano de lanzamiento de un fármaco nuevo en EE. UU. en 2020–2025 (38.857 $ en 2008–2013)"
+  }
+ ],
+ "actualidad": [
+  {
+   "id": "n1",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "titulo": "España se juega en sus 'lentos' hospitales el liderazgo en ensayos clínicos frente a EE. UU. y China",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-09",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261209/espana-se-juega-en-sus-lentos-hospitales-la-hegemonia-ensayos-clinicos-frente-gigantes-como-eeuu-china/367416_0.html",
+   "puntos": [
+    "La reforma europea (Ley de Biotecnología) baja el plazo máximo de evaluación regulatoria y ética de 106 a 75 días",
+    "Sin aclaraciones, la decisión podría llegar en unos 47 días",
+    "EFPIA: activar un centro cuesta 294–339 días en la UE, frente a 168–276 en EE. UU. y 126–291 en China",
+    "Dos grandes farmacéuticas apuntan a la puesta en marcha en los hospitales como el verdadero freno"
+   ],
+   "porque": "Acortar la activación de centros decide si España mantiene su peso en la asignación global de ensayos.",
+   "keywords": [
+    "Ensayos clínicos",
+    "EFPIA",
+    "Reforma farmacéutica europea",
+    "Hospitales",
+    "Ley de Biotecnología"
+   ]
+  },
+  {
+   "id": "n2",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [
+    "inmunologia",
+    "oncologia"
+   ],
+   "titulo": "Regeneron refuerza su presencia en España con más de 55 ensayos clínicos",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-10",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261210/regeneron-refuerza-su-presencia-en-espana-con-mas-de-ensayos-clinicos-significa-poner-la-ciencia-directamente-manos-los-pacientes/363021_0.html",
+   "puntos": [
+    "Más de 55 ensayos activos y cerca de un millar de pacientes participantes",
+    "Oficinas propias en Madrid desde el 22 de octubre; en España desde 2021",
+    "Unos 90 profesionales, con el objetivo de llegar a 100 antes de fin de año",
+    "Invierte el 40 % de sus ingresos globales en I+D"
+   ],
+   "keywords": [
+    "Regeneron",
+    "Ensayos clínicos",
+    "Inversión en España",
+    "Empleo"
+   ]
+  },
+  {
+   "id": "n3",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "areas": [
+    "oncologia"
+   ],
+   "tema": "acceso",
+   "titulo": "La cirugía oncológica sitúa a España en cabeza de la OCDE, pero la de cadera empaña los resultados",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-10",
+   "url": "https://www.redaccionmedica.com/politica/internacional/20261210/la-cirugia-oncologica-encumbra-espana-ante-la-ocde-pero-de-cadera-empana-resultados/367942_0.html",
+   "puntos": [
+    "Informe OCDE 'Strategic Hospital Planning for High Value Health Systems'",
+    "Solo el 54 % de los mayores de 65 con fractura de cadera se opera en 48 horas (media: 79 %)",
+    "Los hospitales absorben el 46 % del gasto sanitario (OCDE: 39 %); 2,8 camas por 1.000 habitantes (4,2)",
+    "Cataluña redujo de 51 a 32 los hospitales de cirugía de recto: un tercio menos de mortalidad en dos años"
+   ],
+   "keywords": [
+    "OCDE",
+    "Hospitales",
+    "Cirugía oncológica",
+    "Gasto sanitario",
+    "Cataluña"
+   ]
+  },
+  {
+   "id": "n4",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "titulo": "El recurso de Vox sobre el voto CERA deja en el aire la acreditación de los nuevos diputados",
+   "medio": "Gaceta Médica",
+   "fecha": "2026-12-09",
+   "url": "https://gacetamedica.com/politica/parlamentarios-sanitarios-recursos-electorales-jec/",
+   "puntos": [
+    "Las juntas provinciales suspenden la entrega de credenciales; la Junta Electoral Central se reúne el viernes 11",
+    "La constitución de las Cortes sigue prevista el 23 de diciembre",
+    "Sánchez y Feijóo se reúnen el lunes 14 en Moncloa para el traspaso de poderes",
+    "Mónica García sigue en funciones en Sanidad"
+   ],
+   "porque": "Retrasa el arranque del nuevo Gobierno y de la agenda de precio, financiación y Ley de los Medicamentos.",
+   "keywords": [
+    "Nuevo Gobierno",
+    "Ministerio de Sanidad",
+    "Elecciones generales",
+    "Cortes Generales"
+   ]
+  },
+  {
+   "id": "n5",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "titulo": "1.512 farmacéuticos optarán a las 377 plazas de la FSE 2026-2027",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-09",
+   "url": "https://diariofarma.com/2026/12/09/1-512-farmaceuticos-optaran-a-las-377-plazas-en-la-fse-2026-2027",
+   "puntos": [
+    "1.526 solicitudes y 14 excluidos; el 78,44 % de los admitidos son mujeres",
+    "Toda la convocatoria: 42.573 admitidos para 12.850 plazas (+3,9 %)",
+    "Examen el sábado 23 de enero de 2027 en 26 localidades"
+   ],
+   "keywords": [
+    "FSE",
+    "Farmacia hospitalaria",
+    "Formación sanitaria especializada",
+    "Ministerio de Sanidad"
+   ]
+  },
+  {
+   "id": "n6",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "titulo": "La mitad de los envases de medicamentos en España incorpora ya mejoras medioambientales",
+   "medio": "ConSalud",
+   "fecha": "2026-12-09",
+   "url": "https://www.consalud.es/industria/farmaceutica/la-mitad-de-los-envases-de-medicamentos-en-espana-incorpora-ya-mejoras-medioambientales.html",
+   "puntos": [
+    "Datos de SIGRE: el ecodiseño reduce 488 toneladas al año el peso de los envases",
+    "3.842 iniciativas de prevención entre 2003 y 2025, en más de 921 millones de envases",
+    "Las mejoras cualitativas crecen un 45,1 % desde 2021"
+   ],
+   "keywords": [
+    "SIGRE",
+    "Sostenibilidad",
+    "Envases",
+    "Economía circular"
+   ]
+  },
+  {
+   "id": "n7",
+   "ambito": "ccaa",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "titulo": "El Sergas activa su plan de invierno: 14,6 M€ en vacunas y 70 farmacias centinela",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-09",
+   "url": "https://www.redaccionmedica.com/autonomias/galicia/20261209/el-sergas-activa-su-plan-de-invierno-la-vigilancia-gripe-las-farmacias-centinela/367952_0.html",
+   "puntos": [
+    "11,78 M€ para vacunas de la gripe y 2,88 M€ para el anticuerpo monoclonal frente al VRS",
+    "779.667 personas vacunadas de la gripe; casi el 100 % de los niños, inmunizados frente al VRS",
+    "70 farmacias centinela informan cada semana de la dispensación de antigripales y test de antígenos",
+    "La bronquiolitis crece un 14 % en una semana"
+   ],
+   "keywords": [
+    "Galicia",
+    "Sergas",
+    "Vacunas",
+    "VRS",
+    "Gripe",
+    "Farmacia comunitaria"
+   ]
+  },
+  {
+   "id": "n8",
+   "ambito": "ccaa",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "titulo": "La Comunidad Valenciana rehará su red de comités de ética de la investigación por la irrupción de la IA",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-09",
+   "url": "https://www.redaccionmedica.com/autonomias/comunitat-valenciana/20261209/la-sanidad-valenciana-adaptara-su-red-de-etica-en-investigacion-por-la-irrupcion-ia/367956_0.html",
+   "puntos": [
+    "Consulta pública previa en el DOGV (15 días) sobre un decreto de la Red Valenciana de Órganos de Evaluación Ética",
+    "Sustituiría la Instrucción 7/2019 por un marco reglamentario más estable",
+    "Responde al Espacio Europeo de Datos de Salud, el Reglamento de IA y la normativa de productos sanitarios"
+   ],
+   "porque": "Afecta a los plazos y requisitos de los ensayos y estudios que los laboratorios promueven en la región.",
+   "keywords": [
+    "Comunidad Valenciana",
+    "Comités de ética",
+    "Ensayos clínicos",
+    "Inteligencia artificial",
+    "EEDS"
+   ]
+  },
+  {
+   "id": "n9",
+   "ambito": "ccaa",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "titulo": "Vacunación infantil frente a la gripe: la protección depende del código postal",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-10",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261210/vacunacion-infantil-frente-la-gripe-que-un-nino-este-protegido-no-depende-de-su-codigo-postal/367162_0.html",
+   "puntos": [
+    "Cobertura de 1 a 4 años en 2025-2026: 52,4 % (45,5 % la temporada anterior); objetivo, 60 %",
+    "Galicia roza el 71 %, Andalucía el 64,6 % y Asturias el 62,6 %",
+    "Edades financiadas dispares: Madrid hasta 7 años, Asturias y La Rioja hasta 13, Melilla hasta 17",
+    "La AEP pide vacunación sistemática de 6 meses a 17 años"
+   ],
+   "keywords": [
+    "Gripe",
+    "Vacunas",
+    "Pediatría",
+    "Equidad territorial",
+    "AEP"
+   ]
+  },
+  {
+   "id": "n10",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "titulo": "Calendario de la nueva legislación farmacéutica europea: qué cambia desde el 23 de diciembre y qué llega en 2028",
+   "medio": "El Global",
+   "fecha": "2026-12-09",
+   "url": "https://elglobalfarma.com/politica/calendario-aplicacion-legislacion-farmaceutica-europea-diciembre-2028/",
+   "puntos": [
+    "Reglamento (UE) 2026/2648 y Directiva (UE) 2026/2649: entran en vigor el 23 de diciembre; aplicación general en diciembre de 2028",
+    "La evaluación de nuevos medicamentos pasa de 210 a 180 días; los comités de la EMA, de cinco a dos (CHMP y PRAC)",
+    "Consulta sobre el bono transferible de exclusividad de datos hasta el 31 de enero de 2027"
+   ],
+   "enlaces": [
+    {
+     "t": "Pharmavibes: aplicación anticipada de sandboxes, bonos y medidas de suministro",
+     "url": "https://www.pharmavibes.co.uk/2026/12/09/new-eu-pharmaceutical-legislation-adopted/"
+    }
+   ],
+   "keywords": [
+    "Reforma farmacéutica europea",
+    "EMA",
+    "Exclusividad de datos",
+    "Antimicrobianos",
+    "Regulación UE"
+   ]
+  },
+  {
+   "id": "n11",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "areas": [
+    "obesidad"
+   ],
+   "titulo": "Novo Nordisk lanzará la Wegovy oral en Dinamarca el 21 de diciembre y en Suecia el 24",
+   "medio": "Investing.com",
+   "fecha": "2026-12-07",
+   "url": "https://investing.com/news/stock-market-news/novo-nordisk-to-launch-wegovy-pill-in-denmark-on-dec-21-93CH-5070067",
+   "puntos": [
+    "Envase inicial de 30 comprimidos de 1,5 mg: 1.374 coronas danesas (unos 201 $)",
+    "Mismo precio que la Wegovy inyectable, según Novo",
+    "Dosis de 4, 9 y 25 mg previstas para 2027; en EE. UU. se lanzó en enero de 2026"
+   ],
+   "porque": "Novo lleva su GLP-1 oral a los países nórdicos en plena pugna con Lilly.",
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Novo Nordisk",
+    "Wegovy",
+    "Semaglutida oral",
+    "Obesidad",
+    "Dinamarca"
+   ]
+  },
+  {
+   "id": "n12",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "seguridad",
+   "titulo": "Problemas de suministro: la EMA abre una ficha de desabastecimiento de Xenpozyme (olipudasa alfa)",
+   "medio": "EMA",
+   "fecha": "2026-12-07",
+   "url": "https://www.ema.europa.eu/en/medicines/human/shortages/xenpozyme",
+   "puntos": [
+    "Terapia enzimática de Sanofi para el déficit de esfingomielinasa ácida (enfermedad de Niemann-Pick A/B)",
+    "La EMA la incluye en su lista de desabastecimientos el 7 de diciembre",
+    "Sin novedades de la AEMPS sobre alertas o retiradas desde el 2 de diciembre"
+   ],
+   "keywords": [
+    "EMA",
+    "Problemas de suministro",
+    "Sanofi",
+    "Xenpozyme",
+    "Enfermedades raras"
+   ]
+  },
+  {
+   "id": "n13",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "titulo": "La presión de los vencimientos de patentes dispara el precio de los bonos de revisión prioritaria por encima de 200 M$",
+   "medio": "BioSpace",
+   "fecha": "2026-12-09",
+   "url": "https://www.biospace.com/business/pharma-patent-pressures-push-prv-prices-past-200m",
+   "puntos": [
+    "Al menos 13 bonos vendidos en 2026, a una media de unos 200 M$ (160 M$ en 2025)",
+    "Máximo: 210 M$ por el de Ultragenyx (Genglycos); mínimo: 180 M$ (Rocket, Kresladi)",
+    "Un estudio valora en más de 3.000 M$ el bono que Lilly usó para Mounjaro (pagó unos 80 M$ en 2018)"
+   ],
+   "porque": "Los bonos se convierten en un activo valioso para las biotech de enfermedades raras y pediátricas.",
+   "keywords": [
+    "FDA",
+    "Bono de revisión prioritaria",
+    "PRV",
+    "Patent cliff",
+    "Enfermedades raras"
+   ]
+  },
+  {
+   "id": "n14",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "titulo": "BMS y Pfizer se juegan su pipeline ante la erosión de Eliquis",
+   "medio": "BioSpace",
+   "fecha": "2026-12-09",
+   "url": "https://www.biospace.com/business/bms-and-pfizer-face-high-stakes-pipeline-tests-as-eliquis-sales-erosion-looms",
+   "puntos": [
+    "Eliquis vendió 14.400 M$ en 2025; GlobalData prevé una caída del 53 % en 2028 tras perder la exclusividad en EE. UU.",
+    "BMS presentará antes de fin de año la fase 3 de milvexian en prevención secundaria del ictus; la de fibrilación auricular, a inicios de 2027",
+    "Pfizer dispone de unos 6.000 M$ para compras"
+   ],
+   "porque": "Milvexian es la gran apuesta para sustituir los ingresos de Eliquis.",
+   "keywords": [
+    "Bristol Myers Squibb",
+    "Pfizer",
+    "Eliquis",
+    "Milvexian",
+    "Patent cliff"
+   ]
+  },
+  {
+   "id": "n15",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "titulo": "La SEC abre una nueva vía para las compras de biotech: el 'CVR spin'",
+   "medio": "BioSpace",
+   "fecha": "2026-12-09",
+   "url": "https://www.biospace.com/business/sec-ruling-gives-biopharma-dealmakers-a-new-play-the-cvr-spin",
+   "puntos": [
+    "Carta de no acción de la SEC del 2 de diciembre, solicitada por Gibson Dunn",
+    "El comprador adquiere la biotech y traspasa los activos que no quiere a un fideicomiso de derechos de valor contingente (CVR)",
+    "El registro puede aplazarse hasta tres años; precedentes de XOMA Royalty y Ligand"
+   ],
+   "porque": "Facilita compras parciales de biotech con caja y activos que el comprador no quiere.",
+   "keywords": [
+    "SEC",
+    "CVR",
+    "M&A",
+    "Biotech"
+   ]
+  },
+  {
+   "id": "n16",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "areas": [
+    "oncologia"
+   ],
+   "titulo": "Los precios de lanzamiento de los nuevos fármacos se multiplican por seis en EE. UU. en 15 años",
+   "medio": "NPR (vía KPBS)",
+   "fecha": "2026-12-09",
+   "url": "https://kpbs.org/news/health/2026/12/09/as-drug-prices-spiral-higher-patients-face-sobering-choices",
+   "puntos": [
+    "JAMA: precio mediano de lanzamiento de 38.857 $ (2008–2013) a 254.213 $ (2020–2025)",
+    "Rasonque (Revolution Medicines, cáncer de páncreas), aprobado en agosto: 478.000 $ al año por unos 6,5 meses más de supervivencia mediana",
+    "ICER: Gleevec costaba unos 50.000 $ actuales en 2001, la décima parte"
+   ],
+   "porque": "Alimenta la presión política sobre los precios de lanzamiento, el próximo frente tras el MFN.",
+   "keywords": [
+    "Precios",
+    "EE. UU.",
+    "Revolution Medicines",
+    "ICER",
+    "Market Access"
+   ]
+  },
+  {
+   "id": "n17",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [
+    "obesidad"
+   ],
+   "titulo": "MBX Biosciences aprovecha el rally de sus datos en obesidad para captar 400 M$",
+   "medio": "MBX Biosciences",
+   "fecha": "2026-12-09",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418731/0/en/mbx-biosciences-announces-proposed-public-offering-of-400-million-of-common-stock.html",
+   "puntos": [
+    "Oferta de acciones de 400 M$, con opción de 60 M$ más para las aseguradoras",
+    "Lidera Morgan Stanley, J.P. Morgan, TD Cowen, Guggenheim y LifeSci Capital",
+    "La acción cerró el miércoles con una subida del 64 % tras los datos de MBX 4291 a 12 semanas"
+   ],
+   "confirmacion": "confirmado",
+   "keywords": [
+    "MBX Biosciences",
+    "MBX 4291",
+    "Obesidad",
+    "Ampliación de capital"
+   ]
+  },
+  {
+   "id": "n18",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "titulo": "CervoMed publica hoy los datos de neflamapimod en ictus y prepara una fase 2b/3 en demencia con cuerpos de Lewy",
+   "medio": "CervoMed",
+   "fecha": "2026-12-09",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418718/0/en/cervomed-announces-2027-strategic-priorities-and-anticipated-milestones.html",
+   "puntos": [
+    "Fase 2a RESTORE (45 pacientes con ictus isquémico agudo): resultados antes de la apertura del jueves 10",
+    "Fase 2b/3 en demencia con cuerpos de Lewy (~180 pacientes, 24 semanas, CDR-SB) desde el T2 2027, sujeta a financiación",
+    "La nota incluye advertencias sobre su capacidad de seguir operando"
+   ],
+   "keywords": [
+    "CervoMed",
+    "Neflamapimod",
+    "Ictus",
+    "Demencia con cuerpos de Lewy",
+    "Neurología"
+   ]
+  }
+ ],
+ "pildora": {
+  "numero": 6,
+  "tema": "Marcas e importación paralela",
+  "ambito": "europeo",
+  "pregunta": "¿Puede un importador paralelo reenvasar mi medicamento con mi marca, o usarla para vender un genérico equivalente?",
+  "bloques": [
+   {
+    "t": "El caso",
+    "x": "Un importador compró un medicamento en la República Checa para venderlo en España, sustituyó el embalaje exterior por uno propio y colocó en él la marca del titular sin autorización. En un segundo asunto, pretendía comprar en otros países de la UE genéricos con la misma composición que un medicamento de marca español, copiar el embalaje de este y usar su marca."
+   },
+   {
+    "t": "Qué dice el tribunal",
+    "x": "El Tribunal de Instancia de Alicante, como Tribunal de Marcas de la UE, estimó íntegramente la demanda (Sentencia 63/2026, de 18 de mayo): el importador no probó obstáculos reales que obligaran a reenvasar, y las preferencias comerciales no bastan. En el Auto 164/2026, de 8 de abril, prohibió cautelarmente usar la marca ajena para vender los genéricos: no hay agotamiento si el titular no puso esos productos en el mercado del EEE."
+   },
+   {
+    "t": "La regla",
+    "x": "Siguiendo al TJUE (Bristol-Myers Squibb, Pharmacia & Upjohn, Boehringer y las sentencias de 2022 de Novartis, Bayer, Merck e Impexeco), el reetiquetado es la solución preferente y el reenvasado, una excepción que exige necesidad objetiva para acceder al mercado. No se presume que los pacientes rechacen un envase reetiquetado."
+   },
+   {
+    "t": "Para la industria",
+    "x": "El titular puede pedir medidas cautelares frente al reenvasado innecesario y frente a quien use su marca para vender un producto equivalente que no comercializó; en infracciones de derechos exclusivos el peligro por la demora se presume. El importador debe documentar, caso por caso, el obstáculo concreto que le obliga a reenvasar."
+   },
+   {
+    "t": "Concepto clave: agotamiento del derecho de marca",
+    "x": "Cuando el titular, o un tercero con su consentimiento, pone un producto en el mercado del Espacio Económico Europeo, ya no puede impedir su reventa. Solo puede oponerse si el producto se altera, por ejemplo con un reenvasado no imprescindible, o si nunca lo comercializó él."
+   },
+   {
+    "t": "Glosario",
+    "x": "Importación paralela: comprar un medicamento autorizado en un Estado miembro y venderlo en otro sin el distribuidor local del titular. Reetiquetado: añadir o cambiar etiquetas conservando el envase original. Reenvasado: sustituir el embalaje, reutilizando la marca. Periculum in mora: riesgo de que la duración del pleito haga ineficaz la protección; justifica las cautelares."
+   }
+  ],
+  "regla": "Reetiquetar sí, reenvasar solo si es objetivamente necesario; y nunca usar la marca ajena en un producto que su titular no comercializó.",
+  "fuente": "Faus Moliner, \"Límites al incorrecto uso de marcas ajenas en la importación paralela de medicamentos\", cápsula nº 275, 22 jul 2026",
+  "url": "https://faus-moliner.com/limites-al-incorrecto-uso-de-marcas-ajenas-en-la-importacion-paralela-de-medicamentos/",
+  "publicadas": [
+   "1. Transparencia y sanciones (STS 1198/2026).",
+   "2. IA en la publicidad de medicamentos (art. 50.4 del Reglamento de IA).",
+   "3. Respuestas vinculantes en licitaciones (Resolución 399/2026 del Tribunal Català de Contractes del Sector Públic).",
+   "4. Continuidad forzosa y revisión de precios (STS 573/2026).",
+   "5. Publicidad comparativa y estudios observacionales (Jurado de Autocontrol, Wegovy frente a tirzepatida).",
+   "6. Marcas e importación paralela (Sentencia 63/2026 del Tribunal de Marcas de la UE de Alicante)."
+  ]
+ },
+ "aprobaciones": [],
+ "mercados": {
+  "resumen": "Sesión del miércoles 9, el día de la subida de la Fed. Mejor: Novo Nordisk (+1,89 %). Peor: Moderna (−2,46 %). Ningún valor del panel se mueve más de un ±5 %. Wall Street llegó a caer un 1,4 % tras la Fed y cerró casi plano; fuera del panel, MBX Biosciences (+64 %) y Dianthus (+21 %) se disparan por sus datos clínicos. Hoy, IPC de noviembre en EE. UU.",
+  "sesion_us": "2026-12-09",
+  "sesion_eu": "2026-12-09",
+  "nota": "Cotizaciones con retraso (Yahoo Finance), cierre del 9 de diciembre. La app las actualiza durante la sesión.",
+  "pharma": [
+   {
+    "nombre": "Eli Lilly",
+    "ticker": "LLY",
+    "logo": "lilly",
+    "producto": "Obesidad y diabetes",
+    "fecha": "2026-12-09",
+    "apertura": 1415.0,
+    "cierre": 1407.69,
+    "prev": 1424.1,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 1429.0,
+    "min": 1405.71,
+    "serie": [
+     1390.95,
+     1424.07,
+     1428.54,
+     1424.1,
+     1407.69
+    ],
+    "var": -1.15
+   },
+   {
+    "nombre": "Johnson & Johnson",
+    "ticker": "JNJ",
+    "logo": "jnj",
+    "producto": "Oncología e inmunología",
+    "fecha": "2026-12-09",
+    "apertura": 267.27,
+    "cierre": 266.58,
+    "prev": 267.84,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 268.1,
+    "min": 263.12,
+    "serie": [
+     264.38,
+     268.29,
+     267.91,
+     267.84,
+     266.58
+    ],
+    "var": -0.47
+   },
+   {
+    "nombre": "AbbVie",
+    "ticker": "ABBV",
+    "logo": "abbvie",
+    "producto": "Skyrizi, Rinvoq",
+    "fecha": "2026-12-09",
+    "apertura": 289.25,
+    "cierre": 291.54,
+    "prev": 290.91,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 292.08,
+    "min": 287.27,
+    "serie": [
+     285.6,
+     289.55,
+     289.37,
+     290.91,
+     291.54
+    ],
+    "var": 0.22
+   },
+   {
+    "nombre": "Roche",
+    "ticker": "ROP",
+    "logo": "roche",
+    "producto": "Oncología y diagnóstico",
+    "bolsa": "SIX Swiss",
+    "fecha": "2026-12-09",
+    "apertura": 406.3,
+    "cierre": 406.4,
+    "prev": 407.3,
+    "moneda": "CHF",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 410.0,
+    "min": 406.1,
+    "serie": [
+     410.0,
+     409.5,
+     406.5,
+     407.3,
+     406.4
+    ],
+    "var": -0.22
+   },
+   {
+    "nombre": "Merck & Co.",
+    "ticker": "MRK",
+    "logo": "merck",
+    "producto": "Keytruda",
+    "fecha": "2026-12-09",
+    "apertura": 143.09,
+    "cierre": 141.91,
+    "prev": 143.85,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 144.07,
+    "min": 141.54,
+    "serie": [
+     142.75,
+     144.56,
+     143.05,
+     143.85,
+     141.91
+    ],
+    "var": -1.35
+   },
+   {
+    "nombre": "AstraZeneca",
+    "ticker": "AZN",
+    "logo": "astrazeneca",
+    "producto": "Oncología, ADC",
+    "fecha": "2026-12-09",
+    "apertura": 189.24,
+    "cierre": 188.46,
+    "prev": 188.16,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 189.93,
+    "min": 187.28,
+    "serie": [
+     186.27,
+     189.13,
+     189.3,
+     188.16,
+     188.46
+    ],
+    "var": 0.16
+   },
+   {
+    "nombre": "Novartis",
+    "ticker": "NVS",
+    "logo": "novartis",
+    "producto": "Radioligandos",
+    "fecha": "2026-12-09",
+    "apertura": 156.23,
+    "cierre": 156.54,
+    "prev": 156.25,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 157.04,
+    "min": 155.47,
+    "serie": [
+     154.13,
+     156.41,
+     157.03,
+     156.25,
+     156.54
+    ],
+    "var": 0.19
+   },
+   {
+    "nombre": "Novo Nordisk",
+    "ticker": "NVO",
+    "logo": "novo",
+    "producto": "Semaglutida, CagriSema",
+    "fecha": "2026-12-09",
+    "apertura": 41.04,
+    "cierre": 41.51,
+    "prev": 40.74,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 41.63,
+    "min": 40.92,
+    "serie": [
+     41.58,
+     41.23,
+     40.91,
+     40.74,
+     41.51
+    ],
+    "var": 1.89
+   },
+   {
+    "nombre": "Pfizer",
+    "ticker": "PFE",
+    "logo": "pfizer",
+    "producto": "Oncología, vacunas",
+    "fecha": "2026-12-09",
+    "apertura": 28.65,
+    "cierre": 28.37,
+    "prev": 28.73,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 28.81,
+    "min": 28.22,
+    "serie": [
+     28.32,
+     28.86,
+     28.92,
+     28.73,
+     28.37
+    ],
+    "var": -1.25
+   },
+   {
+    "nombre": "Sanofi",
+    "ticker": "SNY",
+    "logo": "sanofi",
+    "producto": "Dupixent",
+    "fecha": "2026-12-09",
+    "apertura": 53.61,
+    "cierre": 53.97,
+    "prev": 53.72,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 54.19,
+    "min": 53.42,
+    "serie": [
+     54.12,
+     53.77,
+     53.92,
+     53.72,
+     53.97
+    ],
+    "var": 0.47
+   }
+  ],
+  "biotech": [
+   {
+    "nombre": "Amgen",
+    "ticker": "AMGN",
+    "logo": "amgen",
+    "producto": "MariTide (obesidad)",
+    "fecha": "2026-12-09",
+    "apertura": 481.08,
+    "cierre": 481.92,
+    "prev": 481.12,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 487.24,
+    "min": 477.0,
+    "serie": [
+     477.52,
+     485.35,
+     481.26,
+     481.12,
+     481.92
+    ],
+    "var": 0.17
+   },
+   {
+    "nombre": "Gilead",
+    "ticker": "GILD",
+    "logo": "gilead",
+    "producto": "Lenacapavir, anito-cel",
+    "fecha": "2026-12-09",
+    "apertura": 170.96,
+    "cierre": 171.57,
+    "prev": 171.72,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 173.24,
+    "min": 169.8,
+    "serie": [
+     171.8,
+     174.92,
+     173.35,
+     171.72,
+     171.57
+    ],
+    "var": -0.09
+   },
+   {
+    "nombre": "Vertex",
+    "ticker": "VRTX",
+    "logo": "vertex",
+    "producto": "Dolor no opioide, renal",
+    "fecha": "2026-12-09",
+    "apertura": 540.71,
+    "cierre": 541.07,
+    "prev": 540.0,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 548.29,
+    "min": 536.22,
+    "serie": [
+     532.75,
+     547.34,
+     546.05,
+     540.0,
+     541.07
+    ],
+    "var": 0.2
+   },
+   {
+    "nombre": "Regeneron",
+    "ticker": "REGN",
+    "logo": "regeneron",
+    "producto": "Dupixent, oncología",
+    "fecha": "2026-12-09",
+    "apertura": 1055.0,
+    "cierre": 1052.01,
+    "prev": 1060.48,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 1068.0,
+    "min": 1041.73,
+    "serie": [
+     1001.37,
+     1018.84,
+     1035.23,
+     1060.48,
+     1052.01
+    ],
+    "var": -0.8
+   },
+   {
+    "nombre": "argenx",
+    "ticker": "ARGX",
+    "logo": "argenx",
+    "producto": "Vyvgart (FcRn)",
+    "fecha": "2026-12-09",
+    "apertura": 1179.18,
+    "cierre": 1191.43,
+    "prev": 1186.07,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 1204.99,
+    "min": 1171.13,
+    "serie": [
+     1195.23,
+     1187.72,
+     1194.96,
+     1186.07,
+     1191.43
+    ],
+    "var": 0.45
+   },
+   {
+    "nombre": "Moderna",
+    "ticker": "MRNA",
+    "logo": "moderna",
+    "producto": "Vacunas de ARNm",
+    "fecha": "2026-12-09",
+    "apertura": 258.71,
+    "cierre": 250.36,
+    "prev": 256.68,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 271.39,
+    "min": 248.1,
+    "serie": [
+     245.96,
+     253.34,
+     258.39,
+     256.68,
+     250.36
+    ],
+    "var": -2.46
+   },
+   {
+    "nombre": "BeOne Medicines",
+    "ticker": "ONC",
+    "logo": "beone",
+    "producto": "Brukinsa (zanubrutinib)",
+    "fecha": "2026-12-09",
+    "apertura": 441.4,
+    "cierre": 449.35,
+    "prev": 448.76,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 451.78,
+    "min": 439.07,
+    "serie": [
+     438.91,
+     451.11,
+     452.62,
+     448.76,
+     449.35
+    ],
+    "var": 0.13
+   },
+   {
+    "nombre": "Genmab",
+    "ticker": "GMAB",
+    "logo": "genmab",
+    "producto": "Epkinly, royalties de Darzalex",
+    "fecha": "2026-12-09",
+    "apertura": 56.75,
+    "cierre": 57.23,
+    "prev": 56.67,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 57.77,
+    "min": 56.61,
+    "serie": [
+     59.94,
+     56.87,
+     56.25,
+     56.67,
+     57.23
+    ],
+    "var": 0.99
+   },
+   {
+    "nombre": "Alnylam",
+    "ticker": "ALNY",
+    "logo": "alnylam",
+    "producto": "Amvuttra (ARNi)",
+    "fecha": "2026-12-09",
+    "apertura": 179.8,
+    "cierre": 179.55,
+    "prev": 178.15,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 182.66,
+    "min": 177.89,
+    "serie": [
+     176.94,
+     176.68,
+     177.53,
+     178.15,
+     179.55
+    ],
+    "var": 0.79
+   },
+   {
+    "nombre": "Incyte",
+    "ticker": "INCY",
+    "logo": "incyte",
+    "producto": "Jakafi, Opzelura",
+    "fecha": "2026-12-09",
+    "apertura": 115.44,
+    "cierre": 118.8,
+    "prev": 116.84,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 119.07,
+    "min": 114.98,
+    "serie": [
+     117.36,
+     120.37,
+     120.11,
+     116.84,
+     118.8
+    ],
+    "var": 1.68
+   }
+  ],
+  "notas": [
+   {
+    "titulo": "Wall Street oscila con fuerza por los tipos y acaba casi donde empezó",
+    "medio": "AP (vía WPTF)",
+    "url": "https://www.wptf.com/2026/12/09/19829/",
+    "texto": "El S&P 500 llegó a perder un 1,4 % tras la Fed y cerró plano; Nasdaq +0,2 %. El bono a 10 años terminó en el 4,93 % y el Brent bajó un 1,2 %, a 89,70 $."
+   },
+   {
+    "titulo": "MBX (+64 %) y Dianthus (+21 %) lideran las subidas biotech",
+    "medio": "StockTitan",
+    "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
+    "texto": "MBX por los datos de MBX 4291 en obesidad (y anuncia una ampliación de 400 M$); Dianthus por la fase 2 de claseprubart en neuropatía motora multifocal."
+   }
+  ]
+ },
+ "ensayos": {
+  "resultados": [
+   {
+    "area": "Neurología",
+    "titulo": "Claseprubart evita el deterioro en neuropatía motora multifocal y mejora la fuerza de agarre en fase 2",
+    "fase": "Fase 2",
+    "medio": "Dianthus Therapeutics",
+    "fecha": "2026-12-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001690585/000169058526000051/dnth-ex99_2.htm",
+    "alerta": true,
+    "puntos": [
+     "MoMeNtum: anticuerpo anti-C1s subcutáneo cada dos semanas (300 o 600 mg) frente a placebo, 46 pacientes durante 17 semanas",
+     "Fuerza de agarre frente a placebo: +20,7 kPa (300 mg) y +27,1 kPa (600 mg), p<0,0001",
+     "Deterioro clínico: 1 de 31 con claseprubart frente a 9 de 15 con placebo",
+     "Sin eventos graves ni infecciones graves; fase 3 en 2027"
+    ],
+    "significa": "Compite de frente con empasiprubart de argenx, que ganó su fase 3 en la misma enfermedad hace unos días.",
+    "enlaces": [
+     {
+      "t": "Investing.com: la acción sube más de un 20 %",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-dianthus-therapeutics-stock-surging-today-93CH-5076339"
+     }
+    ],
+    "areas": [
+     "inmunologia"
+    ],
+    "keywords": [
+     "Dianthus",
+     "Claseprubart",
+     "Neuropatía motora multifocal",
+     "Complemento",
+     "argenx"
+    ]
+   },
+   {
+    "area": "Oncología",
+    "titulo": "Eftilagimod más pembrolizumab alcanza 17,6 meses de supervivencia en cáncer de cabeza y cuello PD-L1 negativo",
+    "fase": "Fase 2b",
+    "medio": "Immutep",
+    "fecha": "2026-12-10",
+    "url": "https://www.globenewswire.com/news-release/2026/12/10/3418796/0/en/immutep-announces-final-overall-survival-results-reinforcing-the-potential-of-chemo-free-therapy-in-first-line-pd-l1-negative-head-and-neck-cancer.html",
+    "nct": "NCT04811027",
+    "puntos": [
+     "TACTI-003, cohorte B de un solo brazo: 33 pacientes en primera línea con CPS<1, sin quimioterapia",
+     "Supervivencia global mediana de 17,6 meses; respuesta confirmada del 32,3 % (12,9 % completas)",
+     "Efectos adversos de grado ≥3 en el 15,2 %; referencias históricas de Keytruda solo: 7,9 meses",
+     "Datos completos en ESMO Inmuno-Oncología el 14 de diciembre"
+    ],
+    "significa": "Comparación solo con datos históricos: hará falta un ensayo aleatorizado.",
+    "areas": [
+     "oncologia"
+    ],
+    "keywords": [
+     "Immutep",
+     "Eftilagimod",
+     "Keytruda",
+     "Cáncer de cabeza y cuello",
+     "Inmunoterapia"
+    ]
+   },
+   {
+    "area": "Oncología",
+    "titulo": "Acrivon abandona ACR-368 en cáncer de endometrio seroso tras un análisis intermedio fallido",
+    "fase": "Fase 2b",
+    "medio": "Acrivon Therapeutics",
+    "fecha": "2026-12-09",
+    "url": "https://www.globenewswire.com/news-release/2026/12/09/3418748/0/en/acr-368-interim-analysis-of-phase-2-without-patient-selection-did-not-meet-clinical-bar-company-refocusing-resources-towards-wholly-owned-clinical-programs.html",
+    "puntos": [
+     "Inhibidor de CHK1/2 en dos brazos sin selección por biomarcador, con intención de registro",
+     "No alcanzó el umbral de eficacia preespecificado; el ensayo se interrumpe",
+     "La compañía se centra en ACR-2316 (WEE1/PKMYT1), ACR-525 (JAK1 oral) y ACR-7280 (CDK11)"
+    ],
+    "significa": "Sin su biomarcador OncoSignature, el fármaco no funciona en una población general.",
+    "areas": [
+     "oncologia"
+    ],
+    "keywords": [
+     "Acrivon",
+     "ACR-368",
+     "Cáncer de endometrio",
+     "Biomarcadores"
+    ]
+   }
+  ],
+  "nuevos": [
+   {
+    "modalidad": "Molécula pequeña (corrector)",
+    "titulo": "CGX-926 · Congruence Therapeutics · obesidad por déficit de MC4R",
+    "fase": "Fase 1b",
+    "promotor": "Congruence Therapeutics",
+    "url": "https://www.prnewswire.com/news-releases/congruence-therapeutics-announces-first-patient-dosed-in-phase-1b-trial-of-cgx-926-a-first-in-class-oral-small-molecule-mc4r-corrector-for-genetic-obesity-302961565.html",
+    "puntos": [
+     "Primer paciente en un estudio frente a placebo de 28 días en obesidad por variantes de MC4R; mide peso e hiperfagia",
+     "Oral, corrige el plegamiento del receptor mutado en lugar de activarlo; primeros datos en el S1 2027"
+    ],
+    "areas": [
+     "obesidad"
+    ],
+    "keywords": [
+     "Congruence Therapeutics",
+     "MC4R",
+     "Obesidad",
+     "Obesidad genética"
+    ]
+   },
+   {
+    "modalidad": "GLP-1 oral",
+    "titulo": "BLX-7006 · Biolexis Therapeutics · obesidad y diabetes tipo 2",
+    "fase": "Fase 1b",
+    "promotor": "Biolexis Therapeutics",
+    "url": "https://www.biospace.com/press-releases/biolexis-therapeutics-doses-first-patient-in-phase-1b-trial-of-oral-glp-1-candidate-blx-7006",
+    "puntos": [
+     "30 pacientes (4:1 frente a placebo) durante 12 semanas, con y sin diabetes tipo 2",
+     "Agonista GLP-1 oral sesgado y modulador alostérico; en fase 1a, sin vómitos ni abandonos (77 voluntarios)"
+    ],
+    "areas": [
+     "obesidad"
+    ],
+    "keywords": [
+     "Biolexis",
+     "GLP-1 oral",
+     "Obesidad",
+     "Diabetes tipo 2"
+    ]
+   },
+   {
+    "modalidad": "Anticuerpo biespecífico",
+    "titulo": "Spevatamig · Phanes Therapeutics · cáncer de vías biliares en primera línea",
+    "fase": "Fase 1/2",
+    "promotor": "Phanes Therapeutics",
+    "url": "https://pharmashots.com/38824/phanes-spevatamig-1l-btc-first-patient",
+    "nct": "NCT05482893",
+    "puntos": [
+     "Primer paciente en la cohorte de primera línea de TWINPEAK: spevatamig con Keytruda y quimioterapia",
+     "Biespecífico claudina 18.2 × CD47; designación fast track de la FDA en vías biliares y páncreas"
+    ],
+    "areas": [
+     "oncologia"
+    ],
+    "keywords": [
+     "Phanes Therapeutics",
+     "Claudina 18.2",
+     "CD47",
+     "Cáncer de vías biliares",
+     "Biespecíficos"
+    ]
+   }
+  ]
+ },
+ "global": [
+  {
+   "titulo": "Hoy, IPC de noviembre en EE. UU.: la prueba tras la subida de la Fed",
+   "region": "EE. UU.",
+   "impacto": "alto",
+   "categoria": "Macro y tipos",
+   "medio": "StockTitan",
+   "fecha": "2026-12-10",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
+   "puntos": [
+    "Dato a las 8:30 h de Nueva York (14:30 h en Madrid)",
+    "La Fed subió el miércoles al 4,00–4,25 % y anticipa dos subidas más en 2027",
+    "Broadcom y Adobe presentan resultados tras el cierre"
+   ],
+   "efecto": "Una inflación alta reforzaría las subidas de tipos y castigaría a las biotech que dependen de financiación.",
+   "keywords": [
+    "IPC",
+    "Inflación",
+    "Fed",
+    "Macro"
+   ]
+  },
+  {
+   "titulo": "Wall Street oscila con fuerza tras la Fed y cierra casi plano",
+   "region": "EE. UU.",
+   "impacto": "medio",
+   "categoria": "Mercados",
+   "medio": "AP (vía WPTF)",
+   "fecha": "2026-12-09",
+   "url": "https://www.wptf.com/2026/12/09/19829/",
+   "puntos": [
+    "El S&P 500 llegó a perder un 1,4 % y terminó prácticamente sin cambios; Nasdaq +0,2 %",
+    "El bono a 10 años cierra en el 4,93 %; el Brent cae un 1,2 %, a 89,70 $",
+    "Warsh: no cree que la inflación haya empeorado"
+   ],
+   "efecto": "La bajada del bono alivia algo la presión sobre las valoraciones del sector, sobre todo de la biotech.",
+   "keywords": [
+    "Wall Street",
+    "Bolsa",
+    "Bonos",
+    "Warsh"
+   ]
+  },
+  {
+   "titulo": "EE. UU., a un día del cierre del Gobierno: el Congreso negocia una ley ómnibus",
+   "region": "EE. UU.",
+   "impacto": "alto",
+   "categoria": "Política EE. UU.",
+   "medio": "Reuters (vía CP24)",
+   "fecha": "2026-12-07",
+   "url": "https://www.cp24.com/news/world/2026/12/07/hemp-iran-war-food-stamps-what-is-in-play-as-us-congress-weighs-mega-bill-to-avert-shutdown/",
+   "puntos": [
+    "La financiación vence a medianoche del viernes 11; la prórroga llegaría a marzo o abril de 2027",
+    "Choque por los límites a las operaciones en la guerra con Irán y los 350.000 M$ de defensa pedidos por Trump",
+    "En juego también los recortes del SNAP y la prohibición de los productos de cáñamo"
+   ],
+   "efecto": "Un cierre frenaría parte del trabajo de la FDA y añadiría volatilidad a la bolsa.",
+   "enlaces": [
+    {
+     "t": "Newsweek: el plazo del 11 de diciembre",
+     "url": "https://newsweek.com/us-government-shutdown-december-deadline-12778991"
+    }
+   ],
+   "keywords": [
+    "Cierre del Gobierno",
+    "EE. UU.",
+    "Presupuestos",
+    "Congreso"
+   ]
+  },
+  {
+   "titulo": "Samsung compra Modexus por 14.500 M$ en efectivo para entrar en la refrigeración de centros de datos",
+   "region": "EE. UU. / Corea",
+   "impacto": "bajo",
+   "categoria": "Empresas",
+   "medio": "Modexus (registro ante la SEC)",
+   "fecha": "2026-12-08",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000067347/000110465926135799/tm2631533d1_ex99-1.htm",
+   "puntos": [
+    "267,35 $ por acción en efectivo, sin condición de financiación",
+    "Cierre previsto a mediados de 2027, sujeto a los accionistas, a la competencia y al CFIUS",
+    "La acción de Modexus sube un 23 % el miércoles"
+   ],
+   "efecto": "La fiebre inversora en IA y centros de datos compite con la salud por el capital, aunque el sector farma sirve hoy de refugio.",
+   "keywords": [
+    "Samsung",
+    "Modexus",
+    "M&A",
+    "Centros de datos",
+    "Inteligencia artificial"
+   ]
+  },
+  {
+   "titulo": "España: PP y Vox negocian un pacto para formar Gobierno con el Ejecutivo en funciones",
+   "region": "España",
+   "impacto": "medio",
+   "categoria": "España",
+   "medio": "El Español",
+   "fecha": "2026-12-09",
+   "url": "https://www.elespanol.com/espana/politica/20261209/ultima-hora-politica-directo-pp-vox-mantienen-contactos-negociar-pacto-permita-formar-nuevo-gobierno/1003744487312_10.html",
+   "puntos": [
+    "Contactos discretos para la investidura de Feijóo; Cortes, el 23 de diciembre",
+    "Traspaso de poderes Sánchez–Feijóo el lunes 14 en Moncloa",
+    "El recurso de Vox sobre el voto exterior retrasa las credenciales de los diputados"
+   ],
+   "efecto": "Hasta que haya Gobierno se congelan el real decreto de precio y financiación y la Ley de los Medicamentos.",
+   "enlaces": [
+    {
+     "t": "Gaceta Médica: el voto CERA retrasa las credenciales",
+     "url": "https://gacetamedica.com/politica/parlamentarios-sanitarios-recursos-electorales-jec/"
+    }
+   ],
+   "keywords": [
+    "Nuevo Gobierno",
+    "PP",
+    "Vox",
+    "España",
+    "Política"
+   ]
+  },
+  {
+   "titulo": "BBVA Research prevé que España crezca en torno al 2 % hasta 2028",
+   "region": "España",
+   "impacto": "bajo",
+   "categoria": "España",
+   "medio": "BBVA Research",
+   "fecha": "2026-12-03",
+   "url": "https://www.bbva.com/es/economia-y-finanzas/bbva-research-preve-que-el-crecimiento-de-espana-se-situe-alrededor-del-2-hasta-2028/",
+   "puntos": [
+    "PIB: 2,6 % en 2026, 2,2 % en 2027 y 2,0 % en 2028; paro del 9,8 % en 2027",
+    "Déficit público del 2,7 % en 2026 y del 2,4 % en 2027 y 2028",
+    "Espera que el BCE suba 25 pb en diciembre, hasta el 2,75 %"
+   ],
+   "efecto": "Crecimiento sólido pero déficit persistente: margen limitado para elevar el gasto farmacéutico público.",
+   "enlaces": [
+    {
+     "t": "CaixaBank Research: España ante 2027",
+     "url": "https://www.caixabankresearch.com/es/economia-y-mercados/actividad-y-crecimiento/espana-ante-2027-economia-solida-entorno-mas-exigente"
+    }
+   ],
+   "keywords": [
+    "España",
+    "PIB",
+    "BBVA Research",
+    "BCE",
+    "Déficit"
+   ]
+  },
+  {
+   "titulo": "Suiza aplaza a 2027 su decisión sobre precios de medicamentos por miedo a represalias de EE. UU.",
+   "region": "Europa",
+   "impacto": "medio",
+   "medio": "Swissinfo (Bloomberg)",
+   "fecha": "2026-12-07",
+   "url": "https://swissinfo.ch/eng/switzerland-to-delay-drug-pricing-decision-over-us-trade-fears/92500690",
+   "puntos": [
+    "El informe propone precios más altos para fármacos innovadores y más bajos para los antiguos",
+    "EE. UU. amenazó con aranceles por el apoyo suizo a su industria; Alemania, investigada por sus precios",
+    "Reino Unido aceptó subir un 25 % el precio de la innovación a cambio de protección"
+   ],
+   "efecto": "La presión MFN se extiende a Europa: posible alivio de precios para Roche y Novartis, pero más riesgo comercial.",
+   "keywords": [
+    "Suiza",
+    "Precios",
+    "MFN",
+    "Aranceles",
+    "Roche",
+    "Novartis"
+   ],
+   "categoria": "Política de precios"
+  },
+  {
+   "titulo": "Las restricciones de EE. UU. y China frenan el auge de las operaciones con biotech chinas",
+   "region": "EE. UU. / China",
+   "impacto": "medio",
+   "medio": "Reuters",
+   "fecha": "2026-12-03",
+   "url": "https://www.reuters.com/legal/litigation/proposed-us-curbs-force-rethink-china-biotech-deals-2026-12-03/",
+   "puntos": [
+    "EE. UU. podría vetar inversiones en capital y empresas conjuntas con biotech chinas; seguirían permitidas las licencias",
+    "Normas en consulta hasta su aprobación en marzo; China propuso controles a la exportación en octubre"
+   ],
+   "efecto": "Encarece la vía china de licencias barata en la que se apoyan muchas big pharma para rellenar pipeline.",
+   "keywords": [
+    "China",
+    "BIOSECURE",
+    "Licencias",
+    "Geopolítica"
+   ],
+   "categoria": "China y Asia"
+  },
+  {
+   "titulo": "BIOSECURE: EE. UU. debe publicar antes del 18 de diciembre la lista de biotech chinas vetadas",
+   "region": "EE. UU. / China",
+   "medio": "Emerging Tech Lab",
+   "fecha": "2026-12-08",
+   "url": "https://emerging-tech-lab.com/press/ombs-biosecure-designation-clock-runs-out-in-december-with-wuxi-apptec-already-o",
+   "puntos": [
+    "La Oficina de Presupuesto (OMB) tiene hasta el 18 de diciembre para publicar la lista de «compañías biotecnológicas de riesgo»",
+    "Hasta entonces, la ley apenas se aplica a la mayoría de fabricantes por contrato chinos",
+    "WuXi AppTec ya está en la lista 1260H del Pentágono desde el 8 de junio y lo ha recurrido"
+   ],
+   "efecto": "Las compañías que fabrican o investigan con CDMO chinas pueden tener que cambiar de proveedor, con costes y retrasos.",
+   "keywords": [
+    "BIOSECURE",
+    "China",
+    "WuXi",
+    "CDMO",
+    "Suministro"
+   ],
+   "impacto": "alto",
+   "categoria": "China y Asia"
+  },
+  {
+   "titulo": "La salud, refugio frente a la caída de los chips: sus índices bursátiles marcan récord",
+   "region": "Global",
+   "impacto": "medio",
+   "categoria": "Mercados",
+   "medio": "Reuters (vía Hargreaves Lansdown)",
+   "fecha": "2026-12-07",
+   "url": "https://www.hl.co.uk/news/healthcare-stocks-prove-an-antidote-to-tech-tremors",
+   "puntos": [
+    "Los índices de salud del S&P 500 y del STOXX suben un 20 % desde junio, hasta máximos; los semiconductores caen un 30 %",
+    "LSEG prevé que los beneficios de la salud crezcan un 22 % en 2027, frente a menos del 3 % este año",
+    "El sector cotiza a unas 20 veces beneficios, frente a 17,1 del S&P 500"
+   ],
+   "efecto": "La rotación hacia farma sostiene las cotizaciones, pero tras la subida el sector está más caro y es más sensible a cualquier decepción.",
+   "keywords": [
+    "Bolsa",
+    "Sector salud",
+    "Rotación sectorial",
+    "Valoración"
+   ]
+  },
+  {
+   "titulo": "El petróleo ronda los 91 dólares, entre los ataques en Oriente Medio y la previsión de excedente",
+   "region": "Oriente Medio",
+   "impacto": "medio",
+   "categoria": "Geopolítica",
+   "medio": "Reuters (vía Khaleej Times)",
+   "fecha": "2026-12-07",
+   "url": "https://www.khaleejtimes.com/business/oil-slips-in-choppy-session-on-mixed-supply-outlook",
+   "puntos": [
+    "Brent a 91,13 dólares el lunes 7 (−0,55 %); WTI a 82,42",
+    "El paso por Ormuz sigue en el 53 % del nivel de antes de la guerra (Kpler, semana al 1 de diciembre)",
+    "La AIE espera excedente este trimestre; Aramco recorta sus precios a Asia al mínimo desde al menos 2003"
+   ],
+   "efecto": "Un crudo caro encarece transporte y materias primas y alimenta la inflación que presiona los tipos y las valoraciones biotech.",
+   "enlaces": [
+    {
+     "t": "Dow Jones: la semana del petróleo",
+     "url": "https://www.morningstar.com/news/dow-jones/202612045861/the-week-in-oil-crude-between-surplus-prospects-middle-east-attacks"
+    }
+   ],
+   "keywords": [
+    "Petróleo",
+    "Oriente Medio",
+    "Inflación",
+    "Materias primas"
+   ]
+  },
+  {
+   "titulo": "EE. UU. propone aranceles de hasta el 15 % a Suiza y cita las ayudas a su industria farmacéutica",
+   "region": "Suiza / EE. UU.",
+   "medio": "Swissinfo",
+   "fecha": "2026-11-25",
+   "url": "https://www.swissinfo.ch/eng/global-trade/washington-announces-customs-duties-of-up-to-15-per-cent-for-switzerland/92438071",
+   "puntos": [
+    "La Oficina del Representante Comercial (USTR) amenaza con aranceles adicionales de hasta el 15 %",
+    "Entre los motivos, el apoyo público y fiscal de Suiza al sector farmacéutico",
+    "Berna rechaza las acusaciones y estudia su respuesta"
+   ],
+   "efecto": "Riesgo directo para Roche, Novartis y la fabricación por contrato en Suiza (Lonza).",
+   "keywords": [
+    "Aranceles",
+    "Suiza",
+    "Roche",
+    "Novartis"
+   ],
+   "impacto": "alto",
+   "categoria": "Comercio y aranceles"
+  },
+  {
+   "titulo": "EE. UU. propone aranceles de hasta el 25 % a India por exceso de capacidad, también en farmacia",
+   "region": "India / EE. UU.",
+   "medio": "China Biotech Brief",
+   "fecha": "2026-11-25",
+   "url": "https://chinabiotechbrief.substack.com/p/beijing-releases-biomanufacturing",
+   "puntos": [
+    "El USTR cita exceso de capacidad en varios sectores, entre ellos el farmacéutico",
+    "India es el gran proveedor de genéricos de EE. UU."
+   ],
+   "efecto": "Aranceles sobre genéricos indios pueden provocar subidas de precio y desabastecimientos en EE. UU.",
+   "keywords": [
+    "Aranceles",
+    "India",
+    "Genéricos",
+    "Suministro"
+   ],
+   "impacto": "alto",
+   "categoria": "Comercio y aranceles"
+  },
+  {
+   "titulo": "Marco vigente: arancel del 100 % a los fármacos con patente salvo acuerdos de precio (MFN)",
+   "region": "EE. UU.",
+   "medio": "Axios",
+   "fecha": "2026-04-02",
+   "url": "https://www.axios.com/2026/04/02/trump-drug-prices-tariffs",
+   "puntos": [
+    "EE. UU. aplica un 100 % de arancel a los fármacos con patente importados",
+    "Exentas las compañías con acuerdo de precios MFN y fabricación en EE. UU."
+   ],
+   "efecto": "Más expuestas las compañías que exportan a EE. UU. desde Europa o Asia sin acuerdo.",
+   "keywords": [
+    "Aranceles",
+    "MFN",
+    "Precios",
+    "EE. UU."
+   ],
+   "impacto": "medio",
+   "categoria": "Política de precios"
+  },
+  {
+   "titulo": "Precios MFN en Medicare: el modelo GLOBE arrancará el 1 de abril de 2027",
+   "region": "EE. UU.",
+   "medio": "Sidley",
+   "fecha": "2026-10-02",
+   "url": "https://www.sidley.com/en/insights/newsupdates/2026/10/most-favored-nation-drug-pricing-for-medicare-part-b-significantly-narrowed-in-final-rule",
+   "puntos": [
+    "Regla final publicada el 2 de octubre; retrasa el inicio previsto para el 1 de octubre de 2026",
+    "Cinco años (abril 2027–marzo 2032) para fármacos de alto gasto de la parte B de Medicare",
+    "Excluye fármacos solo huérfanos, terapias celulares y génicas y hemoderivados"
+   ],
+   "efecto": "Presión sobre precios de biológicos hospitalarios (oncología, inmunología) en EE. UU.",
+   "keywords": [
+    "MFN",
+    "Medicare",
+    "Precios",
+    "GLOBE"
+   ],
+   "impacto": "medio",
+   "categoria": "Política de precios"
+  }
+ ],
+ "acuerdos": [
+  {
+   "fecha": "2026-12-09",
+   "tipo": "Licencia",
+   "comprador": "Sobi",
+   "objetivo": "Suzhou Ribo Life Science",
+   "titulo": "Sobi licencia hasta seis programas de ARNi de la china Suzhou Ribo por hasta 4.400 M$",
+   "importe": "100 M$ por adelantado + opciones e hitos, hasta 4.400 M$",
+   "valor_musd": 4400,
+   "area": "Enfermedades raras (ARNi)",
+   "puntos": [
+    "Derechos sobre hasta seis programas, entre ellos nefrología y trastornos de la coagulación",
+    "Sobi elige cada programa tras hitos tempranos; Ribo financia el desarrollo hasta entonces",
+    "Ribo conserva China para dos activos cardiometabólicos, como SR122 en lípidos"
+   ],
+   "keywords": [
+    "Sobi",
+    "Suzhou Ribo",
+    "ARNi",
+    "China",
+    "Licencias"
+   ],
+   "url": "https://finance.yahoo.com/healthcare/articles/chinas-suzhou-ribo-signs-4-233818740.html",
+   "confirmacion": "confirmado",
+   "alerta": false
+  }
+ ],
+ "catalizadores": [
+  {
+   "fecha": "2026-12-10",
+   "fin": null,
+   "tipo": "Lectura",
+   "t": "Neflamapimod · primeros datos de la fase 2a RESTORE en ictus isquémico",
+   "compania": "CervoMed",
+   "ticker": "CRVO",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418718/0/en/cervomed-announces-2027-strategic-priorities-and-anticipated-milestones.html"
+  },
+  {
+   "fecha": "2026-12-14",
+   "fin": null,
+   "tipo": "Lectura",
+   "t": "Eftilagimod + Keytruda · datos completos de TACTI-003 en cabeza y cuello (ESMO IO)",
+   "compania": "Immutep",
+   "ticker": "IMMP",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3418796/0/en/immutep-announces-final-overall-survival-results-reinforcing-the-potential-of-chemo-free-therapy-in-first-line-pd-l1-negative-head-and-neck-cancer.html"
+  }
+ ],
+ "fuentes": "Fuentes revisadas: Redacción Médica, Diariofarma, Gaceta Médica, ConSalud, Infosalus, El Global, Faus Moliner, EMA (noticias, novedades y desabastecimientos), alertas de la AEMPS (vía COF de Madrid), FDA (comunicaciones de seguridad), BioSpace, Fierce Biotech (titulares), notas de prensa (GlobeNewswire, PR Newswire), registros ante la SEC, Reuters, AP, StockTitan, Investing.com, BBVA Research, CaixaBank Research y El Español. Lectura directa de las portadas rechazada por permisos: se han leído los artículos a partir de búsquedas, con copias de la tarde del 9. No accesibles: BOE del día (ni directo ni por búsqueda), AEMPS y Farmaindustria (web directa), artículos de Fierce y Endpoints, Diario Médico y Médicos y Pacientes. Sin novedades de la AEMPS en alertas o retiradas desde el 2 de diciembre ni comunicaciones de seguridad de la FDA desde el 9 de noviembre. Las opiniones del CHMP de diciembre (reunión del 7 al 10) se publicarán el viernes 11.",
+ "calendario": [
+  {
+   "fecha": "2026-12-10",
+   "t": "Cierre de la reunión de diciembre del CHMP",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2026-12-10",
+   "t": "IPC de noviembre en EE. UU. (14:30 h en Madrid)",
+   "ambito": "internacional",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+  },
+  {
+   "fecha": "2026-12-11",
+   "t": "Lilly presenta la supervivencia global final de Inluriyo (EMBER-3) en cáncer de mama",
+   "ambito": "internacional",
+   "url": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX"
+  },
+  {
+   "fecha": "2026-12-11",
+   "t": "Vence la financiación del Gobierno federal de EE. UU.",
+   "ambito": "internacional",
+   "url": "https://www.cp24.com/news/world/2026/12/07/hemp-iran-war-food-stamps-what-is-in-play-as-us-congress-weighs-mega-bill-to-avert-shutdown/"
+  },
+  {
+   "fecha": "2026-12-11",
+   "t": "Reunión de la Junta Electoral Central sobre el recurso del voto CERA",
+   "ambito": "estatal",
+   "url": "https://gacetamedica.com/politica/parlamentarios-sanitarios-recursos-electorales-jec/"
+  },
+  {
+   "fecha": "2026-12-12",
+   "t": "Arranca el congreso de la ASH en Nueva Orleans (12-15 de diciembre)",
+   "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html",
+   "ambito": "internacional"
+  },
+  {
+   "fecha": "2026-12-14",
+   "t": "AstraZeneca presenta en la ASH los primeros datos de DURGA-2 (CAR-T BCMA/CD19 en mieloma)",
+   "ambito": "internacional",
+   "url": "https://www.biopharminternational.com/view/the-biopharm-brief-car-t-in-early-myeloma-an-il-17a-fusion-and-a-china-cdmo-deal"
+  },
+  {
+   "fecha": "2026-12-14",
+   "t": "Traspaso de poderes entre Sánchez y Feijóo en Moncloa",
+   "ambito": "estatal",
+   "url": "https://gacetamedica.com/politica/parlamentarios-sanitarios-recursos-electorales-jec/"
+  },
+  {
+   "fecha": "2026-12-15",
+   "t": "Reunión del Grupo de Coordinación de HTA (HTACG)",
+   "url": "https://diariofarma.com/2026/12/04/las-exigencias-documentales-de-las-jca-provocan-ya-la-suspension-de-cuatro-evaluaciones",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2026-12-16",
+   "t": "Última Comisión Interministerial de Precios del año",
+   "url": "https://www.sanidad.gob.es/en/areas/farmacia/precios/comisionInteministerial/calendario/docs/CALENDARIO_REUNIONES_enero_diciembre_2026.pdf",
+   "ambito": "estatal"
+  },
+  {
+   "fecha": "2026-12-18",
+   "t": "Plazo para que EE. UU. publique la lista BIOSECURE de biotech chinas de riesgo",
+   "ambito": "internacional",
+   "url": "https://emerging-tech-lab.com/press/ombs-biosecure-designation-clock-runs-out-in-december-with-wuxi-apptec-already-o"
+  },
+  {
+   "fecha": "2026-12-21",
+   "t": "Novo Nordisk lanza la Wegovy oral en Dinamarca (Suecia, el 24)",
+   "ambito": "europeo",
+   "url": "https://investing.com/news/stock-market-news/novo-nordisk-to-launch-wegovy-pill-in-denmark-on-dec-21-93CH-5070067"
+  },
+  {
+   "fecha": "2026-12-23",
+   "t": "Constitución de las Cortes y primeras disposiciones de la reforma farmacéutica",
+   "ambito": "estatal"
+  },
+  {
+   "fecha": "2026-12-23",
+   "t": "Entra en vigor la nueva legislación farmacéutica europea (Reglamento 2026/2648 y Directiva 2026/2649)",
+   "ambito": "europeo",
+   "url": "https://elglobalfarma.com/politica/calendario-aplicacion-legislacion-farmaceutica-europea-diciembre-2028/"
+  },
+  {
+   "fecha": "2027-01",
+   "aprox": true,
+   "t": "Lanzamiento en EE. UU. del Ozempic oral de 25 mg",
+   "ambito": "internacional",
+   "url": "https://www.statnews.com/pharmalot/2026/12/03/biogen-lupus-studies-mixed-results-trump-drug-rebate-pilot/"
+  },
+  {
+   "fecha": "2027-01-11",
+   "t": "J.P. Morgan Healthcare Conference (San Francisco)",
+   "ambito": "internacional",
+   "url": "https://www.novartis.com/investors/event-calendar"
+  },
+  {
+   "fecha": "2027-01-18",
+   "t": "Cierra la convocatoria de datos de la Comisión sobre el Reglamento ETS",
+   "ambito": "europeo",
+   "url": "https://diariofarma.com/2026/12/08/bruselas-evalua-el-reglamento-de-ets-y-sopesa-cobrar-tasas-a-la-industria-por-consultas"
+  },
+  {
+   "fecha": "2027-01-23",
+   "t": "Examen de Formación Sanitaria Especializada (FIR y resto de titulaciones)",
+   "ambito": "estatal",
+   "url": "https://diariofarma.com/2026/12/09/1-512-farmaceuticos-optaran-a-las-377-plazas-en-la-fse-2026-2027"
+  },
+  {
+   "fecha": "2027-01-27",
+   "t": "Próxima decisión de tipos de la Reserva Federal",
+   "ambito": "internacional",
+   "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+  },
+  {
+   "fecha": "2027-01-27",
+   "t": "Teva presenta sus resultados de 2026",
+   "ambito": "internacional",
+   "url": "https://www.stocktitan.net/news/TEVA/teva-to-host-conference-call-to-discuss-fourth-quarter-and-full-year-ps08xvkrmk58.html"
+  },
+  {
+   "fecha": "2027-01-31",
+   "t": "Cierre de la consulta sobre el bono transferible de exclusividad (antimicrobianos)",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2027-02-03",
+   "t": "Novartis presenta sus resultados de 2026",
+   "ambito": "internacional",
+   "url": "https://www.novartis.com/investors/event-calendar"
+  },
+  {
+   "fecha": "2027-03",
+   "aprox": true,
+   "t": "Primeras unidades de protonterapia del SNS: Fuenlabrada y Santiago (T1 2027)",
+   "ambito": "estatal",
+   "url": "https://www.redaccionmedica.com/autonomias/madrid/20261209/protones-contra-el-cancer-infantil-hospital-de-fuenlabrada-lidera-estreno-la-protonterapia-en-el-sns/367223_0.html"
+  },
+  {
+   "fecha": "2027-03-03",
+   "t": "Nuevo plazo para la especialidad de Infecciosas",
+   "ambito": "estatal"
+  },
+  {
+   "fecha": "2027-06",
+   "aprox": true,
+   "t": "Notificación anticipada y planes antidesabastecimiento (reforma UE)",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2027-07-31",
+   "t": "Fin del plazo de transposición de la directiva de aguas residuales (responsabilidad ampliada del productor)",
+   "ambito": "europeo",
+   "url": "https://diariofarma.com/2026/12/09/aeseg-insta-al-nuevo-gobierno-a-evaluar-el-impacto-de-la-directiva-de-aguas-en-los-genericos"
+  },
+  {
+   "fecha": "2028-12",
+   "aprox": true,
+   "t": "Aplicación general de la reforma farmacéutica europea",
+   "ambito": "europeo"
+  }
+ ]
+}

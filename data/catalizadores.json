@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-10",
  "eventos": [
   {
    "fecha": "2026-12-07",
@@ -7,6 +7,15 @@
    "tipo": "CHMP",
    "t": "Reunión de diciembre del CHMP (EMA): opiniones sobre nuevas autorizaciones",
    "url": "https://www.ema.europa.eu/sk/events/committee-medicinal-products-human-use-chmp-07-10-december-2026"
+  },
+  {
+   "fecha": "2026-12-10",
+   "fin": null,
+   "tipo": "Lectura",
+   "t": "Neflamapimod · primeros datos de la fase 2a RESTORE en ictus isquémico",
+   "compania": "CervoMed",
+   "ticker": "CRVO",
+   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418718/0/en/cervomed-announces-2027-strategic-priorities-and-anticipated-milestones.html"
   },
   {
    "fecha": "2026-12-11",
@@ -40,6 +49,15 @@
    "ticker": "AZN",
    "url": "https://www.biopharminternational.com/view/the-biopharm-brief-car-t-in-early-myeloma-an-il-17a-fusion-and-a-china-cdmo-deal",
    "alerta": false
+  },
+  {
+   "fecha": "2026-12-14",
+   "fin": null,
+   "tipo": "Lectura",
+   "t": "Eftilagimod + Keytruda · datos completos de TACTI-003 en cabeza y cuello (ESMO IO)",
+   "compania": "Immutep",
+   "ticker": "IMMP",
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3418796/0/en/immutep-announces-final-overall-survival-results-reinforcing-the-potential-of-chemo-free-therapy-in-first-line-pd-l1-negative-head-and-neck-cancer.html"
   },
   {
    "fecha": "2026-12-15",
