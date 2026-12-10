@@ -1,0 +1,24 @@
+name: Comprobar hoja de registros
+on:
+  push:
+    branches: [main]
+    paths: [data/registro.json, .github/workflows/registro-check.yml]
+  workflow_dispatch:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leer la hoja con la clave (solo cuenta registros, no muestra datos)
+        env:
+          REG_CLAVE: ${{ secrets.REG_CLAVE }}
+        run: |
+          python3 - <<'P'
+          import json, os, urllib.request, urllib.parse
+          url = json.load(open('data/registro.json'))['url']
+          clave = os.environ.get('REG_CLAVE', '')
+          print('Secreto REG_CLAVE presente:', bool(clave))
+          r = urllib.request.urlopen(url + '?' + urllib.parse.urlencode({'clave': clave}), timeout=40)
+          d = json.loads(r.read().decode())
+          print('Respuesta ok:', d.get('ok'), '· personas con avisos:', len(d.get('usuarios', [])))
+          P

@@ -1,1 +1,4 @@
-{"nota": "URL de la aplicación web de Google Apps Script que guarda los registros (hoja de cálculo) y las suscripciones a los avisos. Vacía hasta que se despliega: la app guarda el registro en el móvil y lo envía cuando haya URL.", "url": ""}
+{
+ "nota": "URL de la aplicación web de Google Apps Script que guarda los registros (hoja de cálculo) y las suscripciones a los avisos. Vacía hasta que se despliega: la app guarda el registro en el móvil y lo envía cuando haya URL.",
+ "url": "https://script.google.com/macros/s/AKfycbyDMUKYFA66191x7Jen820WBJDTpbVH0FYJtsR0gF1bf56kNE2iZm1BurX4Ww1NlHtKZA/exec"
+}
