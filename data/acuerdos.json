@@ -183,6 +183,94 @@
    "url": "https://finance.yahoo.com/healthcare/articles/chinas-suzhou-ribo-signs-4-233818740.html",
    "confirmacion": "confirmado",
    "alerta": false
+  },
+  {
+   "fecha": "2026-12-10",
+   "tipo": "Adquisición",
+   "comprador": "Bristol Myers Squibb",
+   "objetivo": "Halia Therapeutics",
+   "titulo": "BMS compra Halia Therapeutics por 1.800 M$ y se hace con ofirnoflast, un inhibidor oral de NEK7/NLRP3 en síndromes mielodisplásicos",
+   "importe": "1.800 M$ en efectivo + pago contingente por un hito comercial",
+   "valor_musd": 1800,
+   "area": "Hematología (síndromes mielodisplásicos)",
+   "areas": [
+    "oncologia"
+   ],
+   "puntos": [
+    "Ofirnoflast (HT-6184) bloquea el ensamblaje del inflamasoma NLRP3; designación huérfana y Fast Track en SMD de bajo riesgo",
+    "Fase 2a: mejora hematológica e independencia transfusional en pacientes refractarios a AEE",
+    "Fase 2b prevista antes de fin de 2026; cierre sujeto a la HSR"
+   ],
+   "keywords": [
+    "Bristol Myers Squibb",
+    "Halia Therapeutics",
+    "Ofirnoflast",
+    "NLRP3",
+    "Síndromes mielodisplásicos",
+    "Adquisiciones"
+   ],
+   "url": "https://www.biospace.com/press-releases/bristol-myers-squibb-to-acquire-halia-therapeutics",
+   "confirmacion": "confirmado",
+   "alerta": true,
+   "enlaces": [
+    {
+     "t": "PharmExec: resumen de las operaciones de BMS y Bausch",
+     "url": "https://www.pharmexec.com/view/bristol-myers-squibb-acquires-halia-therapeutics-bausch-health-bid--acquire-vanda-pharmaceuticals"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "tipo": "Adquisición",
+   "comprador": "Bausch Health",
+   "objetivo": "Vanda Pharmaceuticals",
+   "titulo": "Bausch Health ofrece 7 $ por acción en efectivo por Vanda Pharmaceuticals (propuesta no vinculante)",
+   "importe": "7,00 $ por acción en efectivo; prima del 66 % sobre el cierre del 30 de noviembre",
+   "valor_musd": null,
+   "area": "Neuropsiquiatría",
+   "puntos": [
+    "Propuesta no vinculante, sin condición de financiación: Bausch tenía unos 2.000 M$ en caja a septiembre",
+    "Prima del 80 % sobre la media de 30 días (3,88 $); pide 30 días de due diligence",
+    "Activos: Bysanti (lanzamiento próximo), Fanapt LAI y Nereus; Fanapt pierde exclusividad en noviembre de 2027"
+   ],
+   "keywords": [
+    "Bausch Health",
+    "Vanda Pharmaceuticals",
+    "Bysanti",
+    "Fanapt",
+    "Adquisiciones"
+   ],
+   "url": "https://www.prnewswire.com/news-releases/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-in-an-all-cash-transaction-302962703.html",
+   "confirmacion": "confirmado",
+   "alerta": false
+  },
+  {
+   "fecha": "2026-12-10",
+   "tipo": "Licencia",
+   "comprador": "Kiniksa Pharmaceuticals",
+   "objetivo": "AC Immune",
+   "titulo": "Kiniksa licencia la cartera de inhibidores de NLRP3 de AC Immune por hasta 697 M CHF",
+   "importe": "48 M CHF por adelantado + 10,5 M CHF a corto plazo + hasta 638,5 M CHF en hitos; royalties de hasta el 10 %",
+   "valor_musd": 818,
+   "area": "Cardiovascular e inflamación (NLRP3)",
+   "areas": [
+    "inmunologia"
+   ],
+   "puntos": [
+    "Derechos mundiales en todas las indicaciones; el líder ACI-19764 pasa a ser KPL-630, oral y con paso al cerebro",
+    "Kiniksa prepara una fase 2 de prueba de concepto en una indicación cardiovascular sin fármacos anti-IL-1 aprobados",
+    "Datos de una cohorte de fase 1b en riesgo cardiovascular en 2027"
+   ],
+   "keywords": [
+    "Kiniksa",
+    "AC Immune",
+    "NLRP3",
+    "KPL-630",
+    "Licencias"
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3418981/0/en/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html",
+   "confirmacion": "confirmado",
+   "alerta": false
   }
  ]
 }

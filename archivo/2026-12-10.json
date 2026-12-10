@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-10",
  "etiqueta": "Jueves 10 de diciembre de 2026",
- "tipo": "Edición diaria",
- "actualizado": "06:29",
+ "tipo": "Edición diaria · actualizada a las 15:53",
+ "actualizado": "15:53",
  "resumen": [
   {
    "t": "Sobi licencia hasta seis programas de ARNi de la china Suzhou Ribo por 100 M$ por adelantado y hasta 4.400 M$ en total",
@@ -10,16 +10,17 @@
    "alerta": true
   },
   {
+   "t": "BMS compra Halia Therapeutics por 1.800 M$ por ofirnoflast, un inhibidor oral de NLRP3 en síndromes mielodisplásicos; Bausch ofrece 7 $ por acción por Vanda",
+   "url": "https://www.biospace.com/press-releases/bristol-myers-squibb-to-acquire-halia-therapeutics",
+   "alerta": true
+  },
+  {
    "t": "Dianthus gana en fase 2 en neuropatía motora multifocal: 1 de 31 pacientes empeora con claseprubart frente a 9 de 15 con placebo; la acción sube un 21 %",
    "url": "https://www.sec.gov/Archives/edgar/data/0001690585/000169058526000051/dnth-ex99_2.htm"
   },
   {
-   "t": "España, ante el reto de los ensayos clínicos: la reforma europea recorta la evaluación a 75 días, pero la industria señala a los hospitales como el verdadero cuello de botella",
-   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261209/espana-se-juega-en-sus-lentos-hospitales-la-hegemonia-ensayos-clinicos-frente-gigantes-como-eeuu-china/367416_0.html"
-  },
-  {
-   "t": "Hoy, IPC de noviembre en EE. UU. (14:30 h), primer dato tras la subida de la Fed; mañana vence la financiación del Gobierno federal",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+   "t": "IPC de EE. UU. de noviembre: 3,7 % interanual y subyacente 2,9 %, en línea con lo previsto; el Congreso apura el plazo para evitar el cierre del Gobierno el sábado",
+   "url": "https://axios.com/2026/12/10/cpi-inflation-november-fed"
   },
   {
    "t": "Novo Nordisk lanza la Wegovy oral en Dinamarca el 21 de diciembre y en Suecia el 24, al mismo precio que la inyección",
@@ -49,6 +50,181 @@
   }
  ],
  "actualidad": [
+  {
+   "id": "u1",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "areas": [
+    "obesidad"
+   ],
+   "titulo": "El gasto público en fármacos 'tipo Ozempic' supera los 655 millones de euros tras crecer casi un 16 % en un año",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-10",
+   "url": "https://redaccionmedica.com/empresas/industria-farmaceutica/20261210/el-gasto-publico-en-farmacos-tipo-ozempic-supera-los-millones-de-euros-tras-crecer-casi-un-ano/368008_0.html",
+   "puntos": [
+    "El gasto del SNS en agonistas de GLP-1 rebasa los 655 M€",
+    "Crecimiento de casi el 16 % en un año"
+   ],
+   "porque": "Presión presupuestaria que pesará en la decisión sobre financiar los GLP-1 en obesidad.",
+   "confirmacion": "confirmado",
+   "keywords": [
+    "GLP-1",
+    "Ozempic",
+    "Semaglutida",
+    "Gasto farmacéutico",
+    "Obesidad",
+    "Market Access"
+   ]
+  },
+  {
+   "id": "u2",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "titulo": "El SNS destinó 14.390 millones a recetas en farmacias en 2025 y elevó un 26 % el gasto en huérfanos",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-10",
+   "url": "https://diariofarma.com/2026/12/10/el-sns-destino-14-390-millones-a-recetas-en-farmacias-y-elevo-el-gasto-en-huerfanos-en-2025",
+   "puntos": [
+    "Receta: 14.390 M€, un 3,8 % (524 M€) más que en 2024",
+    "Genéricos: 47 % de los envases y 24,3 % del importe",
+    "Huérfanos en hospitales: +26,4 %, hasta 1.697 M€ (12 % del gasto hospitalario); biosimilares, 1.885,9 M€ a PVL"
+   ],
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Gasto farmacéutico",
+    "SNS",
+    "Medicamentos huérfanos",
+    "Genéricos",
+    "Biosimilares",
+    "Market Access"
+   ]
+  },
+  {
+   "id": "u3",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "titulo": "Linagliptina, macitentan y tafamidis lideran los próximos genéricos financiados en España",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-10",
+   "url": "https://diariofarma.com/2026/12/10/linagliptina-macitentan-y-tafamidis-lideran-los-proximos-genericos-financiados-en-espana",
+   "puntos": [
+    "Informe 'Horizon Scanning' de AESEG: 15 principios activos aún sin genéricos comercializados, con 126 autorizaciones",
+    "Financiados pendientes de alta: linagliptina (22 autorizaciones), macitentan (17) y tafamidis (6)",
+    "Selexipag suma 40 autorizaciones, el mayor volumen en trámite de precio"
+   ],
+   "porque": "Anticipa la erosión de ventas de Trajenta, Opsumit y Vyndaqel en España.",
+   "confirmacion": "confirmado",
+   "enlaces": [
+    {
+     "t": "Infosalus: AESEG lanza 'Horizon Scanning'",
+     "url": "https://infosalus.com/farmacia/noticia-aeseg-lanza-horizon-scanning-herramienta-informacion-anticipar-llegada-genericos-mercado-espanol-20261210120303.html"
+    }
+   ],
+   "keywords": [
+    "Genéricos",
+    "AESEG",
+    "Tafamidis",
+    "Macitentan",
+    "Linagliptina",
+    "Pérdida de exclusividad"
+   ]
+  },
+  {
+   "id": "u4",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "titulo": "España entra en una nueva fase para integrar el Reglamento europeo de evaluación de tecnologías sanitarias",
+   "medio": "El Global",
+   "fecha": "2026-12-10",
+   "url": "https://elglobalfarma.com/politica/espana-fase-reglamento-europeo-tecnologias-sanitarias",
+   "puntos": [
+    "La AEMPS habla de 'aplicación efectiva y consolidación progresiva' del Reglamento (UE) 2021/2282",
+    "El RD 415/2026 convierte a la AEMPS en Oficina de Evaluación de Medicamentos",
+    "Huérfanos entran en la evaluación conjunta en 2028; todos los nuevos fármacos, en 2030"
+   ],
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Reglamento ETS",
+    "HTA",
+    "AEMPS",
+    "Evaluación clínica conjunta",
+    "Market Access"
+   ]
+  },
+  {
+   "id": "u5",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "seguridad",
+   "titulo": "El proyecto europeo Chessmen, con la AEMPS al frente de las causas raíz, define un marco común para prevenir desabastecimientos",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-10",
+   "url": "https://diariofarma.com/2026/12/10/el-proyecto-europeo-chessmen-define-un-marco-comun-para-prevenir-desabastecimientos",
+   "puntos": [
+    "Protocolo común para vigilar, notificar y gestionar desabastecimientos y un conjunto mínimo de datos",
+    "La AEMPS analizó las causas raíz con las notificaciones de 2022 y 2023",
+    "El proyecto termina en enero de 2027; clausura en Lisboa con Infarmed"
+   ],
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Problemas de suministro",
+    "Desabastecimientos",
+    "AEMPS",
+    "Chessmen",
+    "UE"
+   ]
+  },
+  {
+   "id": "u6",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "titulo": "Medicines for Europe pide tres medidas para desbloquear los medicamentos de valor añadido en la UE",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-10",
+   "url": "https://diariofarma.com/2026/12/10/tres-acciones-para-desbloquear-los-medicamentos-de-valor-anadido-en-la-ue",
+   "puntos": [
+    "Aplicación nacional armonizada de la nueva legislación farmacéutica europea",
+    "Incentivos a la innovación incremental y a los fármacos reposicionados, y diálogo temprano con la EMA",
+    "Prioridades: oncología, cardiovascular y salud de la mujer"
+   ],
+   "keywords": [
+    "Medicines for Europe",
+    "Legislación farmacéutica europea",
+    "Innovación incremental",
+    "EMA"
+   ]
+  },
+  {
+   "id": "u7",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [
+    "terapia-genica"
+   ],
+   "titulo": "Manel Juan, director científico de Certera, el consorcio público de terapias avanzadas",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-10",
+   "url": "https://www.redaccionmedica.com/politica/ministerio-sanidad/20261210/manel-juan-director-cientifico-del-consorcio-para-el-desarrollo-de-terapias-avanzadas-certera/367979_0.html",
+   "puntos": [
+    "Jefe de Inmunología del Clínic y coordinador de la red TERAV+; dirigirá la parte científica desde Barcelona",
+    "El Clínic e Idibaps concentran el 64 % de la financiación estatal de Certera",
+    "Consorcio adscrito al ISCIII, con sede administrativa en Majadahonda, creado en octubre de 2026"
+   ],
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Certera",
+    "Terapias avanzadas",
+    "CAR-T",
+    "ISCIII",
+    "Hospital Clínic"
+   ]
+  },
   {
    "id": "n1",
    "ambito": "estatal",
@@ -603,23 +779,23 @@
     "logo": "roche",
     "producto": "Oncología y diagnóstico",
     "bolsa": "SIX Swiss",
-    "fecha": "2026-12-09",
-    "apertura": 406.3,
-    "cierre": 406.4,
-    "prev": 407.3,
+    "fecha": "2026-12-10",
+    "apertura": 401.1,
+    "cierre": 397.8,
+    "prev": 406.4,
     "moneda": "CHF",
-    "estado": "cerrado",
+    "estado": "en sesión",
     "fuente": "Yahoo Finance",
-    "max": 410.0,
-    "min": 406.1,
+    "max": 402.4,
+    "min": 394.2,
     "serie": [
-     410.0,
      409.5,
      406.5,
      407.3,
-     406.4
+     406.4,
+     397.8
     ],
-    "var": -0.22
+    "var": -2.12
    },
    {
     "nombre": "Merck & Co.",
@@ -656,7 +832,7 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 189.93,
+    "max": 189.94,
     "min": 187.28,
     "serie": [
      186.27,
@@ -679,7 +855,7 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 157.04,
+    "max": 157.05,
     "min": 155.47,
     "serie": [
      154.13,
@@ -702,8 +878,8 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 41.63,
-    "min": 40.92,
+    "max": 41.64,
+    "min": 40.93,
     "serie": [
      41.58,
      41.23,
@@ -836,7 +1012,7 @@
     "logo": "regeneron",
     "producto": "Dupixent, oncología",
     "fecha": "2026-12-09",
-    "apertura": 1055.0,
+    "apertura": 1054.16,
     "cierre": 1052.01,
     "prev": 1060.48,
     "moneda": "USD",
@@ -866,7 +1042,7 @@
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 1204.99,
-    "min": 1171.13,
+    "min": 1170.33,
     "serie": [
      1195.23,
      1187.72,
@@ -882,7 +1058,7 @@
     "logo": "moderna",
     "producto": "Vacunas de ARNm",
     "fecha": "2026-12-09",
-    "apertura": 258.71,
+    "apertura": 258.45,
     "cierre": 250.36,
     "prev": 256.68,
     "moneda": "USD",
@@ -911,7 +1087,7 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 451.78,
+    "max": 451.9,
     "min": 439.07,
     "serie": [
      438.91,
@@ -957,7 +1133,7 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 182.66,
+    "max": 182.67,
     "min": 177.89,
     "serie": [
      176.94,
@@ -980,7 +1156,7 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 119.07,
+    "max": 119.13,
     "min": 114.98,
     "serie": [
      117.36,
@@ -1009,6 +1185,32 @@
  },
  "ensayos": {
   "resultados": [
+   {
+    "area": "Oncología",
+    "titulo": "Alisertib logra respuestas del 25 % en cáncer de mama HR+/HER2– tras CDK4/6 y alcanza 9,3 meses de SLP con c-Myc alto",
+    "fase": "Fase 2",
+    "medio": "Puma Biotechnology",
+    "fecha": "2026-12-10",
+    "url": "https://www.globenewswire.com/news-release/2026/12/10/3419003/0/en/puma-biotechnology-presents-clinical-data-on-alisertib-at-the-san-antonio-breast-cancer-symposium-2026.html",
+    "puntos": [
+     "ALISCA-Breast1 (SABCS): inhibidor oral de Aurora A + endocrinoterapia tras CDK4/6 y ≥2 líneas hormonales; 174 pacientes",
+     "Respuesta confirmada: 25,4 % (50 mg) y 15,8 % (40 mg); SLP mediana 5,7 meses en ambas dosis",
+     "c-Myc 11–100 %: SLP de 9,3 meses con 50 mg (n=22)",
+     "Grado 3/4 en el 39,1 %; abandono por toxicidad en el 7,5 %"
+    ],
+    "significa": "Puma hablará con los reguladores del diseño de una fase 3 en el primer semestre de 2027.",
+    "nct": "NCT06369285",
+    "areas": [
+     "oncologia"
+    ],
+    "keywords": [
+     "Puma Biotechnology",
+     "Alisertib",
+     "Cáncer de mama",
+     "SABCS",
+     "Aurora A"
+    ]
+   },
    {
     "area": "Neurología",
     "titulo": "Claseprubart evita el deterioro en neuropatía motora multifocal y mejora la fuerza de agarre en fase 2",
@@ -1093,6 +1295,45 @@
   ],
   "nuevos": [
    {
+    "modalidad": "Molécula pequeña (inotrópico oral)",
+    "titulo": "AC01 · AnaCardio · insuficiencia cardiaca con fracción de eyección reducida",
+    "fase": "Fase 2b",
+    "promotor": "AnaCardio",
+    "url": "https://www.globenewswire.com/news-release/2026/12/10/3418821/0/en/anacardio-doses-first-patient-in-phase-2b-goal-hf2-study-of-ac01-in-heart-failure-with-reduced-ejection-fraction.html",
+    "puntos": [
+     "GOAL-HF2: unos 400 pacientes en 100 centros de 12 países; 1 o 3 mg dos veces al día frente a placebo durante 12 semanas",
+     "Sensibilizador del calcio y agonista del receptor de grelina por vía oral; objetivo, fase 3 a finales de 2028"
+    ],
+    "nct": "NCT07584967",
+    "keywords": [
+     "AnaCardio",
+     "AC01",
+     "Insuficiencia cardiaca",
+     "Cardiovascular"
+    ]
+   },
+   {
+    "modalidad": "Vacuna personalizada de neoantígenos",
+    "titulo": "YG-01 · YGION Biomedical · glioblastoma de nuevo diagnóstico",
+    "fase": "Fase 1",
+    "promotor": "YGION Biomedical",
+    "url": "https://www.globenewswire.com/news-release/2026/12/10/3418895/0/en/ygion-biomedical-enters-clinical-testing-with-first-patients-enrolled-in-phase-1-study-of-personalized-cancer-immunotherapy-yg-01.html",
+    "puntos": [
+     "Primeros pacientes incluidos (hasta 15, en Austria); primeras dosis en el T1 2027 y datos en 2028",
+     "Péptidos de neoantígenos fabricados para cada paciente, en adyuvancia"
+    ],
+    "areas": [
+     "oncologia"
+    ],
+    "keywords": [
+     "YGION",
+     "Glioblastoma",
+     "Neoantígenos",
+     "Vacunas contra el cáncer",
+     "Inmunoterapia"
+    ]
+   },
+   {
     "modalidad": "Molécula pequeña (corrector)",
     "titulo": "CGX-926 · Congruence Therapeutics · obesidad por déficit de MC4R",
     "fase": "Fase 1b",
@@ -1158,19 +1399,25 @@
  },
  "global": [
   {
-   "titulo": "Hoy, IPC de noviembre en EE. UU.: la prueba tras la subida de la Fed",
+   "titulo": "El IPC de noviembre en EE. UU. cae un 0,1 % en el mes y deja la tasa anual en el 3,7 %, en línea con lo previsto",
    "region": "EE. UU.",
    "impacto": "alto",
    "categoria": "Macro y tipos",
-   "medio": "StockTitan",
+   "medio": "Axios",
    "fecha": "2026-12-10",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
+   "url": "https://axios.com/2026/12/10/cpi-inflation-november-fed",
    "puntos": [
-    "Dato a las 8:30 h de Nueva York (14:30 h en Madrid)",
-    "La Fed subió el miércoles al 4,00–4,25 % y anticipa dos subidas más en 2027",
-    "Broadcom y Adobe presentan resultados tras el cierre"
+    "Subyacente: +0,2 % mensual (rompe la racha de +0,3 %) y 2,9 % interanual",
+    "La gasolina baja un 8,6 % en el mes; alimentos +0,6 % y electricidad +0,7 %",
+    "La Fed, que subió al 4,00–4,25 % el miércoles, prevé dos subidas más en 2027"
    ],
-   "efecto": "Una inflación alta reforzaría las subidas de tipos y castigaría a las biotech que dependen de financiación.",
+   "efecto": "Sin sorpresa al alza, se alivia la presión sobre las biotech más dependientes de financiación, aunque los tipos seguirán altos.",
+   "enlaces": [
+    {
+     "t": "StockTitan: análisis del dato",
+     "url": "https://www.stocktitan.net/articles/november-2026-cpi-inflation-report"
+    }
+   ],
    "keywords": [
     "IPC",
     "Inflación",
@@ -1200,7 +1447,7 @@
    ]
   },
   {
-   "titulo": "EE. UU., a un día del cierre del Gobierno: el Congreso negocia una ley ómnibus",
+   "titulo": "EE. UU., a horas del cierre del Gobierno: la Cámara aprueba una prórroga hasta el 19 de marzo y el Senado se atasca",
    "region": "EE. UU.",
    "impacto": "alto",
    "categoria": "Política EE. UU.",
@@ -1208,12 +1455,20 @@
    "fecha": "2026-12-07",
    "url": "https://www.cp24.com/news/world/2026/12/07/hemp-iran-war-food-stamps-what-is-in-play-as-us-congress-weighs-mega-bill-to-avert-shutdown/",
    "puntos": [
-    "La financiación vence a medianoche del viernes 11; la prórroga llegaría a marzo o abril de 2027",
-    "Choque por los límites a las operaciones en la guerra con Irán y los 350.000 M$ de defensa pedidos por Trump",
-    "En juego también los recortes del SNAP y la prohibición de los productos de cáñamo"
+    "La Cámara aprobó por 344 a 74 financiar al Gobierno a niveles actuales hasta el 19 de marzo",
+    "El Senado no logró los 60 votos para debatir su ley ómnibus (45–50); la financiación vence a las 00:01 del sábado",
+    "El escollo: los límites a la financiación de la guerra con Irán"
    ],
    "efecto": "Un cierre frenaría parte del trabajo de la FDA y añadiría volatilidad a la bolsa.",
    "enlaces": [
+    {
+     "t": "Reuters (vía Yahoo): la Cámara vota la prórroga",
+     "url": "https://www.yahoo.com/news/politics/articles/us-house-tees-vote-avert-111048416.html"
+    },
+    {
+     "t": "Boston Globe: el Congreso corre contra el plazo",
+     "url": "https://www.bostonglobe.com/2026/12/10/nation/government-shutdown-congress/"
+    },
     {
      "t": "Newsweek: el plazo del 11 de diciembre",
      "url": "https://newsweek.com/us-government-shutdown-december-deadline-12778991"
@@ -1502,6 +1757,94 @@
  ],
  "acuerdos": [
   {
+   "fecha": "2026-12-10",
+   "tipo": "Adquisición",
+   "comprador": "Bristol Myers Squibb",
+   "objetivo": "Halia Therapeutics",
+   "titulo": "BMS compra Halia Therapeutics por 1.800 M$ y se hace con ofirnoflast, un inhibidor oral de NEK7/NLRP3 en síndromes mielodisplásicos",
+   "importe": "1.800 M$ en efectivo + pago contingente por un hito comercial",
+   "valor_musd": 1800,
+   "area": "Hematología (síndromes mielodisplásicos)",
+   "areas": [
+    "oncologia"
+   ],
+   "puntos": [
+    "Ofirnoflast (HT-6184) bloquea el ensamblaje del inflamasoma NLRP3; designación huérfana y Fast Track en SMD de bajo riesgo",
+    "Fase 2a: mejora hematológica e independencia transfusional en pacientes refractarios a AEE",
+    "Fase 2b prevista antes de fin de 2026; cierre sujeto a la HSR"
+   ],
+   "keywords": [
+    "Bristol Myers Squibb",
+    "Halia Therapeutics",
+    "Ofirnoflast",
+    "NLRP3",
+    "Síndromes mielodisplásicos",
+    "Adquisiciones"
+   ],
+   "url": "https://www.biospace.com/press-releases/bristol-myers-squibb-to-acquire-halia-therapeutics",
+   "confirmacion": "confirmado",
+   "alerta": true,
+   "enlaces": [
+    {
+     "t": "PharmExec: resumen de las operaciones de BMS y Bausch",
+     "url": "https://www.pharmexec.com/view/bristol-myers-squibb-acquires-halia-therapeutics-bausch-health-bid--acquire-vanda-pharmaceuticals"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "tipo": "Adquisición",
+   "comprador": "Bausch Health",
+   "objetivo": "Vanda Pharmaceuticals",
+   "titulo": "Bausch Health ofrece 7 $ por acción en efectivo por Vanda Pharmaceuticals (propuesta no vinculante)",
+   "importe": "7,00 $ por acción en efectivo; prima del 66 % sobre el cierre del 30 de noviembre",
+   "valor_musd": null,
+   "area": "Neuropsiquiatría",
+   "puntos": [
+    "Propuesta no vinculante, sin condición de financiación: Bausch tenía unos 2.000 M$ en caja a septiembre",
+    "Prima del 80 % sobre la media de 30 días (3,88 $); pide 30 días de due diligence",
+    "Activos: Bysanti (lanzamiento próximo), Fanapt LAI y Nereus; Fanapt pierde exclusividad en noviembre de 2027"
+   ],
+   "keywords": [
+    "Bausch Health",
+    "Vanda Pharmaceuticals",
+    "Bysanti",
+    "Fanapt",
+    "Adquisiciones"
+   ],
+   "url": "https://www.prnewswire.com/news-releases/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-in-an-all-cash-transaction-302962703.html",
+   "confirmacion": "confirmado",
+   "alerta": false
+  },
+  {
+   "fecha": "2026-12-10",
+   "tipo": "Licencia",
+   "comprador": "Kiniksa Pharmaceuticals",
+   "objetivo": "AC Immune",
+   "titulo": "Kiniksa licencia la cartera de inhibidores de NLRP3 de AC Immune por hasta 697 M CHF",
+   "importe": "48 M CHF por adelantado + 10,5 M CHF a corto plazo + hasta 638,5 M CHF en hitos; royalties de hasta el 10 %",
+   "valor_musd": 818,
+   "area": "Cardiovascular e inflamación (NLRP3)",
+   "areas": [
+    "inmunologia"
+   ],
+   "puntos": [
+    "Derechos mundiales en todas las indicaciones; el líder ACI-19764 pasa a ser KPL-630, oral y con paso al cerebro",
+    "Kiniksa prepara una fase 2 de prueba de concepto en una indicación cardiovascular sin fármacos anti-IL-1 aprobados",
+    "Datos de una cohorte de fase 1b en riesgo cardiovascular en 2027"
+   ],
+   "keywords": [
+    "Kiniksa",
+    "AC Immune",
+    "NLRP3",
+    "KPL-630",
+    "Licencias"
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/10/3418981/0/en/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html",
+   "confirmacion": "confirmado",
+   "alerta": false
+  },
+  {
    "fecha": "2026-12-09",
    "tipo": "Licencia",
    "comprador": "Sobi",
@@ -1547,7 +1890,7 @@
    "url": "https://www.globenewswire.com/news-release/2026/12/10/3418796/0/en/immutep-announces-final-overall-survival-results-reinforcing-the-potential-of-chemo-free-therapy-in-first-line-pd-l1-negative-head-and-neck-cancer.html"
   }
  ],
- "fuentes": "Fuentes revisadas: Redacción Médica, Diariofarma, Gaceta Médica, ConSalud, Infosalus, El Global, Faus Moliner, EMA (noticias, novedades y desabastecimientos), alertas de la AEMPS (vía COF de Madrid), FDA (comunicaciones de seguridad), BioSpace, Fierce Biotech (titulares), notas de prensa (GlobeNewswire, PR Newswire), registros ante la SEC, Reuters, AP, StockTitan, Investing.com, BBVA Research, CaixaBank Research y El Español. Lectura directa de las portadas rechazada por permisos: se han leído los artículos a partir de búsquedas, con copias de la tarde del 9. No accesibles: BOE del día (ni directo ni por búsqueda), AEMPS y Farmaindustria (web directa), artículos de Fierce y Endpoints, Diario Médico y Médicos y Pacientes. Sin novedades de la AEMPS en alertas o retiradas desde el 2 de diciembre ni comunicaciones de seguridad de la FDA desde el 9 de noviembre. Las opiniones del CHMP de diciembre (reunión del 7 al 10) se publicarán el viernes 11.",
+ "fuentes": "Fuentes revisadas: Redacción Médica, Diariofarma, Gaceta Médica, ConSalud, Infosalus, El Global, Faus Moliner, EMA (noticias, novedades y desabastecimientos), alertas de la AEMPS (vía COF de Madrid), FDA (comunicaciones de seguridad), BioSpace, Fierce Biotech (titulares), notas de prensa (GlobeNewswire, PR Newswire), registros ante la SEC, Reuters, AP, StockTitan, Investing.com, BBVA Research, CaixaBank Research y El Español. Lectura directa de las portadas rechazada por permisos: se han leído los artículos a partir de búsquedas, con copias de la tarde del 9. No accesibles: BOE del día (ni directo ni por búsqueda), AEMPS y Farmaindustria (web directa), artículos de Fierce y Endpoints, Diario Médico y Médicos y Pacientes. Sin novedades de la AEMPS en alertas o retiradas desde el 2 de diciembre ni comunicaciones de seguridad de la FDA desde el 9 de noviembre. Las opiniones del CHMP de diciembre (reunión del 7 al 10) se publicarán el viernes 11. Actualización de las 15:53: Diariofarma, Redacción Médica, El Global, Infosalus, notas de prensa (PR Newswire, GlobeNewswire, BioSpace), PharmExec, Axios, StockTitan, Reuters y Boston Globe (lectura a partir de búsquedas; portadas directas rechazadas por permisos).",
  "calendario": [
   {
    "fecha": "2026-12-10",
