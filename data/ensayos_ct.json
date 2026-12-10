@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T07:57+00:00",
+ "actualizado": "2026-12-10T08:04+00:00",
  "fuente": "ClinicalTrials.gov",
  "enfermedades": [
   {
@@ -375,24 +375,6 @@
      ]
     },
     {
-     "nct": "NCT04165083",
-     "titulo": "KEYMAKER-U01 Substudy 2: Efficacy and Safety Study of Pembrolizumab (MK-3475) When Used With Investigational Agents in Treatment-naïve Participants With Anti-programmed Cell Death Receptor Ligand 1 (PD-L1) Positive Advanced Non-small Cell Lung Cancer (NSCLC) (MK-3475-01B/KEYMAKER-U01B)",
-     "fase": "Fase 2",
-     "estado": "Completado",
-     "patrocinador": "Merck Sharp & Dohme LLC",
-     "n": 100,
-     "resultados": "2026-10-29",
-     "fin": "2025-10-31",
-     "intervenciones": [
-      "Pembrolizumab",
-      "MK-4830",
-      "MK-0482"
-     ],
-     "condiciones": [
-      "Carcinoma, Non-Small-Cell Lung"
-     ]
-    },
-    {
      "nct": "NCT06171789",
      "titulo": "PRO1107 in Patients With Advanced Solid Tumors",
      "fase": "Fase 1 / Fase 2",
@@ -408,6 +390,24 @@
       "Endometrial Cancer",
       "Ovarian Cancer",
       "Triple Negative Breast Cancer"
+     ]
+    },
+    {
+     "nct": "NCT04165083",
+     "titulo": "KEYMAKER-U01 Substudy 2: Efficacy and Safety Study of Pembrolizumab (MK-3475) When Used With Investigational Agents in Treatment-naïve Participants With Anti-programmed Cell Death Receptor Ligand 1 (PD-L1) Positive Advanced Non-small Cell Lung Cancer (NSCLC) (MK-3475-01B/KEYMAKER-U01B)",
+     "fase": "Fase 2",
+     "estado": "Completado",
+     "patrocinador": "Merck Sharp & Dohme LLC",
+     "n": 100,
+     "resultados": "2026-10-29",
+     "fin": "2025-10-31",
+     "intervenciones": [
+      "Pembrolizumab",
+      "MK-4830",
+      "MK-0482"
+     ],
+     "condiciones": [
+      "Carcinoma, Non-Small-Cell Lung"
      ]
     },
     {
@@ -563,22 +563,6 @@
      ]
     },
     {
-     "nct": "NCT01913106",
-     "titulo": "HSV-tk + Valacyclovir Therapy in Combination With Brachytherapy for Recurrent Prostate Cancer",
-     "fase": "Fase 1 / Fase 2",
-     "estado": "Completado",
-     "patrocinador": "The Methodist Hospital Research Institute",
-     "n": 4,
-     "resultados": "2026-11-04",
-     "fin": "2016-12",
-     "intervenciones": [
-      "HSV-tk with Valacyclovir & Brachytherapy"
-     ],
-     "condiciones": [
-      "Prostatic Neoplasms"
-     ]
-    },
-    {
      "nct": "NCT04720157",
      "titulo": "An International Prospective Open-label, Randomized, Phase III Study Comparing 177Lu-PSMA-617 in Combination With Standard of Care (SoC), Versus SoC Alone, in Adult Male Patients With Metastatic Hormone Sensitive Prostate Cancer (mHSPC)",
      "fase": "Fase 3",
@@ -591,6 +575,22 @@
       "177Lu-PSMA-617",
       "68Ga-PSMA-11",
       "ARDT"
+     ],
+     "condiciones": [
+      "Prostatic Neoplasms"
+     ]
+    },
+    {
+     "nct": "NCT01913106",
+     "titulo": "HSV-tk + Valacyclovir Therapy in Combination With Brachytherapy for Recurrent Prostate Cancer",
+     "fase": "Fase 1 / Fase 2",
+     "estado": "Completado",
+     "patrocinador": "The Methodist Hospital Research Institute",
+     "n": 4,
+     "resultados": "2026-11-04",
+     "fin": "2016-12",
+     "intervenciones": [
+      "HSV-tk with Valacyclovir & Brachytherapy"
      ],
      "condiciones": [
       "Prostatic Neoplasms"
@@ -905,19 +905,23 @@
    "q": "lymphoma",
    "estudios": [
     {
-     "nct": "NCT04601831",
-     "titulo": "'Re-Priming' RT After Incomplete Response to CAR-T in R/R NHL",
-     "fase": "Fase 1 / Fase 2",
+     "nct": "NCT02566395",
+     "titulo": "Stem Cell Transplantation From HLA Partially-Matched Related Donors for Patients With Hematologic Malignancies",
+     "fase": "Fase 3",
      "estado": "Completado",
-     "patrocinador": "University of Texas Southwestern Medical Center",
-     "n": 14,
-     "resultados": "2026-12-08",
-     "fin": "2024-08-06",
+     "patrocinador": "Northwell Health",
+     "n": 16,
+     "resultados": "2026-12-09",
+     "fin": "2022-01-14",
      "intervenciones": [
-      "Focal radiation therapy (RT)"
+      "Radiation",
+      "Cyclophosphamide",
+      "Donor Lymphocyte Infusion (DLI)"
      ],
      "condiciones": [
-      "Non-Hodgkin Lymphoma"
+      "Acute Lymphoblastic Leukemia",
+      "Acute Myelogenous Leukemia",
+      "Myelodysplastic Syndrome"
      ]
     },
     {
@@ -937,6 +941,22 @@
       "Lymphoma",
       "Relapsed",
       "Refractory"
+     ]
+    },
+    {
+     "nct": "NCT04601831",
+     "titulo": "'Re-Priming' RT After Incomplete Response to CAR-T in R/R NHL",
+     "fase": "Fase 1 / Fase 2",
+     "estado": "Completado",
+     "patrocinador": "University of Texas Southwestern Medical Center",
+     "n": 14,
+     "resultados": "2026-12-08",
+     "fin": "2024-08-06",
+     "intervenciones": [
+      "Focal radiation therapy (RT)"
+     ],
+     "condiciones": [
+      "Non-Hodgkin Lymphoma"
      ]
     },
     {
@@ -995,6 +1015,25 @@
      ]
     },
     {
+     "nct": "NCT06484920",
+     "titulo": "A Phase II Study of the Combination of Pembrolizumab and ATRA Combination Treatment of Relapsed HL and B-NHL",
+     "fase": "Fase 2",
+     "estado": "Terminado",
+     "patrocinador": "Rita Assi",
+     "n": 1,
+     "resultados": "2026-11-17",
+     "fin": "2025-06-03",
+     "intervenciones": [
+      "ATRA",
+      "Pembrolizumab"
+     ],
+     "condiciones": [
+      "Relapsed Hodgkin Lymphoma",
+      "Refractory Hodgkin Lymphoma",
+      "Relapsed Non-Hodgkin Lymphoma"
+     ]
+    },
+    {
      "nct": "NCT03512405",
      "titulo": "Pembrolizumab and Blinatumomab in Treating Participants With Recurrent or Refractory Acute Lymphoblastic Leukemia",
      "fase": "Fase 1 / Fase 2",
@@ -1012,25 +1051,6 @@
       "CD19 Positive",
       "Philadelphia Chromosome Positive",
       "Recurrent Acute Lymphoblastic Leukemia"
-     ]
-    },
-    {
-     "nct": "NCT06484920",
-     "titulo": "A Phase II Study of the Combination of Pembrolizumab and ATRA Combination Treatment of Relapsed HL and B-NHL",
-     "fase": "Fase 2",
-     "estado": "Terminado",
-     "patrocinador": "Rita Assi",
-     "n": 1,
-     "resultados": "2026-11-17",
-     "fin": "2025-06-03",
-     "intervenciones": [
-      "ATRA",
-      "Pembrolizumab"
-     ],
-     "condiciones": [
-      "Relapsed Hodgkin Lymphoma",
-      "Refractory Hodgkin Lymphoma",
-      "Relapsed Non-Hodgkin Lymphoma"
      ]
     },
     {
@@ -1104,22 +1124,6 @@
       "Ann Arbor Stage I Mixed Cellularity Classic Hodgkin Lymphoma",
       "Ann Arbor Stage I Nodular Sclerosis Classic Hodgkin Lymphoma"
      ]
-    },
-    {
-     "nct": "NCT04817761",
-     "titulo": "SPARK-ALL: Calaspargase Pegol in Adults With ALL",
-     "fase": "Fase 2 / Fase 3",
-     "estado": "Terminado",
-     "patrocinador": "Institut de Recherches Internationales Servier",
-     "n": 42,
-     "resultados": "2026-10-29",
-     "fin": "2025-04-06",
-     "intervenciones": [
-      "Calaspargase pegol (S95015)"
-     ],
-     "condiciones": [
-      "Acute Lymphoblastic Leukemia"
-     ]
     }
    ]
   },
@@ -1128,6 +1132,26 @@
    "nombre": "Leucemia",
    "q": "leukemia",
    "estudios": [
+    {
+     "nct": "NCT02566395",
+     "titulo": "Stem Cell Transplantation From HLA Partially-Matched Related Donors for Patients With Hematologic Malignancies",
+     "fase": "Fase 3",
+     "estado": "Completado",
+     "patrocinador": "Northwell Health",
+     "n": 16,
+     "resultados": "2026-12-09",
+     "fin": "2022-01-14",
+     "intervenciones": [
+      "Radiation",
+      "Cyclophosphamide",
+      "Donor Lymphocyte Infusion (DLI)"
+     ],
+     "condiciones": [
+      "Acute Lymphoblastic Leukemia",
+      "Acute Myelogenous Leukemia",
+      "Myelodysplastic Syndrome"
+     ]
+    },
     {
      "nct": "NCT02625480",
      "titulo": "Study Evaluating Brexucabtagene Autoleucel (KTE-X19) in Pediatric and Adolescent Participants With Relapsed/Refractory B-precursor Acute Lymphoblastic Leukemia or Relapsed/Refractory B-Cell Non-Hodgkin Lymphoma",
@@ -1322,24 +1346,6 @@
      "condiciones": [
       "Chronic Lymphocytic Leukemia"
      ]
-    },
-    {
-     "nct": "NCT04817241",
-     "titulo": "Testing Oral Decitabine and Cedazuridine (ASTX727) in Combination With Venetoclax for Higher-Risk Acute Myeloid Leukemia Patients",
-     "fase": "Fase 1 / Fase 2",
-     "estado": "Activo, sin reclutar",
-     "patrocinador": "National Cancer Institute (NCI)",
-     "n": 5,
-     "resultados": "2026-10-06",
-     "fin": "2025-06-06",
-     "intervenciones": [
-      "Biospecimen Collection",
-      "Bone Marrow Aspiration and Biopsy",
-      "Cytarabine"
-     ],
-     "condiciones": [
-      "Acute Myeloid Leukemia"
-     ]
     }
    ]
   },
@@ -1480,23 +1486,6 @@
      ]
     },
     {
-     "nct": "NCT01029873",
-     "titulo": "QUILT-2.008: Study of ALT-801 With Cisplatin in Patients With Metastatic Melanoma",
-     "fase": "Fase 1 / Fase 2",
-     "estado": "Terminado",
-     "patrocinador": "Altor BioScience",
-     "n": 22,
-     "resultados": "2026-09-10",
-     "fin": "2011-11",
-     "intervenciones": [
-      "Cisplatin",
-      "ALT-801"
-     ],
-     "condiciones": [
-      "Metastatic Melanoma"
-     ]
-    },
-    {
      "nct": "NCT02678572",
      "titulo": "Percutaneous Hepatic Perfusion in Patients With Hepatic-dominant Ocular Melanoma",
      "fase": "Fase 3",
@@ -1511,6 +1500,23 @@
      "condiciones": [
       "Ocular Melanoma",
       "Uveal Melanoma"
+     ]
+    },
+    {
+     "nct": "NCT01029873",
+     "titulo": "QUILT-2.008: Study of ALT-801 With Cisplatin in Patients With Metastatic Melanoma",
+     "fase": "Fase 1 / Fase 2",
+     "estado": "Terminado",
+     "patrocinador": "Altor BioScience",
+     "n": 22,
+     "resultados": "2026-09-10",
+     "fin": "2011-11",
+     "intervenciones": [
+      "Cisplatin",
+      "ALT-801"
+     ],
+     "condiciones": [
+      "Metastatic Melanoma"
      ]
     },
     {
@@ -1574,21 +1580,22 @@
    "q": "obesity",
    "estudios": [
     {
-     "nct": "NCT06588296",
-     "titulo": "Ixekizumab Concomitantly Administered With Tirzepatide in Adults With Psoriatic Arthritis and Obesity or Overweight",
+     "nct": "NCT05931367",
+     "titulo": "A Study of Retatrutide (LY3437943) Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee",
      "fase": "Fase 3",
      "estado": "Completado",
      "patrocinador": "Eli Lilly and Company",
-     "n": 279,
-     "resultados": "2026-12-08",
-     "fin": "2025-11-18",
+     "n": 445,
+     "resultados": "2026-12-09",
+     "fin": "2025-11-14",
      "intervenciones": [
-      "Ixekizumab",
-      "Tirzepatide"
+      "Retatrutide",
+      "Placebo"
      ],
      "condiciones": [
-      "Psoriatic Arthritis",
-      "Obesity"
+      "Obesity",
+      "Overweight",
+      "Osteo Arthritis Knee"
      ]
     },
     {
@@ -1605,6 +1612,24 @@
       "Placebo"
      ],
      "condiciones": [
+      "Obesity"
+     ]
+    },
+    {
+     "nct": "NCT06588296",
+     "titulo": "Ixekizumab Concomitantly Administered With Tirzepatide in Adults With Psoriatic Arthritis and Obesity or Overweight",
+     "fase": "Fase 3",
+     "estado": "Completado",
+     "patrocinador": "Eli Lilly and Company",
+     "n": 279,
+     "resultados": "2026-12-08",
+     "fin": "2025-11-18",
+     "intervenciones": [
+      "Ixekizumab",
+      "Tirzepatide"
+     ],
+     "condiciones": [
+      "Psoriatic Arthritis",
       "Obesity"
      ]
     },
@@ -1763,23 +1788,6 @@
      ],
      "condiciones": [
       "Obesity, Childhood"
-     ]
-    },
-    {
-     "nct": "NCT04916470",
-     "titulo": "Research Study to Look at How Well Semaglutide Works in People Living With Heart Failure, Obesity and Type 2 Diabetes",
-     "fase": "Fase 3",
-     "estado": "Completado",
-     "patrocinador": "Novo Nordisk A/S",
-     "n": 617,
-     "resultados": "2026-11-02",
-     "fin": "2023-10-11",
-     "intervenciones": [
-      "Semaglutide",
-      "Placebo (Semaglutide)"
-     ],
-     "condiciones": [
-      "Heart Failure With Preserved Ejection Fraction (HFpEF) and Diabetes Mellitus, Type 2"
      ]
     }
    ]
@@ -2377,24 +2385,6 @@
      ]
     },
     {
-     "nct": "NCT04932434",
-     "titulo": "Psilocybin Therapy for Depression and Anxiety in Parkinson's Disease",
-     "fase": "Fase 2",
-     "estado": "Completado",
-     "patrocinador": "Joshua Woolley, MD, PhD",
-     "n": 12,
-     "resultados": "2026-09-03",
-     "fin": "2024-12-31",
-     "intervenciones": [
-      "Psilocybin therapy"
-     ],
-     "condiciones": [
-      "Parkinson Disease",
-      "Depression",
-      "Anxiety"
-     ]
-    },
-    {
      "nct": "NCT04246177",
      "titulo": "Safety and Efficacy of Lenvatinib (E7080/MK-7902) With Pembrolizumab (MK-3475) in Combination With Transarterial Chemoembolization (TACE) in Participants With Incurable/Non-metastatic Hepatocellular Carcinoma (MK-7902-012/E7080-G000-318/LEAP-012)",
      "fase": "Fase 3",
@@ -2410,6 +2400,24 @@
      ],
      "condiciones": [
       "Carcinoma, Hepatocellular"
+     ]
+    },
+    {
+     "nct": "NCT04932434",
+     "titulo": "Psilocybin Therapy for Depression and Anxiety in Parkinson's Disease",
+     "fase": "Fase 2",
+     "estado": "Completado",
+     "patrocinador": "Joshua Woolley, MD, PhD",
+     "n": 12,
+     "resultados": "2026-09-03",
+     "fin": "2024-12-31",
+     "intervenciones": [
+      "Psilocybin therapy"
+     ],
+     "condiciones": [
+      "Parkinson Disease",
+      "Depression",
+      "Anxiety"
      ]
     },
     {
@@ -3361,12 +3369,12 @@
      ]
     },
     {
-     "nct": "NCT05507203",
-     "titulo": "ABTECT-1 - ABX464 Treatment Evaluation for Ulcerative Colitis Therapy -1",
+     "nct": "NCT05507216",
+     "titulo": "ABTECT-2 - ABX464 Treatment Evaluation for Ulcerative Colitis Therapy -2",
      "fase": "Fase 3",
      "estado": "Completado",
      "patrocinador": "Abivax S.A.",
-     "n": 639,
+     "n": 636,
      "resultados": "2026-09-10",
      "fin": "2025-06-24",
      "intervenciones": [
@@ -3378,12 +3386,12 @@
      ]
     },
     {
-     "nct": "NCT05507216",
-     "titulo": "ABTECT-2 - ABX464 Treatment Evaluation for Ulcerative Colitis Therapy -2",
+     "nct": "NCT05507203",
+     "titulo": "ABTECT-1 - ABX464 Treatment Evaluation for Ulcerative Colitis Therapy -1",
      "fase": "Fase 3",
      "estado": "Completado",
      "patrocinador": "Abivax S.A.",
-     "n": 636,
+     "n": 639,
      "resultados": "2026-09-10",
      "fin": "2025-06-24",
      "intervenciones": [
@@ -3498,38 +3506,40 @@
      ]
     },
     {
-     "nct": "NCT04060303",
-     "titulo": "ENhanced Recovery in CHildren Undergoing Surgery",
-     "fase": "Fase 3",
-     "estado": "Completado",
-     "patrocinador": "Northwestern University",
-     "n": 597,
+     "nct": "NCT03759288",
+     "titulo": "An Active and Placebo-Controlled Study of Brazikumab in Participants With Moderately to Severely Active Crohn's Disease",
+     "fase": "Fase 2 / Fase 3",
+     "estado": "Terminado",
+     "patrocinador": "AstraZeneca",
+     "n": 89,
      "resultados": "2026-06-23",
-     "fin": "2024-11-06",
+     "fin": "2023-10-18",
      "intervenciones": [
-      "Perioperative surgical care"
+      "Brazikumab low dose",
+      "Brazikumab high dose",
+      "Humira®"
      ],
      "condiciones": [
-      "Inflammatory Bowel Disease",
       "Crohn's Disease",
-      "Ulcerative Colitis"
+      "IBD"
      ]
     },
     {
-     "nct": "NCT04277546",
-     "titulo": "Open-label Extension Study of Brazikumab in Ulcerative Colitis",
+     "nct": "NCT03616821",
+     "titulo": "Placebo-Controlled Study of Brazikumab in Participants With Moderately to Severely Active Ulcerative Colitis",
      "fase": "Fase 2",
      "estado": "Terminado",
      "patrocinador": "AstraZeneca",
-     "n": 57,
+     "n": 242,
      "resultados": "2026-06-23",
-     "fin": "2023-10-10",
+     "fin": "2023-10-23",
      "intervenciones": [
-      "Brazikumab Maintenance Dose",
-      "Brazikumab Induction Dose"
+      "Brazikumab",
+      "Placebo"
      ],
      "condiciones": [
-      "Ulcerative Colitis"
+      "Ulcerative Colitis",
+      "IBD"
      ]
     }
    ]
@@ -3593,23 +3603,6 @@
      ]
     },
     {
-     "nct": "NCT06261957",
-     "titulo": "A Study to Assess and Compare Safety and Tolerability of 3 Months Treatment With Salbutamol Administered Via MDI Containing Propellant HFA-152a or HFA-134a in Participants ≥ 18 Years of Age With Asthma",
-     "fase": "Fase 3",
-     "estado": "Completado",
-     "patrocinador": "GlaxoSmithKline",
-     "n": 471,
-     "resultados": "2026-10-06",
-     "fin": "2025-09-02",
-     "intervenciones": [
-      "Salbutamol HFA-134a",
-      "Salbutamol HFA-152a"
-     ],
-     "condiciones": [
-      "Asthma"
-     ]
-    },
-    {
      "nct": "NCT06372496",
      "titulo": "Pragmatic Open - Label Randomized Clinical Trial of FF/UMEC/VI vs Non-ellipta Usual Care ICS-LABA for Adult Participants With Uncontrolled Asthma",
      "fase": "Fase 4",
@@ -3621,6 +3614,23 @@
      "intervenciones": [
       "Fluticasone furoate/umeclidinium bromide/vilanterol trifenatate",
       "Inhaled corticosteroids/long-acting beta-2 agonists"
+     ],
+     "condiciones": [
+      "Asthma"
+     ]
+    },
+    {
+     "nct": "NCT06261957",
+     "titulo": "A Study to Assess and Compare Safety and Tolerability of 3 Months Treatment With Salbutamol Administered Via MDI Containing Propellant HFA-152a or HFA-134a in Participants ≥ 18 Years of Age With Asthma",
+     "fase": "Fase 3",
+     "estado": "Completado",
+     "patrocinador": "GlaxoSmithKline",
+     "n": 471,
+     "resultados": "2026-10-06",
+     "fin": "2025-09-02",
+     "intervenciones": [
+      "Salbutamol HFA-134a",
+      "Salbutamol HFA-152a"
      ],
      "condiciones": [
       "Asthma"
@@ -4491,22 +4501,6 @@
      ]
     },
     {
-     "nct": "NCT05695391",
-     "titulo": "Safety and Efficacy of FVIIa to Prevent Excessive Bleeding in Hemophilia Patients With Inhibitors Undergoing Major Surgery",
-     "fase": "Fase 3",
-     "estado": "Terminado",
-     "patrocinador": "Laboratoire français de Fractionnement et de Biotechnologies",
-     "n": 2,
-     "resultados": "2026-07-31",
-     "fin": "2025-05-28",
-     "intervenciones": [
-      "Coagulation Factor VIIa (Recombinant)"
-     ],
-     "condiciones": [
-      "Hemophilia"
-     ]
-    },
-    {
      "nct": "NCT05164471",
      "titulo": "Phase 1/2 Dose Confirmation Study of FLT180a in Hemophilia B",
      "fase": "Fase 1 / Fase 2",
@@ -4520,6 +4514,22 @@
      ],
      "condiciones": [
       "Hemophilia B"
+     ]
+    },
+    {
+     "nct": "NCT05695391",
+     "titulo": "Safety and Efficacy of FVIIa to Prevent Excessive Bleeding in Hemophilia Patients With Inhibitors Undergoing Major Surgery",
+     "fase": "Fase 3",
+     "estado": "Terminado",
+     "patrocinador": "Laboratoire français de Fractionnement et de Biotechnologies",
+     "n": 2,
+     "resultados": "2026-07-31",
+     "fin": "2025-05-28",
+     "intervenciones": [
+      "Coagulation Factor VIIa (Recombinant)"
+     ],
+     "condiciones": [
+      "Hemophilia"
      ]
     },
     {
