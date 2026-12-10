@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T12:05+01:00",
+ "actualizado": "2026-12-10T12:08+01:00",
  "cipm": {
   "docs": [
    {
@@ -8,8 +8,8 @@
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Noviembre_2026.pdf",
     "mes": "2026-11",
     "pdf": "pdf/cipm/Nota_informativa_CIPM_Noviembre_2026.pdf",
-    "paginas": 3,
     "fecha": null,
+    "paginas": 3,
     "nuevos": [
      {
       "nombre": "Mounjaro",
@@ -63,13 +63,22 @@
     "indicaciones": []
    },
    {
+    "tipo": "acuerdos",
+    "titulo": "Acuerdos CIPM 275",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_275_.pdf",
+    "n": 275,
+    "pdf": "pdf/cipm/Acuerdos_CIPM_275_.pdf",
+    "paginas": 46,
+    "fecha": "2026-10-21"
+   },
+   {
     "tipo": "nota",
     "titulo": "Nota informativa CIPM Octubre 2026",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/Nota_informativa_CIPM_Octubre_2026.pdf",
     "mes": "2026-10",
     "pdf": "pdf/cipm/Nota_informativa_CIPM_Octubre_2026.pdf",
-    "paginas": 3,
     "fecha": null,
+    "paginas": 3,
     "nuevos": [
      {
       "nombre": "Ospolot",
@@ -128,81 +137,8 @@
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_274_.pdf",
     "n": 274,
     "pdf": "pdf/cipm/Acuerdos_CIPM_274_.pdf",
-    "paginas": 39,
-    "fecha": "2026-09-23"
-   },
-   {
-    "tipo": "nota",
-    "titulo": "Nota informativa CIPM Septiembre 2026",
-    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_273.pdf",
-    "mes": "2026-09",
-    "pdf": "pdf/cipm/Acuerdos_CIPM_273.pdf",
-    "paginas": 4,
-    "fecha": "2026-09-02",
-    "nuevos": [
-     {
-      "nombre": "Mantenimiento de la financiación , con cargo a fondos públicos del medicamento, ",
-      "principio": "",
-      "indicacion": "Mantenimiento de la financiación , con cargo a fondos públicos del medicamento, limitando su financiación: - En segunda línea: como alternativa de tratamiento para pacientes con EMRR (esclerosis múltiple recurrente -remitente) o EMSP (esclerosis múltiple secundaria progresiva) con enfermedad activa que no respondan al menos a un tratamiento modificador de la enfermedad de moderada eficacia. Podría considerarse el uso de ofatumumab como alternativa a otros fármacos de alta actividad, co mo natalizumab, ocrelizumab, fingolimod, cladribina o alemtuzumab. - En primera línea para EMR (formas recurrentes de esclerosis múltiple) con enfermedad SECRETARIA DE ESTADO DE SANIDAD 4 MINISTERIO DE SANIDAD MINISTERIO DE SANIDAD activa sólo en los casos de pacientes con una enfermedad de curso rápido y agresivo (definido en base a criterios clínicos y/o de neuroimagen) y/o en presencia de factores de mal pronóstico .",
-      "huerfano": false
-     },
-     {
-      "nombre": "Mantene r el precio del medicamento citado en los términos que aparecen relacion",
-      "principio": "",
-      "indicacion": "Mantene r el precio del medicamento citado en los términos que aparecen relacionados en la tabla anterior motivado por el cambio en las circunstancias económicas, técnicas y sanitarias desde el momento en el que se fijó el precio actual.",
-      "huerfano": false
-     },
-     {
-      "nombre": "Mantenimiento para este medicamento de reservas singulares en el ámbito del Sist",
-      "principio": "",
-      "indicacion": "Mantenimiento para este medicamento de reservas singulares en el ámbito del Sistema Nacional de Salud, consistente en limitar su dispensación, sin necesidad de visado, a los pacientes no hospitalizados en los Servicios de Farmacia de los Hospitales.",
-      "huerfano": false
-     },
-     {
-      "nombre": "Revis ión anual de las ventas y de los precios ahora fijados para asegurar que s",
-      "principio": "",
-      "indicacion": "Revis ión anual de las ventas y de los precios ahora fijados para asegurar que se encuentra n en los parámetros establecidos legalmente, y en caso contrario, proceder a su adecuación mediante la rebaja correspondiente.",
-      "huerfano": false
-     },
-     {
-      "nombre": "El seguimiento de los suministros se realizará mediante el proceso informático S",
-      "principio": "",
-      "indicacion": "El seguimiento de los suministros se realizará mediante el proceso informático SEGUIMED y/o aquel otro del que se disponga. El laboratorio estará obligado a registrarse en dicha aplicación y a comunicar con periodicidad mensual la oportuna información respecto a los suministros realizados del medicamento al SNS.",
-      "huerfano": false
-     }
-    ],
-    "indicaciones": [
-     {
-      "nombre": "Mantenimiento de la financiación , con cargo a fondos públicos del medicamento, ",
-      "principio": "",
-      "indicacion": "Mantenimiento de la financiación , con cargo a fondos públicos del medicamento, limitando su financiación: - En segunda línea: como alternativa de tratamiento para pacientes con EMRR (esclerosis múltiple recurrente -remitente) o EMSP (esclerosis múltiple secundaria progresiva) con enfermedad activa que no respondan al menos a un tratamiento modificador de la enfermedad de moderada eficacia. Podría considerarse el uso de ofatumumab como alternativa a otros fármacos de alta actividad, co mo natalizumab, ocrelizumab, fingolimod, cladribina o alemtuzumab. - En primera línea para EMR (formas recurrentes de esclerosis múltiple) con enfermedad SECRETARIA DE ESTADO DE SANIDAD 4 MINISTERIO DE SANIDAD MINISTERIO DE SANIDAD activa sólo en los casos de pacientes con una enfermedad de curso rápido y agresivo (definido en base a criterios clínicos y/o de neuroimagen) y/o en presencia de factores de mal pronóstico .",
-      "huerfano": false
-     },
-     {
-      "nombre": "Mantene r el precio del medicamento citado en los términos que aparecen relacion",
-      "principio": "",
-      "indicacion": "Mantene r el precio del medicamento citado en los términos que aparecen relacionados en la tabla anterior motivado por el cambio en las circunstancias económicas, técnicas y sanitarias desde el momento en el que se fijó el precio actual.",
-      "huerfano": false
-     },
-     {
-      "nombre": "Mantenimiento para este medicamento de reservas singulares en el ámbito del Sist",
-      "principio": "",
-      "indicacion": "Mantenimiento para este medicamento de reservas singulares en el ámbito del Sistema Nacional de Salud, consistente en limitar su dispensación, sin necesidad de visado, a los pacientes no hospitalizados en los Servicios de Farmacia de los Hospitales.",
-      "huerfano": false
-     },
-     {
-      "nombre": "Revis ión anual de las ventas y de los precios ahora fijados para asegurar que s",
-      "principio": "",
-      "indicacion": "Revis ión anual de las ventas y de los precios ahora fijados para asegurar que se encuentra n en los parámetros establecidos legalmente, y en caso contrario, proceder a su adecuación mediante la rebaja correspondiente.",
-      "huerfano": false
-     },
-     {
-      "nombre": "El seguimiento de los suministros se realizará mediante el proceso informático S",
-      "principio": "",
-      "indicacion": "El seguimiento de los suministros se realizará mediante el proceso informático SEGUIMED y/o aquel otro del que se disponga. El laboratorio estará obligado a registrarse en dicha aplicación y a comunicar con periodicidad mensual la oportuna información respecto a los suministros realizados del medicamento al SNS.",
-      "huerfano": false
-     }
-    ]
+    "fecha": "2026-09-23",
+    "paginas": 39
    },
    {
     "tipo": "acuerdos",
@@ -210,8 +146,8 @@
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_273.pdf",
     "n": 273,
     "pdf": "pdf/cipm/Acuerdos_CIPM_273.pdf",
-    "paginas": 4,
-    "fecha": "2026-09-02"
+    "fecha": "2026-09-02",
+    "paginas": 4
    },
    {
     "tipo": "acuerdos",
@@ -219,8 +155,8 @@
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_272.pdf",
     "n": 272,
     "pdf": "pdf/cipm/Acuerdos_CIPM_272.pdf",
-    "paginas": 58,
-    "fecha": "2026-07-15"
+    "fecha": "2026-07-15",
+    "paginas": 58
    },
    {
     "tipo": "nota",
@@ -228,8 +164,8 @@
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Julio_2026.pdf",
     "mes": "2026-07",
     "pdf": "pdf/cipm/Nota_informativa_CIPM_Julio_2026.pdf",
-    "paginas": 3,
     "fecha": null,
+    "paginas": 3,
     "nuevos": [
      {
       "nombre": "Tryngolza",
@@ -337,8 +273,8 @@
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_271.pdf",
     "n": 271,
     "pdf": "pdf/cipm/Acuerdos_CIPM_271.pdf",
-    "paginas": 41,
-    "fecha": "2026-06-17"
+    "fecha": "2026-06-17",
+    "paginas": 41
    },
    {
     "tipo": "nota",
@@ -346,8 +282,8 @@
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Junio_2026.pdf",
     "mes": "2026-06",
     "pdf": "pdf/cipm/Nota_informativa_CIPM_Junio_2026.pdf",
-    "paginas": 3,
     "fecha": null,
+    "paginas": 3,
     "nuevos": [
      {
       "nombre": "Blenrep",
@@ -406,8 +342,8 @@
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_270-.pdf",
     "n": 270,
     "pdf": "pdf/cipm/Acuerdos_CIPM_270-.pdf",
-    "paginas": 40,
-    "fecha": "2026-05-20"
+    "fecha": "2026-05-20",
+    "paginas": 40
    },
    {
     "tipo": "nota",
@@ -415,8 +351,8 @@
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Mayo_2026.pdf",
     "mes": "2026-05",
     "pdf": "pdf/cipm/Nota_informativa_CIPM_Mayo_2026.pdf",
-    "paginas": 3,
     "fecha": null,
+    "paginas": 3,
     "nuevos": [
      {
       "nombre": "Welireg",
@@ -536,8 +472,8 @@
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_269.pdf",
     "n": 269,
     "pdf": "pdf/cipm/Acuerdos_CIPM_269.pdf",
-    "paginas": 42,
-    "fecha": "2026-04-28"
+    "fecha": "2026-04-28",
+    "paginas": 42
    },
    {
     "tipo": "nota",
@@ -545,8 +481,8 @@
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_CIPM_Abril_2026.pdf",
     "mes": "2026-04",
     "pdf": "pdf/cipm/Nota_CIPM_Abril_2026.pdf",
-    "paginas": 3,
     "fecha": null,
+    "paginas": 3,
     "nuevos": [
      {
       "nombre": "Nemluvio",
@@ -630,8 +566,8 @@
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_268.pdf",
     "n": 268,
     "pdf": "pdf/cipm/Acuerdos_CIPM_268.pdf",
-    "paginas": 48,
-    "fecha": "2026-03-25"
+    "fecha": "2026-03-25",
+    "paginas": 48
    },
    {
     "tipo": "nota",
@@ -639,8 +575,8 @@
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/NOTAINFORMATIVACIPM_MARZO2026.pdf",
     "mes": "2026-03",
     "pdf": "pdf/cipm/NOTAINFORMATIVACIPM_MARZO2026.pdf",
-    "paginas": 3,
     "fecha": null,
+    "paginas": 3,
     "nuevos": [
      {
       "nombre": "Galliapharm",
@@ -748,8 +684,8 @@
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_267.pdf",
     "n": 267,
     "pdf": "pdf/cipm/Acuerdos_CIPM_267.pdf",
-    "paginas": 61,
-    "fecha": "2026-02-25"
+    "fecha": "2026-02-25",
+    "paginas": 61
    },
    {
     "tipo": "nota",
@@ -792,12 +728,6 @@
     "titulo": "Nota informativa CIPM Noviembre 2025",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/NOTAINFORMATIVACIPM_NOVIEMBRE2025.pdf",
     "mes": "2025-11"
-   },
-   {
-    "tipo": "acuerdos",
-    "titulo": "Acuerdos CIPM 263",
-    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_263.pdf",
-    "n": 263
    }
   ],
   "fuente": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/home.htm",
@@ -821,113 +751,212 @@
  "ipt": {
   "iniciados": [
    {
-    "titulo": "La AEMPS inicia los IPT de los medicamentos con opinión positiva del CHMP de octubre",
-    "ref": "IPT 10/2026",
-    "chmp": "octubre",
-    "fecha": "2026-11-16",
+    "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en octubre",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-octubre-2026/",
+    "v": 2,
+    "fecha": "2026-11-16",
     "nuevos": [
-     "Foundayo (orforglipron) – Eli Lilly: control del peso y diabetes tipo 2",
-     "Rasonque (daraxonrasib) – Revolution Medicines: adenocarcinoma de páncreas metastásico tras al menos una terapia sistémica",
-     "Yuviwel (navepegritida) – Ascendis Pharma: acondroplasia en niños desde 2 años"
+     "Foundayo (orforglipron): Eli Lilly Nederland B.V.:; Control del peso; Foundayo está indicado como complemento a una dieta saludable y a actividad física para el control del peso, incluida la pérdida y el mantenimiento del peso, en adultos con un Índice de Masa Corporal (IMC) inicial de:; ≥ 30 kg/m² (obesidad) o; ≥ 27 kg/m² a < 30 kg/m² (sobrepeso) en presencia de al menos una comorbilidad relacion",
+     "Rasonque (daraxonrasib): Revolution Medicines Netherlands B.V.:; Rasonque en monoterapia está indicado para el tratamiento de pacientes adultos con adenocarcinoma de páncreas metastásico, que han recibido al menos un tratamiento sistémico previo.",
+     "Yuviwel (navepegritide): Ascendis Pharma Growth Disorders A/S:; Yuviwel está indicado para el tratamiento de la acondroplasia en niños de 2 años y mayores cuyas epífisis no estén cerradas. El diagnóstico de acondroplasia se debe confirmar mediante las pruebas genéticas pertinentes."
     ],
     "extensiones": [
-     "Talvey (talquetamab): mieloma múltiple en recaída o refractario, con daratumumab y pomalidomida o daratumumab, y en monoterapia tras 3 líneas",
-     "Tryngolza (olezarsén): síndrome de quilomicronemia familiar e hipertrigliceridemia grave",
-     "Tukysa (tucatinib): cáncer de mama HER2+, mantenimiento con trastuzumab y pertuzumab"
+     "Talvey (talquetamab)",
+     "Extensión de la indicación (en negrita ):; En combinación con daratumumab y pomalidomida, o en combinación con daratumumab, para el tratamiento de pacientes adultos con mieloma múltiple en recaída o refractario, que han recibido al menos un tratamiento previo.; En monoterapia, para el tratamiento de pacientes adultos con mieloma múltiple en recaída y refractario, que han recibido al menos 3 tratam",
+     "Tryngolza (olezarsen)",
+     "Extensión de la indicación (en negrita ):; Tryngolza está indicado como complemento a la dieta en pacientes adultos para el tratamiento del síndrome de quilomicronemia familiar (SQF) confirmado genéticamente.; Tryngolza está indicado como complemento a la dieta, en combinación con otros tratamientos hipolipemiantes, para el tratamiento de pacientes adultos con hipertrigliceridemia grave (HTG grave",
+     "Tukysa (tucatinib)",
+     "Extensión de la indicación (en negrita ):; Cáncer de mama HER2 positivo; Tukysa está indicado en combinación con trastuzumab y pertuzumab para el tratamiento de mantenimiento de pacientes adultos con cáncer de mama HER2-positivo irresecable o metastásico después de una quimioterapia de primera línea.; Tukysa está indicado en combinación con trastuzumab y capecitabina para el tratamiento de pacient"
     ]
    },
    {
-    "titulo": "La AEMPS inicia los IPT de los medicamentos con opinión positiva del CHMP de septiembre",
-    "ref": "IPT 09/2026",
-    "chmp": "septiembre",
-    "fecha": "2026-10-26",
+    "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en septiembre",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-septiembre-2026/",
+    "v": 2,
+    "fecha": "2026-10-26",
     "nuevos": [
-     "Frehemgo (denecimig) – Novo Nordisk: profilaxis de hemorragias en hemofilia A",
-     "Gevalka (ensartinib) – SFL Pharmaceuticals: CPNM avanzado ALK positivo",
-     "Klygefa (gefurulimab) – Alexion: miastenia gravis generalizada AChR+",
-     "Lifyorli (relacorilant) – Corcept: cáncer de ovario resistente a platino, con nab-paclitaxel",
-     "Povofortay (povorcitinib) – Incyte: hidradenitis supurativa moderada a grave",
-     "Sepalna (senaparib) – SFL Pharmaceuticals: mantenimiento en cáncer de ovario avanzado",
-     "Zeydovio (glepaglutida) – Zealand Pharma: síndrome de intestino corto"
+     "Frehemgo (denecimig): Novo Nordisk A/S:; Frehemgo está indicado para la profilaxis rutinaria de episodios hemorrágicos en pacientes con hemofilia A (deficiencia congénita del factor VIII, FVIII):; con inhibidores del FVIII; sin inhibidores del FVIII que presenten: enfermedad grave (FVIII < 1%); enfermedad moderada (FVIII ≥ 1% y ≤ 5%) que requiere tratamiento profiláctico.",
+     "Gevalka (ensartinib): SFL Pharmaceuticals Deutschland GmbH:; Gevalka está indicado en monoterapia para:; El tratamiento de pacientes adultos con cáncer de pulmón no microcítico (CPNM) avanzado positivo para la quinasa del linfoma anaplásico (ALK) que no hayan sido tratados previamente con un inhibidor de ALK.; El tratamiento de pacientes adultos con CPNM avanzado ALK-positivo previamente tratados ",
+     "Klygefa (gefurulimab): Alexion Europe:; Klygefa está indicado como tratamiento complementario a la terapia estándar para el tratamiento de la miastenia gravis generalizada (MGg) en adultos con anticuerpos positivos frente al receptor de la acetilcolina (AChR, por sus siglas en inglés).",
+     "Lifyorli (relacorilant): Corcept Therapeutics Netherlands B.V:; Lifyorli en combinación con nab-paclitaxel está indicado para el tratamiento de pacientes adultas con cáncer epitelial de ovario, de trompas de Falopio o peritoneal primario de alto grado resistente a platino que hayan recibido entre uno y tres regímenes de tratamiento sistémico previos.",
+     "Povofortay (povorcitinib): Incyte Biosciences Distribution B.V:; Povofortay está indicado para el tratamiento de la hidradenitis supurativa (acné inverso) activa de moderada a grave en adultos que hayan presentado una respuesta inadecuada a un tratamiento anti‑TNF, que sean intolerantes al mismo o para quienes dicho tratamiento esté contraindicado.",
+     "Sepalna (senaparib): SFL Pharmaceuticals Deutschland GmbH:; Sepalna está indicado en monoterapia como tratamiento de mantenimiento en pacientes adultas con cáncer epitelial de ovario, de trompa de Falopio o peritoneal primario de alto grado avanzado (estadios III y IV de la FIGO) que presentan respuesta (completa o parcial) tras la finalización de la quimioterapia de primera línea basada en platin",
+     "Zeydovio (glepaglutide): Zealand Pharma A/S:; Zeydovio está indicado para el tratamiento de adultos con síndrome del intestino corto (SIC). Los pacientes deben encontrarse estables tras un periodo de adaptación intestinal después de la intervención quirúrgica."
     ],
     "extensiones": [
-     "Cosentyx (secukinumab): polimialgia reumática",
-     "Enhertu (trastuzumab deruxtecán): adyuvante en cáncer de mama HER2+ precoz con enfermedad residual",
-     "Jyseleca (filgotinib): espondiloartritis axial",
-     "Keytruda (pembrolizumab): con enfortumab vedotina, perioperatorio en cáncer de vejiga músculo-invasivo",
-     "Pepaxti (melfalán flufenamida): mieloma múltiple refractario a lenalidomida",
-     "Tecvayli (teclistamab): mieloma múltiple, con daratumumab o en monoterapia"
+     "Cosentyx (secukinumab)",
+     "Extensión de la indicación (en negrita y tachado ):",
+     "Polimialgia reumática (PMR): Cosentyx está indicado para el tratamiento de la polimialgia reumática en adultos que no han tenido una respuesta adecuada al tratamiento con glucocorticoides o que experimentan una recaída durante la reducción gradual de los glucocorticoides.",
+     "Enhertu (trastuzumab deruxtecan)",
+     "Extensión de la indicación (en negrita y tachado ):; Cáncer de mama temprano; Enhertu en monoterapia está indicado para el tratamiento adyuvante de pacientes adultos con cáncer de mama HER2-positivo resecado que presenten enfermedad invasiva residual después de un tratamiento neoadyuvante a base de basado en taxanos y tratamiento dirigido a HER-2 (para la selección de pacientes basada en biomarcad",
+     "Jyseleca (filgotinib)",
+     "Extensión de la indicación (en negrita y tachado ):; Espondiloartritis axial",
+     "Espondiloartritis axial no radiográfica (EspAax-nr): Jyseleca está indicado para el tratamiento de la espondiloartritis axial no radiográfica activa en pacientes adultos con signos objetivos de inflamación según indica la proteína C reactiva (PCR) elevada y/o la resonancia magnética (RM) que no han respondido adecuadamente a antiinflamatorios no esteroideos (AINEs).",
+     "Espondilitis anquilosante (EA, espondiloartritis axial radiográfica [EspAax-r]): Jyseleca está indicado para el tratamiento de la espondilitis anquilosante activa (espondiloartritis axial radiográfica) en pacientes adultos que no han respondido adecuadamente al tratamiento convencional.",
+     "Keytruda (pembrolizumab)",
+     "Extensión de la indicación (en negrita y tachado ):; Keytruda, en combinación con enfortumab vedotina, como tratamiento neoadyuvante y continuado después de la cistectomía radical como tratamiento adyuvante, está indicado para el tratamiento de adultos con cáncer de vejiga músculo invasivo (CVMI) resecable.; Keytruda, in combination with enfortumab vedotin, as neoadjuvant treatment and then contin",
+     "Pepaxti (melphalan flufenamide)",
+     "Extensión de la indicación (en negrita y tachado ):; Pepaxti está indicado, en combinación con dexametasona, para el tratamiento de pacientes adultos con mieloma múltiple que han recibido al menos tres dos líneas previas de tratamiento, cuya enfermedad es refractaria a al menos un inhibidor del proteasoma, un agente inmunomodulador y un anticuerpo monoclonal anti-CD30 , lenalidomida y que han demo",
+     "Tecvayli (teclistamab)",
+     "Extensión de la indicación (en negrita y tachado ):; Tecvayli está indicado; en combinación con daratumumab para el tratamiento de pacientes adultos con mieloma múltiple en recaída o refractario que han recibido al menos un tratamiento previo.; en monoterapia para el tratamiento de pacientes adultos con mieloma múltiple en recaída o refractario, que han recibido al menos un tratamiento previo."
     ]
    },
    {
-    "titulo": "La AEMPS inicia los IPT de los medicamentos con opinión positiva del CHMP de julio",
-    "ref": "IPT 08/2026",
-    "chmp": "julio",
-    "fecha": "2026-10-22",
+    "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en julio",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-julio-2026/",
+    "v": 2,
+    "fecha": "2026-10-22",
     "nuevos": [
-     "Evlarco (obicetrapib/ezetimiba) – Menarini: hipercolesterolemia primaria o dislipemia mixta",
-     "Icotyde (icotrokinra) – Janssen-Cilag: psoriasis en placas moderada a grave",
-     "Lynavoy (linerixibat) – GSK: prurito colestásico en colangitis biliar primaria",
-     "Lyrokaul (lerodalcibep) – LIB Therapeutics: hipercolesterolemia primaria o dislipemia mixta",
-     "Nezglyal (leriglitazona) – Minoryx: adrenoleucodistrofia cerebral en niños",
-     "Ubeslo (obicetrapib) – Menarini: hipercolesterolemia primaria o dislipemia mixta",
-     "Zokovea (ensitrelvir) – Shionogi: profilaxis posexposición de la COVID-19"
+     "Evlarco (obicetrapib/ezetimiba): Menarini International Licensing S.A:; Evlarco está indicado en adultos con hipercolesterolemia primaria (familiar heterocigótica y no familiar) o dislipidemia mixta, como adyuvante de la dieta:; En combinación con una estatina en pacientes que no puedan alcanzar sus objetivos de colesterol de lipoproteínas de baja densidad (C-LDL) con la dosis máxima tolerada de u",
+     "Icotyde (icotrokinra): Janssen-Cilag International N.V:; Icotyde está indicado para el tratamiento de la psoriasis en placas de moderada a grave en adultos y adolescentes a partir de 12 años de edad y con un peso mínimo de 40 kg, candidatos a tratamiento sistémico.",
+     "Lynavoy (linerixibat): Glaxosmithkline Trading Services Limited:; Lynavoy está indicado para el tratamiento del prurito colestásico en pacientes adultos con colangitis biliar primaria (CBP).",
+     "Lyrokaul (lerodalcibep): LIB Therapeutics B.V.:; Lyrokaul está indicado en adultos con hipercolesterolemia primaria (familiar heterocigótico [HFHe] y no familiar) o dislipidemia mixta, como complemento de la dieta:; En combinación con una estatina, o con una estatina junto con otros tratamientos hipolipemiantes, en pacientes que no alcanzan los objetivos de colesterol asociado a lipoproteínas de b",
+     "Nezglyal (leriglitazona): Minoryx Therapeutics S.L.:; Nezglyal está indicado para el tratamiento de la adrenoleucodistrofia cerebral (ALDc) en pacientes varones con adrenoleucodistrofia (ALD) de 2 a 12 años de edad que presenten lesiones cerebrales sin realce con gadolinio (es decir, lesiones Gd negativas) en la resonancia magnética cerebral (RM) y una puntuación en la Escala de Función Neurológic",
+     "Ubeslo (obicetrapib): Menarini International Licensing S.A.; Ubeslo está indicado en adultos con hipercolesterolemia primaria (familiar heterocigótica y no familiar) o dislipidemia mixta, como adyuvante de la dieta:; En combinación con una estatina o una estatina con otros tratamientos para la reducción de los lípidos en pacientes que no puedan alcanzar sus objetivos de colesterol de lipoproteínas",
+     "Zokovea (ensitrelvir): Shionogi B.V.:; Zokovea está indicado para la profilaxis post- exposición a la COVID-19 en adultos y adolescentes a partir de 12 años de edad."
     ],
     "extensiones": [
-     "Enhertu (trastuzumab deruxtecán): primera línea de cáncer de mama HER2+ metastásico con pertuzumab",
-     "Jivi (damoctocog alfa pegol): hemofilia A desde 7 años",
-     "Piqray (alpelisib): cáncer de mama RH+/HER2- con mutación PIK3CA",
-     "Repatha (evolocumab): reducción del riesgo cardiovascular",
-     "Rinvoq (upadacitinib): artritis idiopática juvenil desde 2 años",
-     "Trodelvy (sacituzumab govitecán): cáncer de mama triple negativo"
+     "Enhertu (trastuzumab deruxtecán)",
+     "Extensión de la indicación (en negrita ):; Enhertu en combinación con pertuzumab está indicado para el tratamiento en primera línea de pacientes adultos con cáncer de mama HER2-positivo no resecable o metastásico",
+     "Jivi (damoctocog alfa pegol)",
+     "Extensión de la indicación ( tachado ):; Tratamiento y profilaxis de hemorragias en pacientes de 7 años o mayores con hemofilia A (déficit congénito de factor VIII) tratados previamente .",
+     "Piqray (alpelisib)",
+     "Extensión de la indicación (en negrita ):; Piqray está indicado en combinación con fulvestrant para el tratamiento del cáncer de mama localmente avanzado o metastásico en mujeres posmenopáusicas y hombres, con receptor hormonal (HR) positivo, receptor 2 del factor de crecimiento epidérmico humano (HER2) negativo, con una mutación PIK3CA, tras progresión de la enfermedad después de un tratamiento q",
+     "Repatha (evolocumab)",
+     "Extensión de la indicación (en negrita ):; Repatha está indicado en adultos con enfermedad cardiovascular aterosclerótica establecida o con alto riesgo de enfermedad cardiovascular aterosclerótica , para reducir el riesgo cardiovascular disminuyendo los niveles de CLDL, como tratamiento adyuvante a la corrección de otros factores de riesgo:; En combinación con la dosis máxima tolerada de estatina ",
+     "Rinvoq (upadacitinib hemihidrato)",
+     "Extensión de la indicación (en negrita ):; Rinvoq está indicado para el tratamiento de la artritis idiopática juvenil poliarticular activa (poliarticular con factor reumatoide positivo [FR+] o negativo [FR-] u oligoarticular extendida), en pacientes de 2 años de edad o más con respuesta inadecuada o intolerancia a uno o más FAMEs. Rinvoq se puede utilizar en monoterapia o en combinación con metotr",
+     "Trodelvy (sacituzumab govitecán)",
+     "Extensión de la indicación (en negrita ):; Trodelvy está indicado:; En combinación con pembrolizumab, para el tratamiento de pacientes adultos con cáncer de mama triple negativo (CMTN) localmente avanzado irresecable o metastásico que no hayan recibido tratamiento sistémico previo para la enfermedad metastásica y cuyos tumores expresan PD-L1 con una puntuación positiva combinada (CPS, por sus sigl"
     ]
    },
    {
     "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en junio",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-junio-2026/",
+    "v": 2,
     "fecha": "2026-07-23",
-    "nuevos": [],
-    "extensiones": []
+    "nuevos": [
+     "Onswik (insulin efsitora alfa): Eli Lilly Nederland B.V.:; Tratamiento de la diabetes mellitus tipo 2 en adultos.",
+     "Daybu (trofinetide)",
+     "Acadia Pharmaceuticals (Netherlands) B.V.:; Daybu está indicado para el tratamiento de los síntomas neuroconductuales del síndrome de Rett en adultos y pacientes pediátricos de 5 años de edad en adelante."
+    ],
+    "extensiones": [
+     "Datroway (datopotamab deruxtecan)",
+     "Nueva indicación (en negrita ):; Datroway en monoterapia está indicado para el tratamiento de primera línea de pacientes adultos con cáncer de mama triple negativo (CMTN) irresecable o metastásico que no son candidatos para recibir tratamiento con inhibidores de PD-1/PD-L1.",
+     "Jaypirca (Pirtobrutinib)",
+     "Nueva indicación (en negrita ):; Jaypirca en monoterapia está indicado para el tratamiento de pacientes adultos con leucemia linfocítica crónica (LLC).",
+     "Opzelura (ruxolitinib)",
+     "Nueva indicación (en negrita ):; Dermatitis atópica; Opzelura está indicado para el tratamiento de la dermatitis atópica moderada en pacientes adultos en los que los corticosteroides tópicos y los inhibidores de la calcineurina tópicos son inadecuados o inapropiados.",
+     "Rinvoq (upadacitinib)",
+     "Nueva indicación (en negrita ):; Alopecia areata; Rinvoq está indicado para el tratamiento de la alopecia areata grave en pacientes adultos y adolescentes a partir de 12 años de edad.",
+     "Rinvoq (upadacitinib)",
+     "Nueva indicación (en negrita ):; Vitíligo; Rinvoq está indicado para el tratamiento del vitíligo no segmentario en pacientes adultos y adolescentes a partir de 12 años de edad que son candidatos a tratamiento sistémico.",
+     "Tecvayli (teclistamab)",
+     "Nueva indicación (en negrita ):; Tecvayli está indicado:; en combinación con daratumumab para el tratamiento de pacientes adultos con mieloma múltiple en recaída o refractario que han recibido al menos un tratamiento previo.; en monoterapia para el tratamiento de pacientes adultos con mieloma múltiple en recaída y refractario, que han recibido al menos tres tratamientos previos, incluidos un agent"
+    ]
    },
    {
     "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en mayo",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-mayo-2026/",
+    "v": 2,
     "fecha": "2026-07-23",
-    "nuevos": [],
+    "nuevos": [
+     "Etcamah (camizestrant): Astra Zeneca:; Etcamah, en combinación con un inhibidor de CDK4/6 (palbociclib, ribociclib o abemaciclib), está indicado para el tratamiento de pacientes adultos con cáncer de mama localmente avanzado o metastásico RE-positivo, HER2-negativo, tras la detección de una mutación de ESR1 y sin progresión de la enfermedad durante la terapia endocrina de primera línea en combinac",
+     "Jascayd (nerandomilast): Boehringer Ingelheim International GmbH:; Jascayd está indicado para el tratamiento de pacientes adultos con fibrosis pulmonar idiopática (FPI) y fibrosis pulmonar progresiva (FPP).",
+     "Vijoice (alpelisib): Novartis Europharm Limited:; Vijoice está indicado para el tratamiento de pacientes adultos y pediátricos de 2 o más años de edad con manifestaciones graves o con riesgo vital del espectro de sobrecrecimiento relacionado con PIK3CA (PROS, por sus siglas en inglés), que requieren tratamiento sistémico."
+    ],
     "extensiones": [
-     "Sustitución de la hormona endógena de crecimiento (GH) a partir de 3 años de edad debido a déficit de hormona de crecimiento (GHD pediátrico),",
-     "Alteración del crecimiento (talla actual en puntuaciones de desviación estándar (SDS, por sus siglas en inglés) < -2,5 y talla parental ajustada en SDS < -1) en niños nacidos pequeños para la edad gestacional (PEG) con un peso y/o longitud al nacimiento por debajo de -2 DS, que no hayan mostrado una recuperación en el crecimiento (SDS de velocidad de crecimiento (VC) < 0 durante el último año) a los 4 años de edad o posteriormente.",
+     "Braftovi (encorafenib)",
+     "Nueva indicación (en negrita ):; Encorafenib en combinación con cetuximab y FOLFOX está indicado para el tratamiento de primera línea de pacientes adultos con cáncer colorrectal metastásico con mutación BRAF V600E.",
+     "Enhertu (trastuzumab deruxtecan)",
+     "Nueva indicación (en negrita ):; Enhertu en monoterapia está indicado para el tratamiento de pacientes adultos con tumores sólidos HER2-positivos (IHC 3+) no resecables o metastásicos que han recibido tratamiento previo y que no disponen de opciones terapéuticas satisfactorias.",
+     "Fasenra (benralizumab)",
+     "Nueva indicación (en negrita ):; Fasenra está indicado como tratamiento adicional en pacientes adultos y adolescentes de 12 años o más, que pesen al menos 35 kg, con síndrome hipereosinofílico no controlado adecuadamente y sin una causa secundaria no hematológica identificable.",
+     "Hetronifly (serplulimab)",
+     "Nueva indicación (en negrita ):; Hetronifly en combinación con carboplatino y nab-paclitaxel está indicado para el tratamiento de primera línea de pacientes adultos con cáncer de pulmón no microcítico escamoso localmente avanzado irresecable o metastásico.",
+     "Keytruda (pembrolizumab)",
+     "Nueva indicación (en negrita ):; Keytruda, en combinación con enfortumab vedotina, como tratamiento neoadyuvante y continuado después de la cistectomía radical como tratamiento adyuvante, está indicado para el tratamiento de adultos con cáncer de vejiga músculo invasivo (CVMI) resecable que no son candidatos a quimioterapia basada en cisplatino.",
+     "Padcev (enfortumab vedotin)",
+     "Nueva indicación (en negrita ):; Padcev, en combinación con pembrolizumab, como tratamiento neoadyuvante y luego continuado como tratamiento adyuvante tras cistectomía radical, está indicado para el tratamiento de pacientes adultos con cáncer de vejiga músculo invasivo (CVMI) resecable que no son candidatos a quimioterapia basada en cisplatino.",
+     "Sogroya (somapacitan)",
+     "Nueva indicación (en negrita ):; Sogroya está indicado para el tratamiento del retraso de crecimiento en niños y adolescentes en las siguientes indicaciones:; Sustitución de la hormona endógena de crecimiento (GH) a partir de 3 años de edad debido a déficit de hormona de crecimiento (GHD pediátrico),; Alteración del crecimiento (talla actual en puntuaciones de desviación estándar (SDS, por sus sig",
      "Síndrome de Noonan (SN).",
-     "en monoterapia para el tratamiento de pacientes adultos con cáncer de mama triple negativo (CMTN) localmente avanzado irresecable o metastásico que no hayan recibido tratamiento sistémico previo para la enfermedad metastásica y que no sean candidatos a tratamiento con inhibidores de PD-1 o PD-L1 (ver sección 5.1).",
-     "en monoterapia está indicado para el tratamiento de pacientes adultos con cáncer de mama triple negativo CMTN irresecable o metastásico (CMTNm) que hayan recibido dos o más tratamientos sistémicos previos, incluido al menos uno de ellos para la enfermedad avanzada."
+     "Tepkinly (epcoritamab)",
+     "Nueva indicación (en negrita ):; Tepkinly en combinación con lenalidomida y rituximab está indicado para el tratamiento de pacientes adultos con linfoma folicular (LF) en recaída o refractario.; Trodelvy",
+     "Nueva indicación (en negrita y tachado ):; Cáncer de mama triple negativo; Trodelvy está indicado :; en monoterapia para el tratamiento de pacientes adultos con cáncer de mama triple negativo (CMTN) localmente avanzado irresecable o metastásico que no hayan recibido tratamiento sistémico previo para la enfermedad metastásica y que no sean candidatos a tratamiento con inhibidores de PD-1 o PD-L1 (v"
     ]
    },
    {
     "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en abril",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-abril-2/",
+    "v": 2,
     "fecha": "2026-05-28",
-    "nuevos": [],
-    "extensiones": []
+    "nuevos": [
+     "Cenrifki (tolebrutinib): Sanofi Winthrop Industrie:; Cenrifki está indicado para el tratamiento de pacientes adultos con esclerosis múltiple secundaria progresiva (EMSP), sin recaídas en los 2 últimos años.",
+     "Itvisma (onasemnogén abeparvovec): Novartis Europharm Limited:; Itvisma está indicado para el tratamiento de atrofia muscular espinal (AME) en 5q con una mutación bialélica en el gen SMN1 en pacientes a partir de 2 años de edad en adelante.",
+     "Redemplo (plozasirán): Arrowhead Pharmaceuticals Ireland Limited:; Redemplo está indicado como complemento de la dieta para reducir los niveles de triglicéridos en pacientes adultos con síndrome de quilomicronemia familiar (SQF)."
+    ],
+    "extensiones": [
+     "Aquipta (atogepant)",
+     "Nueva indicación (en negrita ):; Aquipta está indicado para:; Tratamiento agudo de la migraña con o sin aura en adultos.",
+     "Opdivo (nivolumab)",
+     "Nueva indicación (en negrita ):; OPDIVO en combinación con doxorubicina, vinblastina y dacarbacina (AVD) está indicado para el tratamiento de adultos y adolescentes a partir de 12 años de edad con linfoma de Hodgkin clásico en estadio III o IV no tratado previamente."
+    ]
    },
    {
     "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en marzo",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-marzo-2/",
+    "v": 2,
     "fecha": "2026-05-06",
-    "nuevos": [],
+    "nuevos": [
+     "Adstiladrin (nadofaragén firadenovec): Adstiladrin de Ferring Pharmaceuticals A/S:; Adstiladrin está indicado en monoterapia para el tratamiento de pacientes adultos con cáncer de vejiga no músculo invasivo (CVNMI) que no responde al bacilo de Calmette-Guérin (BCG) con carcinoma in situ (CIS), con o sin tumores papilares.",
+     "Imdylltra (tarlatamab): Imdylltra de Amgen Europe B.V:; Imdylltra en monoterapia está indicado para el tratamiento de pacientes adultos con cáncer de pulmón microcítico en estadio extendido (CPM-EE) que requieren tratamiento sistémico tras la progresión de la enfermedad durante o después del tratamiento de primera línea con quimioterapia basada en platino.",
+     "Joenja (leniolisib): Joenja de Pharming Technologies B.V:; Joenja está indicado para el tratamiento del síndrome de la fosfoinositida 3-quinasa delta activada (APDS) en adultos y adolescentes a partir de 12 años y con un peso igual o superior a 45 kg.",
+     "Zepzelca (lurbinectedina): Zepzelca de Pharma Mar S.A.:; Zepzelca, en combinación con atezolizumab, está indicado para el tratamiento de mantenimiento de pacientes adultos con cáncer de pulmón microcítico en estadio extendido (CPM-EE) cuya enfermedad no ha progresado después del tratamiento de inducción de primera línea con atezolizumab, carboplatino y etopósido."
+    ],
     "extensiones": [
-     "S s in inhibidores del factor VIII, o que presenten enfermedad grave (FVIII",
-     "S s in inhibidores del factor IX que presenten enfermedad grave (FIX ."
+     "Besponsa (inotuzumab ozogamicina)",
+     "Nueva indicación (en negrita ):; Besponsa está indicado en monoterapia para el tratamiento en pacientes pediátricos a partir de 1 año de edad con leucemia linfoblástica aguda (LLA) de precursores de linfocitos B positivos para CD22: en primera recaída tras un trasplante alogénico de progenitores hematopoyéticos (TPH); tras cualquier primera recaída en pacientes con enfermedad de muy alto riesgo (V",
+     "Hetronifly (serplulimab)",
+     "Nueva indicación (en negrita ):",
+     "Cáncer de pulmón no microcítico (CPNM): Hetronifly en combinación con carboplatino y pemetrexed está indicado para el tratamiento de primera línea de pacientes adultos con CPNM no escamoso sin mutaciones positivas de EGFR, ALK o ROS1 y que presentan:; CPNM localmente avanzado que no son candidatos a cirugía o radioterapia, o CPNM metastásico.",
+     "Hetronifly (serplulimab)",
+     "Nueva indicación (en negrita ):",
+     "Carcinoma esofágico de células escamosas (CECE): Hetronifly en combinación con quimioterapia basada en fluoropirimidina y platino está indicado para el tratamiento de primera línea de pacientes adultos con carcinoma esofágico de células escamosas irresecable, localmente avanzado, recurrente o metastásico cuyos tumores expresan PD-L1 con un CPS ≥ 5.",
+     "Hympavzi (mastarcimab)",
+     "Extensión de la indicación (en negrita y tachado ):; Hympavzi está indicado para la profilaxis rutinaria de episodios hemorrágicos en pacientes de 12 años de edad o mayores y un peso de al menos 35 kg con:",
+     "Hemofilia A grave (deficiencia congénita del factor VIII, FVIII ):; S s in inhibidores del factor VIII, o que presenten enfermedad grave (FVIII; Con inhibidores del factor VIII.",
+     "Hemofilia B grave (deficiencia congénita del factor IX, FIX <1 %):; S s in inhibidores del factor IX que presenten enfermedad grave (FIX .; Con inhibidores del factor IX.",
+     "Imcivree (setmelanotida)",
+     "Nueva indicación (en negrita ):; Imcivree está indicado para el tratamiento de la obesidad y el control del hambre en adultos y niños mayores de 4 años con obesidad hipotalámica adquirida debida a una lesión o alteración hipotalámica.",
+     "Mekinist (trametinib)",
+     "Nueva indicación (en negrita ):",
+     "Cáncer diferenciado de tiroides (CDT): Trametinib en combinación con dabrafenib está indicado para el tratamiento de pacientes adultos con cáncer diferenciado de tiroides localmente avanzado o metastásico con mutación BRAF V600E, refractario o no elegible a yodo radiactivo (RAI, por sus siglas en inglés), que ha progresado durante o después de un tratamiento sistémico previo.",
+     "Sotyktu (deucravacitinib)",
+     "Nueva indicación (en negrita ):; Artritis psoriásica; Sotyktu, solo o en combinación con metotrexato (MTX), está indicado para el tratamiento de la artritis psoriásica (APs) activa en adultos que han presentado una respuesta inadecuada o intolerancia a un tratamiento anterior con fármacos antirreumáticos modificadores de la enfermedad (FAME).",
+     "Tafinlar (dabrafenib)",
+     "Nueva indicación (en negrita ):",
+     "Cáncer diferenciado de tiroides (CDT): Dabrafenib en combinación con trametinib está indicado para el tratamiento de pacientes adultos con cáncer diferenciado de tiroides localmente avanzado o metastásico con mutación BRAF V600E, refractario o no elegible a yodo radiactivo (RAI, por sus siglas en inglés), que ha progresado durante o después de un tratamiento sistémico previo."
     ]
    },
    {
     "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en febrero",
     "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-febrero/",
+    "v": 2,
     "fecha": "2026-03-23",
-    "nuevos": [],
-    "extensiones": []
+    "nuevos": [
+     "Ojemda (tovorafenib): Ojemda de Ipsen Pharma:; Ojemda está indicado como monoterapia para el tratamiento de pacientes de 6 meses o más con glioma pediátrico de bajo grado (GBG) que presentan una fusión o reordenamiento de BRAF, o mutación BRAF V600, que hayan progresado tras uno o más tratamientos sistémicos previos.",
+     "Palsonify (paltusotina): Palsonify de Crinetics Pharmaceuticals Europe GmbH:; Palsonify está indicado para el tratamiento médico de pacientes adultos con acromegalia.",
+     "Rhapsido (remibrutinib): Rhapsido de Novartis Europharm Limited:; Rhapsido está indicado para el tratamiento de la urticaria crónica espontánea (UCE) en pacientes adultos con respuesta inadecuada al tratamiento con antihistamínicos H1.",
+     "Xolremdi (mavorixafor)",
+     "Xolremdi de X4 Pharmaceuticals (Austria) GmbH:; Xolremdi está indicado en pacientes a partir de 12 años para el tratamiento del síndrome WHIM (verrugas, hipogammaglobulinemia, infecciones y mielocatexis), para aumentar el número de neutrófilos y linfocitos maduros circulantes."
+    ],
+    "extensiones": [
+     "Keytruda (pembrolizumab)",
+     "Nueva indicación (en negrita ):; Cáncer de ovario; KEYTRUDA, en combinación con paclitaxel, con o sin bevacizumab, está indicado para el tratamiento del carcinoma epitelial de ovario, de trompa de Falopio o peritoneal primario resistente a platino en pacientes adultas cuyos tumores expresen PD‑L1 con una CPS ≥ 1 y que han recibido uno o dos tratamientos sistémicos previos.",
+     "Scemblix (asciminib)",
+     "Nueva indicación (en negrita ):; Scemblix está indicado en el tratamiento de pacientes adultos con LMC-FC Ph+ con la mutación T315I que son resistentes, intolerantes o no elegibles a ponatinib (ver sección 5.1)."
+    ]
    }
   ],
   "fuente": "https://www.aemps.gob.es/comunicacion/notas-informativas/notas-informativas-sobre-ipt/"
