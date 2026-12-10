@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-10T12:00+01:00",
+ "actualizado": "2026-12-10T12:05+01:00",
  "cipm": {
   "docs": [
    {
@@ -7,149 +7,749 @@
     "titulo": "Nota informativa CIPM Noviembre 2026",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Noviembre_2026.pdf",
     "mes": "2026-11",
-    "fecha": "2026-11-18",
+    "pdf": "pdf/cipm/Nota_informativa_CIPM_Noviembre_2026.pdf",
+    "paginas": 3,
+    "fecha": null,
     "nuevos": [
      {
       "nombre": "Mounjaro",
-      "principio": "tirzepatida",
-      "huerfano": false,
-      "indicacion": "Diabetes mellitus tipo 2 no suficientemente controlada, con dieta y ejercicio: en monoterapia si la metformina no es apropiada o añadido a otros antidiabéticos; adultos, adolescentes y niños desde 10 años."
+      "principio": "terzipatida",
+      "indicacion": "Tratamiento de adultos, adolescentes y niños a partir de 10 años de edad con diabetes mellitus tipo 2 no suficientemente controlada asociado a dieta y ejercicio en monoterapia cuando metformina no se considera apropiada debido a intolerancia o contraindicaciones añadido a otros medicamentos para el tratamiento de la diabetes.",
+      "huerfano": false
      },
      {
       "nombre": "Vyjuvek",
-      "principio": "beremagén geperpavec",
-      "huerfano": true,
-      "indicacion": "Heridas en epidermólisis bullosa distrófica con mutación en COL7A1, desde el nacimiento."
+      "principio": "beremagene geperpavec",
+      "indicacion": "Tratamiento de las heridas en pacientes con epidermólisis bullosa distrófica (EBD) con mutación o mutaciones en el gen de la cadena alfa 1 del colágeno tipo VII (COL7A1), desde el nacimiento .",
+      "huerfano": true
      },
      {
       "nombre": "Vyloy",
       "principio": "zolbetuximab",
-      "huerfano": true,
-      "indicacion": "Primera línea, con quimioterapia basada en platino y fluoropirimidina, del adenocarcinoma gástrico o de la unión gastroesofágica HER2 negativo, CLDN18.2 positivo, localmente avanzado irresecable o metastásico."
+      "indicacion": "Tratamiento , en combinación con quimioterapia basada en platino y fluoropirimidina, de primera línea de pacientes adultos con adenocarcinoma gástrico o de la unión gastroesofágica (UGE) HER2 negativo localmente avanzado irresecable o metastásico cuyos tumores son posit ivos para Claudina (CLDN) 18.2 .",
+      "huerfano": true
      },
      {
       "nombre": "Truqap",
       "principio": "capivasertib",
-      "huerfano": false,
-      "indicacion": "Con fulvestrant, cáncer de mama RE positivo y HER2 negativo, localmente avanzado o metastásico, con alteraciones PIK3CA/AKT1/PTEN, tras progresión a tratamiento endocrino."
+      "indicacion": "Tratamiento , en combinación con fulvestrant , de pacientes adultos con cáncer de mama localmente avanzado o metastásico con receptor de estrógeno (ER) positivo y HER2 negativo con una o más alteraciones PIK3CA/AKT1/PTEN tras recurrencia o progresión durante o después de un tratamiento endocrino . En mujeres pre o perimenopáusicas, TRUQAP más fulvestrant se debe combinar con un agonista de la hormona liberadora de la hormona luteinizante (LHRH). En hombres, se debe considerar la administración de un agonista de LHRH de acuerdo con los estándares de práctica clínica actuales .",
+      "huerfano": false
      },
      {
       "nombre": "Voranigo",
       "principio": "vorasidenib",
-      "huerfano": true,
-      "indicacion": "Astrocitoma u oligodendroglioma de grado 2 no captante con mutación IDH1 R132 o IDH2 R172, tras cirugía; adultos y adolescentes desde 12 años y 40 kg."
+      "indicacion": "Tratamiento en monoterapia del astrocitoma u oligodendroglioma predominantemente no captante de Grado 2 con mutación en IDH1 R132 o IDH2 R172 en pacientes adultos y adolescentes a partir de 12 años de edad y que pesan al menos 40 kg, que sólo han sido sometidos a intervención quirúr gica y que no necesitan radioterapia o quimioterapia inmediatamente.",
+      "huerfano": true
      },
      {
       "nombre": "Sogroya",
       "principio": "somapacitán",
-      "huerfano": false,
-      "indicacion": "Sustitución de la hormona de crecimiento en niños desde 3 años y adolescentes con retraso del crecimiento por déficit de GH, y en adultos con déficit de GH."
-     }
-    ],
-    "indicaciones": [
+      "indicacion": "sustitución de la hormona del crecimiento endógena en niños a partir de 3 años de edad y adolescentes con retraso del crecimiento debido a la deficiencia de la hormona de crecimiento y en adultos con deficiencia de la hormona del crecimiento . Las nueva s indicaci ones de los medicamento s ya financiad os para los que la CIPM ha propuesto la financiación en esta reunión son:",
+      "huerfano": false
+     },
      {
       "nombre": "Libtayo",
       "principio": "cemiplimab",
-      "huerfano": false,
-      "indicacion": "Adyuvante en monoterapia del carcinoma cutáneo de células escamosas con alto riesgo de recurrencia tras cirugía y radioterapia, en adultos."
+      "indicacion": "Tratamiento adyuvante en monoterapia de pacientes adultos con CCCE con alto riesgo de recurrencia después de la cirugía y radioterapia .",
+      "huerfano": false
      },
      {
       "nombre": "Besponsa",
       "principio": "inotuzumab ozogamicina",
-      "huerfano": true,
-      "indicacion": "Monoterapia en pacientes pediátricos desde 1 año con leucemia linfoblástica aguda de precursores B CD22 positiva, en recaída o refractaria."
+      "indicacion": "Tratamiento , en monoterapia, de pacientes pediátricos a partir de 1 año de edad con leucemia linfoblástica aguda (LLA) de precursores de linfocitos B positivos para CD22: en primera recaída tras un trasplante alogénico de progenitores hematopoyéticos (TPH); tras cualquier primera recaíd a en pacientes con enfermedad de muy alto riesgo (VHR, por sus siglas en inglés); tras una segunda o posterior recaída; y en aquellos con enfermedad refractaria. Los pacientes con cromosoma Filadelfia positivo (Ph+) deben haber agotado las opciones relevan tes de tratamiento dirigidas a BCR -ABL. Información importante sobre los procedimientos de la CIPM La CIPM publica esta información para rendir cuenta de las principales decisiones acordadas en sus reuniones con aquellos medicamentos sobre los que se ha propuesto una decisión de financiación positiva . Las propuestas de financiación positiva de la CIPM se convierten en propuestas de resolución por parte de la Dirección General de Cartera Común de Servicios del Sistema Nacional de Salud y Farmacia del Ministe rio de Sanidad que tienen que ser aceptadas por las compañías farmacéuti cas. Una vez aceptada la propuesta, se emite una resolución definitiva de financiación y el medicamento, entra en el Nomenclátor de facturación correspondiente, lo que generalmente ocurre en los primeros días del segundo mes trascurrido después de la reunión de la CIPM en la que se adopta la propuesta , aunque este periodo puede ser variable . Como consecuencia de lo anterior, este listado tiene un carácter provisional ya que podría haber medicamentos en este listado que finalmente no entraran en el mencionado Nomenclátor y, viceversa, medicamentos sobre los que la CIPM no haya emitido una propu esta positiva , pero quedaran pendientes de algún procedimiento adicional después de la reunión mensual. En todo caso, los acuerdos definitivos de la CIPM son publicados mensualmente en la página web del Ministerio de Sanidad , lo que permite la trazabilidad del proceso .",
+      "huerfano": true
      }
-    ]
+    ],
+    "indicaciones": []
    },
    {
     "tipo": "nota",
     "titulo": "Nota informativa CIPM Octubre 2026",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/Nota_informativa_CIPM_Octubre_2026.pdf",
-    "mes": "2026-10"
+    "mes": "2026-10",
+    "pdf": "pdf/cipm/Nota_informativa_CIPM_Octubre_2026.pdf",
+    "paginas": 3,
+    "fecha": null,
+    "nuevos": [
+     {
+      "nombre": "Ospolot",
+      "principio": "sultiamo",
+      "indicacion": "Tratamiento de la EA -PCT (epilepsia autolimitada con picos centrotemporales) (antes llamada epilepsia rolándica) en niños y adolescentes mayores de 3 años no respondedores/intolerantes a otros tratamientos o sin otras alternativas terapéuticas . Las nueva s indicaci ones de los medicamento s ya financiad os para los que la CIPM ha propuesto la financiación en esta reunión son:",
+      "huerfano": false
+     },
+     {
+      "nombre": "Enhertu",
+      "principio": "trastuzumab deruxtecán",
+      "indicacion": "Tratamiento en monoterapia de pacientes adultos con adenocarcinoma gástrico o de la unión gastroesofágica HER2 -positivo avanzado que han recibido una pauta previa con trastuzumab.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Opdivo",
+      "principio": "nivolumab",
+      "indicacion": "o Tratamiento neoadyuvante, en combinación con quimioterapia basada en platino , seguido de nivolumab en monoterapia como tratamiento adyuvante, del cáncer de pulmón no microcítico resecable con alto riesgo de recurrencia en pacientes adultos cuyos tumores tengan una expresión de PD -L1 ≥ 1%. o Tratamiento de primera línea , en combinación con cisplatino y gemcitabina , de pacientes adultos con carcinoma urotelial irresecable o metastásico .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Tevimbra",
+      "principio": "tislelizumab",
+      "indicacion": "Tratamiento neoadyuvante en combinación con quimioterapia basada en platino y luego continuado como tratamiento adyuvante en monoterapia, de pacientes adultos con CPNM resecable con alto riesgo de recidiva.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Teceos",
+      "principio": "butedronato tetrasódico",
+      "indicacion": "Realización de gammagrafías cardíacas en adultos para el diagnóstico de amiloidosis cardíaca por depósito de transtirretina (ATTR) después de descartar una amiloidosis cardíaca por depósito de cadenas ligeras (AL) mediante inmunofijación sérica y la determinación de cadenas ligeras libres en suero.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Kisqali",
+      "principio": "ribociclib",
+      "indicacion": "Tratamiento adyuvante , en combinación con un inhibidor de la aromatasa , de pacientes con cáncer de mama precoz, positivo para el receptor hormonal (HR), negativo para el receptor 2 del factor de crecimiento epidérmico humano (HER2), con elevado riesgo de recaída . En mujeres pre o perimenopáusicas, o en hombres, el inhibidor de la aromatasa se debe combinar con un agonista de la hormona liberadora de la hormona luteinizante (LHRH). Se ha propuesto la financiación del primer medicamento biosimilar del principio activo insulina lispro :",
+      "huerfano": false
+     },
+     {
+      "nombre": "Bysumlog",
+      "principio": "insulina lispro",
+      "indicacion": "Tratamiento de adultos y niños con diabetes mellitus que requieren insulina para el mantenimiento de la homeostasia normal de la glucosa. Estabilización inicial de la diabetes mellitus . Adicionalmente, se ha propuesto la financiación de una combinación de cuatro principios activos ya financiados:",
+      "huerfano": false
+     },
+     {
+      "nombre": "Quadrixam",
+      "principio": "Perindopril, indapamida, amlodipino y bisoprolo l",
+      "indicacion": "o Como terapia de sustitución para el tratamiento de la hipertensión, en pacientes adultos adecuadamente controlados con perindopril, indapamida, amlodipino y bisoprolol administrados simultáneamente con el mismo nivel de dosis, pero como productos separados . o Tratamiento de la hipertensión resistente en pacientes adultos cuya presión arterial no se controla adecuadamente con perindopril 10 mg, indapamida 2,5 mg y amlodipino en la dosis máxima tolerada (5 mg o 10 mg). Información importante sobre los procedimientos de la CIPM La CIPM publica esta información para rendir cuenta de las principales decisiones acordadas en sus reuniones con aquellos medicamentos sobre los que se ha propuesto una decisión de financiación positiva . Las propuestas de financiación positiva de la CIPM se convierten en propuestas de resolución por parte de la Dirección General de Cartera Común de Servicios del Sistema Nacional de Salud y Farmacia del Ministe rio de Sanidad que tienen que ser aceptadas por las compañías farmacéuti cas. Una vez aceptada la propuesta, se emite una resolución definitiva de financiación y el medicamento, entra en el Nomenclátor de facturación correspondiente, lo que generalmente ocurre en los primeros días del segundo mes trascurrido después de la reunión de la CIPM en la que se adopta la propuesta , aunque este periodo puede ser variable . Como consecuencia de lo anterior, este listado tiene un carácter provisional ya que podría haber medicamentos en este listado que finalmente no entraran en el mencionado Nomenclátor y, viceversa, medicamentos sobre los que la CIPM no haya emitido una propu esta positiva , pero quedaran pendientes de algún procedimiento adicional después de la reunión mensual. En todo caso, los acuerdos definitivos de la CIPM son publicados mensualmente en la página web del Ministerio de Sanidad , lo que permite la trazabilidad del proceso .",
+      "huerfano": false
+     }
+    ],
+    "indicaciones": []
    },
    {
     "tipo": "acuerdos",
     "titulo": "Acuerdos CIPM 274",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_274_.pdf",
-    "n": 274
+    "n": 274,
+    "pdf": "pdf/cipm/Acuerdos_CIPM_274_.pdf",
+    "paginas": 39,
+    "fecha": "2026-09-23"
    },
    {
     "tipo": "nota",
     "titulo": "Nota informativa CIPM Septiembre 2026",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_273.pdf",
-    "mes": "2026-09"
+    "mes": "2026-09",
+    "pdf": "pdf/cipm/Acuerdos_CIPM_273.pdf",
+    "paginas": 4,
+    "fecha": "2026-09-02",
+    "nuevos": [
+     {
+      "nombre": "Mantenimiento de la financiación , con cargo a fondos públicos del medicamento, ",
+      "principio": "",
+      "indicacion": "Mantenimiento de la financiación , con cargo a fondos públicos del medicamento, limitando su financiación: - En segunda línea: como alternativa de tratamiento para pacientes con EMRR (esclerosis múltiple recurrente -remitente) o EMSP (esclerosis múltiple secundaria progresiva) con enfermedad activa que no respondan al menos a un tratamiento modificador de la enfermedad de moderada eficacia. Podría considerarse el uso de ofatumumab como alternativa a otros fármacos de alta actividad, co mo natalizumab, ocrelizumab, fingolimod, cladribina o alemtuzumab. - En primera línea para EMR (formas recurrentes de esclerosis múltiple) con enfermedad SECRETARIA DE ESTADO DE SANIDAD 4 MINISTERIO DE SANIDAD MINISTERIO DE SANIDAD activa sólo en los casos de pacientes con una enfermedad de curso rápido y agresivo (definido en base a criterios clínicos y/o de neuroimagen) y/o en presencia de factores de mal pronóstico .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Mantene r el precio del medicamento citado en los términos que aparecen relacion",
+      "principio": "",
+      "indicacion": "Mantene r el precio del medicamento citado en los términos que aparecen relacionados en la tabla anterior motivado por el cambio en las circunstancias económicas, técnicas y sanitarias desde el momento en el que se fijó el precio actual.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Mantenimiento para este medicamento de reservas singulares en el ámbito del Sist",
+      "principio": "",
+      "indicacion": "Mantenimiento para este medicamento de reservas singulares en el ámbito del Sistema Nacional de Salud, consistente en limitar su dispensación, sin necesidad de visado, a los pacientes no hospitalizados en los Servicios de Farmacia de los Hospitales.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Revis ión anual de las ventas y de los precios ahora fijados para asegurar que s",
+      "principio": "",
+      "indicacion": "Revis ión anual de las ventas y de los precios ahora fijados para asegurar que se encuentra n en los parámetros establecidos legalmente, y en caso contrario, proceder a su adecuación mediante la rebaja correspondiente.",
+      "huerfano": false
+     },
+     {
+      "nombre": "El seguimiento de los suministros se realizará mediante el proceso informático S",
+      "principio": "",
+      "indicacion": "El seguimiento de los suministros se realizará mediante el proceso informático SEGUIMED y/o aquel otro del que se disponga. El laboratorio estará obligado a registrarse en dicha aplicación y a comunicar con periodicidad mensual la oportuna información respecto a los suministros realizados del medicamento al SNS.",
+      "huerfano": false
+     }
+    ],
+    "indicaciones": [
+     {
+      "nombre": "Mantenimiento de la financiación , con cargo a fondos públicos del medicamento, ",
+      "principio": "",
+      "indicacion": "Mantenimiento de la financiación , con cargo a fondos públicos del medicamento, limitando su financiación: - En segunda línea: como alternativa de tratamiento para pacientes con EMRR (esclerosis múltiple recurrente -remitente) o EMSP (esclerosis múltiple secundaria progresiva) con enfermedad activa que no respondan al menos a un tratamiento modificador de la enfermedad de moderada eficacia. Podría considerarse el uso de ofatumumab como alternativa a otros fármacos de alta actividad, co mo natalizumab, ocrelizumab, fingolimod, cladribina o alemtuzumab. - En primera línea para EMR (formas recurrentes de esclerosis múltiple) con enfermedad SECRETARIA DE ESTADO DE SANIDAD 4 MINISTERIO DE SANIDAD MINISTERIO DE SANIDAD activa sólo en los casos de pacientes con una enfermedad de curso rápido y agresivo (definido en base a criterios clínicos y/o de neuroimagen) y/o en presencia de factores de mal pronóstico .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Mantene r el precio del medicamento citado en los términos que aparecen relacion",
+      "principio": "",
+      "indicacion": "Mantene r el precio del medicamento citado en los términos que aparecen relacionados en la tabla anterior motivado por el cambio en las circunstancias económicas, técnicas y sanitarias desde el momento en el que se fijó el precio actual.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Mantenimiento para este medicamento de reservas singulares en el ámbito del Sist",
+      "principio": "",
+      "indicacion": "Mantenimiento para este medicamento de reservas singulares en el ámbito del Sistema Nacional de Salud, consistente en limitar su dispensación, sin necesidad de visado, a los pacientes no hospitalizados en los Servicios de Farmacia de los Hospitales.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Revis ión anual de las ventas y de los precios ahora fijados para asegurar que s",
+      "principio": "",
+      "indicacion": "Revis ión anual de las ventas y de los precios ahora fijados para asegurar que se encuentra n en los parámetros establecidos legalmente, y en caso contrario, proceder a su adecuación mediante la rebaja correspondiente.",
+      "huerfano": false
+     },
+     {
+      "nombre": "El seguimiento de los suministros se realizará mediante el proceso informático S",
+      "principio": "",
+      "indicacion": "El seguimiento de los suministros se realizará mediante el proceso informático SEGUIMED y/o aquel otro del que se disponga. El laboratorio estará obligado a registrarse en dicha aplicación y a comunicar con periodicidad mensual la oportuna información respecto a los suministros realizados del medicamento al SNS.",
+      "huerfano": false
+     }
+    ]
    },
    {
     "tipo": "acuerdos",
     "titulo": "Acuerdos CIPM 273",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_273.pdf",
-    "n": 273
+    "n": 273,
+    "pdf": "pdf/cipm/Acuerdos_CIPM_273.pdf",
+    "paginas": 4,
+    "fecha": "2026-09-02"
    },
    {
     "tipo": "acuerdos",
     "titulo": "Acuerdos CIPM 272",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_272.pdf",
-    "n": 272
+    "n": 272,
+    "pdf": "pdf/cipm/Acuerdos_CIPM_272.pdf",
+    "paginas": 58,
+    "fecha": "2026-07-15"
    },
    {
     "tipo": "nota",
     "titulo": "Nota informativa CIPM Julio 2026",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Julio_2026.pdf",
-    "mes": "2026-07"
+    "mes": "2026-07",
+    "pdf": "pdf/cipm/Nota_informativa_CIPM_Julio_2026.pdf",
+    "paginas": 3,
+    "fecha": null,
+    "nuevos": [
+     {
+      "nombre": "Tryngolza",
+      "principio": "olazersén",
+      "indicacion": "Tratamiento , como complemento a la dieta en pacientes adultos , del síndrome de quilomicronemia familiar (SQF) confirmado genéticamente .",
+      "huerfano": true
+     },
+     {
+      "nombre": "Cofact",
+      "principio": "factores de la coagulación IX, II, VII y X en combinación",
+      "indicacion": "o Tratamiento y profilaxis perioperatoria de los sangrados en la deficiencia adquirida de los factores de la coagulación del complejo de protrombina, como la deficiencia causada por el tratamiento con antagonistas de la vitamina K, o en caso de sobredosis de antagonistas de la vitamina K, cuando es necesaria una rápida corrección de esta deficiencia. o Tratamiento y profilaxis perioperatoria de los sangrados en la deficiencia congénita de alguno de los factores de la coagulación dependientes de la vitamina K, cuando no se dispone de productos purificados de factor de la coagulación específico .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Sibnayal",
+      "principio": "citrato de potasio y carbonato ácido de potasio",
+      "indicacion": "Tratamiento de la acidosis tubular renal distal (ATRd) en adultos, adolescentes y niños a partir de un año . Las nueva s indicaciones de los medicamento s ya financiad os para los que la CIPM ha propuesto la financiación en esta reunión son:",
+      "huerfano": false
+     },
+     {
+      "nombre": "Opdivo",
+      "principio": "nivolumab",
+      "indicacion": "y Yervoy (ipilimumab ) en combinación : Tratamiento de pacientes adultos con cáncer colorrectal con deficiencia del sistema de reparación de apareamientos erróneos o inestabilidad de microsatélites alta en los siguientes casos: tratamiento de primera línea del cáncer colorrectal irresecable o metastásico.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Nucala",
+      "principio": "mepolizumab",
+      "indicacion": "Tratamiento de mantenimiento adicional para la enfermedad pulmonar obstructiva crónica (EPOC) no controlada en adultos caracterizada por eosinófilos elevados en sangre, en combinación con un corticosteroide inhalado (ICS), un agonista beta2 adrenérgico de acción prolongada (LABA) y un antagonista muscarínico de acción prolongada (LAMA) .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Dupixent",
+      "principio": "dupilumab",
+      "indicacion": "Tratamiento de mantenimiento adicional para la enfermedad pulmonar obstructiva crónica (EPOC) no controlada en adultos caracterizada por eosinófilos elevados en sangre, en combinación con un corticosteroide inhalado (CEI), un agonista beta -2 adrenérgico de acción prolongada (LABA) y un antagonista muscarínico de acción prolongada (LAMA), o en combinación con un LABA y un L AMA si el CEI no es adecuado .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Polivy",
+      "principio": "polatuzumab vedotina",
+      "indicacion": "Tratamiento , en combinación con rituximab, ciclofosfamida, doxorubicina, y prednisona (R -CHP), de pacientes adultos con linfoma B difuso de células grandes (LBDCG) que no han recibido tratamiento previo.",
+      "huerfano": true
+     },
+     {
+      "nombre": "Cabometyx",
+      "principio": "cabozantinib",
+      "indicacion": "Tratamiento de pacientes adultos con tumores neuroendocrinos extrapancreáticos (TNEep) y pancreáticos (TNEp) irresecables o metastásicos, bien diferenciados, que hayan progresado tras al menos un tratamiento sistémico previo distinto de los análogos de la s omatostatina. Adicionalmente, se ha acordado la financiación de la extensión de indicación de Sedaconda (isoflurano ) para sedación de pacientes pediátricos a partir de 3 años de edad con ventilación mecánica durante su ingreso en cuidados intensivos.",
+      "huerfano": false
+     }
+    ],
+    "indicaciones": [
+     {
+      "nombre": "Tryngolza",
+      "principio": "olazersén",
+      "indicacion": "Tratamiento , como complemento a la dieta en pacientes adultos , del síndrome de quilomicronemia familiar (SQF) confirmado genéticamente .",
+      "huerfano": true
+     },
+     {
+      "nombre": "Cofact",
+      "principio": "factores de la coagulación IX, II, VII y X en combinación",
+      "indicacion": "o Tratamiento y profilaxis perioperatoria de los sangrados en la deficiencia adquirida de los factores de la coagulación del complejo de protrombina, como la deficiencia causada por el tratamiento con antagonistas de la vitamina K, o en caso de sobredosis de antagonistas de la vitamina K, cuando es necesaria una rápida corrección de esta deficiencia. o Tratamiento y profilaxis perioperatoria de los sangrados en la deficiencia congénita de alguno de los factores de la coagulación dependientes de la vitamina K, cuando no se dispone de productos purificados de factor de la coagulación específico .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Sibnayal",
+      "principio": "citrato de potasio y carbonato ácido de potasio",
+      "indicacion": "Tratamiento de la acidosis tubular renal distal (ATRd) en adultos, adolescentes y niños a partir de un año . Las nueva s indicaciones de los medicamento s ya financiad os para los que la CIPM ha propuesto la financiación en esta reunión son:",
+      "huerfano": false
+     },
+     {
+      "nombre": "Opdivo",
+      "principio": "nivolumab",
+      "indicacion": "y Yervoy (ipilimumab ) en combinación : Tratamiento de pacientes adultos con cáncer colorrectal con deficiencia del sistema de reparación de apareamientos erróneos o inestabilidad de microsatélites alta en los siguientes casos: tratamiento de primera línea del cáncer colorrectal irresecable o metastásico.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Nucala",
+      "principio": "mepolizumab",
+      "indicacion": "Tratamiento de mantenimiento adicional para la enfermedad pulmonar obstructiva crónica (EPOC) no controlada en adultos caracterizada por eosinófilos elevados en sangre, en combinación con un corticosteroide inhalado (ICS), un agonista beta2 adrenérgico de acción prolongada (LABA) y un antagonista muscarínico de acción prolongada (LAMA) .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Dupixent",
+      "principio": "dupilumab",
+      "indicacion": "Tratamiento de mantenimiento adicional para la enfermedad pulmonar obstructiva crónica (EPOC) no controlada en adultos caracterizada por eosinófilos elevados en sangre, en combinación con un corticosteroide inhalado (CEI), un agonista beta -2 adrenérgico de acción prolongada (LABA) y un antagonista muscarínico de acción prolongada (LAMA), o en combinación con un LABA y un L AMA si el CEI no es adecuado .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Polivy",
+      "principio": "polatuzumab vedotina",
+      "indicacion": "Tratamiento , en combinación con rituximab, ciclofosfamida, doxorubicina, y prednisona (R -CHP), de pacientes adultos con linfoma B difuso de células grandes (LBDCG) que no han recibido tratamiento previo.",
+      "huerfano": true
+     },
+     {
+      "nombre": "Cabometyx",
+      "principio": "cabozantinib",
+      "indicacion": "Tratamiento de pacientes adultos con tumores neuroendocrinos extrapancreáticos (TNEep) y pancreáticos (TNEp) irresecables o metastásicos, bien diferenciados, que hayan progresado tras al menos un tratamiento sistémico previo distinto de los análogos de la s omatostatina. Adicionalmente, se ha acordado la financiación de la extensión de indicación de Sedaconda (isoflurano ) para sedación de pacientes pediátricos a partir de 3 años de edad con ventilación mecánica durante su ingreso en cuidados intensivos.",
+      "huerfano": false
+     }
+    ]
    },
    {
     "tipo": "acuerdos",
     "titulo": "Acuerdos CIPM 271",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_271.pdf",
-    "n": 271
+    "n": 271,
+    "pdf": "pdf/cipm/Acuerdos_CIPM_271.pdf",
+    "paginas": 41,
+    "fecha": "2026-06-17"
    },
    {
     "tipo": "nota",
     "titulo": "Nota informativa CIPM Junio 2026",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Junio_2026.pdf",
-    "mes": "2026-06"
+    "mes": "2026-06",
+    "pdf": "pdf/cipm/Nota_informativa_CIPM_Junio_2026.pdf",
+    "paginas": 3,
+    "fecha": null,
+    "nuevos": [
+     {
+      "nombre": "Blenrep",
+      "principio": "belantamab",
+      "indicacion": "Tratamiento en pacientes adultos de mieloma múltiple en recaída o refractario: o en combinación con bortezomib y dexametasona en pacientes que han recibido al menos un tratamiento previo, y o en combinación con pomalidomida y dexametasona en pacientes que han recibido al menos un tratamiento previo incluyendo lenalidomida.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Myalepta",
+      "principio": "metreleptina",
+      "indicacion": "Tratamiento restitutivo junto con la dieta para tratar las complicaciones derivadas de un déficit de leptina en pacientes: o con lipodistrofia adquirida generalizada (síndrome de Lawrence) o lipodistrofia congénita generalizada (síndrome de Berardinelli -Seip) confirmadas, en adultos y niños de 2 años o mayores. o con lipodistrofia parcial familiar o lipodistrofia adquirida parcial (síndrome de Barraquer -Simons) confirmadas, en adultos y niños de 12 años o mayores para los cuales los tratamientos habituales no hayan logrado un control metabólico adecuado.",
+      "huerfano": true
+     },
+     {
+      "nombre": "Kayfanda",
+      "principio": "odevixibat",
+      "indicacion": "T ratamiento del prurito colestásico en pacientes con síndrome de Alagille (SALG) a partir de 6 meses de edad .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Enflonsia",
+      "principio": "clesrovimab",
+      "indicacion": "P revención de la enfermedad de las vías respiratorias inferiores producida por el virus respiratorio sincitial (VRS) en recién nacidos y lactantes durante su primera temporada del VRS.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Enrylaze",
+      "principio": "crisantaspasa recombinante",
+      "indicacion": "Tratamiento, como un parte de un régimen quimioterápico multiagente , de la leucemia linfoblástica aguda (LLA) y el linfoma linfoblástico (LLB) en pacientes adultos y pediátricos (a partir de 1 mes) que han desarrollado hipersensibilidad o inactivación silente a la asparaginasa derivada de E. coli .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Eleus",
+      "principio": "propionato de clobetasol",
+      "indicacion": "Tratamiento de la inflamación asociada a la cirugía de cataratas en adultos.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Silocalm",
+      "principio": "clobazam",
+      "indicacion": "Tratamiento coadyuvante de la epilepsia, que no se controla completamente por el tratamiento convencional con uno o más anticonvulsivantes en adultos o niños mayores de 2 años. Adicionalmente, s e ha propuesto la financiación de una nueva combinación de principios activos ya incluidos en la prestación:",
+      "huerfano": false
+     },
+     {
+      "nombre": "Ezelpix",
+      "principio": "pitavastatina /ezetimiba",
+      "indicacion": "Tratamiento como adyuvante de la dieta de la hipercolesterolemia primaria (heterocigótica familiar y no familiar) o hiperlipidemia combinada (mixta) como terapia de sustitución en pacientes adultos adecuadamente controlados con los productos individuales, administrados concomitantemente al mismo nivel de dosis que en la combinación a dosis fija, pero como medicamentos separados. Información importante sobre los procedimientos de la CIPM La CIPM publica esta información para rendir cuenta de las principales decisiones acordadas en sus reuniones con aquellos medicamentos sobre los que se ha propuesto una decisión de financiación positiva . Las propuestas de financiación positiva de la CIPM se convierten en propuestas de resolución por parte de la Dirección General de Cartera Común de Servicios del Sistema Nacional de Salud y Farmacia del Ministe rio de Sanidad que tienen que ser aceptadas por las compañías farmacéuti cas. Una vez aceptada la propuesta, se emite una resolución definitiva de financiación y el medicamento, entra en el Nomenclátor de facturación correspondiente, lo que generalmente ocurre en los primeros días del segundo mes trascurrido después de la reunión de la CIPM en la que se adopta la propuesta , aunque este periodo puede ser variable . Como consecuencia de lo anterior, este listado tiene un carácter provisional ya que podría haber medicamentos en este listado que finalmente no entraran en el mencionado Nomenclátor y, viceversa, medicamentos sobre los que la CIPM no haya emitido una propu esta positiva , pero quedaran pendientes de algún procedimiento adicional después de la reunión mensual. En todo caso, los acuerdos definitivos de la CIPM son publicados mensualmente en la página web del Ministerio de Sanidad , lo que permite la trazabilidad del proceso .",
+      "huerfano": false
+     }
+    ],
+    "indicaciones": []
    },
    {
     "tipo": "acuerdos",
     "titulo": "Acuerdos CIPM 270",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_270-.pdf",
-    "n": 270
+    "n": 270,
+    "pdf": "pdf/cipm/Acuerdos_CIPM_270-.pdf",
+    "paginas": 40,
+    "fecha": "2026-05-20"
    },
    {
     "tipo": "nota",
     "titulo": "Nota informativa CIPM Mayo 2026",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Mayo_2026.pdf",
-    "mes": "2026-05"
+    "mes": "2026-05",
+    "pdf": "pdf/cipm/Nota_informativa_CIPM_Mayo_2026.pdf",
+    "paginas": 3,
+    "fecha": null,
+    "nuevos": [
+     {
+      "nombre": "Welireg",
+      "principio": "belzutifán",
+      "indicacion": "Tratamiento en monoterapia de pacientes adultos con enfermedad de Von Hippel -Lindau, que requieren tratamiento para un carcinoma de células renales localizado (CCR), hemangioblastomas del sistema nervioso central (SNC) o tumores neuroendocrinos pancreáticos (pNET, por sus siglas en inglés) asociados a la enfermedad, y para quienes los procedimientos localizados no son adecuados .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Itovebi",
+      "principio": "inavolisib",
+      "indicacion": "Tratamiento , en combinación con palbociclib y fulvestrant , de pacientes adultos con cáncer de mama localmente avanzado o metastásico, con mutación en PIK3CA, receptor de estrógeno positivo (ER), HER2 negativo, tras recurrencia durante o en los 12 meses siguientes tras completar tratamiento endocrino adyuvante. Los pacientes tratados previamente con un inhibidor CDK4/6 en el entorno (neo)adyuvante deberán haber tenido un intervalo de al menos 12 meses entre la finalización del tratamiento con el inhibidor CDK4/6 y la detección de la recurrencia. En mujeres premenopáusicas y peri menopáusicas y en hombres, el tratamiento endocrino se debe combinar con un agonista de la hormona liberadora de hormona luteinizante (LHRH).",
+      "huerfano": false
+     },
+     {
+      "nombre": "Exdensur",
+      "principio": "depemokimab",
+      "indicacion": "o Tratamiento de mantenimiento adicional en adultos y adolescentes a partir de 12 años de edad con asma grave con inflamación tipo 2, caracterizada por recuento de eosinófilos en sangre, que no están adecuadamente controlados a pesar de la administración de corticosteroides inhalados (ICS, por sus siglas en inglés) a dosis altas en combinación con otro controlador del asma . o Tratamiento adicional a los corticosteroides intranasales para el tratamiento en adultos con RSCcPN grave para quienes la terapia con corticosteroides sistémicos y/o cirugía no proporciona un control adecuado de la enfermedad . Las nueva s indicaciones de los medicamento s ya financiad os para los que la CIPM ha propuesto la financiación en esta reunión son:",
+      "huerfano": false
+     },
+     {
+      "nombre": "Fabhalta",
+      "principio": "iptacopán",
+      "indicacion": "Tratamiento de pacientes adultos con glomerulopatía por complemento 3 (GC3) en combinación con un inhibidor del sistema renina -angiotensina (SRA), o en pacientes que no toleran los inhibidores del SRA, o para quienes un inhibidor de SRA está contraindicado .",
+      "huerfano": true
+     },
+     {
+      "nombre": "Imbruvica",
+      "principio": "ibrutinib",
+      "indicacion": "Tratamiento de pacientes adultos con linfoma de células del manto (LCM) no tratado previamente que serían candidatos a trasplante autólogo de células madre (TAPH) , en combinación con rituximab, ciclofosfamida, doxorubicina, vincristina y prednisona (Ibrutinib +R-CHOP) alternando con R -DHAP (o R -DHAOx) sin ibrutinib , seguido de ibrutinib en monoterapia .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Jaypirca",
+      "principio": "pirtobrutinib",
+      "indicacion": "Tratamiento en monoterapia de pacientes adultos con leucemia linfocítica crónica (LLC) en recaída o refractario que hayan sido tratados previamente con un inhibidor de BTK.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Imfinzi",
+      "principio": "durvalumab",
+      "indicacion": "o Tratamiento en monoterapia en adultos del cáncer de pulmón microcítico en estadio limitado (CPM -EL) cuya enfermedad no haya presentado progresión después de quimiorradioterapia basada en platino . o Tratamiento de adultos con cáncer de vejiga músculo invasivo (CVMI) resecable, en combinación con gemcitabina y cisplatino como tratamiento neoadyuvante, seguido de durvalumab en monoterapia como tratamiento adyuvante después de la cistectomía radical. o Tratamiento de adultos con adenocarcinoma gástrico o de la unión gastroesofágica resecable, en combinación con quimioterapia FLOT como tratamiento neoadyuvante y adyuvante, seguido de durvalumab en monoterapia adyuvante.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Amvuttra",
+      "principio": "vutrisirán",
+      "indicacion": "Tratamiento de la amiloidosis por transtiretina natural nativa o hereditaria en pacientes adultos con miocardiopatía (ATTR -CM).",
+      "huerfano": false
+     },
+     {
+      "nombre": "Livmarli",
+      "principio": "maralixibat",
+      "indicacion": "Tratamiento de la colestasis intrahepática familiar progresiva (CIFP) en pacientes a partir de 3 meses de edad.",
+      "huerfano": true
+     }
+    ],
+    "indicaciones": [
+     {
+      "nombre": "Welireg",
+      "principio": "belzutifán",
+      "indicacion": "Tratamiento en monoterapia de pacientes adultos con enfermedad de Von Hippel -Lindau, que requieren tratamiento para un carcinoma de células renales localizado (CCR), hemangioblastomas del sistema nervioso central (SNC) o tumores neuroendocrinos pancreáticos (pNET, por sus siglas en inglés) asociados a la enfermedad, y para quienes los procedimientos localizados no son adecuados .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Itovebi",
+      "principio": "inavolisib",
+      "indicacion": "Tratamiento , en combinación con palbociclib y fulvestrant , de pacientes adultos con cáncer de mama localmente avanzado o metastásico, con mutación en PIK3CA, receptor de estrógeno positivo (ER), HER2 negativo, tras recurrencia durante o en los 12 meses siguientes tras completar tratamiento endocrino adyuvante. Los pacientes tratados previamente con un inhibidor CDK4/6 en el entorno (neo)adyuvante deberán haber tenido un intervalo de al menos 12 meses entre la finalización del tratamiento con el inhibidor CDK4/6 y la detección de la recurrencia. En mujeres premenopáusicas y peri menopáusicas y en hombres, el tratamiento endocrino se debe combinar con un agonista de la hormona liberadora de hormona luteinizante (LHRH).",
+      "huerfano": false
+     },
+     {
+      "nombre": "Exdensur",
+      "principio": "depemokimab",
+      "indicacion": "o Tratamiento de mantenimiento adicional en adultos y adolescentes a partir de 12 años de edad con asma grave con inflamación tipo 2, caracterizada por recuento de eosinófilos en sangre, que no están adecuadamente controlados a pesar de la administración de corticosteroides inhalados (ICS, por sus siglas en inglés) a dosis altas en combinación con otro controlador del asma . o Tratamiento adicional a los corticosteroides intranasales para el tratamiento en adultos con RSCcPN grave para quienes la terapia con corticosteroides sistémicos y/o cirugía no proporciona un control adecuado de la enfermedad . Las nueva s indicaciones de los medicamento s ya financiad os para los que la CIPM ha propuesto la financiación en esta reunión son:",
+      "huerfano": false
+     },
+     {
+      "nombre": "Fabhalta",
+      "principio": "iptacopán",
+      "indicacion": "Tratamiento de pacientes adultos con glomerulopatía por complemento 3 (GC3) en combinación con un inhibidor del sistema renina -angiotensina (SRA), o en pacientes que no toleran los inhibidores del SRA, o para quienes un inhibidor de SRA está contraindicado .",
+      "huerfano": true
+     },
+     {
+      "nombre": "Imbruvica",
+      "principio": "ibrutinib",
+      "indicacion": "Tratamiento de pacientes adultos con linfoma de células del manto (LCM) no tratado previamente que serían candidatos a trasplante autólogo de células madre (TAPH) , en combinación con rituximab, ciclofosfamida, doxorubicina, vincristina y prednisona (Ibrutinib +R-CHOP) alternando con R -DHAP (o R -DHAOx) sin ibrutinib , seguido de ibrutinib en monoterapia .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Jaypirca",
+      "principio": "pirtobrutinib",
+      "indicacion": "Tratamiento en monoterapia de pacientes adultos con leucemia linfocítica crónica (LLC) en recaída o refractario que hayan sido tratados previamente con un inhibidor de BTK.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Imfinzi",
+      "principio": "durvalumab",
+      "indicacion": "o Tratamiento en monoterapia en adultos del cáncer de pulmón microcítico en estadio limitado (CPM -EL) cuya enfermedad no haya presentado progresión después de quimiorradioterapia basada en platino . o Tratamiento de adultos con cáncer de vejiga músculo invasivo (CVMI) resecable, en combinación con gemcitabina y cisplatino como tratamiento neoadyuvante, seguido de durvalumab en monoterapia como tratamiento adyuvante después de la cistectomía radical. o Tratamiento de adultos con adenocarcinoma gástrico o de la unión gastroesofágica resecable, en combinación con quimioterapia FLOT como tratamiento neoadyuvante y adyuvante, seguido de durvalumab en monoterapia adyuvante.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Amvuttra",
+      "principio": "vutrisirán",
+      "indicacion": "Tratamiento de la amiloidosis por transtiretina natural nativa o hereditaria en pacientes adultos con miocardiopatía (ATTR -CM).",
+      "huerfano": false
+     },
+     {
+      "nombre": "Livmarli",
+      "principio": "maralixibat",
+      "indicacion": "Tratamiento de la colestasis intrahepática familiar progresiva (CIFP) en pacientes a partir de 3 meses de edad.",
+      "huerfano": true
+     }
+    ]
    },
    {
     "tipo": "acuerdos",
     "titulo": "Acuerdos CIPM 269",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_269.pdf",
-    "n": 269
+    "n": 269,
+    "pdf": "pdf/cipm/Acuerdos_CIPM_269.pdf",
+    "paginas": 42,
+    "fecha": "2026-04-28"
    },
    {
     "tipo": "nota",
     "titulo": "Nota informativa CIPM Abril 2026",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_CIPM_Abril_2026.pdf",
-    "mes": "2026-04"
+    "mes": "2026-04",
+    "pdf": "pdf/cipm/Nota_CIPM_Abril_2026.pdf",
+    "paginas": 3,
+    "fecha": null,
+    "nuevos": [
+     {
+      "nombre": "Nemluvio",
+      "principio": "nemolizumab",
+      "indicacion": "Tratamiento de la dermatitis atópica de moderada a grave en pacientes a partir de 12 años de edad que son candidatos para tratamiento sistémico.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Orserdu",
+      "principio": "elacestran t",
+      "indicacion": "Tratamiento en monoterapia de hombres y mujeres posmenopáusicas con cáncer de mama localmente avanzado o metastásico, con receptor estrogénico (RE) positivo, HER2 negativo, con una mutación activadora de ESR1 que hayan presentado progresión de la enfermedad después de al menos una línea de terapia endocrina incluyendo un inhibidor de CDK 4/6.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Alyftrek",
+      "principio": "deutivacaftor, tezacaftor y vanzacaftor",
+      "indicacion": "Tratamiento de la fibrosis quística (FQ) en personas a partir de 6 años de edad con al menos una mutación que no sea de Clase I en el gen regulador de la conductancia transmembrana de la fibrosis quística ( CFTR).",
+      "huerfano": true
+     },
+     {
+      "nombre": "Attrogy",
+      "principio": "diflunisal",
+      "indicacion": "T ratamiento de la amiloidosis hereditaria por transtiretina (ATTRh) en pacientes adultos con polineuropatía en estadio 1 o 2.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Veoza",
+      "principio": "fezolinetant",
+      "indicacion": "Tratamiento de los síntomas vasomotores (SVM) de moderados a graves asociados a la menopausia . Las nueva s indicaciones del medicamento ya financiad o para el que la CIPM ha propuesto la financiación en esta reunión son:",
+      "huerfano": false
+     },
+     {
+      "nombre": "Uplizna",
+      "principio": "inebilizumab",
+      "indicacion": "o Tratamiento de pacientes adultos con ER -IgG4 activa . o Tratamiento de la MGg en pacientes adultos con anticuerpos positivos frente al receptor de la acetilcolina (AChR) o frente al receptor muscular específico tirosina quinasa (MuSK) . Adicionalmente, se ha acordado la financiación de la extensión de indicación de Kaftrio  (ivacaftor, tezacaftor y elexacaftor ) y Kalydeco  (ivacaftor) para tratamiento de la fibrosis quística (FQ) en pacientes con al menos una mutación que no sea de Clase I en el gen regulador de la conductancia transmembrana de la fibrosis quística (CFTR).",
+      "huerfano": true
+     }
+    ],
+    "indicaciones": [
+     {
+      "nombre": "Nemluvio",
+      "principio": "nemolizumab",
+      "indicacion": "Tratamiento de la dermatitis atópica de moderada a grave en pacientes a partir de 12 años de edad que son candidatos para tratamiento sistémico.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Orserdu",
+      "principio": "elacestran t",
+      "indicacion": "Tratamiento en monoterapia de hombres y mujeres posmenopáusicas con cáncer de mama localmente avanzado o metastásico, con receptor estrogénico (RE) positivo, HER2 negativo, con una mutación activadora de ESR1 que hayan presentado progresión de la enfermedad después de al menos una línea de terapia endocrina incluyendo un inhibidor de CDK 4/6.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Alyftrek",
+      "principio": "deutivacaftor, tezacaftor y vanzacaftor",
+      "indicacion": "Tratamiento de la fibrosis quística (FQ) en personas a partir de 6 años de edad con al menos una mutación que no sea de Clase I en el gen regulador de la conductancia transmembrana de la fibrosis quística ( CFTR).",
+      "huerfano": true
+     },
+     {
+      "nombre": "Attrogy",
+      "principio": "diflunisal",
+      "indicacion": "T ratamiento de la amiloidosis hereditaria por transtiretina (ATTRh) en pacientes adultos con polineuropatía en estadio 1 o 2.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Veoza",
+      "principio": "fezolinetant",
+      "indicacion": "Tratamiento de los síntomas vasomotores (SVM) de moderados a graves asociados a la menopausia . Las nueva s indicaciones del medicamento ya financiad o para el que la CIPM ha propuesto la financiación en esta reunión son:",
+      "huerfano": false
+     },
+     {
+      "nombre": "Uplizna",
+      "principio": "inebilizumab",
+      "indicacion": "o Tratamiento de pacientes adultos con ER -IgG4 activa . o Tratamiento de la MGg en pacientes adultos con anticuerpos positivos frente al receptor de la acetilcolina (AChR) o frente al receptor muscular específico tirosina quinasa (MuSK) . Adicionalmente, se ha acordado la financiación de la extensión de indicación de Kaftrio  (ivacaftor, tezacaftor y elexacaftor ) y Kalydeco  (ivacaftor) para tratamiento de la fibrosis quística (FQ) en pacientes con al menos una mutación que no sea de Clase I en el gen regulador de la conductancia transmembrana de la fibrosis quística (CFTR).",
+      "huerfano": true
+     }
+    ]
    },
    {
     "tipo": "acuerdos",
     "titulo": "Acuerdos CIPM 268",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_268.pdf",
-    "n": 268
+    "n": 268,
+    "pdf": "pdf/cipm/Acuerdos_CIPM_268.pdf",
+    "paginas": 48,
+    "fecha": "2026-03-25"
    },
    {
     "tipo": "nota",
     "titulo": "Nota informativa CIPM Marzo 2026",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/NOTAINFORMATIVACIPM_MARZO2026.pdf",
-    "mes": "2026-03"
+    "mes": "2026-03",
+    "pdf": "pdf/cipm/NOTAINFORMATIVACIPM_MARZO2026.pdf",
+    "paginas": 3,
+    "fecha": null,
+    "nuevos": [
+     {
+      "nombre": "Galliapharm",
+      "principio": "Germanio (68Ge",
+      "indicacion": "/Galio (68Ga )): para el radiomarcaje in vitro de varios kits de preparación radiofarmacéutica desarrollados y aprobados para el radiomarcaje con el eluido, que se utilizarán para la obtención de imágenes de tomografía por emisión de positrones (PET, por sus siglas en inglés).",
+      "huerfano": false
+     },
+     {
+      "nombre": "Loqtorzi",
+      "principio": "toripalimab",
+      "indicacion": "o Tratamiento , en combinación con cisplatino y gemcitabina , de primera línea de pacientes adultos con carcinoma nasofaríngeo recidivante, no susceptible de cirugía ni radioterapia, o metastásico. o Tratamiento , en combinación con cisplatino y paclitaxel , de primera línea de pacientes adultos con carcinoma epidermoide esofágico irresecable, en estadio avanzado, recidivante o metastásico.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Femfascon y Femoston",
+      "principio": "estradiol hemihidrato y didrogesterona",
+      "indicacion": "Femfascon : o Terapia hormonal sustitutiva (THS) para síntomas de deficiencia de estrógenos en mujeres postmenopáusicas habiendo transcurrido al menos 6 meses después de la última menstruación. o Prevención de la osteoporosis en mujeres postmenopáusicas con alto riesgo de fracturas futuras que tienen intolerancia (o contraindicación) a otros productos medicinales aprobados para la prevención de la osteoporosis . Femoston : o Terapia hormonal sustitutiva (THS) para síntomas de deficiencia de estrógenos en mujeres postmenopáusicas habiendo transcurrido al menos 12 meses después de la última menstruación. o Prevención de la osteoporosis en mujeres postmenopáusicas con alto riesgo de fracturas futuras que tienen intolerancia (o contraindicación) a otros productos medicinales aprobados para la prevención de la osteoporosis (dosis 1 mg/5mg) . Las nueva s indicaciones de los medicamento s ya financiad os para los que la CIPM ha propuesto la financiación en esta reunión son:",
+      "huerfano": false
+     },
+     {
+      "nombre": "Tevimbra",
+      "principio": "tislelizumab",
+      "indicacion": "o Tratamiento , en combinación con etopósido y quimioterapia basada en platino, de primera línea de pacientes adultos con CPM en estadio extenso. o Tratamiento , en combinación con gemcitabina y cisplatino, de primera línea de pacientes adultos con CNF recurrente, no susceptible de cirugía curativa ni radioterapia, o metastásico.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Calquence",
+      "principio": "acalabrutinib",
+      "indicacion": "o Tratamiento, en combinación con venetoclax , de pacientes adultos con LLC no tratados previamente . o Tratamiento, en combinación con bendamustina y rituximab (BR) , de pacientes adultos con linfoma de células del manto (LCM) no tratados previamente y que no son candidatos a trasplante autólogo de células madre (TAPH) . o Tratamiento en monoterapia de pacientes adultos con LCM en recaída o refractario que no hayan sido tratados previamente con un inhibidor de tirosina quinasa de Bruton (BTK).",
+      "huerfano": false
+     },
+     {
+      "nombre": "Sarclisa",
+      "principio": "isatumumab",
+      "indicacion": "Tratamiento de inducción, en combinación con bortezomib, lenalidomida y dexametasona, de pacientes adultos con mieloma múltiple de nuevo diagnóstico que son elegibles para trasplante autólogo de células madre .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Aspaveli",
+      "principio": "Pegcetacoplán",
+      "indicacion": "Tratamiento de pacientes adultos y adolescentes de entre 12 y 17 años con glomerulopatía C3 (C3G, por sus siglas en inglés) o glomerulonefritis membranoproliferativa por inmunocomplejos (IC -MPGN, por sus siglas en inglés) primaria en combinación con un inhibidor del sistema renina -angiotensina (SRA), a menos que el tratamiento con un inhibidor del SRA no se tolere o esté contraindicado .",
+      "huerfano": true
+     },
+     {
+      "nombre": "Tremfya",
+      "principio": "guselkumab",
+      "indicacion": "o Tratamiento de pacientes adultos con colitis ulcerosa activa de moderada a grave que hayan tenido una respuesta inadecuada, presenten pérdida de la respuesta o sean intolerantes al tratamiento convencional o a un tratamiento biológico. o Tratamiento de pacientes adultos con enfermedad de Crohn activa de moderada a grave que hayan tenido una respuesta inadecuada, presenten pérdida de la respuesta o sean intolerantes al tratamiento convencional o a un tratamiento biológico.",
+      "huerfano": false
+     }
+    ],
+    "indicaciones": [
+     {
+      "nombre": "Galliapharm",
+      "principio": "Germanio (68Ge",
+      "indicacion": "/Galio (68Ga )): para el radiomarcaje in vitro de varios kits de preparación radiofarmacéutica desarrollados y aprobados para el radiomarcaje con el eluido, que se utilizarán para la obtención de imágenes de tomografía por emisión de positrones (PET, por sus siglas en inglés).",
+      "huerfano": false
+     },
+     {
+      "nombre": "Loqtorzi",
+      "principio": "toripalimab",
+      "indicacion": "o Tratamiento , en combinación con cisplatino y gemcitabina , de primera línea de pacientes adultos con carcinoma nasofaríngeo recidivante, no susceptible de cirugía ni radioterapia, o metastásico. o Tratamiento , en combinación con cisplatino y paclitaxel , de primera línea de pacientes adultos con carcinoma epidermoide esofágico irresecable, en estadio avanzado, recidivante o metastásico.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Femfascon y Femoston",
+      "principio": "estradiol hemihidrato y didrogesterona",
+      "indicacion": "Femfascon : o Terapia hormonal sustitutiva (THS) para síntomas de deficiencia de estrógenos en mujeres postmenopáusicas habiendo transcurrido al menos 6 meses después de la última menstruación. o Prevención de la osteoporosis en mujeres postmenopáusicas con alto riesgo de fracturas futuras que tienen intolerancia (o contraindicación) a otros productos medicinales aprobados para la prevención de la osteoporosis . Femoston : o Terapia hormonal sustitutiva (THS) para síntomas de deficiencia de estrógenos en mujeres postmenopáusicas habiendo transcurrido al menos 12 meses después de la última menstruación. o Prevención de la osteoporosis en mujeres postmenopáusicas con alto riesgo de fracturas futuras que tienen intolerancia (o contraindicación) a otros productos medicinales aprobados para la prevención de la osteoporosis (dosis 1 mg/5mg) . Las nueva s indicaciones de los medicamento s ya financiad os para los que la CIPM ha propuesto la financiación en esta reunión son:",
+      "huerfano": false
+     },
+     {
+      "nombre": "Tevimbra",
+      "principio": "tislelizumab",
+      "indicacion": "o Tratamiento , en combinación con etopósido y quimioterapia basada en platino, de primera línea de pacientes adultos con CPM en estadio extenso. o Tratamiento , en combinación con gemcitabina y cisplatino, de primera línea de pacientes adultos con CNF recurrente, no susceptible de cirugía curativa ni radioterapia, o metastásico.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Calquence",
+      "principio": "acalabrutinib",
+      "indicacion": "o Tratamiento, en combinación con venetoclax , de pacientes adultos con LLC no tratados previamente . o Tratamiento, en combinación con bendamustina y rituximab (BR) , de pacientes adultos con linfoma de células del manto (LCM) no tratados previamente y que no son candidatos a trasplante autólogo de células madre (TAPH) . o Tratamiento en monoterapia de pacientes adultos con LCM en recaída o refractario que no hayan sido tratados previamente con un inhibidor de tirosina quinasa de Bruton (BTK).",
+      "huerfano": false
+     },
+     {
+      "nombre": "Sarclisa",
+      "principio": "isatumumab",
+      "indicacion": "Tratamiento de inducción, en combinación con bortezomib, lenalidomida y dexametasona, de pacientes adultos con mieloma múltiple de nuevo diagnóstico que son elegibles para trasplante autólogo de células madre .",
+      "huerfano": false
+     },
+     {
+      "nombre": "Aspaveli",
+      "principio": "Pegcetacoplán",
+      "indicacion": "Tratamiento de pacientes adultos y adolescentes de entre 12 y 17 años con glomerulopatía C3 (C3G, por sus siglas en inglés) o glomerulonefritis membranoproliferativa por inmunocomplejos (IC -MPGN, por sus siglas en inglés) primaria en combinación con un inhibidor del sistema renina -angiotensina (SRA), a menos que el tratamiento con un inhibidor del SRA no se tolere o esté contraindicado .",
+      "huerfano": true
+     },
+     {
+      "nombre": "Tremfya",
+      "principio": "guselkumab",
+      "indicacion": "o Tratamiento de pacientes adultos con colitis ulcerosa activa de moderada a grave que hayan tenido una respuesta inadecuada, presenten pérdida de la respuesta o sean intolerantes al tratamiento convencional o a un tratamiento biológico. o Tratamiento de pacientes adultos con enfermedad de Crohn activa de moderada a grave que hayan tenido una respuesta inadecuada, presenten pérdida de la respuesta o sean intolerantes al tratamiento convencional o a un tratamiento biológico.",
+      "huerfano": false
+     }
+    ]
    },
    {
     "tipo": "acuerdos",
     "titulo": "Acuerdos CIPM 267",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_267.pdf",
-    "n": 267
+    "n": 267,
+    "pdf": "pdf/cipm/Acuerdos_CIPM_267.pdf",
+    "paginas": 61,
+    "fecha": "2026-02-25"
    },
    {
     "tipo": "nota",
@@ -174,6 +774,30 @@
     "titulo": "Acuerdos CIPM 265",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_265.pdf",
     "n": 265
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Nota informativa CIPM Diciembre 2025",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/NOTAINFORMATIVACIPM_DICIEMBRE2025.pdf",
+    "mes": "2025-12"
+   },
+   {
+    "tipo": "acuerdos",
+    "titulo": "Acuerdos CIPM 264",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_264.pdf",
+    "n": 264
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Nota informativa CIPM Noviembre 2025",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/NOTAINFORMATIVACIPM_NOVIEMBRE2025.pdf",
+    "mes": "2025-11"
+   },
+   {
+    "tipo": "acuerdos",
+    "titulo": "Acuerdos CIPM 263",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_263.pdf",
+    "n": 263
    }
   ],
   "fuente": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/home.htm",
@@ -260,11 +884,61 @@
      "Rinvoq (upadacitinib): artritis idiopática juvenil desde 2 años",
      "Trodelvy (sacituzumab govitecán): cáncer de mama triple negativo"
     ]
+   },
+   {
+    "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en junio",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-junio-2026/",
+    "fecha": "2026-07-23",
+    "nuevos": [],
+    "extensiones": []
+   },
+   {
+    "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en mayo",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-mayo-2026/",
+    "fecha": "2026-07-23",
+    "nuevos": [],
+    "extensiones": [
+     "Sustitución de la hormona endógena de crecimiento (GH) a partir de 3 años de edad debido a déficit de hormona de crecimiento (GHD pediátrico),",
+     "Alteración del crecimiento (talla actual en puntuaciones de desviación estándar (SDS, por sus siglas en inglés) < -2,5 y talla parental ajustada en SDS < -1) en niños nacidos pequeños para la edad gestacional (PEG) con un peso y/o longitud al nacimiento por debajo de -2 DS, que no hayan mostrado una recuperación en el crecimiento (SDS de velocidad de crecimiento (VC) < 0 durante el último año) a los 4 años de edad o posteriormente.",
+     "Síndrome de Noonan (SN).",
+     "en monoterapia para el tratamiento de pacientes adultos con cáncer de mama triple negativo (CMTN) localmente avanzado irresecable o metastásico que no hayan recibido tratamiento sistémico previo para la enfermedad metastásica y que no sean candidatos a tratamiento con inhibidores de PD-1 o PD-L1 (ver sección 5.1).",
+     "en monoterapia está indicado para el tratamiento de pacientes adultos con cáncer de mama triple negativo CMTN irresecable o metastásico (CMTNm) que hayan recibido dos o más tratamientos sistémicos previos, incluido al menos uno de ellos para la enfermedad avanzada."
+    ]
+   },
+   {
+    "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en abril",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-abril-2/",
+    "fecha": "2026-05-28",
+    "nuevos": [],
+    "extensiones": []
+   },
+   {
+    "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en marzo",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-marzo-2/",
+    "fecha": "2026-05-06",
+    "nuevos": [],
+    "extensiones": [
+     "S s in inhibidores del factor VIII, o que presenten enfermedad grave (FVIII",
+     "S s in inhibidores del factor IX que presenten enfermedad grave (FIX ."
+    ]
+   },
+   {
+    "titulo": "La AEMPS inicia los IPT de los medicamentos que han obtenido una opinión positiva en la reunión del CHMP celebrada en febrero",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-febrero/",
+    "fecha": "2026-03-23",
+    "nuevos": [],
+    "extensiones": []
    }
   ],
   "fuente": "https://www.aemps.gob.es/comunicacion/notas-informativas/notas-informativas-sobre-ipt/"
  },
- "enlaces": {},
+ "enlaces": {
+  "BIFIMED": "https://www.sanidad.gob.es/profesionales/medicamentos.do",
+  "Nomenclátor de facturación": "https://www.sanidad.gob.es/profesionales/nomenclator.do",
+  "Acuerdos y notas de la CIPM": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/home.htm",
+  "Calendario de la CIPM": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/calendario/home.htm",
+  "Notas sobre IPT (AEMPS)": "https://www.aemps.gob.es/comunicacion/notas-informativas/notas-informativas-sobre-ipt/"
+ },
  "fallos": 0,
  "errores": []
 }
