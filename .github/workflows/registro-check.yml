@@ -9,16 +9,19 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Leer la hoja con la clave (solo cuenta registros, no muestra datos)
+      - name: Leer la hoja de registros (solo cuenta, no muestra datos)
         env:
-          REG_CLAVE: ${{ secrets.REG_CLAVE }}
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
         run: |
+          pip install -q cryptography || true
           python3 - <<'P'
-          import json, os, urllib.request, urllib.parse
-          url = json.load(open('data/registro.json'))['url']
-          clave = os.environ.get('REG_CLAVE', '')
-          print('Secreto REG_CLAVE presente:', bool(clave))
-          r = urllib.request.urlopen(url + '?' + urllib.parse.urlencode({'clave': clave}), timeout=40)
+          import sys, json, urllib.request
+          sys.path.insert(0, 'tools')
+          import perfil as P
+          url = P.reg_url()
+          r = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'pharma-debrief'}), timeout=40)
           d = json.loads(r.read().decode())
-          print('Respuesta ok:', d.get('ok'), '· personas con avisos:', len(d.get('usuarios', [])))
+          print('Hoja accesible:', d.get('ok'), '· registros con datos técnicos:', len(d.get('datos', [])))
+          k = json.loads(P.os.environ.get('PUSH_CONFIG') or '{}').get('k')
+          print('Registros legibles con avisos:', sum(1 for u in P.registrados(k) if (u.get('sub') or {}).get('endpoint')))
           P

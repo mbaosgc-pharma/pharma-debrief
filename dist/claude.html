@@ -1208,20 +1208,29 @@ async function pdSubscribe(){try{const perm=await Notification.requestPermission
   const reg=await navigator.serviceWorker.ready;let s=await reg.pushManager.getSubscription();
   if(s){const k=s.options&&s.options.applicationServerKey;if(!k||b64u(k)!==VAPID){await s.unsubscribe();s=null}}
   if(!s)s=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:u8(VAPID)});
-  try{localStorage.setItem('pd-push','1');localStorage.setItem('pd-sub-ep',s.endpoint)}catch(_){}
+  try{localStorage.setItem('pd-push','1');localStorage.setItem('pd-sub-ep',s.endpoint);localStorage.setItem('pd-sub',JSON.stringify(s.toJSON()))}catch(_){}
   try{reg.showNotification('Pharma Debrief',{body:'Avisos activados. Te avisaremos de cada edición nueva y de lo que toca a tu perfil.',icon:'icons/diario-192.png',badge:'icons/diario-192.png',tag:'pd-bienvenida'})}catch(_){}
   return s.toJSON()}catch(e){toast('No se pudieron activar los avisos');return null}}
 function devId(){let i='';try{i=localStorage.getItem('pd-id')||'';if(!i){i=crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+Math.random().toString(36).slice(2);localStorage.setItem('pd-id',i)}}catch(_){i='sin-id'}return i}
-function regPayload(sub){const y=YO||{},A=AREAS||[],x=y.av||{};
-  return {id:devId(),nombre:y.nombre||'',apellidos:y.apellidos||'',compania:y.compania||'',areas:A.filter(a=>(y.areas||[]).includes(a.id)).map(a=>a.n),a:y.areas||[],otros:y.otros||[],enf:y.enf||[],t:cartNames(),
-    consulta:PERF[PERFIL||'general'].n,x:{cartera:x.cartera!==false,plazos:x.plazos!==false,acceso:x.acceso!==false},sub:sub||undefined,dispositivo:(navigator.userAgent||'').slice(0,150)}}
-function regSend(sub){if(!yoReg())return;let old=null;try{old=JSON.parse(localStorage.getItem('pd-reg-pend')||'null')}catch(_){}
-  const p=regPayload(sub||(old&&old.sub));try{localStorage.setItem('pd-reg-pend',JSON.stringify(p))}catch(_){}regFlush()}
+async function seal(obj){const enc=new TextEncoder(),rp=await crypto.subtle.importKey('raw',u8(VAPID),{name:'ECDH',namedCurve:'P-256'},false,[]);
+  const kp=await crypto.subtle.generateKey({name:'ECDH',namedCurve:'P-256'},true,['deriveBits']);
+  const bits=await crypto.subtle.deriveBits({name:'ECDH',public:rp},kp.privateKey,256);
+  const hk=await crypto.subtle.importKey('raw',bits,'HKDF',false,['deriveKey']);
+  const key=await crypto.subtle.deriveKey({name:'HKDF',hash:'SHA-256',salt:new Uint8Array(0),info:enc.encode('pharma-debrief-registro')},hk,{name:'AES-GCM',length:256},false,['encrypt']);
+  const iv=crypto.getRandomValues(new Uint8Array(12)),ct=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},key,enc.encode(JSON.stringify(obj))));
+  const pub=new Uint8Array(await crypto.subtle.exportKey('raw',kp.publicKey)),out=new Uint8Array(77+ct.length);out.set(pub,0);out.set(iv,65);out.set(ct,77);return b64u(out)}
+const lastSub=()=>{try{return JSON.parse(localStorage.getItem('pd-sub')||'null')}catch(_){return null}};
+function regPayload(){const y=YO||{},A=AREAS||[],x=y.av||{},sub=lastSub();
+  return {id:devId(),nombre:y.nombre||'',apellidos:y.apellidos||'',compania:y.compania||'',areas:A.filter(a=>(y.areas||[]).includes(a.id)).map(a=>a.n),otros:y.otros||[],enf:y.enf||[],
+    consulta:PERF[PERFIL||'general'].n,avisos:!!sub,dispositivo:(navigator.userAgent||'').slice(0,150),
+    _priv:{sub,perfil:{t:cartNames(),a:y.areas||[],e:y.enf||[],o:y.otros||[],c:y.compania||'',x:{cartera:x.cartera!==false,plazos:x.plazos!==false,acceso:x.acceso!==false}}}}}
+function regSend(sub){if(!yoReg())return;if(sub){try{localStorage.setItem('pd-sub',JSON.stringify(sub))}catch(_){}}regFlush(true)}
 /* el envío es opaco (no-cors): se repite si cambia el registro o cada 24 h, para que llegue aunque falle una vez */
-function regFlush(){if(!REG||!REG.url||!CFG.archivo)return;let p=null,last={};try{p=JSON.parse(localStorage.getItem('pd-reg-pend')||'null');last=JSON.parse(localStorage.getItem('pd-reg-sent')||'{}')}catch(_){}
-  if(!p&&yoReg())p=regPayload();if(!p)return;const body=JSON.stringify(p),h=body.length+':'+[...body].reduce((a,c)=>(a*31+c.charCodeAt(0))|0,0);
+async function regFlush(){if(!REG||!REG.url||!CFG.archivo||!yoReg()||!(window.crypto&&crypto.subtle))return;let last={};try{last=JSON.parse(localStorage.getItem('pd-reg-sent')||'{}')}catch(_){}
+  const p=regPayload(),pl=JSON.stringify(p),h=pl.length+':'+[...pl].reduce((a,c)=>(a*31+c.charCodeAt(0))|0,0);
   if(last.h===h&&Date.now()-(last.t||0)<864e5)return;
-  fetch(REG.url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body}).then(()=>{try{localStorage.setItem('pd-reg-sent',JSON.stringify({h,t:Date.now()}))}catch(_){}}).catch(()=>{})}
+  try{p.cifrado=await seal(p._priv)}catch(_){return}delete p._priv;
+  fetch(REG.url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(p)}).then(()=>{try{localStorage.setItem('pd-reg-sent',JSON.stringify({h,t:Date.now()}))}catch(_){}}).catch(()=>{})}
 /* al abrir: si el móvil ya tenía avisos, comprueba que la suscripción registrada sigue siendo la misma */
 async function pushCheck(){if(!pushOk()||!yoReg()||Notification.permission!=='granted')return;try{const reg=await navigator.serviceWorker.ready;const s=await reg.pushManager.getSubscription();
   let ep='';try{ep=localStorage.getItem('pd-sub-ep')||''}catch(_){}

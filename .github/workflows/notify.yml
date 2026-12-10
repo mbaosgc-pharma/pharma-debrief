@@ -29,8 +29,9 @@ jobs:
           COMMIT: ${{ github.event.head_commit.message }}
           PUSH_PERFIL: ${{ secrets.PUSH_PERFIL }}
           PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
-          REG_CLAVE: ${{ secrets.REG_CLAVE }}
-        run: python3 tools/notify_payload.py
+        run: |
+          pip install -q cryptography || true
+          python3 tools/notify_payload.py
       - name: Enviar al iPhone
         env:
           PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}

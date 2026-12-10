@@ -29,14 +29,12 @@ jobs:
         env:
           PUSH_PERFIL: ${{ secrets.PUSH_PERFIL }}
           PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
-          REG_CLAVE: ${{ secrets.REG_CLAVE }}
         run: |
-          pip install -q pypdf==5.1.0
+          pip install -q pypdf==5.1.0 cryptography
           python3 tools/acceso.py
       - name: Guardar
         env:
           PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
-          REG_CLAVE: ${{ secrets.REG_CLAVE }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

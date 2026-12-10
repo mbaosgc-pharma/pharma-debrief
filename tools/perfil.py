@@ -2,9 +2,9 @@
 """Perfiles y destinatarios de los avisos al móvil.
 
 Destinatarios:
-- Las personas registradas en la app (pantalla de registro). Su ficha y su suscripción a los avisos se guardan en la hoja
-  de cálculo de registros (Google Sheets, vía Google Apps Script). Los workflows la leen con REG_URL (data/registro.json
-  o variable de entorno) y la clave secreta REG_CLAVE.
+- Las personas registradas en la app (pantalla de registro). Su ficha se guarda en la hoja de cálculo de registros
+  (Google Sheets, vía Google Apps Script, URL en data/registro.json). Su suscripción y su perfil van cifrados con la clave
+  pública de los avisos: solo los workflows, con la clave privada del secreto PUSH_CONFIG, pueden leerlos.
 - El dispositivo del propietario guardado en el secreto PUSH_CONFIG ({k: clave privada VAPID, s: suscripción}), con el
   perfil opcional del secreto PUSH_PERFIL. Si ese dispositivo también está registrado, manda su ficha de registro.
 
@@ -58,28 +58,56 @@ def reg_url():
     return os.environ.get("REG_URL") or _load("data/registro.json", {}).get("url", "")
 
 
+def abrir(cifrado, k):
+    """Descifra los datos que la app cifra para el servidor con la clave pública VAPID (ECDH P-256 + HKDF + AES-GCM)."""
+    import base64
+    from cryptography.hazmat.primitives import hashes
+    from cryptography.hazmat.primitives.asymmetric import ec
+    from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+    from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    b64 = lambda x: base64.urlsafe_b64decode(x + "=" * (-len(x) % 4))
+    raw = b64(cifrado)
+    priv = ec.derive_private_key(int.from_bytes(b64(k), "big"), ec.SECP256R1())
+    pub = ec.EllipticCurvePublicKey.from_encoded_point(ec.SECP256R1(), raw[:65])
+    key = HKDF(algorithm=hashes.SHA256(), length=32, salt=None, info=b"pharma-debrief-registro").derive(priv.exchange(ec.ECDH(), pub))
+    return json.loads(AESGCM(key).decrypt(raw[65:77], raw[77:], None).decode("utf-8"))
+
+
+def registrados(k):
+    """Personas registradas en la hoja (sus datos técnicos van cifrados: la hoja no necesita clave)."""
+    url = reg_url()
+    if not url or not k:
+        return []
+    req = urllib.request.Request(url, headers={"User-Agent": "pharma-debrief"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        d = json.loads(r.read().decode("utf-8"))
+    out = []
+    for x in d.get("datos", []):
+        try:
+            o = abrir(x.get("c", ""), k)
+        except Exception as e:  # noqa: BLE001
+            print("registro ilegible", x.get("id", ""), type(e).__name__)
+            continue
+        out.append({"id": x.get("id", ""), "sub": o.get("sub"), "perfil": o.get("perfil") or {}})
+    return out
+
+
 def destinatarios():
     """[{sub, perfil, owner}] sin repetir dispositivos: primero los registrados, después el propietario."""
     out, seen = [], set()
-    url, clave = reg_url(), os.environ.get("REG_CLAVE", "")
-    if url and clave:
-        try:
-            req = urllib.request.Request(url + ("&" if "?" in url else "?") + urllib.parse.urlencode({"clave": clave}),
-                                         headers={"User-Agent": "pharma-debrief"})
-            with urllib.request.urlopen(req, timeout=40) as r:
-                d = json.loads(r.read().decode("utf-8"))
-            for u in d.get("usuarios", []):
-                s = u.get("sub") or {}
-                ep = s.get("endpoint")
-                if ep and ep not in seen:
-                    seen.add(ep)
-                    out.append({"sub": s, "perfil": limpiar(u.get("perfil") or {}), "owner": False, "id": u.get("id", "")})
-        except Exception as e:  # noqa: BLE001
-            print("No se pudo leer la lista de registrados:", e)
     try:
         cfg = json.loads(os.environ.get("PUSH_CONFIG", "") or "null")
     except Exception:
         cfg = None
+    try:
+        for u in registrados((cfg or {}).get("k")):
+            s = u.get("sub") or {}
+            ep = s.get("endpoint")
+            if ep and ep not in seen:
+                seen.add(ep)
+                out.append({"sub": s, "perfil": limpiar(u.get("perfil") or {}), "owner": False, "id": u.get("id", "")})
+    except Exception as e:  # noqa: BLE001
+        print("No se pudo leer la lista de registrados:", e)
     if cfg and cfg.get("s"):
         ep = cfg["s"].get("endpoint")
         if ep in seen:

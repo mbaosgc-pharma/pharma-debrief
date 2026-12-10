@@ -1,32 +1,28 @@
 /**
- * Pharma Debrief · registro de usuarios y avisos al móvil (Google Apps Script)
+ * Pharma Debrief · registro de usuarios (Google Apps Script) · versión 2
  *
- * Guarda en esta hoja de cálculo a cada persona que se registra en la app (nombre, apellidos, compañía, intereses)
- * y la suscripción de su móvil a los avisos. GitHub Actions lee la lista con la clave secreta para enviar los avisos.
+ * Guarda en esta hoja de cálculo a cada persona que se registra en la app: nombre, apellidos, compañía e intereses.
+ * Los datos técnicos (suscripción a los avisos y perfil) llegan cifrados desde la app: solo GitHub Actions puede leerlos,
+ * así que la lista que entrega esta aplicación web no necesita clave y no incluye nombres.
  *
- * Instalación (una vez):
- *  1. Crea una hoja de cálculo de Google, por ejemplo «Pharma Debrief · Registros».
- *  2. Extensiones > Apps Script. Borra lo que haya, pega este código y guarda.
- *  3. Cambia CLAVE por la clave que te ha dado Claude (la misma que el secreto REG_CLAVE de GitHub).
- *  4. Implementar > Nueva implementación > Tipo: Aplicación web. Ejecutar como: Yo. Quién tiene acceso: Cualquier usuario.
- *     Autoriza el acceso cuando lo pida y copia la URL de la aplicación web (acaba en /exec).
- * La hoja «Registros» se crea sola con el primer registro. Se descarga como Excel desde Archivo > Descargar > .xlsx.
+ * Instalación: en la hoja, Extensiones > Apps Script, pega este código y guarda. Implementar > Gestionar implementaciones >
+ * lápiz > Versión: Nueva versión > Quién tiene acceso: Cualquier usuario > Implementar.
+ * La pestaña «Registros» se crea sola. Se descarga como Excel desde Archivo > Descargar > Microsoft Excel (.xlsx).
  */
-const CLAVE = 'PON_AQUI_LA_CLAVE';
 const HOJA = 'Registros';
 const COLS = ['Fecha de alta', 'Última actualización', 'Nombre', 'Apellidos', 'Compañía', 'Áreas de interés',
   'Otros intereses', 'Enfermedades de interés', 'Qué consulta', 'Avisos activados', 'Dispositivo', 'ID',
-  'Perfil (técnico)', 'Suscripción (técnico)'];
+  'Datos cifrados (técnico)'];
 
 function hoja_() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
   let h = ss.getSheetByName(HOJA);
-  if (!h) {
-    h = ss.insertSheet(HOJA);
-    h.appendRow(COLS);
+  if (!h) h = ss.insertSheet(HOJA);
+  const cab = h.getLastRow() ? h.getRange(1, 1, 1, h.getLastColumn()).getValues()[0] : [];
+  if (cab.join('|') !== COLS.join('|')) {
+    h.getRange(1, 1, 1, COLS.length).setValues([COLS]);
     h.setFrozenRows(1);
     h.getRange(1, 1, 1, COLS.length).setFontWeight('bold').setBackground('#1c3557').setFontColor('#ffffff');
-    h.setColumnWidths(1, COLS.length, 160);
   }
   return h;
 }
@@ -38,7 +34,7 @@ function salida_(o) {
 const txt_ = (v, n) => String(v == null ? '' : v).slice(0, n || 300);
 const lista_ = v => (Array.isArray(v) ? v : []).map(x => txt_(x, 120)).join(', ');
 
-// La app envía el registro (y la suscripción a los avisos) con POST.
+// La app envía el registro con POST (se actualiza la fila de ese móvil si ya existía).
 function doPost(e) {
   const lock = LockService.getScriptLock();
   lock.waitLock(15000);
@@ -51,12 +47,10 @@ function doPost(e) {
     const i = ids.indexOf(d.id);
     const ahora = new Date();
     const prev = i >= 0 ? h.getRange(i + 2, 1, 1, COLS.length).getValues()[0] : null;
-    const perfil = { t: d.t || [], a: d.a || [], e: d.enf || [], o: d.otros || [], c: txt_(d.compania, 120), x: d.x || {} };
     const fila = [
       prev ? prev[0] : ahora, ahora, txt_(d.nombre, 80), txt_(d.apellidos, 120), txt_(d.compania, 120),
-      lista_(d.areas), lista_(d.otros), lista_(d.enf), txt_(d.consulta, 60),
-      d.sub ? 'Sí' : (prev ? prev[9] : 'No'), txt_(d.dispositivo, 160), txt_(d.id, 60),
-      JSON.stringify(perfil), d.sub ? JSON.stringify(d.sub) : (prev ? prev[13] : '')
+      lista_(d.areas), lista_(d.otros), lista_(d.enf), txt_(d.consulta, 60), d.avisos ? 'Sí' : 'No',
+      txt_(d.dispositivo, 160), txt_(d.id, 60), txt_(d.cifrado, 6000)
     ];
     if (i >= 0) h.getRange(i + 2, 1, 1, COLS.length).setValues([fila]);
     else h.appendRow(fila);
@@ -66,16 +60,9 @@ function doPost(e) {
   }
 }
 
-// GitHub Actions pide la lista de suscripciones con la clave secreta.
-function doGet(e) {
-  if (!e || !e.parameter || e.parameter.clave !== CLAVE || CLAVE === 'PON_AQUI_LA_CLAVE') return salida_({ ok: false });
+// GitHub Actions pide los datos cifrados para enviar los avisos (sin nombres ni datos legibles).
+function doGet() {
   const v = hoja_().getDataRange().getValues();
   v.shift();
-  const usuarios = v.filter(r => r[13]).map(r => {
-    let perfil = {}, sub = null;
-    try { perfil = JSON.parse(r[12] || '{}'); } catch (_) {}
-    try { sub = JSON.parse(r[13]); } catch (_) {}
-    return { id: r[11], perfil, sub };
-  }).filter(u => u.sub && u.sub.endpoint);
-  return salida_({ ok: true, usuarios });
+  return salida_({ ok: true, datos: v.filter(r => r[12]).map(r => ({ id: r[11], c: r[12] })) });
 }
