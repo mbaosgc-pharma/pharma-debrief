@@ -37,8 +37,18 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/acceso.json pdf/cipm
           git diff --cached --quiet && exit 0
-          git commit -m "Acceso al mercado $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+          git commit -q -m "Acceso al mercado $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            if git pull --rebase -q origin main; then git push -q origin HEAD:main && break
+            else
+              # otra ejecución guardó antes: se parte de su versión y se vuelve a leer
+              git rebase --abort; git fetch -q origin main; git reset -q --hard origin/main
+              python3 tools/acceso.py; git add data/acceso.json pdf/cipm
+              git diff --cached --quiet && break
+              git commit -q -m "Acceso al mercado $(date -u +%Y-%m-%dT%H:%MZ)"
+            fi
+            sleep 5
+          done
       - uses: actions/setup-node@v4
         if: always() && (hashFiles('acceso_push.json') != '' || hashFiles('aviso.json') != '')
         with:

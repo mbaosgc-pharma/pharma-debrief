@@ -190,7 +190,7 @@ def ipt_items(body):
         t = strip(m.group(2))
         if t:
             blocks.append((m.group(1).lower(), t))
-    sec, cur, out = None, None, {"n": [], "e": []}
+    sec, cur, out, fresh = None, None, {"n": [], "e": []}, False
     for tag, t in blocks:
         f = flat(t)
         if re.search(r"nuevos medicamentos|nuevas autorizaciones|medicamentos nuevos", f) and len(t) < 160:
@@ -203,13 +203,21 @@ def ipt_items(body):
             continue
         if re.search(r"^(fecha de publicacion|referencia|categorias|etiquetas|compartir)", f):
             break
-        head = re.match(r"^([A-ZÁÉÍÓÚÑ0-9][\w®\-' ]{1,40}?)\s*\(([^)]{2,80})\)", t)
-        if head and (tag != "li" or len(t) < 140):
-            cur = t if len(t) < 400 else t[:400]
+        head = re.match(r"^[A-ZÁÉÍÓÚÑ0-9][\w®\-'/ ]{1,40}?\s*\([^)]{2,80}\)\s*$", t)
+        if head:
+            cur = t
             out[sec].append(cur)
-        elif cur is not None and out[sec] and len(out[sec][-1]) < 380:
-            sep = ": " if ":" not in out[sec][-1] else "; "
+            fresh = True
+            continue
+        if cur is None or not out[sec] or re.match(r"^extension de la indicacion", f):
+            continue
+        if fresh and t.endswith(":") and len(t) < 90:
+            out[sec][-1] += " – " + t.rstrip(": ")
+            continue
+        if len(out[sec][-1]) < 380:
+            sep = ": " if fresh else "; "
             out[sec][-1] = (out[sec][-1] + sep + t)[:400]
+        fresh = False
     return out["n"], out["e"]
 
 
@@ -220,16 +228,16 @@ def leer_ipt(prev):
     for u, t in links(page, IPT_HOME):
         if "inicia-los-ipt" not in u or any(x["url"] == u for x in out):
             continue
-        if u in old and (old[u].get("nuevos") or old[u].get("extensiones")) and old[u].get("v") == 2:
+        if u in old and (old[u].get("nuevos") or old[u].get("extensiones")) and old[u].get("v") == 3:
             out.append(old[u])
         else:
-            x = {"titulo": t or "IPT iniciados", "url": u, "v": 2}
+            x = {"titulo": t or "IPT iniciados", "url": u, "v": 3}
             try:
                 p = get(u)
                 m = re.search(r'article:published_time"\s+content="(\d{4}-\d{2}-\d{2})', p) or re.search(r'datetime="(\d{4}-\d{2}-\d{2})', p)
                 if m:
                     x["fecha"] = m.group(1)
-                m = re.search(r"celebrada en ([a-z]+)", PF.norm(u))
+                m = re.search(r"celebrada-en-([a-z]+)", PF.norm(u))
                 if m:
                     x["chmp"] = m.group(1)
                 body = p[p.find("<article"):] if "<article" in p else p
