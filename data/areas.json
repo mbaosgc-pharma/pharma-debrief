@@ -1,0 +1,22 @@
+{
+ "nota": "Áreas terapéuticas del registro personal. 'rx' se aplica al texto en minúsculas y sin tildes (la app y los avisos usan la misma lista). 'tags' son las etiquetas 'areas' de la edición que equivalen a cada área.",
+ "areas": [
+  {"id": "oncologia", "n": "Oncología", "tags": ["oncologia"], "rx": "cancer|oncolog|tumor|carcinoma|linfoma|leucemia|mieloma|melanoma|sarcoma|glioma|astrocitoma|metasta|nsclc|her2|pd-?l?1\\b|\\badc\\b|anticuerpo conjugado|car-?t\\b|radioligand|quimioterap"},
+  {"id": "hematologia", "n": "Hematología", "tags": [], "rx": "hemofil|anemia|drepanoc|talasem|trombocit|hematolog|mielodispl|coagulac|mieloma|linfoma|leucemia"},
+  {"id": "cardiovascular", "n": "Cardiovascular", "tags": [], "rx": "cardi|hipertension|colesterol|lp\\(a\\)|lipoprote|ictus|infarto|aterosc|triglicer|pcsk9|anticoagul|fibrilacion|dislipem|hipercolesterol"},
+  {"id": "metabolismo", "n": "Metabolismo, diabetes y obesidad", "tags": ["obesidad"], "rx": "obesidad|diabet|glp-?1|incretin|semaglut|tirzepat|orforglip|cagrilint|retatrut|metabol|\\bmash\\b|\\bnash\\b|esteatohep|insulin|amilina|control del peso|perdida de peso"},
+  {"id": "inmunologia", "n": "Inmunología y reumatología", "tags": ["inmunologia"], "rx": "inmunolog|psoriasis|artritis|lupus|crohn|colitis|dermatitis atopica|espondil|il-?23|il-?17|il-?13|\\bjak\\b|autoinmun|hidradenitis|urticaria|polimialgia|sjogren|miastenia"},
+  {"id": "neurologia", "n": "Neurología", "tags": [], "rx": "alzheimer|parkinson|neurolog|epilep|migran|esclerosis multiple|esclerosis lateral|\\bela\\b|neuromusc|atrofia muscular|duchenne|miastenia|ictus|huntington|neuropat"},
+  {"id": "psiquiatria", "n": "Psiquiatría y salud mental", "tags": [], "rx": "depresi|esquizofren|psiquiatr|bipolar|ansiedad|tdah|adiccion|salud mental|psicodel|insomnio"},
+  {"id": "respiratorio", "n": "Respiratorio", "tags": [], "rx": "epoc|\\basma\\b|respirator|fibrosis pulmonar|fibrosis quistica|bronqui|\\bvrs\\b|virus respiratorio sincitial|hipertension pulmonar"},
+  {"id": "infecciosas", "n": "Enfermedades infecciosas y vacunas", "tags": [], "rx": "vacun|infecci|antibiot|antimicrob|\\bvih\\b|hepatitis [bcd]|covid|gripe|influenza|antifung|aspergil|bacteri|sepsis|tuberculos|virus"},
+  {"id": "raras", "n": "Enfermedades raras", "tags": [], "rx": "enfermedad(es)? rara|huerfan|orphan|ultrarara|lisosomal|fabry|gaucher|pompe|amiloidosis|atrofia muscular espinal|duchenne|hemofil|acondroplasia|epidermolisis|adrenoleucodistrof|quilomicron"},
+  {"id": "terapia-genica", "n": "Terapia génica y celular", "tags": ["terapia-genica"], "rx": "terapia genica|gene therapy|crispr|edicion genetica|edicion de bases|terapia celular|car-?t\\b|\\baav\\b|sirna|antisentido|arn mensajero|\\bmrna\\b"},
+  {"id": "oftalmologia", "n": "Oftalmología", "tags": [], "rx": "oftalm|retin|macular|glaucoma|ocular|ojo seco|uveitis"},
+  {"id": "nefrologia", "n": "Nefrología", "tags": [], "rx": "renal|rinon|nefro|dialisis|nefropatia"},
+  {"id": "digestivo", "n": "Digestivo y hepatología", "tags": [], "rx": "hepatic|cirrosis|digestiv|gastroenterol|intestin|colangitis|celiac|intestino corto|esofagitis|crohn|colitis"},
+  {"id": "dermatologia", "n": "Dermatología", "tags": [], "rx": "dermat|psoriasis|\\bacne\\b|vitiligo|alopecia|hidradenitis|prurito|epidermolisis"},
+  {"id": "mujer", "n": "Salud de la mujer", "tags": [], "rx": "menopaus|endometriosis|anticoncep|fertilidad|ovario poliquist|embaraz|salud de la mujer|sofocos"},
+  {"id": "dolor", "n": "Dolor y anestesia", "tags": [], "rx": "dolor|analges|anestes|opioide|migran"}
+ ]
+}

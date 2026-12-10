@@ -1,0 +1,270 @@
+{
+ "actualizado": "2026-12-10T12:00+01:00",
+ "cipm": {
+  "docs": [
+   {
+    "tipo": "nota",
+    "titulo": "Nota informativa CIPM Noviembre 2026",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Noviembre_2026.pdf",
+    "mes": "2026-11",
+    "fecha": "2026-11-18",
+    "nuevos": [
+     {
+      "nombre": "Mounjaro",
+      "principio": "tirzepatida",
+      "huerfano": false,
+      "indicacion": "Diabetes mellitus tipo 2 no suficientemente controlada, con dieta y ejercicio: en monoterapia si la metformina no es apropiada o añadido a otros antidiabéticos; adultos, adolescentes y niños desde 10 años."
+     },
+     {
+      "nombre": "Vyjuvek",
+      "principio": "beremagén geperpavec",
+      "huerfano": true,
+      "indicacion": "Heridas en epidermólisis bullosa distrófica con mutación en COL7A1, desde el nacimiento."
+     },
+     {
+      "nombre": "Vyloy",
+      "principio": "zolbetuximab",
+      "huerfano": true,
+      "indicacion": "Primera línea, con quimioterapia basada en platino y fluoropirimidina, del adenocarcinoma gástrico o de la unión gastroesofágica HER2 negativo, CLDN18.2 positivo, localmente avanzado irresecable o metastásico."
+     },
+     {
+      "nombre": "Truqap",
+      "principio": "capivasertib",
+      "huerfano": false,
+      "indicacion": "Con fulvestrant, cáncer de mama RE positivo y HER2 negativo, localmente avanzado o metastásico, con alteraciones PIK3CA/AKT1/PTEN, tras progresión a tratamiento endocrino."
+     },
+     {
+      "nombre": "Voranigo",
+      "principio": "vorasidenib",
+      "huerfano": true,
+      "indicacion": "Astrocitoma u oligodendroglioma de grado 2 no captante con mutación IDH1 R132 o IDH2 R172, tras cirugía; adultos y adolescentes desde 12 años y 40 kg."
+     },
+     {
+      "nombre": "Sogroya",
+      "principio": "somapacitán",
+      "huerfano": false,
+      "indicacion": "Sustitución de la hormona de crecimiento en niños desde 3 años y adolescentes con retraso del crecimiento por déficit de GH, y en adultos con déficit de GH."
+     }
+    ],
+    "indicaciones": [
+     {
+      "nombre": "Libtayo",
+      "principio": "cemiplimab",
+      "huerfano": false,
+      "indicacion": "Adyuvante en monoterapia del carcinoma cutáneo de células escamosas con alto riesgo de recurrencia tras cirugía y radioterapia, en adultos."
+     },
+     {
+      "nombre": "Besponsa",
+      "principio": "inotuzumab ozogamicina",
+      "huerfano": true,
+      "indicacion": "Monoterapia en pacientes pediátricos desde 1 año con leucemia linfoblástica aguda de precursores B CD22 positiva, en recaída o refractaria."
+     }
+    ]
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Nota informativa CIPM Octubre 2026",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/Nota_informativa_CIPM_Octubre_2026.pdf",
+    "mes": "2026-10"
+   },
+   {
+    "tipo": "acuerdos",
+    "titulo": "Acuerdos CIPM 274",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_274_.pdf",
+    "n": 274
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Nota informativa CIPM Septiembre 2026",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_273.pdf",
+    "mes": "2026-09"
+   },
+   {
+    "tipo": "acuerdos",
+    "titulo": "Acuerdos CIPM 273",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_273.pdf",
+    "n": 273
+   },
+   {
+    "tipo": "acuerdos",
+    "titulo": "Acuerdos CIPM 272",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_272.pdf",
+    "n": 272
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Nota informativa CIPM Julio 2026",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Julio_2026.pdf",
+    "mes": "2026-07"
+   },
+   {
+    "tipo": "acuerdos",
+    "titulo": "Acuerdos CIPM 271",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_271.pdf",
+    "n": 271
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Nota informativa CIPM Junio 2026",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Junio_2026.pdf",
+    "mes": "2026-06"
+   },
+   {
+    "tipo": "acuerdos",
+    "titulo": "Acuerdos CIPM 270",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_270-.pdf",
+    "n": 270
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Nota informativa CIPM Mayo 2026",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Mayo_2026.pdf",
+    "mes": "2026-05"
+   },
+   {
+    "tipo": "acuerdos",
+    "titulo": "Acuerdos CIPM 269",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_269.pdf",
+    "n": 269
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Nota informativa CIPM Abril 2026",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_CIPM_Abril_2026.pdf",
+    "mes": "2026-04"
+   },
+   {
+    "tipo": "acuerdos",
+    "titulo": "Acuerdos CIPM 268",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_268.pdf",
+    "n": 268
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Nota informativa CIPM Marzo 2026",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/NOTAINFORMATIVACIPM_MARZO2026.pdf",
+    "mes": "2026-03"
+   },
+   {
+    "tipo": "acuerdos",
+    "titulo": "Acuerdos CIPM 267",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_267.pdf",
+    "n": 267
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Nota informativa CIPM Febrero 2026",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Febrero_2026.pdf",
+    "mes": "2026-02"
+   },
+   {
+    "tipo": "acuerdos",
+    "titulo": "Acuerdos CIPM 266",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_266.pdf",
+    "n": 266
+   },
+   {
+    "tipo": "nota",
+    "titulo": "Nota informativa CIPM Enero 2026",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Enero_2026.pdf",
+    "mes": "2026-01"
+   },
+   {
+    "tipo": "acuerdos",
+    "titulo": "Acuerdos CIPM 265",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Acuerdos_CIPM_265.pdf",
+    "n": 265
+   }
+  ],
+  "fuente": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/home.htm",
+  "calendario": {
+   "2026": [
+    "2026-01-28",
+    "2026-02-25",
+    "2026-03-25",
+    "2026-04-28",
+    "2026-05-20",
+    "2026-06-17",
+    "2026-07-15",
+    "2026-09-23",
+    "2026-10-21",
+    "2026-11-18",
+    "2026-12-16"
+   ],
+   "2026_url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/calendario/docs/CALENDARIO_REUNIONES_enero_diciembre_2026.pdf"
+  }
+ },
+ "ipt": {
+  "iniciados": [
+   {
+    "titulo": "La AEMPS inicia los IPT de los medicamentos con opinión positiva del CHMP de octubre",
+    "ref": "IPT 10/2026",
+    "chmp": "octubre",
+    "fecha": "2026-11-16",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-octubre-2026/",
+    "nuevos": [
+     "Foundayo (orforglipron) – Eli Lilly: control del peso y diabetes tipo 2",
+     "Rasonque (daraxonrasib) – Revolution Medicines: adenocarcinoma de páncreas metastásico tras al menos una terapia sistémica",
+     "Yuviwel (navepegritida) – Ascendis Pharma: acondroplasia en niños desde 2 años"
+    ],
+    "extensiones": [
+     "Talvey (talquetamab): mieloma múltiple en recaída o refractario, con daratumumab y pomalidomida o daratumumab, y en monoterapia tras 3 líneas",
+     "Tryngolza (olezarsén): síndrome de quilomicronemia familiar e hipertrigliceridemia grave",
+     "Tukysa (tucatinib): cáncer de mama HER2+, mantenimiento con trastuzumab y pertuzumab"
+    ]
+   },
+   {
+    "titulo": "La AEMPS inicia los IPT de los medicamentos con opinión positiva del CHMP de septiembre",
+    "ref": "IPT 09/2026",
+    "chmp": "septiembre",
+    "fecha": "2026-10-26",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-septiembre-2026/",
+    "nuevos": [
+     "Frehemgo (denecimig) – Novo Nordisk: profilaxis de hemorragias en hemofilia A",
+     "Gevalka (ensartinib) – SFL Pharmaceuticals: CPNM avanzado ALK positivo",
+     "Klygefa (gefurulimab) – Alexion: miastenia gravis generalizada AChR+",
+     "Lifyorli (relacorilant) – Corcept: cáncer de ovario resistente a platino, con nab-paclitaxel",
+     "Povofortay (povorcitinib) – Incyte: hidradenitis supurativa moderada a grave",
+     "Sepalna (senaparib) – SFL Pharmaceuticals: mantenimiento en cáncer de ovario avanzado",
+     "Zeydovio (glepaglutida) – Zealand Pharma: síndrome de intestino corto"
+    ],
+    "extensiones": [
+     "Cosentyx (secukinumab): polimialgia reumática",
+     "Enhertu (trastuzumab deruxtecán): adyuvante en cáncer de mama HER2+ precoz con enfermedad residual",
+     "Jyseleca (filgotinib): espondiloartritis axial",
+     "Keytruda (pembrolizumab): con enfortumab vedotina, perioperatorio en cáncer de vejiga músculo-invasivo",
+     "Pepaxti (melfalán flufenamida): mieloma múltiple refractario a lenalidomida",
+     "Tecvayli (teclistamab): mieloma múltiple, con daratumumab o en monoterapia"
+    ]
+   },
+   {
+    "titulo": "La AEMPS inicia los IPT de los medicamentos con opinión positiva del CHMP de julio",
+    "ref": "IPT 08/2026",
+    "chmp": "julio",
+    "fecha": "2026-10-22",
+    "url": "https://www.aemps.gob.es/informa/la-aemps-inicia-los-ipt-de-los-medicamentos-que-han-obtenido-una-opinion-positiva-en-la-reunion-del-chmp-celebrada-en-julio-2026/",
+    "nuevos": [
+     "Evlarco (obicetrapib/ezetimiba) – Menarini: hipercolesterolemia primaria o dislipemia mixta",
+     "Icotyde (icotrokinra) – Janssen-Cilag: psoriasis en placas moderada a grave",
+     "Lynavoy (linerixibat) – GSK: prurito colestásico en colangitis biliar primaria",
+     "Lyrokaul (lerodalcibep) – LIB Therapeutics: hipercolesterolemia primaria o dislipemia mixta",
+     "Nezglyal (leriglitazona) – Minoryx: adrenoleucodistrofia cerebral en niños",
+     "Ubeslo (obicetrapib) – Menarini: hipercolesterolemia primaria o dislipemia mixta",
+     "Zokovea (ensitrelvir) – Shionogi: profilaxis posexposición de la COVID-19"
+    ],
+    "extensiones": [
+     "Enhertu (trastuzumab deruxtecán): primera línea de cáncer de mama HER2+ metastásico con pertuzumab",
+     "Jivi (damoctocog alfa pegol): hemofilia A desde 7 años",
+     "Piqray (alpelisib): cáncer de mama RH+/HER2- con mutación PIK3CA",
+     "Repatha (evolocumab): reducción del riesgo cardiovascular",
+     "Rinvoq (upadacitinib): artritis idiopática juvenil desde 2 años",
+     "Trodelvy (sacituzumab govitecán): cáncer de mama triple negativo"
+    ]
+   }
+  ],
+  "fuente": "https://www.aemps.gob.es/comunicacion/notas-informativas/notas-informativas-sobre-ipt/"
+ },
+ "enlaces": {},
+ "fallos": 0,
+ "errores": []
+}

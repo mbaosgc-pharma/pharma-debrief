@@ -10,7 +10,13 @@ const ecdh = crypto.createECDH('prime256v1');
 ecdh.setPrivateKey(Buffer.from(cfg.k, 'base64url'));
 const pub = ecdh.getPublicKey().toString('base64url');
 webpush.setVapidDetails('https://mbaosgc-pharma.github.io/pharma-debrief/', pub, cfg.k);
-const payload = fs.readFileSync('payload.json', 'utf8');
-webpush.sendNotification(cfg.s, payload, { TTL: 43200 })
-  .then(r => console.log('Aviso enviado:', r.statusCode))
-  .catch(e => { console.error('Fallo al enviar:', e.statusCode, e.body); process.exit(1); });
+// payload.json puede ser un aviso o una lista de avisos (se envían en orden, con una pausa entre ellos)
+let list = JSON.parse(fs.readFileSync('payload.json', 'utf8'));
+if (!Array.isArray(list)) list = [list];
+(async () => {
+  for (const [i, p] of list.entries()) {
+    if (i) await new Promise(r => setTimeout(r, 2500));
+    try { const r = await webpush.sendNotification(cfg.s, JSON.stringify(p), { TTL: 43200 }); console.log('Aviso enviado:', r.statusCode, p.title); }
+    catch (e) { console.error('Fallo al enviar:', e.statusCode, e.body); process.exitCode = 1; }
+  }
+})();

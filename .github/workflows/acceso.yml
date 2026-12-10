@@ -1,0 +1,71 @@
+name: Acceso al mercado (CIPM e IPT)
+on:
+  schedule:
+    - cron: "35 6,12,17 * * 1-5"   # tres revisiones al día laborable (notas de la CIPM, acuerdos, IPT)
+  push:
+    branches: [main]
+    paths: [tools/acceso.py, .github/workflows/acceso.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: acceso
+  cancel-in-progress: false
+jobs:
+  acceso:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fecha
+        id: d
+        run: echo "hoy=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+      - name: ¿Ya se avisó hoy de un problema?
+        id: c
+        uses: actions/cache/restore@v4
+        with:
+          path: .avisado
+          key: aviso-acceso-${{ steps.d.outputs.hoy }}
+      - name: Leer CIPM, calendario e IPT
+        env:
+          PUSH_PERFIL: ${{ secrets.PUSH_PERFIL }}
+        run: |
+          pip install -q pypdf==4.3.1
+          python3 tools/acceso.py
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/acceso.json pdf/cipm
+          git diff --cached --quiet && exit 0
+          git commit -m "Acceso al mercado $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+      - uses: actions/setup-node@v4
+        if: always() && (hashFiles('acceso_push.json') != '' || hashFiles('aviso.json') != '')
+        with:
+          node-version: 20
+      - name: Avisar de documentos nuevos
+        if: hashFiles('acceso_push.json') != ''
+        env:
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
+        run: |
+          cp acceso_push.json payload.json && cat payload.json
+          npm install --no-save --no-audit --no-fund web-push@3.6.7
+          node tools/send_push.js
+      - name: Fallo inesperado
+        if: failure() && hashFiles('aviso.json') == ''
+        run: python3 tools/aviso.py "Acceso al mercado" "La revisión automática de la CIPM y los IPT ha fallado en GitHub Actions; revisa la ejecución ${{ github.run_id }}." > aviso.json
+      - name: Avisar del problema al iPhone
+        if: always() && hashFiles('aviso.json') != '' && steps.c.outputs.cache-hit != 'true'
+        env:
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
+        run: |
+          cp aviso.json payload.json && cat payload.json
+          npm install --no-save --no-audit --no-fund web-push@3.6.7
+          node tools/send_push.js
+          mkdir -p .avisado && date -u > .avisado/fecha
+      - name: Recordar el aviso de hoy (como mucho uno al día)
+        if: always() && hashFiles('.avisado/fecha') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .avisado
+          key: aviso-acceso-${{ steps.d.outputs.hoy }}

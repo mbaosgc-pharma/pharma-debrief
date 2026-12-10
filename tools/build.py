@@ -174,6 +174,8 @@ def page(github):
     out = out.replace("/*ACUERDOS*/null", js(mna)).replace("/*RADAR*/null", js(radar))
     out = out.replace("/*CONGRESOS*/null", js(cong))
     out = out.replace("/*EXPLICADORES*/null", js(_load("explicadores.json", {"explicadores": []})))
+    out = out.replace("/*AREAS*/null", js(_load("areas.json", {"areas": []}).get("areas", [])))
+    out = out.replace("/*ACCESO*/null", js(_load("acceso.json", {})))
     out = out.replace("/*ENSAYOS_ES*/null", js(_load("ensayos_es.json", {"titulos": {}}).get("titulos", {})))
     out = out.replace('/*CONFIG*/{"archivo":false}', js({"archivo": github, "base": "" if github else "https://mbaosgc-pharma.github.io/pharma-debrief/"}))
     li = root / "icons" / "logos" / "index.json"

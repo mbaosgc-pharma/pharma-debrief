@@ -1,19 +1,90 @@
 #!/usr/bin/env python3
-"""Crea el aviso a partir de la última edición JSON: fecha y titular clave; al tocarlo se abre la app en Hoy."""
-import json, os, pathlib
+"""Avisos al iPhone tras cada cambio de la app (lo usa .github/workflows/notify.yml). Imprime una lista de avisos.
+
+- Commit "Edición del …" (mañana o cierre): aviso de nueva edición con el titular clave y, si hay un perfil personal
+  (secreto PUSH_PERFIL), otro aviso con lo que toca a la cartera, la compañía o las enfermedades de interés.
+- Commit "Actualización …" (cada 2 horas): solo avisa si las piezas nuevas tocan el perfil o son una alerta.
+- Cualquier otro commit que cambie index.html: aviso de app actualizada con el mensaje del commit.
+- Lanzado a mano con título y texto: ese aviso.
+"""
+import json, os, pathlib, subprocess, sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import perfil as PF  # noqa: E402
+
 root = pathlib.Path(__file__).resolve().parent.parent
+APP = "https://mbaosgc-pharma.github.io/pharma-debrief/"
+out = []
+
+
+def items(ed):
+    E = ed.get("ensayos") or {}
+    for k, a in (("actualidad", ed.get("actualidad")), ("aprobaciones", ed.get("aprobaciones")), ("resultados", E.get("resultados")),
+                 ("nuevos", E.get("nuevos")), ("global", ed.get("global")), ("acuerdos", ed.get("acuerdos"))):
+        for n in a or []:
+            yield k, n
+
+
+def cartera_push(ed, nuevas, url):
+    p = PF.cargar()
+    if not p or not PF.quiere(p, "cartera"):
+        return None
+    hits = []
+    for _, n in nuevas:
+        c, e, _a = PF.interes(n, p)
+        if c or e:
+            hits.append((c + e, n))
+    if not hits:
+        return None
+    motivos = []
+    for m, _ in hits:
+        for x in m:
+            if x not in motivos:
+                motivos.append(x)
+    t = hits[0][1].get("titulo", "")
+    body = t + (f" · y {len(hits) - 1} más" if len(hits) > 1 else "")
+    return {"title": ("Tu cartera · " + ", ".join(motivos[:3]))[:80], "body": body[:180], "url": url, "tag": "pd-cartera"}
+
+
 eds = sorted(p for p in (root / "archivo").glob("????-??-??.json"))
 ed = json.loads(eds[-1].read_text(encoding="utf-8")) if eds else {}
+msg = os.environ.get("COMMIT", "")
 cierre = "cierre" in str(ed.get("tipo", "")).lower()
-res = ed.get("resumen") or []
-top = next((r for r in res if r.get("alerta")), res[0] if res else {})
-dia = str(ed.get("etiqueta", "")).split(" de ")[0]
-body = ((dia + ": ") if dia and top.get("t") else "") + str(top.get("t", ""))
-url = "https://mbaosgc-pharma.github.io/pharma-debrief/?n=%s%s#hoy" % (ed.get("fecha", ""), "c" if cierre else "")
-if os.environ.get("TITULO"):
-    print(json.dumps({"title": os.environ["TITULO"][:80], "body": os.environ.get("TEXTO", "")[:180],
-                      "url": "https://mbaosgc-pharma.github.io/pharma-debrief/#hoy"}, ensure_ascii=False))
-    raise SystemExit
-print(json.dumps({"title": "Pharma Debrief · " + ("actualización de cierre" if cierre else "nueva edición"),
-                  "body": body[:180] or "Nueva edición disponible", "url": url}, ensure_ascii=False))
+url = APP + "?n=%s%s#hoy" % (ed.get("fecha", ""), "c" if cierre else "")
 
+if os.environ.get("TITULO"):
+    out.append({"title": os.environ["TITULO"][:80], "body": os.environ.get("TEXTO", "")[:180], "url": APP + "#hoy"})
+elif msg.startswith("Edición") or (not msg and ed):
+    res = ed.get("resumen") or []
+    top = next((r for r in res if r.get("alerta")), res[0] if res else {})
+    dia = str(ed.get("etiqueta", "")).split(" de ")[0]
+    body = ((dia + ": ") if dia and top.get("t") else "") + str(top.get("t", ""))
+    out.append({"title": "Pharma Debrief · " + ("actualización de cierre" if cierre else "nueva edición"),
+                "body": body[:180] or "Nueva edición disponible", "url": url})
+    nuevas = list(items(ed))
+    if cierre:
+        nuevas = [(k, n) for k, n in nuevas if n.get("cierre")]
+    c = cartera_push(ed, nuevas, url)
+    if c:
+        out.append(c)
+elif msg.startswith("Actualización"):
+    nuevas = list(items(ed))
+    try:
+        rel = eds[-1].relative_to(root).as_posix()
+        prev = json.loads(subprocess.run(["git", "show", f"HEAD~1:{rel}"], cwd=root, capture_output=True, text=True, check=True).stdout)
+        vistas = {n.get("url") for _, n in items(prev)}
+        nuevas = [(k, n) for k, n in nuevas if n.get("url") not in vistas]
+    except Exception as e:  # noqa: BLE001
+        print("sin edición anterior para comparar:", e, file=sys.stderr)
+        nuevas = []
+    c = cartera_push(ed, nuevas, url)
+    if c:
+        out.append(c)
+    al = [n for _, n in nuevas if n.get("alerta")]
+    if al and not c:
+        out.append({"title": "Pharma Debrief · última hora", "body": al[0].get("titulo", "")[:180], "url": url, "tag": "pd-hora"})
+else:
+    first = msg.split("\n")[0].strip()
+    out.append({"title": "Pharma Debrief · app actualizada", "body": first[:180] or "Nueva versión de la app", "url": APP + "#hoy"})
+
+print(json.dumps(out, ensure_ascii=False))

@@ -8,7 +8,7 @@ self.addEventListener('push', e => {
     body: d.body || 'Nueva edición disponible',
     icon: 'icons/diario-192.png',
     badge: 'icons/diario-192.png',
-    tag: 'pharma-debrief',
+    tag: d.tag || 'pharma-debrief',
     data: { url: d.url || './' }
   }));
 });

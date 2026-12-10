@@ -13,17 +13,21 @@ on:
         required: false
 jobs:
   notify:
-    # avisa de cada actualización de la app: ediciones nuevas (commits "Edición del …") y cambios de diseño o de contenido
+    # avisa de las ediciones nuevas (commits "Edición del …"), de las actualizaciones que tocan tu perfil y de los cambios de la app
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Preparar el aviso
+      - name: Preparar los avisos
         env:
-          TITULO: ${{ inputs.titulo || (github.event_name == 'push' && !startsWith(github.event.head_commit.message, 'Edición') && 'Pharma Debrief · app actualizada' || '') }}
-          TEXTO: ${{ inputs.texto || (github.event_name == 'push' && !startsWith(github.event.head_commit.message, 'Edición') && github.event.head_commit.message || '') }}
+          TITULO: ${{ inputs.titulo }}
+          TEXTO: ${{ inputs.texto }}
+          COMMIT: ${{ github.event.head_commit.message }}
+          PUSH_PERFIL: ${{ secrets.PUSH_PERFIL }}
         run: python3 tools/notify_payload.py > payload.json && cat payload.json
       - name: Enviar al iPhone
         env:
