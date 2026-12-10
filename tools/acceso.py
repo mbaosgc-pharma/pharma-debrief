@@ -91,6 +91,18 @@ def items_nota(txt, desde, hasta):
     return out
 
 
+def analiza(d, b):
+    txt, pags = pdf_text(b)
+    if pags:
+        d["paginas"] = pags
+    d["fecha"] = fecha_es(txt[:1500]) or d.get("fecha")
+    if d["tipo"] == "nota":
+        d["nuevos"] = items_nota(txt, r"nuevos medicamentos para los que[^:]*:", [r"las nuevas indicaciones", r"informacion importante"])
+        d["indicaciones"] = items_nota(txt, r"las nuevas indicaciones[^:]*:", [r"informacion importante", r"los nuevos medicamentos para"])
+    d["v"] = 2
+    print("  analizado", d["pdf"], d.get("fecha"), len(d.get("nuevos", [])), "nuevos,", len(d.get("indicaciones", [])), "indicaciones")
+
+
 def leer_cipm(prev):
     page = get(CIPM_HOME)
     docs, seen = [], set()
@@ -121,9 +133,11 @@ def leer_cipm(prev):
     for k, d in enumerate(docs):
         o = old.get(d["url"])
         if o and o.get("pdf") and (root / o["pdf"]).exists():
-            for f in ("pdf", "fecha", "paginas", "nuevos", "indicaciones"):
+            for f in ("pdf", "fecha", "paginas", "nuevos", "indicaciones", "v"):
                 if f in o:
                     d[f] = o[f]
+            if d.get("v") != 2:
+                analiza(d, (root / o["pdf"]).read_bytes())
             continue
         if k >= MAXPDF:
             continue
@@ -138,14 +152,7 @@ def leer_cipm(prev):
             continue
         (PDFDIR / name).write_bytes(b)
         d["pdf"] = f"pdf/cipm/{name}"
-        txt, pags = pdf_text(b)
-        if pags:
-            d["paginas"] = pags
-        d["fecha"] = fecha_es(txt[:1500]) or d.get("fecha")
-        if d["tipo"] == "nota":
-            d["nuevos"] = items_nota(txt, r"nuevos medicamentos para los que[^:]*:", [r"las nuevas indicaciones", r"informacion importante"])
-            d["indicaciones"] = items_nota(txt, r"las nuevas indicaciones[^:]*:", [r"informacion importante", r"los nuevos medicamentos para"])
-        print("  guardado", d["pdf"], d.get("fecha"), len(d.get("nuevos", [])), "nuevos")
+        analiza(d, b)
     # quita del repositorio los PDF que ya no están en la ficha
     keep = {d.get("pdf") for d in docs}
     for f in PDFDIR.glob("*.pdf"):
