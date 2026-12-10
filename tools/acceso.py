@@ -204,7 +204,7 @@ def ipt_items(body):
         if re.search(r"^(fecha de publicacion|referencia|categorias|etiquetas|compartir)", f):
             break
         head = re.match(r"^[A-ZÁÉÍÓÚÑ0-9][\w®\-'/ ]{1,40}?\s*\([^)]{2,80}\)\s*$", t)
-        if head:
+        if head and not re.search(r"\(\s*[A-ZÁÉÍÓÚ0-9\-]{2,9}\s*\)\s*$", t):
             cur = t
             out[sec].append(cur)
             fresh = True
@@ -228,10 +228,10 @@ def leer_ipt(prev):
     for u, t in links(page, IPT_HOME):
         if "inicia-los-ipt" not in u or any(x["url"] == u for x in out):
             continue
-        if u in old and (old[u].get("nuevos") or old[u].get("extensiones")) and old[u].get("v") == 3:
+        if u in old and (old[u].get("nuevos") or old[u].get("extensiones")) and old[u].get("v") == 4:
             out.append(old[u])
         else:
-            x = {"titulo": t or "IPT iniciados", "url": u, "v": 3}
+            x = {"titulo": t or "IPT iniciados", "url": u, "v": 4}
             try:
                 p = get(u)
                 m = re.search(r'article:published_time"\s+content="(\d{4}-\d{2}-\d{2})', p) or re.search(r'datetime="(\d{4}-\d{2}-\d{2})', p)
