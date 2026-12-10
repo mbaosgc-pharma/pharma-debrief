@@ -1020,6 +1020,10 @@ details.ipt h4{margin:10px 0 2px;font-size:12px;text-transform:uppercase;letter-
 .bif button[type=submit]{border:0;border-radius:12px;padding:0 16px;background:var(--nav);color:#fff;font:700 14px Figtree,sans-serif;cursor:pointer}
 .pop .poi p{margin:4px 0 0;font-size:13.5px;line-height:1.45}
 .ntf{display:grid;gap:0}
+
+.dzg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:0 0 12px}
+.dz{background:var(--bg);border-radius:12px;padding:10px 12px;display:grid;gap:3px}
+.dz b{font-size:14px;line-height:1.25}.dz span{font-size:12px;color:var(--mut);line-height:1.3}.dz em{font-style:normal;font-weight:800;color:var(--nav2);font-size:15px}
 </style>
 <script>
 {
@@ -1155,7 +1159,7 @@ function tabbar(){const c=document.querySelector('.tabbar .col');if(!c)return;c.
 /* ---------- registro personal (sin email: se guarda solo en este dispositivo) ---------- */
 let YO=null;try{YO=JSON.parse(localStorage.getItem('pd-yo')||'null')}catch(_){}
 let YRE=null;
-const setYo=o=>{YO=o;YRE=null;try{localStorage.setItem('pd-yo',JSON.stringify(o))}catch(_){}};
+const setYo=o=>{YO=o;YRE=null;CIW=null;try{localStorage.setItem('pd-yo',JSON.stringify(o))}catch(_){}};
 const yoOn=()=>!!YO&&(!!(YO.areas||[]).length||!!(YO.enf||[]).length||!!(YO.otros||[]).length||!!YO.compania);
 function yoRx(){if(YRE)return YRE;const y=YO||{};
   const A=(AREAS||[]).filter(a=>(y.areas||[]).includes(a.id)).map(a=>{try{return [a,new RegExp(a.rx)]}catch(_){return null}}).filter(Boolean);
@@ -1169,6 +1173,22 @@ function yoHit(n){if(!yoOn()||!n)return null;const R=yoRx(),t=ytxt(n),tg=n.areas
   const e=R.E.filter(([,r])=>r.test(t)).map(([x])=>x);
   const c=!!(R.C&&R.C.test(t));
   return a.length||e.length||c?{a,e,c}:null}
+const CONG_AREA={'Cardiología':'cardiovascular','Dermatología':'dermatologia','Digestivo y hepatología':'digestivo','Endocrinología y obesidad':'metabolismo','Hematología':'hematologia','Infecciosas':'infecciosas','Nefrología':'nefrologia','Neumología':'respiratorio','Neurología':'neurologia','Oncología':'oncologia','Psiquiatría':'psiquiatria','Reumatología':'reumatologia'};
+const enfArea=e=>{const m=(ENFL||[]).find(x=>norm(x.n)===norm(e));return m?[].concat(m.a||[]):[]};
+function myAreas(){const y=YO||{},s=new Set(y.areas||[]);(y.enf||[]).forEach(e=>enfArea(e).forEach(a=>s.add(a)));return s}
+const congMine=c=>{const a=CONG_AREA[c.especialidad];return !!a&&myAreas().has(a)};
+const myCongs=()=>((CONG&&CONG.congresos)||[]).filter(c=>String(c.fin||c.fecha)>=iso(today())&&congMine(c)).sort((a,b)=>String(a.fecha).localeCompare(String(b.fecha)));
+/* inteligencia competitiva: si hay enfermedades, compañía u otros intereses, manda eso; las áreas solo cuando no hay nada más concreto */
+const ciEsp=()=>{const y=YO||{};return !!((y.enf||[]).length||(y.otros||[]).length||y.compania)};
+let CIW=null;
+function ciWide(){if(CIW!==null)return CIW;if(!ciEsp())return CIW=false;const T0=iso(today()),d=new Date(today());d.setDate(d.getDate()-30);const D30=iso(d);
+  const strict=(ARCH||itemsOf(data)).filter(n=>{const h=yoHit(n);return h&&(h.e.length||h.c)&&String(n._f||T0)>=D30});return CIW=strict.length<3}
+function ciHit(n){const h=yoHit(n);if(h&&(!ciEsp()||h.e.length||h.c))return h;
+  if(ciWide()){const ar=[...myAreas()],t=ytxt(n),tg=n.areas||[];const a=(AREAS||[]).filter(x=>ar.includes(x.id)&&(new RegExp(x.rx).test(t)||(x.tags||[]).some(g=>tg.includes(g)))).map(x=>x.n);if(a.length)return {a,e:[],c:false}}
+  return null}
+function enfPanel(pool){const y=YO||{},R=yoRx(),E=R.E.filter(([x])=>(y.enf||[]).includes(x));if(!E.length)return '';const fut=allCats(),C=myCongs();
+  return `<p class="msg" style="margin-top:0">Por enfermedad</p><div class="dzg">${E.map(([d,r])=>{const n=pool.filter(x=>r.test(ytxt(x))).length,ev=fut.find(x=>r.test(ytxt(x))),ar=enfArea(d),cg=C.find(c=>ar.includes(CONG_AREA[c.especialidad]));
+    return `<div class="dz"><b>${esc(d)}</b><span><em>${n}</em> noticia${n===1?'':'s'} en 30 días</span>${ev?`<span>Próxima fecha: ${fmtd(String(ev.fecha).slice(0,10))}</span>`:''}${cg?`<span>Congreso: ${esc(cg.nombre)} · ${fmtd(cg.fecha)}</span>`:''}</div>`}).join('')}</div>`}
 const yoScore=n=>{const h=yoHit(n);return h?(h.c?5:0)+(h.e.length?4:0)+(h.a.length?3:0):0};
 const yoWhy=n=>{const h=yoHit(n);if(!h)return '';return (h.c?[YO.compania]:[]).concat(h.e,h.a)[0]||''};
 const yoName=()=>YO&&YO.nombre?String(YO.nombre).trim().split(/\s+/)[0]:'';
@@ -1204,7 +1224,8 @@ function enfSug(q){const k=norm(q).trim(),L=(ENFL||[]),seen=new Set(FD.enf.map(n
   let out=[];
   L.forEach(e=>{const n=norm(e.n);if(!seen.has(n)&&(n.includes(k)||(e.s||[]).some(x=>norm(x).includes(k)))){out.push(e);seen.add(n)}});
   (ENF||[]).forEach(e=>{const n=norm(e.nombre);if(!seen.has(n)&&n.includes(k)){out.push({n:e.nombre,a:''});seen.add(n)}});
-  out=out.map((e,i)=>[e,i]).sort((x,y)=>(inMy(y[0])-inMy(x[0]))||x[1]-y[1]).map(x=>x[0]).slice(0,8);
+  const wb=t=>{t=norm(t);return t.startsWith(k)?3:new RegExp('(^|[^a-z0-9])'+rxq(k)).test(t)?2:t.includes(k)?0:-1},sc=e=>Math.max(wb(e.n),...(e.s||[]).map(wb));
+  out=out.map((e,i)=>[e,i,sc(e)]).sort((x,y)=>(y[2]-x[2])||(inMy(y[0])-inMy(x[0]))||x[1]-y[1]).map(x=>x[0]).slice(0,8);
   const exact=out.some(e=>norm(e.n)===k);
   return out.map(row).join('')+(exact?'':`<button type="button" class="add" data-fenadd="${esc(q.trim())}">Añadir «${esc(q.trim())}»</button>`)}
 function fRead(){const g=id=>{const el=document.getElementById(id);return el?el.value.trim():null};
@@ -1220,7 +1241,7 @@ async function fSave(){fRead();const f=document.getElementById('regf'),ctx=f?f.d
   const prevCo=YO&&YO.compania,y=Object.assign({},FD);delete y.push;setYo(y);
   if(y.compania&&y.compania!==prevCo&&!CART.some(c=>c.toLowerCase()===y.compania.toLowerCase()))setCart(CART.concat(y.compania));
   const sub=subP?await subP:null;regSend(sub);msOpen=false;
-  if(ctx==='wel'){FD=null;showWelcome()}else{toast('Perfil guardado');FD=null;render();scrollTo(0,0)}}
+  if(ctx==='wel'){FD=null;showWelcome()}else{toast('Perfil guardado: Hoy ya muestra tu nuevo foco');FD=null;hesp='auto';go('hoy')}}
 const u8=s=>Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-s.length%4)%4)),c=>c.charCodeAt(0));
 const b64u=b=>btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
 async function pdSubscribe(){try{const perm=await Notification.requestPermission();if(perm!=='granted'){toast('Avisos no permitidos: actívalos en Ajustes del móvil › Notificaciones');return null}
@@ -1395,7 +1416,7 @@ function calendar(C){
 }
 
 /* ---------- calendario de Hoy: agenda institucional + congresos médicos, con nube ---------- */
-let hmo=0,hesp='todo',hjump=false;
+let hmo=0,hesp='auto',hjump=false;
 function bigCal(all,off,nav){const pad=n=>String(n).padStart(2,'0'),t=today(),y0=t.getFullYear(),m0=t.getMonth(),T0=iso(t);
   const lastF=all.map(e=>String(e.fin||e.fecha)).sort().pop()||T0,nM=Math.max(1,Math.min(12,(+lastF.slice(0,4)-y0)*12+(+lastF.slice(5,7)-1-m0)+1));
   off=Math.max(0,Math.min(off,nM-1));
@@ -1417,11 +1438,12 @@ function bigCal(all,off,nav){const pad=n=>String(n).padStart(2,'0'),t=today(),y0
 function hoyCal(){const A=calItems().map(c=>({tipo:AMB[c.ambito]?'Agenda · '+AMB[c.ambito]:'Agenda',t:c.t,url:c.url,fecha:c.fecha,fin:c.fin,aprox:c.aprox,_g:'agenda'}));
   const C=((CONG&&CONG.congresos)||[]).filter(c=>String(c.fin||c.fecha)>=iso(today())).map(c=>({tipo:'Congreso · '+c.especialidad,t:c.nombre,url:c.url,fecha:c.fecha,fin:c.fin,compania:c.lugar,_g:'congreso',_e:c.especialidad}));
   const all=A.concat(C),esp=[...new Set(C.map(c=>c._e))].sort((a,b)=>a.localeCompare(b,'es'));
-  const ok=e=>hesp==='todo'||(hesp==='agenda'&&e._g==='agenda')||(hesp==='congresos'&&e._g==='congreso')||e._e===hesp;
-  const opts=[['todo',`Todo · ${all.length}`],['agenda',`Agenda institucional · ${A.length}`],['congresos',`Todos los congresos · ${C.length}`]].concat(esp.map(k=>[k,`${k} · ${C.filter(c=>c._e===k).length}`]));
+  const nMis=C.filter(c=>CONG_AREA[c._e]&&myAreas().has(CONG_AREA[c._e])).length,he=hesp==='auto'?(yoOn()&&nMis?'mis':'todo'):hesp;
+  const ok=e=>he==='todo'||(he==='mis'&&(e._g==='agenda'||(CONG_AREA[e._e]&&myAreas().has(CONG_AREA[e._e]))))||(he==='agenda'&&e._g==='agenda')||(he==='congresos'&&e._g==='congreso')||e._e===he;
+  const opts=(yoOn()&&nMis?[['mis',`Agenda y congresos de mis áreas · ${A.length+nMis}`]]:[]).concat([['todo',`Todo · ${all.length}`],['agenda',`Agenda institucional · ${A.length}`],['congresos',`Todos los congresos · ${C.length}`]].concat(esp.map(k=>[k,`${k} · ${C.filter(c=>c._e===k).length}`])));
   const F=all.filter(ok);if(hjump){hjump=false;const f0=F.map(e=>String(e.fin||e.fecha)).filter(x=>x>=iso(today())).map(x=>x).sort()[0],t=today();if(f0){const fs=F.filter(e=>String(e.fin||e.fecha)===f0)[0];const st=String(fs.fecha)<iso(t)?iso(t):String(fs.fecha);hmo=(+st.slice(0,4)-t.getFullYear())*12+(+st.slice(5,7)-1-t.getMonth())}}
   const r=bigCal(F,hmo,'hmo');hmo=r.off;
-  return `<p class="sub">Agenda institucional y congresos médicos. Los días con un punto tienen eventos: tócalos o pasa el cursor para verlos.</p>`+fbar('hesp','Mostrar',opts,hesp)+r.h+(r.n?'':`<p class="empty">Sin eventos con este filtro este mes.${r.off<r.nM-1?' Prueba con el mes siguiente.':''}</p>`)}
+  return `<p class="sub">Agenda institucional y congresos médicos. Los días con un punto tienen eventos: tócalos o pasa el cursor para verlos.</p>`+fbar('hesp','Mostrar',opts,he)+r.h+(r.n?'':`<p class="empty">Sin eventos con este filtro este mes.${r.off<r.nM-1?' Prueba con el mes siguiente.':''}</p>`)}
 const calItems=()=>((data&&data.calendario)||[]).filter(c=>String(c.fecha||'')>=iso(today()).slice(0,String(c.fecha||'').length)).slice().sort((a,b)=>String(a.fecha).localeCompare(String(b.fecha)));
 
 function mk0(){const M=data.mercados||{},L=LIVE&&data===ED?LIVE:null,ph=(L?L.pharma:M.pharma)||[],bt=(L?L.biotech:M.biotech)||[];return {M,L,ph,bt,rows:ph.concat(bt)}}
@@ -1450,16 +1472,18 @@ function claveDia(){const R=data.resumen||[];return R.find(r=>r.alerta)||R[0]||n
 function competHoy(){
   if(!yoOn())return `<h2>Inteligencia competitiva</h2><a class="go card" href="#yo" data-go="yo">${IC.compet}<span style="flex:1;min-width:0"><b style="display:block">Ve a tu competencia de un vistazo</b><span style="display:block;font-weight:400;font-size:13px;color:var(--mut)">Indica tu compañía, tus áreas y tus enfermedades en Mi perfil.</span></span>${CHEV}</a>`;
   const T0=iso(today()),d30=new Date(today());d30.setDate(d30.getDate()-30);const D30=iso(d30),t30=new Date(today());t30.setDate(t30.getDate()+30);const F30=iso(t30);
-  const H=itemsOf(data).filter(n=>yoHit(n)),pool=(ARCH||itemsOf(data)).filter(n=>yoHit(n)&&String(n._f||T0)>=D30);
+  const H=itemsOf(data).filter(n=>ciHit(n)),pool=(ARCH||itemsOf(data)).filter(n=>ciHit(n)&&String(n._f||T0)>=D30);
   const KC=KNOWNCO(),own=YO.compania?norm(YO.compania):'',cnt=[];
   KC.forEach((v,k)=>{if(own&&(norm(k).includes(own)||own.includes(norm(k))))return;const r=pool.filter(n=>v.re.test([n.titulo,n.compania,n.comprador,n.objetivo,(n.keywords||[]).join(' '),(n.puntos||[]).join(' ')].join(' · '))).length;if(r)cnt.push([k,r,v.tk])});
-  cnt.sort((a,b)=>b[1]-a[1]);const fut=allCats().filter(e=>yoHit(e)&&/^\d{4}-\d{2}/.test(String(e.fecha))&&String(e.fecha).slice(0,10)<=F30);
+  cnt.sort((a,b)=>b[1]-a[1]);const fut=allCats().filter(e=>ciHit(e)&&/^\d{4}-\d{2}/.test(String(e.fecha))&&String(e.fecha).slice(0,10)<=F30);
   let s=`<h2>Inteligencia competitiva</h2><div class="ci"><div class="yfoco">${yoFoco().slice(0,5).map(f=>`<span>${esc(f)}</span>`).join('')}</div>`;
-  s+=`<div class="cit3"><div><b>${H.length}</b><span>noticias hoy en tu foco</span></div><div><b>${fut.length}</b><span>fechas clave en 30 días</span></div><div><b>${cnt.length}</b><span>competidores activos este mes</span></div></div>`;
+  s+=`<div class="cit3"><div><b>${H.length}</b><span>noticias hoy en tu foco</span></div><div><b>${fut.length}</b><span>fechas clave en 30 días</span></div><div><b>${cnt.length}</b><span>competidores activos este mes</span></div></div>`+enfPanel(pool);
   if(cnt.length){const mx=cnt[0][1];s+=`<p class="msg" style="margin-top:0">Quién se mueve en tu foco</p>`+cnt.slice(0,4).map(([k,r,tk])=>`<div class="cil">${logo(TL[tk]||[],k,'s')}<span><i style="width:${Math.max(8,r/mx*100)}%"></i></span><em>${r}</em></div>`).join('')}
   const top=sortRel(H).slice(0,2);
   if(top.length)s+=`<ul class="cih">${top.map(n=>`<li><small>${esc(yoWhy(n))}</small>${n.url?`<a href="${url(n.url)}" target="_blank" rel="noopener">${esc(n.titulo)}</a>`:esc(n.titulo)}</li>`).join('')}</ul>`;
   else if(fut[0])s+=`<ul class="cih"><li><small>Próxima fecha · ${fmtd(String(fut[0].fecha).slice(0,10))}</small>${esc(fut[0].t)}</li></ul>`;
+  else if(!pool.length)s+=`<p class="note" style="margin:8px 0 0">Aún no hay noticias recientes de tu foco en el archivo. En cuanto aparezcan, saldrán aquí y te avisaremos.</p>`;
+  if(ciWide()&&pool.length)s+=`<p class="note" style="margin:8px 0 0">Pocas noticias de tus enfermedades este mes: incluimos también las de sus áreas (${esc([...myAreas()].map(a=>((AREAS||[]).find(x=>x.id===a)||{}).n).filter(Boolean).slice(0,3).join(', '))}).</p>`;
   s+=`<a class="go" href="#compet" data-go="compet" style="margin-top:10px;padding-top:10px;border-top:1px solid var(--line)"><span>Ver el análisis completo</span>${CHEV}</a></div>`;
   if(!ARCH&&!ARCHP&&CFG.archivo){ARCHP=true;loadArch().then(()=>{if(route==='hoy'){const y=scrollY;render().then(()=>scrollTo(0,y))}}).catch(()=>{})}
   return s}
@@ -1481,6 +1505,7 @@ V.hoy=()=>{
   const W=data.semana||[];
   if(W.length)s+=`<h2>Balance de la semana</h2><ul class="ess">${W.map(r=>`<li>${r.alerta?WARN:''}${r.url?link(r.t,r.url):esc(r.t)}</li>`).join('')}</ul>`;
   s+=`<h2>Calendario y congresos</h2>`+hoyCal()+mananaNote();
+  {const C=yoOn()?myCongs().slice(0,3):[];if(C.length)s+=`<div class="mnote" style="border-left-color:var(--nav2)"><b>Próximos congresos de tus áreas</b><ul>${C.map(c=>`<li><small>${fmtd(c.fecha)}</small>${c.url?link(c.nombre,c.url):esc(c.nombre)} · ${esc(c.lugar||'')}</li>`).join('')}</ul></div>`}
   if(data.pildora)s+=`<h2>Píldora jurídica</h2>`+pilBlock();
   return s;
 };
@@ -1836,24 +1861,26 @@ V.yo=()=>{if(!FD)fdInit();return head('yo')+`<p class="sub">Tus datos y tus inte
 const KNOWNCO=()=>{const {ph,bt,M}=mk();const m=new Map();ph.concat(bt,M.radar||[]).forEach(r=>{const al=[r.nombre].concat(TKA[r.ticker]||[]);m.set(r.nombre,{tk:r.ticker,re:new RegExp('(^|[^\\p{L}])('+al.filter(Boolean).map(rxq).join('|')+')(?![\\p{L}])','iu')})});return m};
 V.compet=async()=>{MP=[];
   if(!yoOn())return head('compet')+`<p class="sub">La inteligencia competitiva se adapta a tu trabajo: si tu compañía no está en oncología, no verás oncología.</p><div class="card"><p style="margin:0 0 10px">Para empezar, crea tu ficha con tu compañía, tus áreas terapéuticas y tus enfermedades de interés.</p><button type="button" class="ybtn" data-go="yo">${IC.yo}Crear mi perfil</button></div>`;
-  const F=yoFoco(),A=(await loadArch()).filter(n=>yoHit(n)),T0=iso(today()),d30=new Date(today());d30.setDate(d30.getDate()-30);const D30=iso(d30);
+  const F=yoFoco(),A=(await loadArch()).filter(n=>ciHit(n)),T0=iso(today()),d30=new Date(today());d30.setDate(d30.getDate()-30);const D30=iso(d30);
   let s=head('compet')+`<div class="yfoco">${F.map(f=>`<span>${esc(f)}</span>`).join('')}</div><p class="sub" style="margin-top:4px">Todo lo que se mueve en tu foco. <a href="#yo" data-go="yo">Editar mi foco</a></p>`;
-  const H=itemsOf(data).filter(n=>yoHit(n));
+  {const pool30=A.filter(n=>String(n._f||T0)>=D30);s+=`<div class="ci">${enfPanel(pool30)||'<p class="note" style="margin:0">Añade enfermedades en Mi perfil para ver su seguimiento una a una.</p>'}</div>`}
+  {const C=myCongs().slice(0,5);if(C.length)s+=`<h2>Congresos de tus áreas</h2><div class="card">${C.map(c=>`<div class="acr"><div>${c.url?link(c.nombre,c.url):esc(c.nombre)}<span>${fmtd(c.fecha)}${c.fin&&c.fin!==c.fecha?'–'+fmtd(c.fin):''} · ${esc(c.lugar||'')}</span></div><small style="color:var(--mut);font-size:12px">${esc(c.especialidad)}</small></div>`).join('')}</div>`}
+  const H=itemsOf(data).filter(n=>ciHit(n));
   s+=`<h2>Hoy en tu foco</h2>`+(H.length?sortRel(H).slice(0,6).map(n=>ucard(n,{sec:n._s,label:yoWhy(n)})).join(''):'<p class="empty">Hoy no hay noticias en tu foco.</p>');
   const KC=KNOWNCO(),own=YO.compania?norm(YO.compania):'',cnt=[];
   KC.forEach((v,k)=>{if(own&&(norm(k).includes(own)||own.includes(norm(k))))return;const r=A.filter(n=>String(n._f||T0)>=D30&&v.re.test([n.titulo,n.compania,n.comprador,n.objetivo,(n.keywords||[]).join(' '),(n.puntos||[]).join(' ')].join(' · '))).length;if(r)cnt.push([k,r,v.tk])});
   cnt.sort((a,b)=>b[1]-a[1]);
   if(cnt.length){const mx=cnt[0][1];s+=`<h2>Competidores más activos</h2><p class="sub">Menciones en tu foco en los últimos 30 días.</p><div class="card">${cnt.slice(0,8).map(([k,r,tk])=>`<div class="cbr"><b>${esc(k)}</b><span><i style="width:${Math.max(6,r/mx*100)}%"></i></span>${CART.some(c=>c.toLowerCase()===k.toLowerCase()||c===tk)?'<em>En cartera</em>':`<button type="button" data-cadd="${esc(k)}">+ Cartera</button>`}</div>`).join('')}</div>`}
-  const fut=allCats().filter(e=>yoHit(e)).slice(0,8);
+  const fut=allCats().filter(e=>ciHit(e)).slice(0,8);
   if(fut.length)s+=`<h2>Próximas fechas</h2><div class="evs">${fut.map(catCard).join('')}</div>`;
-  const PP=((PIPE&&PIPE.farmacos)||[]).filter(f=>yoHit({titulo:f.farmaco,compania:f.compania,puntos:[f.indicacion,f.area,f.por_que]}));
+  const PP=((PIPE&&PIPE.farmacos)||[]).filter(f=>ciHit({titulo:f.farmaco,compania:f.compania,puntos:[f.indicacion,f.area,f.por_que]}));
   if(PP.length)s+=`<h2>Pipeline y decisiones regulatorias</h2><div class="card">${PP.slice(0,10).map(f=>`<div class="prow"><b>${f.url?link(f.farmaco,f.url):esc(f.farmaco)}</b><span>${esc(f.estado||'')}${f.pdufa?' · '+(f.pdufa_aprox?'~':'')+fmtd(f.pdufa):''}</span><small>${esc(f.compania||'')} · ${esc(f.indicacion||'')}${f.ema_est?` · UE: ${esc(f.ema_est)}`:''}</small></div>`).join('')}</div>`;
-  const AC=accItems().filter(x=>yoHit(x.n));
+  const AC=accItems().filter(x=>ciHit(x.n));
   if(AC.length)s+=`<h2>Acceso en España</h2><div class="card"><ul class="acm">${AC.slice(0,8).map(x=>`<li><b>${esc(x.n.nombre)}</b>${x.n.principio?` <em>(${esc(x.n.principio)})</em>`:''}<span class="yhit">${esc(x.k)}</span><br>${esc(x.n.indicacion||'')}</li>`).join('')}</ul><p style="margin:8px 0 0"><a href="#acceso" data-go="acceso">Abrir Market Access España</a></p></div>`;
   const Y=YO.enf||[],CTD=CT?CT.enfermedades.filter(d=>Y.some(e=>norm(d.nombre).includes(norm(e))||norm(e).includes(norm(d.nombre)))):[];
   if(CTD.length){const st=CTD.flatMap(d=>(d.estudios||[]).map(e=>Object.assign({_enf:d.nombre},e))).sort((a,b)=>String(b.resultados||'').localeCompare(String(a.resultados||''))).slice(0,3);
     s+=`<h2>Ensayos clínicos</h2><p class="sub">${CTD.map(d=>`${esc(d.nombre)}: ${(d.estudios||[]).length} ensayos en seguimiento`).join(' · ')}</p>`+st.map(ctCard).join('')+`<p style="margin:8px 0 0"><a href="#ensayos" data-go="ensayos">Buscar más ensayos</a></p>`}
-  const MM=((MNA&&MNA.acuerdos)||[]).filter(o=>yoHit(o)).slice(0,5);
+  const MM=((MNA&&MNA.acuerdos)||[]).filter(o=>ciHit(o)).slice(0,5);
   if(MM.length)s+=`<h2>Operaciones en tu foco</h2>`+MM.map(o=>ucard(Object.assign({titulo:o.titulo,medio:o.tipo,fecha:o.fecha},o),{sec:'acuerdos',label:[o.tipo,o.importe].filter(Boolean).join(' · ')})).join('');
   const R=A.filter(n=>n._f&&n._f!==data.fecha).sort((a,b)=>String(b._f).localeCompare(String(a._f))).slice(0,10);
   if(R.length)s+=`<h2>Días anteriores</h2>`+R.map(n=>ucard(n,{sec:n._s,label:yoWhy(n),compact:true})).join('');
@@ -1928,7 +1955,7 @@ async function loadArch(){if(ARCH)return ARCH;const m=new Map();itemsOf(data).fo
     const ds=Object.keys(idx).filter(d=>!idx[d].html&&d!==data.fecha).sort().reverse().slice(0,30);
     const eds=await Promise.all(ds.map(d=>fetch('archivo/'+d+'.json').then(r=>r.ok?r.json():null).catch(()=>null)));
     eds.filter(Boolean).forEach(e=>itemsOf(e).forEach(n=>{const k=n.url||n.titulo;if(!m.has(k))m.set(k,n)}))}catch(_){}}
-  return ARCH=[...m.values()]}
+  CIW=null;return ARCH=[...m.values()]}
 const norm=x=>String(x||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 const hay=n=>norm([n.titulo,(n.puntos||[]).join(' '),n.texto,n.medio,n.compania,n.comprador,n.objetivo,(n.keywords||[]).join(' '),n.area].join(' '));
 function sresults(A){const q=norm(sq).trim(),terms=q.split(/\s+/).filter(Boolean);
