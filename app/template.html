@@ -924,6 +924,14 @@ details.ipt h4{margin:10px 0 2px;font-size:12px;text-transform:uppercase;letter-
 .ens em{font-style:normal;font-size:11.5px;font-weight:700;color:var(--ac);background:var(--acs);border-radius:6px;padding:1px 6px;flex:none}
 .ens small{font-size:12px;color:var(--mut);flex:none}
 .ens button.add{color:var(--ac);font-weight:600}
+.ens .enh{margin:0;padding:8px 14px 6px;font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);background:var(--bg)}
+.ens .enh+button{border-top:0}
+.ens small.mine{color:var(--ac);font-weight:700}
+.msq{position:sticky;top:0;z-index:1;margin:8px 0 2px;box-shadow:0 6px 8px -6px var(--sf)}
+.mso.off,.msg.off{display:none!important}
+.msn{margin:10px 0 0;font-size:14px;color:var(--mut)}
+.rf label.ytg.noi{display:flex;align-items:flex-start;gap:10px;border-top:0;padding:0;font-weight:600;color:var(--ink);font-size:15px}
+.rf label.ytg.noi span span{font-size:13px}
 .ferr{margin:0;color:var(--dn);font-size:14px;font-weight:600}
 .ybtn.big{width:100%;justify-content:center;min-height:48px;font-size:16px;border-radius:14px}
 .ihint{font-size:13.5px;background:var(--acs);color:var(--ink);border-radius:12px;padding:10px 12px;line-height:1.45;margin:8px 0 0}
@@ -1176,24 +1184,32 @@ const CHD='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/><
 function regForm(ctx){const A=AREAS||[],sel=A.filter(a=>FD.areas.includes(a.id)).map(a=>a.n).concat(FD.otros);
   const {ph,bt,M}=mk(),cos=[...new Set(ph.concat(bt,M.radar||[]).map(r=>r.nombre).concat(Object.values(LABS||{}).map(x=>x[0])))].sort((a,b)=>a.localeCompare(b,'es'));
   const lbl=sel.length?sel.slice(0,2).join(', ')+(sel.length>2?` y ${sel.length-2} más`:''):'Selecciona una o varias';
-  const grp=(g,t)=>`<p class="msg">${t}</p>`+A.filter(a=>a.g===g).map(a=>`<label class="mso"><input type="checkbox" data-farea="${esc(a.id)}"${FD.areas.includes(a.id)?' checked':''}><span>${esc(a.n)}</span></label>`).join('');
+  const aq=a=>norm(a.n+' '+String(a.rx||'').replace(/\(\?![^)]*\)/g,' ').replace(/[^a-z0-9ñ]+/gi,' '));
+  const grp=(g,t)=>`<p class="msg" data-ag="${g}">${t}</p>`+A.filter(a=>a.g===g).map(a=>`<label class="mso" data-g="${g}" data-aq="${esc(aq(a))}"><input type="checkbox" data-farea="${esc(a.id)}"${FD.areas.includes(a.id)?' checked':''}><span>${esc(a.n)}</span></label>`).join('');
   return `<div class="rf" id="regf" data-ctx="${ctx}">
   <div class="yrow"><label>Nombre *<input id="f-nombre" value="${esc(FD.nombre||'')}" autocomplete="given-name" enterkeyhint="next"></label><label>Apellidos *<input id="f-apellidos" value="${esc(FD.apellidos||'')}" autocomplete="family-name" enterkeyhint="next"></label></div>
-  <label>Compañía <small>(opcional)</small><input id="f-compania" value="${esc(FD.compania||'')}" list="fcos" autocomplete="organization" enterkeyhint="next"></label><datalist id="fcos">${cos.map(c=>`<option value="${esc(c)}">`).join('')}</datalist>
-  <div><span class="flb">Áreas de interés</span><button type="button" class="msb" data-msopen aria-expanded="${msOpen}"><span class="${sel.length?'':'ph'}">${esc(lbl)}</span>${CHD}</button>${msOpen?`<div class="msp">${grp('esp','Especialidades médicas')}${grp('trans','Áreas transversales')}<p class="msg">Otros</p><input id="f-otros" placeholder="Otros temas, separados por comas" value="${esc(FD.otros.join(', '))}"><button type="button" class="ybtn" data-msopen style="margin-top:10px;width:100%;justify-content:center">Listo</button></div>`:''}</div>
+  <label class="ytg noi"><input type="checkbox" id="f-noind"${FD.noind?' checked':''}><span>No trabajo en la industria farmacéutica<span>Sin compañía: tus áreas y enfermedades de interés se mantienen.</span></span></label>
+  ${FD.noind?'':`<label>Compañía <small>(opcional)</small><input id="f-compania" value="${esc(FD.compania||'')}" list="fcos" autocomplete="organization" enterkeyhint="next"></label><datalist id="fcos">${cos.map(c=>`<option value="${esc(c)}">`).join('')}</datalist>`}
+  <div><span class="flb">Áreas de interés</span><button type="button" class="msb" data-msopen aria-expanded="${msOpen}"><span class="${sel.length?'':'ph'}">${esc(lbl)}</span>${CHD}</button>${msOpen?`<div class="msp"><input id="f-asq" class="msq" type="search" placeholder="Buscar área: cardio, oncología, raras…" autocomplete="off" enterkeyhint="search" aria-label="Buscar área terapéutica"><p class="msn" id="f-asn" hidden>Ninguna área coincide. Puedes añadirla en «Otros».</p>${grp('esp','Especialidades médicas')}${grp('trans','Áreas transversales')}<p class="msg">Otros</p><input id="f-otros" placeholder="Otros temas, separados por comas" value="${esc(FD.otros.join(', '))}"><button type="button" class="ybtn" data-msopen style="margin-top:10px;width:100%;justify-content:center">Listo</button></div>`:''}</div>
   <div><span class="flb">Enfermedades de interés</span>${FD.enf.length?`<div class="cch2">${FD.enf.map((e,i)=>`<span>${esc(e)}<button type="button" data-fedel="${i}" aria-label="Quitar ${esc(e)}">×</button></span>`).join('')}</div>`:''}<input id="f-enf" placeholder="Busca: talasemia, cáncer de mama, Fabry…" autocomplete="off" enterkeyhint="done"><div class="ens" id="f-ensug"></div></div>
   ${ctx==='wel'&&pushOk()?`<label class="ytg"><input type="checkbox" id="f-push"${FD.push!==false?' checked':''}><span>Recibir avisos en este móvil<span>Cada edición nueva y lo que toca a tu perfil.</span></span></label>`:''}
   <p class="ferr" id="f-err" hidden></p>
   <button type="button" class="ybtn big" data-fsave>${ctx==='wel'?'Continuar':'Guardar cambios'}</button></div>`}
-function enfSug(q){const k=norm(q).trim();if(k.length<2)return '';const L=(ENFL||[]),out=[],seen=new Set(FD.enf.map(norm));
+function enfSug(q){const k=norm(q).trim(),L=(ENFL||[]),seen=new Set(FD.enf.map(norm)),my=new Set(FD.areas||[]);
   const an=Object.fromEntries((AREAS||[]).map(a=>[a.id,a.n]));
-  L.forEach(e=>{const n=norm(e.n),hit=n.includes(k)||(e.s||[]).some(x=>norm(x).includes(k));if(hit&&!seen.has(n)&&out.length<8){out.push(e);seen.add(n)}});
-  ((ENF||[])).forEach(e=>{const n=norm(e.nombre);if(out.length<8&&!seen.has(n)&&n.includes(k)){out.push({n:e.nombre,a:''});seen.add(n)}});
+  const row=e=>`<button type="button" data-fenadd="${esc(e.n)}"><span>${esc(e.n)}</span>${e.r?'<em>Rara</em>':e.a&&an[e.a]?`<small${my.has(e.a)?' class="mine"':''}>${esc(an[e.a].split(/[ ,]/)[0])}</small>`:''}</button>`;
+  if(k.length<2){if(!my.size)return '';const mine=L.filter(e=>my.has(e.a)&&!seen.has(norm(e.n))).slice(0,10);
+    return mine.length?`<p class="enh">De tus áreas de interés · escribe para buscar en todas</p>`+mine.map(row).join(''):''}
+  let out=[];
+  L.forEach(e=>{const n=norm(e.n);if(!seen.has(n)&&(n.includes(k)||(e.s||[]).some(x=>norm(x).includes(k)))){out.push(e);seen.add(n)}});
+  (ENF||[]).forEach(e=>{const n=norm(e.nombre);if(!seen.has(n)&&n.includes(k)){out.push({n:e.nombre,a:''});seen.add(n)}});
+  out=out.map((e,i)=>[e,i]).sort((x,y)=>(my.has(y[0].a)-my.has(x[0].a))||x[1]-y[1]).map(x=>x[0]).slice(0,8);
   const exact=out.some(e=>norm(e.n)===k);
-  return out.map(e=>`<button type="button" data-fenadd="${esc(e.n)}"><span>${esc(e.n)}</span>${e.r?'<em>Rara</em>':e.a&&an[e.a]?`<small>${esc(an[e.a].split(/[ ,]/)[0])}</small>`:''}</button>`).join('')+(exact?'':`<button type="button" class="add" data-fenadd="${esc(q.trim())}">Añadir «${esc(q.trim())}»</button>`)}
+  return out.map(row).join('')+(exact?'':`<button type="button" class="add" data-fenadd="${esc(q.trim())}">Añadir «${esc(q.trim())}»</button>`)}
 function fRead(){const g=id=>{const el=document.getElementById(id);return el?el.value.trim():null};
   ['nombre','apellidos','compania'].forEach(k=>{const v=g('f-'+k);if(v!==null)FD[k]=v});
   const o=g('f-otros');if(o!==null)FD.otros=o.split(',').map(x=>x.trim()).filter(Boolean);
+  const ni=document.getElementById('f-noind');if(ni){FD.noind=ni.checked;if(FD.noind)FD.compania=''}
   const p=document.getElementById('f-push');if(p)FD.push=p.checked}
 function fDraw(){const f=document.getElementById('regf');if(!f)return;fRead();const y=scrollY,ctx=f.dataset.ctx;const t=document.createElement('div');t.innerHTML=regForm(ctx);f.replaceWith(t.firstElementChild);if(ctx!=='wel')scrollTo(0,y)}
 function fAddEnf(v){v=String(v||'').trim();if(!v)return;fRead();if(!FD.enf.some(x=>norm(x)===norm(v)))FD.enf=FD.enf.concat(v);fDraw();const i=document.getElementById('f-enf');if(i)i.focus()}
@@ -1223,7 +1239,7 @@ async function seal(obj){const enc=new TextEncoder(),rp=await crypto.subtle.impo
   const pub=new Uint8Array(await crypto.subtle.exportKey('raw',kp.publicKey)),out=new Uint8Array(77+ct.length);out.set(pub,0);out.set(iv,65);out.set(ct,77);return b64u(out)}
 const lastSub=()=>{try{return JSON.parse(localStorage.getItem('pd-sub')||'null')}catch(_){return null}};
 function regPayload(){const y=YO||{},A=AREAS||[],x=y.av||{},sub=lastSub();
-  return {id:devId(),nombre:y.nombre||'',apellidos:y.apellidos||'',compania:y.compania||'',areas:A.filter(a=>(y.areas||[]).includes(a.id)).map(a=>a.n),otros:y.otros||[],enf:y.enf||[],
+  return {id:devId(),nombre:y.nombre||'',apellidos:y.apellidos||'',compania:y.noind?'No es de la industria farmacéutica':(y.compania||''),areas:A.filter(a=>(y.areas||[]).includes(a.id)).map(a=>a.n),otros:y.otros||[],enf:y.enf||[],
     consulta:PERF[PERFIL||'general'].n,avisos:!!sub,dispositivo:(navigator.userAgent||'').slice(0,150),
     _priv:{sub,perfil:{t:cartNames(),a:y.areas||[],e:y.enf||[],o:y.otros||[],c:y.compania||'',x:{cartera:x.cartera!==false,plazos:x.plazos!==false,acceso:x.acceso!==false}}}}}
 function regSend(sub){if(!yoReg())return;if(sub){try{localStorage.setItem('pd-sub',JSON.stringify(sub))}catch(_){}}regFlush(true)}
@@ -1994,6 +2010,7 @@ document.addEventListener('click',e=>{
   const jm=e.target.closest('[data-jump]');if(jm){e.preventDefault();const t=document.getElementById(jm.dataset.jump);if(t){t.scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>scrollBy(0,-70),400)}return}
   if(e.target.closest('[data-perfil-open]')){e.preventDefault();showWelcome();return}
   if(e.target.closest('[data-yo-open]')){closeWelcome();FD=null;go('yo');return}
+  if(e.target.id==='f-noind'){fRead();fDraw();return}
   if(e.target.closest('[data-msopen]')){fRead();msOpen=!msOpen;fDraw();return}
   const fa=e.target.closest('[data-farea]');if(fa){fRead();const k=fa.dataset.farea;FD.areas=fa.checked?[...new Set(FD.areas.concat(k))]:FD.areas.filter(x=>x!==k);const b=document.querySelector('.msb span');if(b){const A=AREAS||[],sel=A.filter(a=>FD.areas.includes(a.id)).map(a=>a.n).concat(FD.otros);b.textContent=sel.length?sel.slice(0,2).join(', ')+(sel.length>2?` y ${sel.length-2} más`:''):'Selecciona una o varias';b.className=sel.length?'':'ph'}return}
   const fe=e.target.closest('[data-fenadd]');if(fe){fAddEnf(fe.dataset.fenadd);return}
@@ -2099,7 +2116,7 @@ async function refresh(){
     refresh().finally(reset)});
 }
 $('#closemenu').addEventListener('click',closeMenu);$('#scrim').addEventListener('click',closeMenu);
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();closeSheet();popClose();pdfClose();}if(e.key==='Enter'&&e.target.id==='f-enf'){e.preventDefault();const b=document.querySelector('#f-ensug [data-fenadd]');if(b)fAddEnf(b.dataset.fenadd);else fAddEnf(e.target.value);return}if(e.key==='Enter'&&/^f-(nombre|apellidos|compania)$/.test(e.target.id||'')){e.preventDefault();const o=['f-nombre','f-apellidos','f-compania'],n=document.getElementById(o[o.indexOf(e.target.id)+1]);if(n)n.focus();else e.target.blur();return}if(e.key==='Enter'){const t=e.target.closest&&e.target.closest('[data-tk]');if(t)openSheet(t.dataset.tk)}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();closeSheet();popClose();pdfClose();}if(e.key==='Enter'&&e.target.id==='f-asq'){e.preventDefault();return}if(e.key==='Enter'&&e.target.id==='f-enf'){e.preventDefault();if(!e.target.value.trim())return;const b=document.querySelector('#f-ensug [data-fenadd]');if(b)fAddEnf(b.dataset.fenadd);else fAddEnf(e.target.value);return}if(e.key==='Enter'&&/^f-(nombre|apellidos|compania)$/.test(e.target.id||'')){e.preventDefault();const o=['f-nombre','f-apellidos','f-compania'],n=document.getElementById(o[o.indexOf(e.target.id)+1]);if(n)n.focus();else e.target.blur();return}if(e.key==='Enter'){const t=e.target.closest&&e.target.closest('[data-tk]');if(t)openSheet(t.dataset.tk)}});
 {const pp=document.createElement('div');pp.id='pop';pp.className='pop';pp.hidden=true;pp.setAttribute('role','tooltip');document.body.appendChild(pp);
   if(matchMedia('(hover:hover)').matches){
     document.addEventListener('mouseover',e=>{if(POPK==='share')return;const c=e.target.closest('[data-cday]');if(c){clearTimeout(popT);if(POPK!==c.dataset.cday)popOpen(c);return}
@@ -2109,7 +2126,12 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();closeSh
 {const sc=document.createElement('div');sc.id='shscrim';sc.className='shscrim';const sh=document.createElement('div');sh.id='sheet';sh.className='sheet';document.body.append(sc,sh)}
 document.addEventListener('submit',e=>{const cfm=e.target.closest&&e.target.closest('[data-cform]');if(cfm){e.preventDefault();const v=(cfm.querySelector('input').value||'').trim();if(v&&!CART.some(c=>c.toLowerCase()===v.toLowerCase())){setCart(CART.concat(v));toast('Añadido a tu cartera: '+v)}render();return}const cf=e.target.closest&&e.target.closest('[data-cfform]');if(cf){e.preventDefault();['intr','locn','spons'].forEach(k=>CF[k]=cf.elements[k].value.trim());cfopen=false;ctLoad();const fb=document.querySelector('.cfb');if(fb){fb.scrollIntoView({block:'start'});scrollBy(0,-80)}return}const bf=e.target.closest&&e.target.closest('[data-bif]');if(bf){e.preventDefault();bifSearch((bf.querySelector('input')||{}).value);return}const f=e.target.closest&&e.target.closest('[data-ctform]');if(f){e.preventDefault();const i=f.querySelector('input');ctSubmit(i.value);i.blur()}});
 document.addEventListener('toggle',e=>{const d=e.target;if(d&&d.dataset&&d.dataset.fold){if(d.open)FOLD.add(d.dataset.fold);else FOLD.delete(d.dataset.fold)}},true);
-document.addEventListener('input',e=>{if(e.target.id==='f-enf'){const b=document.getElementById('f-ensug');if(b)b.innerHTML=enfSug(e.target.value);return}if(/^f-(nombre|apellidos)$/.test(e.target.id||'')){const er=document.getElementById('f-err');if(er)er.hidden=true}if(e.target.id==='ctq'){ctq=e.target.value;const b=document.getElementById('ctsug');if(b)b.innerHTML=ctSugHtml(ctq);return}if(e.target.id==='nq'){nq=e.target.value;clearTimeout(window.__nqt);window.__nqt=setTimeout(()=>{const l=document.getElementById('nlist');if(l)l.innerHTML=nlist()},150);return}if(e.target.id==='gq'){gq=e.target.value;clearTimeout(window.__gqt);window.__gqt=setTimeout(()=>{const l=document.getElementById('glist');if(l)l.innerHTML=glist();const b=document.querySelector('[data-fopen="glob"] em'),n=(gcat!=='todas')+(gimp!=='todas')+!!gq.trim();if(b)b.textContent=n},150);return}if(e.target.id==='sq'){sq=e.target.value;clearTimeout(window.__sqt);window.__sqt=setTimeout(drawSearch,180)}});
+document.addEventListener('focusin',e=>{if(e.target.id==='f-enf'&&!e.target.value){const b=document.getElementById('f-ensug');if(b)b.innerHTML=enfSug('')}});
+document.addEventListener('input',e=>{if(e.target.id==='f-asq'){const k=norm(e.target.value).trim(),p=e.target.closest('.msp');let n=0;
+    p.querySelectorAll('.mso').forEach(l=>{const ok=!k||l.dataset.aq.includes(k);l.classList.toggle('off',!ok);if(ok)n++});
+    p.querySelectorAll('[data-ag]').forEach(h=>h.classList.toggle('off',!p.querySelector(`.mso[data-g="${h.dataset.ag}"]:not(.off)`)));
+    const m=document.getElementById('f-asn');if(m)m.hidden=n>0;return}
+  if(e.target.id==='f-enf'){const b=document.getElementById('f-ensug');if(b)b.innerHTML=enfSug(e.target.value);return}if(/^f-(nombre|apellidos)$/.test(e.target.id||'')){const er=document.getElementById('f-err');if(er)er.hidden=true}if(e.target.id==='ctq'){ctq=e.target.value;const b=document.getElementById('ctsug');if(b)b.innerHTML=ctSugHtml(ctq);return}if(e.target.id==='nq'){nq=e.target.value;clearTimeout(window.__nqt);window.__nqt=setTimeout(()=>{const l=document.getElementById('nlist');if(l)l.innerHTML=nlist()},150);return}if(e.target.id==='gq'){gq=e.target.value;clearTimeout(window.__gqt);window.__gqt=setTimeout(()=>{const l=document.getElementById('glist');if(l)l.innerHTML=glist();const b=document.querySelector('[data-fopen="glob"] em'),n=(gcat!=='todas')+(gimp!=='todas')+!!gq.trim();if(b)b.textContent=n},150);return}if(e.target.id==='sq'){sq=e.target.value;clearTimeout(window.__sqt);window.__sqt=setTimeout(drawSearch,180)}});
 window.addEventListener('hashchange',()=>{const k=alias(location.hash.slice(1));if(k!==route&&valid(k)){route=k;render()}});
 
 const h0=alias(location.hash.slice(1));if(valid(h0)){route=h0;if(h0!==location.hash.slice(1))setHash(h0)}
