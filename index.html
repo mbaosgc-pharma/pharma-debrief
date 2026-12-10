@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-10T12:30:48+00:00 -->
+<!-- build-stamp 2026-12-10T14:23:18+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -1201,7 +1201,7 @@ function regForm(ctx){const A=AREAS||[],sel=A.filter(a=>FD.areas.includes(a.id))
   const lbl=sel.length?sel.slice(0,2).join(', ')+(sel.length>2?` y ${sel.length-2} más`:''):'Selecciona una o varias';
   const aq=a=>norm(a.n+' '+String(a.rx||'').replace(/\(\?![^)]*\)/g,' ').replace(/[^a-z0-9ñ]+/gi,' '));
   const grp=(g,t)=>`<p class="msg" data-ag="${g}">${t}</p>`+A.filter(a=>a.g===g).map(a=>`<label class="mso" data-g="${g}" data-aq="${esc(aq(a))}"><input type="checkbox" data-farea="${esc(a.id)}"${FD.areas.includes(a.id)?' checked':''}><span>${esc(a.n)}</span></label>`).join('');
-  return `<div class="rf" id="regf" data-ctx="${ctx}">
+  return `<div class="rf" id="regf" data-rctx="${ctx}">
   <div class="yrow"><label>Nombre *<input id="f-nombre" value="${esc(FD.nombre||'')}" autocomplete="given-name" enterkeyhint="next"></label><label>Apellidos *<input id="f-apellidos" value="${esc(FD.apellidos||'')}" autocomplete="family-name" enterkeyhint="next"></label></div>
   <label class="ytg noi"><input type="checkbox" id="f-noind"${FD.noind?' checked':''}><span>No trabajo en la industria farmacéutica<span>Sin compañía: tus áreas y enfermedades de interés se mantienen.</span></span></label>
   ${FD.noind?'':`<label>Compañía <small>(opcional)</small><input id="f-compania" value="${esc(FD.compania||'')}" list="fcos" autocomplete="organization" enterkeyhint="next"></label><datalist id="fcos">${cos.map(c=>`<option value="${esc(c)}">`).join('')}</datalist>`}
@@ -1227,9 +1227,9 @@ function fRead(){const g=id=>{const el=document.getElementById(id);return el?el.
   const o=g('f-otros');if(o!==null)FD.otros=o.split(',').map(x=>x.trim()).filter(Boolean);
   const ni=document.getElementById('f-noind');if(ni){FD.noind=ni.checked;if(FD.noind)FD.compania=''}
   const p=document.getElementById('f-push');if(p)FD.push=p.checked}
-function fDraw(){const f=document.getElementById('regf');if(!f)return;fRead();const y=scrollY,ctx=f.dataset.ctx;const t=document.createElement('div');t.innerHTML=regForm(ctx);f.replaceWith(t.firstElementChild);if(ctx!=='wel')scrollTo(0,y)}
+function fDraw(){const f=document.getElementById('regf');if(!f)return;fRead();const y=scrollY,ctx=f.dataset.rctx;const t=document.createElement('div');t.innerHTML=regForm(ctx);f.replaceWith(t.firstElementChild);if(ctx!=='wel')scrollTo(0,y)}
 function fAddEnf(v){v=String(v||'').trim();if(!v)return;fRead();if(!FD.enf.some(x=>norm(x)===norm(v)))FD.enf=FD.enf.concat(v);fDraw();const i=document.getElementById('f-enf');if(i)i.focus()}
-async function fSave(){fRead();const f=document.getElementById('regf'),ctx=f?f.dataset.ctx:'page',er=document.getElementById('f-err');
+async function fSave(){fRead();const f=document.getElementById('regf'),ctx=f?f.dataset.rctx:'page',er=document.getElementById('f-err');
   if(!FD.nombre||!FD.apellidos){if(er){er.textContent='Escribe tu nombre y tus apellidos para continuar.';er.hidden=false}(document.getElementById(FD.nombre?'f-apellidos':'f-nombre')||{focus(){}}).focus();return}
   const wantPush=ctx==='wel'&&FD.push!==false&&pushOk();const subP=wantPush?pdSubscribe():null;
   const prevCo=YO&&YO.compania,y=Object.assign({},FD);delete y.push;setYo(y);
@@ -2167,7 +2167,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-10T12:30:48+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-10T14:23:18+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
