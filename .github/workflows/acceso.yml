@@ -29,7 +29,7 @@ jobs:
         env:
           PUSH_PERFIL: ${{ secrets.PUSH_PERFIL }}
         run: |
-          pip install -q pypdf==4.3.1
+          pip install -q pypdf==5.1.0
           python3 tools/acceso.py
       - name: Guardar
         run: |

@@ -5,7 +5,7 @@ para verlos dentro de la app), calendario de reuniones de la CIPM e IPT iniciado
 Lo ejecuta .github/workflows/acceso.yml. Escribe data/acceso.json; si encuentra documentos nuevos deja el aviso en
 acceso_push.json y, si no puede leer las fuentes dos veces seguidas, deja un aviso de problema en aviso.json.
 """
-import datetime, html, io, json, pathlib, re, sys, time, urllib.parse, urllib.request
+import datetime, html, io, json, pathlib, re, sys, time, unicodedata, urllib.parse, urllib.request
 from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -49,7 +49,7 @@ def links(page, base):
 
 
 def fecha_es(t):
-    m = re.search(r"(\d{1,2})\s+de\s+(" + "|".join(MESES) + r")\s+(?:de\s+)?(\d{4})", PF.norm(t))
+    m = re.search(r"(\d{1,2})\s*de\s*(" + "|".join(MESES) + r")\s*(?:de\s*)?(\d{4})", re.sub(r"\s+", " ", flat(t)))
     return f"{m.group(3)}-{MESES.index(m.group(2)) + 1:02d}-{int(m.group(1)):02d}" if m else None
 
 
@@ -63,24 +63,29 @@ def pdf_text(b):
         return "", None
 
 
+def flat(t):
+    """Minúsculas sin tildes conservando la longitud (para buscar en el texto y cortar el original)."""
+    return "".join((unicodedata.normalize("NFD", c)[0] if c.strip() else c).lower() for c in t)
+
+
 def items_nota(txt, desde, hasta):
-    t = re.sub(r"-\s*\d+\s*-", " ", txt)
-    i = PF.norm(t).find(desde)
-    if i < 0:
+    t = re.sub(r"\s+", " ", re.sub(r"-\s*\d+\s*-", " ", txt))
+    f = flat(t)
+    m = re.search(desde, f)
+    if not m:
         return []
-    j = PF.norm(t).find(hasta, i + 10) if hasta else -1
-    blk = t[i:j if j > 0 else None]
-    blk = blk.split(":", 1)[1] if ":" in blk[:300] else blk
+    e = [x.start() for x in (re.search(h, f[m.end():]) for h in hasta) if x]
+    blk = t[m.end():m.end() + min(e)] if e else t[m.end():]
     out = []
-    for raw in re.split(r"[•●]", blk)[1:]:
+    for raw in re.split(r"[•\uf0b7\u25cf]", blk)[1:]:
         s = re.sub(r"\s+", " ", raw).strip()
         if len(s) < 8:
             continue
         huer = "H*" in s
-        s2 = s.replace("(H*)", "").replace("H*", "").strip()
-        m = re.match(r"^([^(:]+?)\s*\(([^)]+)\)\s*:?\s*(.*)$", s2)
-        if m:
-            out.append({"nombre": m.group(1).strip(" .,"), "principio": m.group(2).strip(), "indicacion": m.group(3).strip(), "huerfano": huer})
+        s2 = re.sub(r"\s*\(?H\*\)?", "", s).strip()
+        m2 = re.match(r"^([^(:]+?)\s*\(([^)]+)\)\s*:?\s*(.*)$", s2)
+        if m2:
+            out.append({"nombre": m2.group(1).strip(" .,"), "principio": m2.group(2).strip(), "indicacion": re.sub(r"\s+([.,;])", r"\1", m2.group(3).strip()), "huerfano": huer})
         else:
             out.append({"nombre": s2[:80], "principio": "", "indicacion": s2, "huerfano": huer})
     return out
@@ -107,6 +112,8 @@ def leer_cipm(prev):
         docs.append(d)
         if len(docs) >= MAXDOCS:
             break
+    acu = {d["url"] for d in docs if d["tipo"] == "acuerdos"}
+    docs = [d for d in docs if d["tipo"] == "acuerdos" or d["url"] not in acu]
     if not docs:
         raise RuntimeError("la página de la CIPM no tiene enlaces a notas ni acuerdos (¿ha cambiado su formato?)")
     old = {d["url"]: d for d in prev.get("docs", [])}
@@ -136,8 +143,8 @@ def leer_cipm(prev):
             d["paginas"] = pags
         d["fecha"] = fecha_es(txt[:1500]) or d.get("fecha")
         if d["tipo"] == "nota":
-            d["nuevos"] = items_nota(txt, "nuevos medicamentos", "nuevas indicaciones") or items_nota(txt, "nuevos medicamentos", "informacion importante")
-            d["indicaciones"] = items_nota(txt, "nuevas indicaciones", "informacion importante")
+            d["nuevos"] = items_nota(txt, r"nuevos medicamentos para los que[^:]*:", [r"las nuevas indicaciones", r"informacion importante"])
+            d["indicaciones"] = items_nota(txt, r"las nuevas indicaciones[^:]*:", [r"informacion importante", r"los nuevos medicamentos para"])
         print("  guardado", d["pdf"], d.get("fecha"), len(d.get("nuevos", [])), "nuevos")
     # quita del repositorio los PDF que ya no están en la ficha
     keep = {d.get("pdf") for d in docs}
@@ -168,6 +175,37 @@ def leer_calendario(prev):
     return cal
 
 
+def ipt_items(body):
+    """Lista de medicamentos de un anuncio de IPT: bloques de texto en orden (párrafos, encabezados y viñetas).
+    Un bloque «Nombre (principio activo) …» abre un medicamento; las viñetas siguientes son su indicación."""
+    blocks = []
+    for m in re.finditer(r"<(p|li|h[2-6])\b[^>]*>(.*?)</\1>", body, re.S | re.I):
+        t = strip(m.group(2))
+        if t:
+            blocks.append((m.group(1).lower(), t))
+    sec, cur, out = None, None, {"n": [], "e": []}
+    for tag, t in blocks:
+        f = flat(t)
+        if re.search(r"nuevos medicamentos|nuevas autorizaciones|medicamentos nuevos", f) and len(t) < 160:
+            sec, cur = "n", None
+            continue
+        if re.search(r"nuevas indicaciones|extensi(o|on|ones) de indicaci", f) and len(t) < 160:
+            sec, cur = "e", None
+            continue
+        if sec is None:
+            continue
+        if re.search(r"^(fecha de publicacion|referencia|categorias|etiquetas|compartir)", f):
+            break
+        head = re.match(r"^([A-ZÁÉÍÓÚÑ0-9][\w®\-' ]{1,40}?)\s*\(([^)]{2,80})\)", t)
+        if head and (tag != "li" or len(t) < 140):
+            cur = t if len(t) < 400 else t[:400]
+            out[sec].append(cur)
+        elif cur is not None and out[sec] and len(out[sec][-1]) < 380:
+            sep = ": " if ":" not in out[sec][-1] else "; "
+            out[sec][-1] = (out[sec][-1] + sep + t)[:400]
+    return out["n"], out["e"]
+
+
 def leer_ipt(prev):
     page = get(IPT_HOME)
     old = {x["url"]: x for x in prev.get("iniciados", [])}
@@ -175,10 +213,10 @@ def leer_ipt(prev):
     for u, t in links(page, IPT_HOME):
         if "inicia-los-ipt" not in u or any(x["url"] == u for x in out):
             continue
-        if u in old and old[u].get("nuevos"):
+        if u in old and (old[u].get("nuevos") or old[u].get("extensiones")) and old[u].get("v") == 2:
             out.append(old[u])
         else:
-            x = {"titulo": t or "IPT iniciados", "url": u}
+            x = {"titulo": t or "IPT iniciados", "url": u, "v": 2}
             try:
                 p = get(u)
                 m = re.search(r'article:published_time"\s+content="(\d{4}-\d{2}-\d{2})', p) or re.search(r'datetime="(\d{4}-\d{2}-\d{2})', p)
@@ -189,13 +227,16 @@ def leer_ipt(prev):
                     x["chmp"] = m.group(1)
                 body = p[p.find("<article"):] if "<article" in p else p
                 body = body[:body.find("</article>")] if "</article>" in body else body
-                sec = re.split(r"(?i)nuevas indicaciones|extensi[oó]n(?:es)? de indicaci[oó]n", body, maxsplit=1)
-                li = lambda h: [s for s in (strip(m) for m in re.findall(r"<li[^>]*>(.*?)</li>", h, re.S)) if 12 < len(s) < 600 and "(" in s]
-                x["nuevos"] = li(sec[0])
-                x["extensiones"] = li(sec[1]) if len(sec) > 1 else []
+                x["nuevos"], x["extensiones"] = ipt_items(body)
                 print("  IPT", x.get("chmp"), len(x["nuevos"]), "nuevos,", len(x["extensiones"]), "extensiones")
+                if not x["nuevos"] and not x["extensiones"]:
+                    print("  bloques del anuncio (para revisar el formato):")
+                    for m in list(re.finditer(r"<(p|li|h[2-6])\b[^>]*>(.*?)</\1>", body, re.S | re.I))[:40]:
+                        print("   ", m.group(1), strip(m.group(2))[:140])
             except Exception as e:  # noqa: BLE001
                 print("  IPT sin detalle:", u, e)
+            if not x.get("nuevos") and not x.get("extensiones") and u in old and (old[u].get("nuevos") or old[u].get("extensiones")):
+                x = old[u]
             out.append(x)
         if len(out) >= 8:
             break
