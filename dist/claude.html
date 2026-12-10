@@ -1217,8 +1217,11 @@ function regPayload(sub){const y=YO||{},A=AREAS||[],x=y.av||{};
     consulta:PERF[PERFIL||'general'].n,x:{cartera:x.cartera!==false,plazos:x.plazos!==false,acceso:x.acceso!==false},sub:sub||undefined,dispositivo:(navigator.userAgent||'').slice(0,150)}}
 function regSend(sub){if(!yoReg())return;let old=null;try{old=JSON.parse(localStorage.getItem('pd-reg-pend')||'null')}catch(_){}
   const p=regPayload(sub||(old&&old.sub));try{localStorage.setItem('pd-reg-pend',JSON.stringify(p))}catch(_){}regFlush()}
-function regFlush(){if(!REG||!REG.url||!CFG.archivo)return;let p=null;try{p=JSON.parse(localStorage.getItem('pd-reg-pend')||'null')}catch(_){}if(!p)return;
-  fetch(REG.url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(p)}).then(()=>{try{localStorage.removeItem('pd-reg-pend')}catch(_){}}).catch(()=>{})}
+/* el envío es opaco (no-cors): se repite si cambia el registro o cada 24 h, para que llegue aunque falle una vez */
+function regFlush(){if(!REG||!REG.url||!CFG.archivo)return;let p=null,last={};try{p=JSON.parse(localStorage.getItem('pd-reg-pend')||'null');last=JSON.parse(localStorage.getItem('pd-reg-sent')||'{}')}catch(_){}
+  if(!p&&yoReg())p=regPayload();if(!p)return;const body=JSON.stringify(p),h=body.length+':'+[...body].reduce((a,c)=>(a*31+c.charCodeAt(0))|0,0);
+  if(last.h===h&&Date.now()-(last.t||0)<864e5)return;
+  fetch(REG.url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body}).then(()=>{try{localStorage.setItem('pd-reg-sent',JSON.stringify({h,t:Date.now()}))}catch(_){}}).catch(()=>{})}
 /* al abrir: si el móvil ya tenía avisos, comprueba que la suscripción registrada sigue siendo la misma */
 async function pushCheck(){if(!pushOk()||!yoReg()||Notification.permission!=='granted')return;try{const reg=await navigator.serviceWorker.ready;const s=await reg.pushManager.getSubscription();
   let ep='';try{ep=localStorage.getItem('pd-sub-ep')||''}catch(_){}
