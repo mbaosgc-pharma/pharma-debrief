@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T21:19+00:00",
+ "actualizado": "2026-12-10T09:13+00:00",
  "pharma": [
   {
    "nombre": "Eli Lilly",
@@ -76,23 +76,23 @@
    "logo": "roche",
    "producto": "Oncología y diagnóstico",
    "bolsa": "SIX Swiss",
-   "fecha": "2026-12-09",
-   "apertura": 406.3,
-   "cierre": 406.4,
-   "prev": 407.3,
+   "fecha": "2026-12-10",
+   "apertura": 401.1,
+   "cierre": 395.2,
+   "prev": 406.4,
    "moneda": "CHF",
-   "estado": "cerrado",
+   "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "max": 410.0,
-   "min": 406.1,
+   "max": 402.4,
+   "min": 394.2,
    "serie": [
-    410.0,
     409.5,
     406.5,
     407.3,
-    406.4
+    406.4,
+    395.2
    ],
-   "var": -0.22
+   "var": -2.76
   },
   {
    "nombre": "Merck & Co.",
@@ -129,7 +129,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 189.93,
+   "max": 189.94,
    "min": 187.28,
    "serie": [
     186.27,
@@ -152,7 +152,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 157.04,
+   "max": 157.05,
    "min": 155.47,
    "serie": [
     154.13,
@@ -175,8 +175,8 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 41.63,
-   "min": 40.92,
+   "max": 41.64,
+   "min": 40.93,
    "serie": [
     41.58,
     41.23,
@@ -309,7 +309,7 @@
    "logo": "regeneron",
    "producto": "Dupixent, oncología",
    "fecha": "2026-12-09",
-   "apertura": 1055.0,
+   "apertura": 1054.16,
    "cierre": 1052.01,
    "prev": 1060.48,
    "moneda": "USD",
@@ -339,7 +339,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 1204.99,
-   "min": 1171.13,
+   "min": 1170.33,
    "serie": [
     1195.23,
     1187.72,
@@ -355,7 +355,7 @@
    "logo": "moderna",
    "producto": "Vacunas de ARNm",
    "fecha": "2026-12-09",
-   "apertura": 258.71,
+   "apertura": 258.45,
    "cierre": 250.36,
    "prev": 256.68,
    "moneda": "USD",
@@ -384,7 +384,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 451.78,
+   "max": 451.9,
    "min": 439.07,
    "serie": [
     438.91,
@@ -430,7 +430,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 182.66,
+   "max": 182.67,
    "min": 177.89,
    "serie": [
     176.94,
@@ -453,7 +453,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 119.07,
+   "max": 119.13,
    "min": 114.98,
    "serie": [
     117.36,
@@ -551,8 +551,8 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 11.09,
-   "min": 10.44,
+   "max": 11.1,
+   "min": 10.42,
    "serie": [
     11.52,
     11.11,
@@ -695,7 +695,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 9.77,
+   "max": 9.84,
    "min": 9.1,
    "serie": [
     10.38,
