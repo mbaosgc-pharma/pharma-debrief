@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-11",
  "etiqueta": "Viernes 11 de diciembre de 2026",
- "tipo": "Edición diaria y semanal",
- "actualizado": "06:30",
+ "tipo": "Edición diaria y semanal · actualizada a las 09:52",
+ "actualizado": "09:52",
  "resumen": [
   {
    "t": "La Comisión Europea aprueba Yuviwel (navepegritida) de Ascendis, primer tratamiento semanal para la acondroplasia infantil en la UE, con lanzamiento en Alemania a principios de 2027",
@@ -10,13 +10,13 @@
    "alerta": false
   },
   {
-   "t": "Kisqali eleva al 91,9 % la supervivencia a seis años en cáncer de mama precoz (NATALEE); hoy, Lilly presenta la supervivencia final de EMBER-3 en el SABCS",
+   "t": "Inluriyo de Lilly alarga 11 meses la supervivencia en cáncer de mama ESR1 mutado (EMBER-3) sin alcanzar el umbral estadístico; Kisqali llega al 91,9 % a seis años (NATALEE)",
    "url": "https://www.fiercepharma.com/pharma/novartis-kisqali-deepens-early-breast-cancer-survival-benefit-reinforcing-10b-peak-ambition",
    "alerta": false
   },
   {
-   "t": "Wall Street sufre su peor día en semanas (Dow −1.587 puntos) y Asia se hunde el viernes; el panel farma cierra en rojo salvo AbbVie",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
+   "t": "Wall Street sufre su peor día en semanas (Dow −1.587 puntos), Asia se hunde y el IBEX abre con un −1,6 %, por debajo de 19.000 puntos",
+   "url": "https://www.infobae.com/america/agencias/2026/12/11/el-ibex-35-cae-un-16-en-la-apertura-y-pierde-los-19000-puntos-con-el-petroleo-bajando-mas-de-un-4/",
    "alerta": true
   },
   {
@@ -503,7 +503,7 @@
    "fecha": "2026-12-11",
    "t": "Lilly presenta la supervivencia global final de Inluriyo (EMBER-3) en el SABCS (16:15 h en Madrid)",
    "ambito": "internacional",
-   "url": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX"
+   "url": "https://www.medicaldaily.com/imlunestrant-ember-3-survival-esr1-breast-cancer-482266"
   },
   {
    "fecha": "2026-12-11",
@@ -1247,6 +1247,33 @@
   "resultados": [
    {
     "area": "Oncología",
+    "titulo": "Inluriyo (imlunestrant) de Lilly alarga 11 meses la supervivencia en cáncer de mama avanzado ESR1 mutado, pero sin alcanzar el umbral estadístico",
+    "fase": "Fase 3",
+    "medio": "Medical Daily",
+    "fecha": "2026-12-10",
+    "areas": [
+     "oncologia"
+    ],
+    "url": "https://www.medicaldaily.com/imlunestrant-ember-3-survival-esr1-breast-cancer-482266",
+    "puntos": [
+     "EMBER-3, análisis final: imlunestrant oral frente a fulvestrant o exemestano en cáncer de mama avanzado RE+/HER2– con mutación ESR1 (256 pacientes)",
+     "Mediana de supervivencia global de 34,4 frente a 23,2 meses (HR 0,65; p = 0,009), sin superar el umbral preespecificado",
+     "Supervivencia a tres años del 47,8 % frente al 30,6 %; efectos adversos de grado ≥3 del 20 % frente al 23 %",
+     "Se presenta hoy en el SABCS (sesión GS3-1, 16:15 h en Madrid)"
+    ],
+    "significa": "El beneficio es clínicamente relevante y refuerza a Inluriyo frente a otros SERD orales como Orserdu (elacestrant), aunque no cuenta formalmente como resultado positivo de supervivencia.",
+    "alerta": false,
+    "keywords": [
+     "Eli Lilly",
+     "Inluriyo",
+     "Imlunestrant",
+     "Cáncer de mama",
+     "SABCS",
+     "SERD oral"
+    ]
+   },
+   {
+    "area": "Oncología",
     "titulo": "Kisqali amplía su beneficio en cáncer de mama precoz: 91,9 % de supervivencia a seis años en NATALEE",
     "fase": "Fase 3",
     "medio": "Fierce Pharma",
@@ -1424,6 +1451,29 @@
   ]
  },
  "global": [
+  {
+   "titulo": "El IBEX abre con una caída del 1,6 % y pierde los 19.000 puntos; las bolsas europeas ceden hasta un 2 %",
+   "region": "Europa",
+   "impacto": "medio",
+   "categoria": "Mercados",
+   "medio": "Europa Press (vía Infobae)",
+   "fecha": "2026-12-11",
+   "url": "https://www.infobae.com/america/agencias/2026/12/11/el-ibex-35-cae-un-16-en-la-apertura-y-pierde-los-19000-puntos-con-el-petroleo-bajando-mas-de-un-4/",
+   "puntos": [
+    "IBEX −1,58 % en la apertura; Milán −2 %, Fráncfort −1,9 %, París −1,5 % y Londres −1,3 %",
+    "Contagio de la caída de Wall Street (subida de tipos de la Fed y dudas sobre la IA) y del desplome asiático",
+    "El Brent se hunde un 4,2 %, hasta 86,4 dólares; Repsol, Solaria, Indra y CaixaBank, los peores del IBEX"
+   ],
+   "efecto": "La venta generalizada arrastra también a las farmacéuticas europeas, aunque su perfil defensivo suele limitar las caídas frente a banca, energía y tecnología.",
+   "confirmacion": "confirmado",
+   "keywords": [
+    "IBEX 35",
+    "Bolsas europeas",
+    "Mercados",
+    "Fed",
+    "Petróleo"
+   ]
+  },
   {
    "titulo": "Wall Street cierra su peor día en semanas: el Dow cae 1.587 puntos (−3,1 %)",
    "region": "EE. UU.",
@@ -1746,26 +1796,6 @@
    "categoria": "Comercio y aranceles"
   },
   {
-   "titulo": "Marco vigente: arancel del 100 % a los fármacos con patente salvo acuerdos de precio (MFN)",
-   "region": "EE. UU.",
-   "medio": "Axios",
-   "fecha": "2026-04-02",
-   "url": "https://www.axios.com/2026/04/02/trump-drug-prices-tariffs",
-   "puntos": [
-    "EE. UU. aplica un 100 % de arancel a los fármacos con patente importados",
-    "Exentas las compañías con acuerdo de precios MFN y fabricación en EE. UU."
-   ],
-   "efecto": "Más expuestas las compañías que exportan a EE. UU. desde Europa o Asia sin acuerdo.",
-   "keywords": [
-    "Aranceles",
-    "MFN",
-    "Precios",
-    "EE. UU."
-   ],
-   "impacto": "medio",
-   "categoria": "Política de precios"
-  },
-  {
    "titulo": "Precios MFN en Medicare: el modelo GLOBE arrancará el 1 de abril de 2027",
    "region": "EE. UU.",
    "medio": "Sidley",
@@ -1823,6 +1853,33 @@
    "url": "https://www.biospace.com/drug-development/gilead-car-t-verdict-looms-over-ash-as-multiple-myeloma-showdown-shapes-up"
   }
  ],
- "acuerdos": [],
- "fuentes": "Fuentes revisadas: Redacción Médica (listado de últimas noticias y artículos), Diariofarma, Infosalus, Faus Moliner, notas de prensa (GlobeNewswire, PR Newswire, BioSpace), Fierce Pharma, Fierce Biotech y BioPharma Dive (copias del 10 de diciembre), BioSpace, STAT, Reuters, AP, ABC News, Xinhua, Sanofi y EMA (calendarios), Parlamento Europeo y Sanidad (calendario de la CIPM). No accesibles (lectura rechazada por permisos y sin resultados útiles por búsqueda): BOE del día, AEMPS (alertas, retiradas y suministro), FDA (sala de prensa), EMA (noticias), Farmaindustria, Gaceta Médica, El Global, ConSalud, Médicos y Pacientes, Diario Médico y Endpoints. Sin noticias del 11 de diciembre en Fierce ni BioPharma Dive a la hora de cierre. Alertas y retiradas de la AEMPS revisadas vía COF de Madrid: sin novedades desde el 2 de diciembre. Las opiniones del CHMP de diciembre se publicarán hoy."
+ "acuerdos": [
+  {
+   "fecha": "2026-12-11",
+   "tipo": "Licencia",
+   "comprador": "Aerska",
+   "objetivo": "Vect-Horus",
+   "titulo": "Aerska licencia la plataforma VECTrans de Vect-Horus para llevar fármacos de ARN al cerebro",
+   "importe": "No desvelado (pago inicial, hitos y royalties)",
+   "valor_musd": null,
+   "area": "Neurología",
+   "areas": [],
+   "puntos": [
+    "Licencia mundial y exclusiva de VECTrans, que permite a terapias de ARN administradas por vía sistémica cruzar la barrera hematoencefálica",
+    "Para una primera diana del sistema nervioso central, con opción a ampliar a otras",
+    "Vect-Horus (Marsella, spin-off del CNRS y Aix-Marseille) cobrará pago inicial, hitos y royalties; importes no publicados"
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419733/0/en/vect-horus-announces-collaboration-option-and-license-agreement-with-aerska-to-develop-rna-medicines-for-cns-diseases.html",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Vect-Horus",
+    "Aerska",
+    "ARN",
+    "Barrera hematoencefálica",
+    "Neurología"
+   ]
+  }
+ ],
+ "fuentes": "Fuentes revisadas: Redacción Médica (listado de últimas noticias y artículos), Diariofarma, Infosalus, Faus Moliner, notas de prensa (GlobeNewswire, PR Newswire, BioSpace), Fierce Pharma, Fierce Biotech y BioPharma Dive (copias del 10 de diciembre), BioSpace, STAT, Reuters, AP, ABC News, Xinhua, Sanofi y EMA (calendarios), Parlamento Europeo y Sanidad (calendario de la CIPM). No accesibles (lectura rechazada por permisos y sin resultados útiles por búsqueda): BOE del día, AEMPS (alertas, retiradas y suministro), FDA (sala de prensa), EMA (noticias), Farmaindustria, Gaceta Médica, El Global, ConSalud, Médicos y Pacientes, Diario Médico y Endpoints. Sin noticias del 11 de diciembre en Fierce ni BioPharma Dive a la hora de cierre. Alertas y retiradas de la AEMPS revisadas vía COF de Madrid: sin novedades desde el 2 de diciembre. Las opiniones del CHMP de diciembre se publicarán hoy. Actualización de las 09:52: WebSearch, notas de prensa (GlobeNewswire), Medical Daily y Europa Press; las portadas sectoriales y de agencias (FDA, EMA, AEMPS, BOE) siguen sin poder leerse directamente."
 }

@@ -271,6 +271,32 @@
    "url": "https://www.globenewswire.com/news-release/2026/12/10/3418981/0/en/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html",
    "confirmacion": "confirmado",
    "alerta": false
+  },
+  {
+   "fecha": "2026-12-11",
+   "tipo": "Licencia",
+   "comprador": "Aerska",
+   "objetivo": "Vect-Horus",
+   "titulo": "Aerska licencia la plataforma VECTrans de Vect-Horus para llevar fármacos de ARN al cerebro",
+   "importe": "No desvelado (pago inicial, hitos y royalties)",
+   "valor_musd": null,
+   "area": "Neurología",
+   "areas": [],
+   "puntos": [
+    "Licencia mundial y exclusiva de VECTrans, que permite a terapias de ARN administradas por vía sistémica cruzar la barrera hematoencefálica",
+    "Para una primera diana del sistema nervioso central, con opción a ampliar a otras",
+    "Vect-Horus (Marsella, spin-off del CNRS y Aix-Marseille) cobrará pago inicial, hitos y royalties; importes no publicados"
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419733/0/en/vect-horus-announces-collaboration-option-and-license-agreement-with-aerska-to-develop-rna-medicines-for-cns-diseases.html",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Vect-Horus",
+    "Aerska",
+    "ARN",
+    "Barrera hematoencefálica",
+    "Neurología"
+   ]
   }
  ]
 }
