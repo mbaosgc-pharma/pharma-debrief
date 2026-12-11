@@ -341,6 +341,12 @@
   "r": 2.96,
   "dark": "servier-d.png"
  },
+ "pierrefabre": {
+  "tipo": "compania",
+  "nombre": "Pierre Fabre",
+  "fuente": "https://www.pierre-fabre.com/themes/custom/pf_corporate/favicon.svg",
+  "file": "pierrefabre.svg"
+ },
  "teva": {
   "tipo": "compania",
   "nombre": "Teva Pharmaceuticals",
@@ -395,6 +401,15 @@
   "r": 3.09,
   "dark": "almirall-d.png"
  },
+ "rovi": {
+  "tipo": "compania",
+  "nombre": "Rovi (company)",
+  "archivo": "Rovi logo.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Rovi_logo.svg",
+  "file": "rovi.png",
+  "r": 1.0,
+  "dark": "rovi-d.png"
+ },
  "pharmamar": {
   "tipo": "compania",
   "nombre": "PharmaMar",
@@ -403,6 +418,15 @@
   "file": "pharmamar.png",
   "r": 1.52,
   "dark": "pharmamar-d.png"
+ },
+ "faes": {
+  "tipo": "compania",
+  "nombre": "Faes Farma",
+  "archivo": "Faes Farma Logo.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Faes_Farma_Logo.svg",
+  "file": "faes.png",
+  "r": 4.17,
+  "dark": "faes-d.png"
  },
  "esteve": {
   "tipo": "compania",
@@ -421,6 +445,15 @@
   "file": "chiesi.png",
   "r": 3.82,
   "dark": "chiesi-d.png"
+ },
+ "recordati": {
+  "tipo": "compania",
+  "nombre": "Recordati",
+  "archivo": "Recordati logo.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Recordati_logo.png",
+  "file": "recordati.png",
+  "r": 4.27,
+  "dark": "recordati-d.png"
  },
  "sobi": {
   "tipo": "compania",
@@ -620,6 +653,31 @@
   "r": 3.79,
   "dark": "exelixis-d.png"
  },
+ "ascendis": {
+  "tipo": "compania",
+  "nombre": "Ascendis Pharma",
+  "fuente": "https://ascendispharma.com/wp-content/themes/ascendis/assets/images/Logo/apple-touch-icon.png",
+  "file": "ascendis.png",
+  "r": 1.05,
+  "dark": "ascendis-d.png"
+ },
+ "madrigal": {
+  "tipo": "compania",
+  "nombre": "Madrigal Pharmaceuticals",
+  "archivo": "MADRIGAL LOGO.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:MADRIGAL_LOGO.png",
+  "file": "madrigal.png",
+  "r": 3.35,
+  "dark": "madrigal-d.png"
+ },
+ "insmed": {
+  "tipo": "compania",
+  "nombre": "Insmed",
+  "fuente": "https://insmed.com/wp-content/uploads/2025/05/cropped-Favicon-192x192.png",
+  "file": "insmed.png",
+  "r": 2.04,
+  "dark": "insmed-d.png"
+ },
  "ultragenyx": {
   "tipo": "compania",
   "nombre": "Ultragenyx",
@@ -628,6 +686,20 @@
   "file": "ultragenyx.png",
   "r": 2.66,
   "dark": "ultragenyx-d.png"
+ },
+ "sarepta": {
+  "tipo": "compania",
+  "nombre": "Sarepta Therapeutics",
+  "fuente": "https://www.sarepta.com/apple-touch-icon.png",
+  "file": "sarepta.png",
+  "r": 1.0,
+  "dark": "sarepta-d.png"
+ },
+ "bridgebio": {
+  "tipo": "compania",
+  "nombre": "BridgeBio Pharma",
+  "fuente": "https://www.bridgebio.com/favicon.svg",
+  "file": "bridgebio.svg"
  },
  "intellia": {
   "tipo": "compania",
@@ -673,6 +745,24 @@
   "file": "arrowhead.png",
   "r": 4.59,
   "dark": "arrowhead-d.png"
+ },
+ "viking": {
+  "tipo": "compania",
+  "nombre": "Viking Therapeutics",
+  "archivo": "Viking-freight-logo-svg-vector.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Viking-freight-logo-svg-vector.svg",
+  "file": "viking.png",
+  "r": 1.57,
+  "dark": "viking-d.png"
+ },
+ "zealand": {
+  "tipo": "compania",
+  "nombre": "Zealand Pharma",
+  "archivo": "Zealand Pharma logo.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Zealand_Pharma_logo.svg",
+  "file": "zealand.png",
+  "r": 2.78,
+  "dark": "zealand-d.png"
  },
  "galderma": {
   "tipo": "compania",
@@ -736,6 +826,15 @@
   "file": "krka.png",
   "r": 3.31,
   "dark": "krka-d.png"
+ },
+ "gedeon": {
+  "tipo": "compania",
+  "nombre": "Gedeon Richter",
+  "archivo": "Gedeon Richter Logo.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Gedeon_Richter_Logo.svg",
+  "file": "gedeon.png",
+  "r": 2.79,
+  "dark": "gedeon-d.png"
  },
  "hikma": {
   "tipo": "compania",
@@ -827,6 +926,29 @@
   "r": 2.2,
   "dark": "cytokinetics-d.png"
  },
+ "rani": {
+  "tipo": "compania",
+  "nombre": "Rani Therapeutics",
+  "archivo": "Rani logo-ar.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Rani_logo-ar.png",
+  "file": "rani.png",
+  "r": 1.04,
+  "dark": "rani-d.png"
+ },
+ "nxera": {
+  "tipo": "compania",
+  "nombre": "Nxera Pharma",
+  "fuente": "https://www.nxera.life/assets/favicon.svg",
+  "file": "nxera.svg"
+ },
+ "axsome": {
+  "tipo": "compania",
+  "nombre": "Axsome Therapeutics",
+  "fuente": "https://cdn.prod.website-files.com/6ad8e2b1618b0d1a7a0d1c8a/6aebf868e2d1e8e0ee9875d4_favicon-96.png",
+  "file": "axsome.png",
+  "r": 1.0,
+  "dark": "axsome-d.png"
+ },
  "acadia": {
   "tipo": "compania",
   "nombre": "Acadia Pharmaceuticals",
@@ -835,6 +957,22 @@
   "file": "acadia.png",
   "r": 4.24,
   "dark": "acadia-d.png"
+ },
+ "apellis": {
+  "tipo": "compania",
+  "nombre": "Apellis Pharmaceuticals",
+  "fuente": "https://apellis.com/wp-content/uploads/2022/09/favicon-1.png",
+  "file": "apellis.png",
+  "r": 1.0,
+  "dark": "apellis-d.png"
+ },
+ "legend": {
+  "tipo": "compania",
+  "nombre": "Legend Biotech",
+  "fuente": "https://legendbiotech.com/wp-content/uploads/2024/04/cropped-legend_favicon1-192x192.png",
+  "file": "legend.png",
+  "r": 0.57,
+  "dark": "legend-d.png"
  },
  "akeso": {
   "tipo": "compania",
@@ -853,6 +991,14 @@
   "file": "fosun.png",
   "r": 4.5,
   "dark": "fosun-d.png"
+ },
+ "daewoong": {
+  "tipo": "compania",
+  "nombre": "Daewoong Pharmaceutical",
+  "fuente": "https://www.daewoong.co.kr/icon.png?14f7a6ef82ccb40d",
+  "file": "daewoong.png",
+  "r": 0.96,
+  "dark": "daewoong-d.png"
  },
  "yuhan": {
   "tipo": "compania",
@@ -908,6 +1054,29 @@
   "r": 8.06,
   "dark": "emergent-d.png"
  },
+ "travere": {
+  "tipo": "compania",
+  "nombre": "Travere Therapeutics",
+  "fuente": "https://www.travere.com/safari-pinned-tab.svg",
+  "file": "travere.svg"
+ },
+ "denali": {
+  "tipo": "compania",
+  "nombre": "Denali Therapeutics",
+  "archivo": "Denali Commission logo.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Denali_Commission_logo.png",
+  "file": "denali.png",
+  "r": 1.0,
+  "dark": "denali-d.png"
+ },
+ "revolution": {
+  "tipo": "compania",
+  "nombre": "Revolution Medicines",
+  "fuente": "https://www.revmed.com/wp-content/uploads/2023/10/cropped-favicon-192x192.png",
+  "file": "revolution.png",
+  "r": 0.87,
+  "dark": "revolution-d.png"
+ },
  "nuvalent": {
   "tipo": "compania",
   "nombre": "Nuvalent",
@@ -926,6 +1095,29 @@
   "r": 4.31,
   "dark": "roivant-d.png"
  },
+ "immunovant": {
+  "tipo": "compania",
+  "nombre": "Immunovant",
+  "fuente": "https://d1io3yog0oux5.cloudfront.net/_9fb7daacd27593333349f44970beaa82/immunovant/files/theme/images/favicons/safari-pinned-tab.svg",
+  "file": "immunovant.svg"
+ },
+ "merus": {
+  "tipo": "compania",
+  "nombre": "Merus (company)",
+  "fuente": "https://www.merus.nl/sfsites/c/cms/delivery/media/MCWHBMLYRNJNHMLPE52564TGI3BQ?width=180&height=180",
+  "file": "merus.png",
+  "r": 1.2,
+  "dark": "merus-d.png"
+ },
+ "bicycle": {
+  "tipo": "compania",
+  "nombre": "Bicycle Therapeutics",
+  "archivo": "Logo for American Bicycle Group.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Logo_for_American_Bicycle_Group.png",
+  "file": "bicycle.png",
+  "r": 1.6,
+  "dark": "bicycle-d.png"
+ },
  "abivax": {
   "tipo": "compania",
   "nombre": "Abivax",
@@ -934,6 +1126,24 @@
   "file": "abivax.png",
   "r": 6.67,
   "dark": "abivax-d.png"
+ },
+ "reig": {
+  "tipo": "compania",
+  "nombre": "Reig Jofre",
+  "archivo": "Logo Reig Jofre.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Logo_Reig_Jofre.png",
+  "file": "reig.png",
+  "r": 5.5,
+  "dark": "reig-d.png"
+ },
+ "zambon": {
+  "tipo": "compania",
+  "nombre": "Zambon (company)",
+  "archivo": "zambon logo.jpg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Zambon_logo.jpg",
+  "file": "zambon.png",
+  "r": 2.44,
+  "dark": "zambon-d.png"
  },
  "angelini": {
   "tipo": "compania",
@@ -944,13 +1154,120 @@
   "r": 2.59,
   "dark": "angelini-d.png"
  },
- "keytruda": {
-  "tipo": "producto",
-  "nombre": "Keytruda",
-  "fuente": "https://www.keytruda.com/apple-touch-icon.png",
-  "file": "keytruda.png",
+ "normon": {
+  "tipo": "compania",
+  "nombre": "Laboratorios Normon",
+  "fuente": "https://www.normon.com/storage/2024/11/isotopo.svg",
+  "file": "normon.svg"
+ },
+ "apnimed": {
+  "tipo": "compania",
+  "nombre": "Apnimed",
+  "fuente": "https://apnimed.com/wp-content/themes/apnimed/favicon/android-icon-192x192.png",
+  "file": "apnimed.png",
+  "r": 1.75,
+  "dark": "apnimed-d.png"
+ },
+ "disco": {
+  "tipo": "compania",
+  "nombre": "DISCO Pharmaceuticals",
+  "archivo": "DISCO LOGO OFICIAL.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:DISCO_LOGO_OFICIAL.svg",
+  "file": "disco.png",
+  "r": 3.45,
+  "dark": "disco-d.png"
+ },
+ "dyne": {
+  "tipo": "compania",
+  "nombre": "Dyne Therapeutics",
+  "archivo": "Dyne.ORG black-transparent-logo-icon.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Dyne.ORG_black-transparent-logo-icon.png",
+  "file": "dyne.png",
   "r": 1.0,
-  "dark": "keytruda-d.png"
+  "dark": "dyne-d.png"
+ },
+ "ezag": {
+  "tipo": "compania",
+  "nombre": "Eckert & Ziegler",
+  "fuente": "https://www.ezag.com/wp-content/uploads/2024/10/EZAG_Favicon.png",
+  "file": "ezag.png",
+  "r": 1.0,
+  "dark": "ezag-d.png"
+ },
+ "f2g": {
+  "tipo": "compania",
+  "nombre": "F2G",
+  "fuente": "https://f2g.com/wp-content/uploads/2023/08/cropped-site-icon-192x192.png",
+  "file": "f2g.png",
+  "r": 1.0,
+  "dark": "f2g-d.png"
+ },
+ "gossamer": {
+  "tipo": "compania",
+  "nombre": "Gossamer Bio",
+  "fuente": "https://www.gossamerbio.com/apple-touch-icon.png",
+  "file": "gossamer.png",
+  "r": 1.02,
+  "dark": "gossamer-d.png"
+ },
+ "halia": {
+  "tipo": "compania",
+  "nombre": "Halia Therapeutics",
+  "fuente": "https://cdn.prod.website-files.com/688b451b45ceaa63f2f18f66/688b4854ecd23c049cf68b3f_Webclip.png",
+  "file": "halia.png",
+  "r": 2.55,
+  "dark": "halia-d.png"
+ },
+ "krystal": {
+  "tipo": "compania",
+  "nombre": "Krystal Biotech",
+  "fuente": "https://www.krystalbio.com/wp-content/uploads/fbrfg/safari-pinned-tab.svg",
+  "file": "krystal.svg"
+ },
+ "medison": {
+  "tipo": "compania",
+  "nombre": "Medison Pharma",
+  "fuente": "https://www.medisonpharma.com/wp-content/uploads/2026/07/Medison_Favicon_512-192x192.png",
+  "file": "medison.png",
+  "r": 1.0,
+  "dark": "medison-d.png"
+ },
+ "mineralys": {
+  "tipo": "compania",
+  "nombre": "Mineralys Therapeutics",
+  "fuente": "https://mineralystx.com/wp-content/uploads/2023/02/min-fav-3.svg",
+  "file": "mineralys.svg"
+ },
+ "mirum": {
+  "tipo": "compania",
+  "nombre": "Mirum Pharmaceuticals",
+  "fuente": "https://mirumpharma.com/wp-content/themes/mirum/favicon/apple-touch-icon.png",
+  "file": "mirum.png",
+  "r": 1.0,
+  "dark": "mirum-d.png"
+ },
+ "vecthorus": {
+  "tipo": "compania",
+  "nombre": "Vect-Horus",
+  "fuente": "https://www.vect-horus.com/squelettes/img/apple-icon-114x114.png",
+  "file": "vecthorus.png",
+  "r": 2.24,
+  "dark": "vecthorus-d.png"
+ },
+ "xenon": {
+  "tipo": "compania",
+  "nombre": "Xenon Pharmaceuticals",
+  "archivo": "Xenon Racer Logo New 1.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Xenon_Racer_Logo_New_1.png",
+  "file": "xenon.png",
+  "r": 4.9,
+  "dark": "xenon-d.png"
+ },
+ "uniqure": {
+  "tipo": "compania",
+  "nombre": "UniQure",
+  "fuente": "https://cdn.craft.cloud/fe68e1a2-b284-4f69-ba29-921f065edf17/builds/a343a881-8aae-4f7c-b9f7-1b1c24c25073/artifacts/assets/favicons/safari-pinned-tab.svg",
+  "file": "uniqure.svg"
  },
  "eliquis": {
   "tipo": "producto",
@@ -979,5 +1296,13 @@
   "nombre": "Gardasil",
   "fuente": "https://www.gardasil9.com/wp-content/uploads/sites/2/2023/01/apple-touch-icon.svg",
   "file": "gardasil.svg"
+ },
+ "keytruda": {
+  "tipo": "producto",
+  "nombre": "Keytruda",
+  "fuente": "https://www.keytruda.com/apple-touch-icon.png",
+  "file": "keytruda.png",
+  "r": 1.0,
+  "dark": "keytruda-d.png"
  }
 }
