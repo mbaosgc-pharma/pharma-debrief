@@ -210,7 +210,7 @@ def page(github):
     out = out.replace("/*ENSAYOS_ES*/null", js(_load("ensayos_es.json", {"titulos": {}}).get("titulos", {})))
     out = out.replace('/*CONFIG*/{"archivo":false}', js({"archivo": github, "base": "" if github else "https://mbaosgc-pharma.github.io/pharma-debrief/"}))
     li = root / "icons" / "logos" / "index.json"
-    logos = {k: {"file": v["file"], **({"dark": v["dark"]} if v.get("dark") else {}), **({"r": v["r"]} if v.get("r") else {})} for k, v in json.loads(li.read_text(encoding="utf-8")).items()} if li.exists() else {}
+    logos = {k: {"file": v["file"], **({"dark": v["dark"]} if v.get("dark") else {}), **({"r": v["r"]} if v.get("r") else {}), **({"tipo": v["tipo"]} if v.get("tipo") else {}), **({"nombre": v["nombre"]} if v.get("nombre") else {})} for k, v in json.loads(li.read_text(encoding="utf-8")).items()} if li.exists() else {}
     out = out.replace("/*LOGOS*/null", js(logos))
     enf = root / "data" / "enfermedades.json"
     out = out.replace("/*ENFERMEDADES*/null", js(json.loads(enf.read_text(encoding="utf-8"))) if enf.exists() else "null")
