@@ -52,6 +52,15 @@ def boe_items(node, ctx, out):
             boe_items(v, ctx, out)
 
 
+def interesa(x):
+    if re.search(r"extrav[ií]o|Facultad de|Universidad de", x["titulo"]):
+        return False  # anuncios de títulos extraviados y planes de estudios
+    if RX_MED.search(x["titulo"]):
+        return True
+    # del Ministerio de Sanidad, todo salvo nombramientos y oposiciones
+    return "SANIDAD" in x["departamento"].upper() and not x["seccion"].startswith("II.")
+
+
 def boe():
     path = root / "data" / "boe.json"
     old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"dias": []}
@@ -68,19 +77,14 @@ def boe():
         j = json.loads(body)
         todos = []
         boe_items(j.get("data", j), {}, todos)
-        def interesa(x):
-            if re.search(r"extrav[ií]o|Facultad de|Universidad de", x["titulo"]):
-                return False  # anuncios de títulos extraviados y planes de estudios
-            if RX_MED.search(x["titulo"]):
-                return True
-            # del Ministerio de Sanidad, todo salvo nombramientos y oposiciones
-            return "SANIDAD" in x["departamento"].upper() and not x["seccion"].startswith("II.")
         sel = [x for x in todos if interesa(x)]
         dias[f.isoformat()] = {"fecha": f.isoformat(), "total": len(todos), "items": sel}
         leidos += 1
         print(f"BOE {f}: {len(todos)} disposiciones, {len(sel)} de sanidad o medicamentos")
     if not leidos:
         raise RuntimeError("BOE: no se ha podido leer ningún sumario de la última semana")
+    for d in dias.values():  # la regla de selección puede cambiar: se aplica también a lo ya guardado
+        d["items"] = [x for x in d.get("items", []) if interesa(x)]
     keep = sorted(dias.values(), key=lambda d: d["fecha"], reverse=True)[:14]
     path.write_text(json.dumps({"actualizado": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
                                 "fuente": "BOE · API de datos abiertos (sumario)", "dias": keep}, ensure_ascii=False, indent=1), encoding="utf-8")
