@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-11",
  "etiqueta": "Viernes 11 de diciembre de 2026",
- "tipo": "Edición diaria y semanal · actualizada a las 17:53",
- "actualizado": "17:53",
+ "tipo": "Edición diaria y semanal · actualizada al cierre",
+ "actualizado": "22:21",
  "resumen": [
   {
    "t": "El CHMP recomienda diez nuevos medicamentos, entre ellos la vacuna de ARNm contra la gripe de Moderna, la PCSK9 oral de MSD y el primer tratamiento para la FOP; rechaza pimicotinib de Merck KGaA",
@@ -20,14 +20,14 @@
    "alerta": true
   },
   {
-   "t": "EE. UU., a horas del cierre del Gobierno: el Senado vota hoy la prórroga hasta el 19 de marzo aprobada por la Cámara",
-   "url": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147",
+   "t": "EE. UU. evita el cierre: el Senado supera la votación procedimental de la prórroga hasta el 19 de marzo; la EMA elegirá director el 16 de diciembre, con Lamas en liza",
+   "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/",
    "alerta": false
   },
   {
-   "t": "Novartis atribuye las muertes con su CAR-T autoinmune a interacciones con inmunosupresores y Sanofi revisará sus centros de I+D en el mundo",
-   "url": "https://www.statnews.com/pharmalot/2026/12/10/sanofi-cutting-research-programs-novartis-car-t-controversy/",
-   "alerta": false
+   "t": "La FDA aprueba Foundayo (orforglipron) de Lilly en diabetes tipo 2: el GLP-1 oral supera a semaglutida oral en HbA1c (ACHIEVE-3)",
+   "url": "https://www.pharmacytimes.com/view/fda-approves-orforglipron-for-type-2-diabetes",
+   "alerta": true
   }
  ],
  "semana": [
@@ -80,6 +80,87 @@
   }
  ],
  "actualidad": [
+  {
+   "id": "c1",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [],
+   "titulo": "La EMA pone fecha a la elección de su nuevo director ejecutivo, con María Jesús Lamas entre los candidatos",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-11",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261211/la-ema-pone-fecha-la-eleccion-de-su-nuevo-presidente-con-maria-jesus-lamas-en-carrera/368204_0.html",
+   "puntos": [
+    "La Junta de la EMA se reúne en sesión extraordinaria el 16 de diciembre para nominar al candidato",
+    "Emer Cooke deja la dirección ejecutiva el 30 de abril de 2027",
+    "María Jesús Lamas, directora de la AEMPS, se postuló en marzo",
+    "El elegido comparecerá ante el Parlamento Europeo y tendrá un periodo de prueba de nueve meses"
+   ],
+   "porque": "Una española al frente de la EMA reforzaría el peso de la AEMPS en la aplicación de la nueva legislación farmacéutica europea.",
+   "alerta": false,
+   "cierre": true,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "EMA",
+    "AEMPS",
+    "María Jesús Lamas",
+    "Emer Cooke",
+    "Agencias reguladoras"
+   ]
+  },
+  {
+   "id": "c2",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [],
+   "titulo": "La AEMPS da luz verde a 93 nuevos medicamentos, casi el 90 % genéricos",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-11",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261211/la-aemps-da-luz-verde-nuevos-medicamentos-el-de-ellos-genericos/368189_0.html",
+   "puntos": [
+    "Informe favorable del Comité de Medicamentos de Uso Humano en su última reunión del año",
+    "74 genéricos con denominación oficial, 9 genéricos con marca y 10 otros medicamentos",
+    "La AEMPS advierte de que el listado no es definitivo ni vinculante",
+    "Próxima reunión del comité: 19 de enero de 2027"
+   ],
+   "alerta": false,
+   "cierre": true,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "AEMPS",
+    "Genéricos",
+    "Autorización de medicamentos",
+    "CMH"
+   ]
+  },
+  {
+   "id": "c3",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [
+    "obesidad"
+   ],
+   "titulo": "Los NIH estudiarán Ozempic como tratamiento de la covid persistente",
+   "medio": "STAT",
+   "fecha": "2026-12-11",
+   "url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/",
+   "puntos": [
+    "Los Institutos Nacionales de Salud de EE. UU. probarán semaglutida contra la inflamación de la covid persistente",
+    "Amplía el abanico de indicaciones exploradas para los GLP-1 de Novo Nordisk más allá de diabetes y obesidad"
+   ],
+   "alerta": false,
+   "cierre": true,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Novo Nordisk",
+    "Ozempic",
+    "Semaglutida",
+    "NIH",
+    "Covid persistente"
+   ]
+  },
   {
    "id": "u19",
    "ambito": "internacional",
@@ -961,6 +1042,12 @@
    "url": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-14122026-20122026/"
   },
   {
+   "fecha": "2026-12-16",
+   "t": "Junta extraordinaria de la EMA para nominar a su nuevo director ejecutivo (María Jesús Lamas, candidata)",
+   "ambito": "europeo",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261211/la-ema-pone-fecha-la-eleccion-de-su-nuevo-presidente-con-maria-jesus-lamas-en-carrera/368204_0.html"
+  },
+  {
    "fecha": "2026-12-17",
    "t": "Decisión de tipos del BCE (14:15 h) y del Banco de Inglaterra",
    "ambito": "europeo",
@@ -1025,6 +1112,12 @@
    "t": "Cierra la convocatoria de datos de la Comisión sobre el Reglamento ETS",
    "ambito": "europeo",
    "url": "https://diariofarma.com/2026/12/08/bruselas-evalua-el-reglamento-de-ets-y-sopesa-cobrar-tasas-a-la-industria-por-consultas"
+  },
+  {
+   "fecha": "2027-01-19",
+   "t": "Próxima reunión del Comité de Medicamentos de Uso Humano de la AEMPS",
+   "ambito": "estatal",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261211/la-aemps-da-luz-verde-nuevos-medicamentos-el-de-ellos-genericos/368189_0.html"
   },
   {
    "fecha": "2027-01-23",
@@ -1099,6 +1192,39 @@
   }
  ],
  "aprobaciones": [
+  {
+   "titulo": "La FDA aprueba Foundayo (orforglipron), el GLP-1 oral de Lilly, en diabetes tipo 2",
+   "medio": "Pharmacy Times",
+   "fecha": "2026-12-11",
+   "tema": "regulacion",
+   "areas": [
+    "obesidad"
+   ],
+   "url": "https://www.pharmacytimes.com/view/fda-approves-orforglipron-for-type-2-diabetes",
+   "puntos": [
+    "Control glucémico en adultos con diabetes tipo 2; ya estaba aprobado en obesidad desde el 1 de abril de 2026",
+    "ACHIEVE-3: HbA1c −1,71 % y −1,91 % frente a −1,23 % y −1,47 % con semaglutida oral 7 y 14 mg",
+    "Más efectos gastrointestinales (58–59 % frente a 37–45 %) y nueva advertencia de NAION",
+    "Según la compañía, dos de los tres grandes gestores de farmacia (PBM) lo cubrirán en diabetes"
+   ],
+   "alerta": false,
+   "cierre": true,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Eli Lilly",
+    "Foundayo",
+    "Orforglipron",
+    "FDA",
+    "Diabetes tipo 2",
+    "GLP-1 oral"
+   ],
+   "enlaces": [
+    {
+     "t": "FinScans",
+     "url": "https://finscans.com/news/2026/12/11/fda-approves-eli-lillys-foundayo-for-type-2-diabetes"
+    }
+   ]
+  },
   {
    "titulo": "La FDA amplía tres meses la revisión de relacorilant de Corcept en síndrome de Cushing: nueva fecha PDUFA el 17 de marzo de 2027",
    "medio": "Reuters (vía KFGO)",
@@ -1249,10 +1375,10 @@
   }
  ],
  "mercados": {
-  "resumen": "Jueves 10, cierre: el panel cae en bloque con el peor día de Wall Street en semanas (Dow −3,1 %). Mejor: AbbVie (+0,5 %), único valor en positivo. Peor: Moderna (−4,7 %), seguida de argenx (−3,9 %) y J&J (−3,5 %). Ningún movimiento supera el ±5 %. Asia cae con fuerza el viernes y los futuros apuntan a otra apertura bajista.",
-  "sesion_us": "2026-12-10",
-  "sesion_eu": "2026-12-10",
-  "nota": "Cotizaciones de cierre del 10 de diciembre (Yahoo Finance). La app las actualiza durante la sesión.",
+  "resumen": "Viernes 11, cierre: sesión de calma tras el desplome del jueves, con el panel mixto y movimientos inferiores al 2 %. Mejor: BeOne (+1,4 %), seguida de Sanofi (+1,2 %). Peor: Gilead (−1,9 %), seguida de Moderna (−1,5 %) y Alnylam (−1,5 %). Lilly sube un 0,3 % el día de la aprobación de Foundayo en diabetes tipo 2. Ningún movimiento supera el ±5 %.",
+  "sesion_us": "2026-12-11",
+  "sesion_eu": "2026-12-11",
+  "nota": "Cotizaciones de cierre del 11 de diciembre (Yahoo Finance). La app las actualiza durante la sesión.",
   "pharma": [
    {
     "nombre": "Eli Lilly",
@@ -1261,10 +1387,10 @@
     "producto": "Obesidad y diabetes",
     "fecha": "2026-12-11",
     "apertura": 1368.0,
-    "cierre": 1384.91,
+    "cierre": 1374.24,
     "prev": 1369.98,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 1389.33,
     "min": 1361.0,
@@ -1273,9 +1399,9 @@
      1424.1,
      1407.69,
      1369.98,
-     1384.91
+     1374.24
     ],
-    "var": 1.09
+    "var": 0.31
    },
    {
     "nombre": "Johnson & Johnson",
@@ -1284,21 +1410,21 @@
     "producto": "Oncología e inmunología",
     "fecha": "2026-12-11",
     "apertura": 257.58,
-    "cierre": 261.46,
+    "cierre": 258.51,
     "prev": 257.19,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 261.5,
+    "max": 261.89,
     "min": 257.04,
     "serie": [
      267.91,
      267.84,
      266.58,
      257.19,
-     261.46
+     258.51
     ],
-    "var": 1.66
+    "var": 0.51
    },
    {
     "nombre": "AbbVie",
@@ -1307,21 +1433,21 @@
     "producto": "Skyrizi, Rinvoq",
     "fecha": "2026-12-11",
     "apertura": 292.98,
-    "cierre": 293.67,
+    "cierre": 290.77,
     "prev": 293.04,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 295.11,
-    "min": 292.0,
+    "min": 290.46,
     "serie": [
      289.37,
      290.91,
      291.54,
      293.04,
-     293.67
+     290.77
     ],
-    "var": 0.21
+    "var": -0.77
    },
    {
     "nombre": "Roche",
@@ -1331,7 +1457,7 @@
     "bolsa": "SIX Swiss",
     "fecha": "2026-12-11",
     "apertura": 392.0,
-    "cierre": 392.8,
+    "cierre": 393.0,
     "prev": 394.5,
     "moneda": "CHF",
     "estado": "cerrado",
@@ -1343,9 +1469,9 @@
      407.3,
      406.4,
      394.5,
-     392.8
+     393.0
     ],
-    "var": -0.43
+    "var": -0.38
    },
    {
     "nombre": "Merck & Co.",
@@ -1354,21 +1480,21 @@
     "producto": "Keytruda",
     "fecha": "2026-12-11",
     "apertura": 140.0,
-    "cierre": 140.66,
+    "cierre": 139.23,
     "prev": 139.48,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 140.76,
-    "min": 139.15,
+    "max": 140.77,
+    "min": 139.02,
     "serie": [
      143.05,
      143.85,
      141.91,
      139.48,
-     140.66
+     139.23
     ],
-    "var": 0.85
+    "var": -0.18
    },
    {
     "nombre": "AstraZeneca",
@@ -1377,21 +1503,21 @@
     "producto": "Oncología, ADC",
     "fecha": "2026-12-11",
     "apertura": 184.34,
-    "cierre": 185.99,
+    "cierre": 184.87,
     "prev": 183.92,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 186.12,
+    "max": 186.34,
     "min": 183.86,
     "serie": [
      189.3,
      188.16,
      188.46,
      183.92,
-     185.99
+     184.87
     ],
-    "var": 1.13
+    "var": 0.52
    },
    {
     "nombre": "Novartis",
@@ -1400,21 +1526,21 @@
     "producto": "Radioligandos",
     "fecha": "2026-12-11",
     "apertura": 152.67,
-    "cierre": 152.69,
+    "cierre": 151.75,
     "prev": 152.09,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 152.85,
-    "min": 151.89,
+    "min": 151.59,
     "serie": [
      157.03,
      156.25,
      156.54,
      152.09,
-     152.7
+     151.75
     ],
-    "var": 0.39
+    "var": -0.22
    },
    {
     "nombre": "Novo Nordisk",
@@ -1423,21 +1549,21 @@
     "producto": "Semaglutida, CagriSema",
     "fecha": "2026-12-11",
     "apertura": 41.21,
-    "cierre": 41.3,
+    "cierre": 40.68,
     "prev": 40.57,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 41.48,
-    "min": 40.87,
+    "min": 40.68,
     "serie": [
      40.91,
      40.74,
      41.51,
      40.57,
-     41.3
+     40.68
     ],
-    "var": 1.8
+    "var": 0.27
    },
    {
     "nombre": "Pfizer",
@@ -1446,21 +1572,21 @@
     "producto": "Oncología, vacunas",
     "fecha": "2026-12-11",
     "apertura": 28.04,
-    "cierre": 28.21,
+    "cierre": 27.82,
     "prev": 28.05,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 28.22,
-    "min": 27.92,
+    "min": 27.81,
     "serie": [
      28.92,
      28.73,
      28.37,
      28.05,
-     28.21
+     27.82
     ],
-    "var": 0.57
+    "var": -0.82
    },
    {
     "nombre": "Sanofi",
@@ -1469,10 +1595,10 @@
     "producto": "Dupixent",
     "fecha": "2026-12-11",
     "apertura": 52.56,
-    "cierre": 53.09,
+    "cierre": 52.83,
     "prev": 52.22,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 53.1,
     "min": 52.39,
@@ -1481,9 +1607,9 @@
      53.72,
      53.97,
      52.22,
-     53.08
+     52.83
     ],
-    "var": 1.67
+    "var": 1.17
    }
   ],
   "biotech": [
@@ -1494,10 +1620,10 @@
     "producto": "MariTide (obesidad)",
     "fecha": "2026-12-11",
     "apertura": 471.63,
-    "cierre": 478.29,
+    "cierre": 472.32,
     "prev": 471.67,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 478.86,
     "min": 470.89,
@@ -1506,9 +1632,9 @@
      481.12,
      481.92,
      471.67,
-     478.29
+     472.32
     ],
-    "var": 1.4
+    "var": 0.14
    },
    {
     "nombre": "Gilead",
@@ -1517,21 +1643,21 @@
     "producto": "Lenacapavir, anito-cel",
     "fecha": "2026-12-11",
     "apertura": 168.73,
-    "cierre": 170.11,
+    "cierre": 166.23,
     "prev": 169.39,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 170.29,
-    "min": 168.39,
+    "min": 166.09,
     "serie": [
      173.35,
      171.72,
      171.57,
      169.39,
-     170.11
+     166.23
     ],
-    "var": 0.43
+    "var": -1.87
    },
    {
     "nombre": "Vertex",
@@ -1540,21 +1666,21 @@
     "producto": "Dolor no opioide, renal",
     "fecha": "2026-12-11",
     "apertura": 527.4,
-    "cierre": 530.63,
+    "cierre": 521.38,
     "prev": 524.58,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 532.72,
-    "min": 523.37,
+    "min": 521.24,
     "serie": [
      546.05,
      540.0,
      541.07,
      524.58,
-     530.63
+     521.38
     ],
-    "var": 1.15
+    "var": -0.61
    },
    {
     "nombre": "Regeneron",
@@ -1563,10 +1689,10 @@
     "producto": "Dupixent, oncología",
     "fecha": "2026-12-11",
     "apertura": 1031.74,
-    "cierre": 1052.14,
+    "cierre": 1041.1,
     "prev": 1035.6,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 1056.22,
     "min": 1031.74,
@@ -1575,9 +1701,9 @@
      1060.48,
      1052.01,
      1035.6,
-     1052.15
+     1041.1
     ],
-    "var": 1.6
+    "var": 0.53
    },
    {
     "nombre": "argenx",
@@ -1586,21 +1712,21 @@
     "producto": "Vyvgart (FcRn)",
     "fecha": "2026-12-11",
     "apertura": 1146.94,
-    "cierre": 1164.01,
+    "cierre": 1143.43,
     "prev": 1145.47,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 1171.12,
-    "min": 1145.74,
+    "min": 1140.73,
     "serie": [
      1194.96,
      1186.07,
      1191.43,
      1145.47,
-     1164.01
+     1143.43
     ],
-    "var": 1.62
+    "var": -0.18
    },
    {
     "nombre": "Moderna",
@@ -1609,21 +1735,21 @@
     "producto": "Vacunas de ARNm",
     "fecha": "2026-12-11",
     "apertura": 239.89,
-    "cierre": 244.5,
+    "cierre": 235.11,
     "prev": 238.7,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 244.5,
-    "min": 234.31,
+    "max": 245.2,
+    "min": 233.06,
     "serie": [
      258.39,
      256.68,
      250.36,
      238.7,
-     244.5
+     235.11
     ],
-    "var": 2.43
+    "var": -1.5
    },
    {
     "nombre": "BeOne Medicines",
@@ -1632,10 +1758,10 @@
     "producto": "Brukinsa (zanubrutinib)",
     "fecha": "2026-12-11",
     "apertura": 440.76,
-    "cierre": 446.46,
+    "cierre": 445.8,
     "prev": 439.79,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 448.0,
     "min": 437.16,
@@ -1644,9 +1770,9 @@
      448.76,
      449.35,
      439.79,
-     446.46
+     445.8
     ],
-    "var": 1.52
+    "var": 1.37
    },
    {
     "nombre": "Genmab",
@@ -1655,21 +1781,21 @@
     "producto": "Epkinly, royalties de Darzalex",
     "fecha": "2026-12-11",
     "apertura": 56.3,
-    "cierre": 56.15,
+    "cierre": 55.74,
     "prev": 56.31,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 56.53,
-    "min": 55.94,
+    "min": 55.7,
     "serie": [
      56.25,
      56.67,
      57.23,
      56.31,
-     56.15
+     55.74
     ],
-    "var": -0.28
+    "var": -1.01
    },
    {
     "nombre": "Alnylam",
@@ -1678,21 +1804,21 @@
     "producto": "Amvuttra (ARNi)",
     "fecha": "2026-12-11",
     "apertura": 174.45,
-    "cierre": 176.36,
+    "cierre": 170.96,
     "prev": 173.52,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 176.86,
-    "min": 173.9,
+    "min": 169.32,
     "serie": [
      177.53,
      178.15,
      179.55,
      173.52,
-     176.36
+     170.96
     ],
-    "var": 1.64
+    "var": -1.48
    },
    {
     "nombre": "Incyte",
@@ -1701,36 +1827,36 @@
     "producto": "Jakafi, Opzelura",
     "fecha": "2026-12-11",
     "apertura": 116.59,
-    "cierre": 116.98,
+    "cierre": 116.58,
     "prev": 116.45,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 117.38,
+    "max": 117.55,
     "min": 115.95,
     "serie": [
      120.11,
      116.84,
      118.8,
      116.45,
-     116.99
+     116.58
     ],
-    "var": 0.46
+    "var": 0.11
    }
   ],
   "otros": [],
   "notas": [
    {
+    "titulo": "La FDA aprueba Foundayo en diabetes tipo 2",
+    "medio": "Pharmacy Times",
+    "url": "https://www.pharmacytimes.com/view/fda-approves-orforglipron-for-type-2-diabetes",
+    "texto": "Segunda indicación del GLP-1 oral de Lilly; la acción cierra con una subida moderada (+0,3 %)."
+   },
+   {
     "titulo": "Wall Street cierra su peor día en semanas",
     "medio": "Reuters (vía Yahoo Finance)",
     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-slip-nvidia-121628923.html",
     "texto": "Venta generalizada por la Fed y la financiación de la IA: caen los 11 sectores del S&P 500 y el panel farma cede entre un 1 % y un 4,7 %."
-   },
-   {
-    "titulo": "Asia se hunde el viernes",
-    "medio": "AP",
-    "url": "https://www.news4jax.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/",
-    "texto": "Kospi −4,3 % y Nikkei −3 %; los futuros de EE. UU. siguen en rojo antes de la apertura europea."
    }
   ]
  },
@@ -1969,6 +2095,29 @@
   ]
  },
  "global": [
+  {
+   "titulo": "El Senado de EE. UU. supera la votación procedimental de la prórroga presupuestaria hasta el 19 de marzo; la votación final, horas antes del cierre",
+   "region": "EE. UU.",
+   "impacto": "medio",
+   "categoria": "Política EE. UU.",
+   "medio": "Government Executive",
+   "fecha": "2026-12-11",
+   "url": "https://www.govexec.com/management/2026/12/stopgap-funding-bill-avert-government-shutdown-clears-early-senate-vote/417736/",
+   "puntos": [
+    "El Senado da luz verde procedimental al texto aprobado el miércoles por la Cámara; después irá a la firma de Trump",
+    "Mantiene la financiación actual hasta el 19 de marzo e incluye presupuestos anuales de Veteranos y construcción militar",
+    "NDAA, ley agrícola y FISA quedan para votaciones separadas antes del nuevo Congreso de enero"
+   ],
+   "efecto": "Aleja el riesgo de un cierre que frenaría la actividad de la FDA financiada con fondos generales, aunque la revisión de fármacos con tasas PDUFA seguiría en marcha.",
+   "cierre": true,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Cierre del Gobierno",
+    "Senado",
+    "Presupuesto EE. UU.",
+    "FDA"
+   ]
+  },
   {
    "titulo": "El IBEX abre con una caída del 1,6 % y pierde los 19.000 puntos; las bolsas europeas ceden hasta un 2 %",
    "region": "Europa",
@@ -2318,5 +2467,5 @@
    ]
   }
  ],
- "fuentes": "Fuentes revisadas: Redacción Médica (listado de últimas noticias y artículos), Diariofarma, Infosalus, Faus Moliner, notas de prensa (GlobeNewswire, PR Newswire, BioSpace), Fierce Pharma, Fierce Biotech y BioPharma Dive (copias del 10 de diciembre), BioSpace, STAT, Reuters, AP, ABC News, Xinhua, Sanofi y EMA (calendarios), Parlamento Europeo y Sanidad (calendario de la CIPM). No accesibles (lectura rechazada por permisos y sin resultados útiles por búsqueda): BOE del día, AEMPS (alertas, retiradas y suministro), FDA (sala de prensa), EMA (noticias), Farmaindustria, Gaceta Médica, El Global, ConSalud, Médicos y Pacientes, Diario Médico y Endpoints. Sin noticias del 11 de diciembre en Fierce ni BioPharma Dive a la hora de cierre. Alertas y retiradas de la AEMPS revisadas vía COF de Madrid: sin novedades desde el 2 de diciembre. Las opiniones del CHMP de diciembre se publicarán hoy. Actualización de las 09:52: WebSearch, notas de prensa (GlobeNewswire), Medical Daily y Europa Press; las portadas sectoriales y de agencias (FDA, EMA, AEMPS, BOE) siguen sin poder leerse directamente. Actualización de las 11:54: WebSearch, Redacción Médica (últimas noticias), Infosalus, ConSalud, Reuters (vía Investing.com y MarketScreener) y The Catalyst Brief; los destacados del CHMP de diciembre aún no estaban publicados."
+ "fuentes": "Fuentes revisadas: Redacción Médica (listado de últimas noticias y artículos), Diariofarma, Infosalus, Faus Moliner, notas de prensa (GlobeNewswire, PR Newswire, BioSpace), Fierce Pharma, Fierce Biotech y BioPharma Dive (copias del 10 de diciembre), BioSpace, STAT, Reuters, AP, ABC News, Xinhua, Sanofi y EMA (calendarios), Parlamento Europeo y Sanidad (calendario de la CIPM). No accesibles (lectura rechazada por permisos y sin resultados útiles por búsqueda): BOE del día, AEMPS (alertas, retiradas y suministro), FDA (sala de prensa), EMA (noticias), Farmaindustria, Gaceta Médica, El Global, ConSalud, Médicos y Pacientes, Diario Médico y Endpoints. Sin noticias del 11 de diciembre en Fierce ni BioPharma Dive a la hora de cierre. Alertas y retiradas de la AEMPS revisadas vía COF de Madrid: sin novedades desde el 2 de diciembre. Las opiniones del CHMP de diciembre se publicarán hoy. Actualización de las 09:52: WebSearch, notas de prensa (GlobeNewswire), Medical Daily y Europa Press; las portadas sectoriales y de agencias (FDA, EMA, AEMPS, BOE) siguen sin poder leerse directamente. Actualización de las 11:54: WebSearch, Redacción Médica (últimas noticias), Infosalus, ConSalud, Reuters (vía Investing.com y MarketScreener) y The Catalyst Brief; los destacados del CHMP de diciembre aún no estaban publicados. Cierre: Redacción Médica, STAT, Pharmacy Times, FinScans, Government Executive y BioSpace; portadas de Fierce, Endpoints, BioPharma Dive, FDA, Diariofarma, ConSalud, Infosalus y Gaceta Médica no accesibles en lectura directa (consultadas por búsqueda)."
 }
