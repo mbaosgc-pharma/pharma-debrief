@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-11T14:19:50+00:00 -->
+<!-- build-stamp 2026-12-11T14:37:54+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -1531,7 +1531,7 @@ V.hoy=()=>{
   const P=PF(),AH=alertHits().filter(a=>a.hits.length),cie=/cierre/i.test(data.tipo||''),K=claveDia(),IT=itemsOf(data);
   const nF=yoOn()?IT.filter(n=>yoHit(n)).length:0,nA=IT.filter(n=>n.alerta).length,nV=NEWV.size+NEW.size;
   let s=`<section class="hero"><p>${yoName()?`<span class="hola">Hola, ${esc(yoName())}</span> · `:''}${esc(data.etiqueta||'')}${cie&&data.actualizado?' · actualizado al cierre, '+esc(data.actualizado):''}</p><h1>Hoy</h1>${K?`<a class="hk" ${url(K.url)?`href="${url(K.url)}" target="_blank" rel="noopener"`:''}><small>La clave del día</small><b>${esc(K.t)}</b></a>`:''}<div class="hn"><span><b>${IT.length}</b> noticias</span>${nV?`<span><b>${nV}</b> nuevas</span>`:''}${nF?`<span><b>${nF}</b> en tu foco</span>`:''}<span><b>${nA}</b> alerta${nA===1?'':'s'}</span></div></section>`;
-  s+=`<p class="aiw0">${P('<path d="M12 3l1.8 4.6L18.5 9l-4.7 1.6L12 15l-1.8-4.4L5.5 9l4.7-1.4z"/><path d="M18 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/>')}<span>Elaborado con IA a partir de fuentes enlazadas · <a href="#como" data-go="como">Cómo trabajamos</a></span></p>`;
+  s+=`<p class="aiw0"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.6L12 15l-1.8-4.4L5.5 9l4.7-1.4z"/><path d="M18 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><span>Elaborado con IA a partir de fuentes enlazadas · <a href="#como" data-go="como">Cómo trabajamos</a></span></p>`;
   if(nV)s+=`<div class="nvb"><i></i><div><b>${nV} novedad${nV>1?'es':''} desde tu última visita</b><span>Marcadas con un punto azul y la etiqueta «Nuevo».</span></div></div>`;
   if(AH.length)s+=`<h2>Tus alertas</h2><div class="card">${AH.slice(0,4).map(alertRow).join('')}<a class="go" href="#alertas" data-go="alertas" style="margin-top:8px"><span>Ver todas</span>${CHEV}</a></div>`;
   const CI=CART.length?IT.filter(inCart):[];
@@ -2243,7 +2243,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-11T14:19:50+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-11T14:37:54+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
