@@ -76,6 +76,10 @@ def area_de(texto, atc):
          ("Digestivo y hepatología", r"liver|hepat|cholang|biliary|gastro|bowel|pancrea"),
          ("Dermatología", r"skin|acne|alopecia|vitiligo")]
     out = [a for a, rx in R if re.search(rx, t)]
+    if "Oncología" in out:
+        out = ["Oncología"]
+    elif "Inmunología" in out:
+        out = ["Inmunología"] + [a for a in out if a != "Inmunología"]
     if not out and atc:
         a = atc.upper()
         for pref, ar in (("L01", "Oncología"), ("L04", "Inmunología"), ("L03", "Inmunología"), ("A10", "Endocrinología y obesidad"), ("J07", "Vacunas"), ("J", "Infecciosas"),
@@ -145,9 +149,15 @@ def main():
         if f:
             a = r["Appl_No"].lstrip("0")
             exc[a] = max(exc.get(a) or f, f)
+    gen_first = {}
     for r in ob.get("products.txt", []):
         if r.get("Appl_Type") == "N":
             ob_prod.setdefault(r["Appl_No"].lstrip("0"), []).append(r)
+        elif r.get("Appl_Type") == "A":
+            f = fecha_en(r.get("Approval_Date")) or ("1982-01-01" if "prior" in (r.get("Approval_Date") or "").lower() else None)
+            k = inn_key(r.get("Ingredient"))
+            if f and k and (k not in gen_first or f < gen_first[k]):
+                gen_first[k] = f
 
     us = []
     for a, ap in apps.items():
@@ -169,17 +179,21 @@ def main():
             continue
         sponsor = (obp[0].get("Applicant_Full_Name") if obp else "") or ap.get("SponsorName", "")
         sponsor = sponsor.title().replace(" Llc", " LLC").replace(" Inc", " Inc") if sponsor.isupper() else sponsor
-        us.append({"appl": a, "tipo": tipo, "marca": marca, "ia": ia, "co": sponsor.strip(), "ap": first[a], "ind": efic.get(a, 0),
+        us.append({"gen": gen_first.get(inn_key(obp[0].get("Ingredient") if obp else ia)) if tipo == "NDA" else None, "appl": a, "tipo": tipo, "marca": marca, "ia": ia, "co": sponsor.strip(), "ap": first[a], "ind": efic.get(a, 0),
                    "pat": (pat.get(a) or {}).get("max"), "pat_ds": (pat.get(a) or {}).get("ds"), "exc": exc.get(a)})
     # biosimilares: BLA cuyo principio activo base ya tenía una BLA anterior
-    base_first = {}
+    base_first, bios_first = {}, {}
     for u in sorted([u for u in us if u["tipo"] == "BLA"], key=lambda u: u["ap"]):
         k = inn_key(u["ia"])
         if k in base_first and re.search(r"-[a-z]{4}\b", u["ia"].lower()):
             u["biosimilar"] = True
+            bios_first.setdefault(k, u["ap"])
         else:
             base_first.setdefault(k, u["ap"])
     us = [u for u in us if not u.get("biosimilar")]
+    for u in us:
+        if u["tipo"] == "BLA":
+            u["gen"] = bios_first.get(inn_key(u["ia"]))
     print("EE. UU.: innovadores", len(us))
 
     # ---- EMA ----
@@ -263,7 +277,7 @@ def main():
         if r.get("us") and r["us"]["ap"] <= u["ap"][:7]:
             continue  # misma marca con varias solicitudes: se queda la primera aprobación
         r.update({"a": r.get("a") or u["ia"].lower(), "co": r.get("co") or u["co"],
-                  "us": {"ap": u["ap"][:7], "ref": f"{u['tipo']} {u['appl']}", "ind": u["ind"], "pat": u["pat"], "exc": u["exc"], "loe": loe, "base": base,
+                  "us": {"ap": u["ap"][:7], "ref": f"{u['tipo']} {u['appl']}", "ind": u["ind"], "pat": u["pat"], "exc": u["exc"], "loe": loe, "base": base, "gen": u.get("gen"),
                          "url": f"https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo={u['appl'].zfill(6)}"}})
     for e in eu:
         r = rec(e["marca"])
@@ -276,27 +290,30 @@ def main():
         if e["orph"] and e["ap"]:
             y, m, dd = e["ap"].split("-")
             r["eu"]["orph_fin"] = f"{int(y) + 10}-{m}"
-    # ventas (blockbusters) y fechas publicadas por las compañías
-    by_brand = {norm(b["brand"]): b for b in bb}
-    by_inn = {}
-    for b in bb:
-        by_inn.setdefault(inn_key(b.get("inn", "")), b)
-    for k, r in P.items():
-        b = by_brand.get(k)
-        if not b:  # misma marca con otro nombre de presentación («Keytruda Qlex»): mismo principio activo y misma primera palabra
-            c = by_inn.get(inn_key(r.get("a", "")))
-            b = c if c and norm(c["brand"]).split(" ")[0] == k.split(" ")[0] else None
-        if b:
-            r["bb"] = {k2: b.get(k2) for k2 in ("sales_2025_musd", "sales_note", "url_sales", "loe_us", "loe_eu", "loe_other", "url_loe", "company") if b.get(k2) is not None}
-        ar = area_inn.get(inn_key(r.get("a", "")))
-        if ar:
-            r["ar"] = ar
-    # blockbusters sin ficha oficial encontrada: se añaden igualmente con sus datos publicados
+    # ventas (blockbusters): cada producto de la lista se asigna a un único registro
+    first = lambda x: re.split(r"[ /(]", norm(x))[0]
+    BBF = lambda b: {k2: b.get(k2) for k2 in ("sales_2025_musd", "sales_note", "url_sales", "loe_us", "loe_eu", "loe_other", "url_loe", "company") if b.get(k2) is not None}
     for b in bb:
         k = norm(b["brand"])
-        if k not in P:
-            P[k] = {"n": b["brand"], "a": b.get("inn", ""), "co": b.get("company", ""), "ar": [b["area"]] if b.get("area") else [],
-                    "bb": {k2: b.get(k2) for k2 in ("sales_2025_musd", "sales_note", "url_sales", "loe_us", "loe_eu", "loe_other", "url_loe", "company") if b.get(k2) is not None}}
+        r = P.get(k)
+        if not r:  # «Darzalex / Darzalex Faspro», «Jardiance (familia)»: misma primera palabra; se elige la primera aprobación
+            cands = [x for kk, x in P.items() if first(kk) == first(b["brand"]) and "bb" not in x]
+            ik = inn_key(b.get("inn", ""))
+            cands = [x for x in cands if not ik or not x.get("a") or inn_key(x["a"]) == ik] or cands
+            cands.sort(key=lambda x: ((x.get("us") or {}).get("ap") or (x.get("eu") or {}).get("ap") or "9999", len(x["n"])))
+            r = cands[0] if cands else None
+        if r is None:
+            r = P.setdefault(k, {"n": b["brand"], "a": b.get("inn", ""), "co": b.get("company", "")})
+        if "bb" in r:
+            continue
+        r["bb"] = BBF(b)
+        if b.get("area"):
+            r["ar"] = [b["area"]]
+    for r in P.values():
+        if "ar" not in r:
+            ar = area_inn.get(inn_key(r.get("a", "")))
+            if ar:
+                r["ar"] = ar
     L = sorted(P.values(), key=lambda r: (-(r.get("bb", {}).get("sales_2025_musd") or 0), r["n"].lower()))
     out = {"actualizado": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
            "fuentes": {"orange_book": URLS["orange"], "drugs_fda": URLS["drugsfda"], "ema": URLS["ema"], "ventas": "data/blockbusters.json (informes de las compañías)"},

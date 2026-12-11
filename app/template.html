@@ -595,6 +595,19 @@ button.cd.on em{color:var(--bg)}
 .poh{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.06em}
 .poh button{border:0;background:none;color:var(--mut);font-size:22px;cursor:pointer;line-height:1;padding:0 2px}
 .poi{padding:9px 0;border-top:1px solid var(--line)}.poh+.poi{border-top:0}
+.pcseg{display:flex;width:100%;margin:6px 0 4px}.pcseg button{flex:1}
+.pcsr{position:relative}.pcx{border:0;background:none;color:var(--mut);font-size:22px;cursor:pointer;padding:0 4px}
+.pcs{background:var(--sf);border:1px solid var(--line);border-radius:14px;box-shadow:var(--sh);margin:-2px 0 10px;overflow:hidden}.pcs button{display:block;width:100%;text-align:left;border:0;border-top:1px solid var(--line);background:none;color:var(--ink);font:inherit;padding:9px 12px;cursor:pointer}.pcs button:first-child{border-top:0}.pcs b{display:block;font-size:15px}.pcs small{color:var(--mut);font-size:12.5px}
+.pcc{background:var(--sf);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh);padding:14px;margin:10px 0 16px}
+.pch{display:flex;align-items:center;gap:10px}.pcn{flex:1;min-width:0}.pcn b{display:block;font-size:20px;line-height:1.15}.pcn span{font-size:13.5px;color:var(--mut)}
+.pcb{font-size:12px;font-weight:700;border-radius:8px;padding:4px 9px;background:var(--acs);color:var(--ac);white-space:nowrap}.pcb.w{background:var(--als);color:var(--al)}.pcb.g{background:var(--line);color:var(--mut)}
+.pct{border:1px solid var(--line);border-radius:12px;margin:12px 0}.pcr{display:flex;justify-content:space-between;gap:12px;padding:8px 10px;border-top:1px solid var(--line);font-size:14px}.pcr:first-child{border-top:0}.pcr span{color:var(--ink)}.pcr b{text-align:right;font-weight:700}.pcr b small{display:block;font-weight:400;font-size:11.5px;color:var(--mut)}
+.pctl{border:1px solid var(--line);border-radius:12px;padding:10px 12px}.pctl h3{margin:0 0 6px;font-size:15px}.pci{position:relative;padding:0 0 10px 22px;border-left:2px solid var(--line);margin-left:6px}.pci:last-child{padding-bottom:0}.pci i{position:absolute;left:-7px;top:3px;width:12px;height:12px;border-radius:50%;background:var(--ac)}
+.pci b{display:block;font-size:15px}.pci span{display:block;font-size:13.5px}.pci small{display:block;font-size:12px;color:var(--mut)}
+.pcnote{font-size:13px;background:var(--acs);border-radius:10px;padding:8px 10px;margin:10px 0 0}
+.pcmore{margin-top:10px}.pcmore summary{display:block;text-align:center;background:var(--ink);color:var(--bg);border-radius:12px;padding:11px;font-weight:700;cursor:pointer;list-style:none}.pcmore summary::-webkit-details-marker{display:none}.pcmore[open] summary{margin-bottom:10px}
+.pcmore h4{margin:4px 0 6px;font-size:14px}.pcnl{margin:0 0 8px;padding-left:18px;font-size:14px}.pcnl li{margin:4px 0}.pcnl small{display:block;color:var(--mut);font-size:12px}.pcsrc{font-size:13px;margin:6px 0 0}
+.pcl{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:10px;align-items:center;width:100%;border:0;background:none;color:var(--ink);font:inherit;text-align:left;padding:9px 8px;cursor:pointer}.pcl+.pcl{border-top:1px solid var(--line)}.pcl b{display:block;font-size:15px}.pcl small{display:block;font-size:12px;color:var(--mut)}.pcl em{font-style:normal;font-weight:700;text-align:right;white-space:nowrap}
 .mhd{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:22px}.mhd h2{margin:0}
 .mrk{background:var(--sf);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh);padding:6px;margin:8px 0 14px}
 .mrow{display:grid;grid-template-columns:30px minmax(0,1fr) 16px minmax(0,1fr) auto;grid-template-rows:auto auto;align-items:center;gap:2px 8px;width:100%;border:0;background:none;color:var(--ink);font:inherit;text-align:left;padding:9px 8px;border-radius:12px;cursor:pointer;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
@@ -1146,7 +1159,7 @@ const IC={
 };
 const MENU=[
  ['Inversión',[['catalizadores','Catalizadores'],['mna','M&A y licencias']]],
- ['Industria',[['pipeline','Pipeline y Patent Cliff'],['ensayos','Ensayos clínicos'],['acceso','Market Access España'],['regulacion','Regulación'],['vigilancia','Seguridad y tecnología']]],
+ ['Industria',[['pipeline','Pipeline'],['patentes','Patent Cliff'],['ensayos','Ensayos clínicos'],['acceso','Market Access España'],['regulacion','Regulación'],['vigilancia','Seguridad y tecnología']]],
  ['Herramientas',[['cartera','Mi cartera'],['archivo','Ediciones anteriores']]],
  ['Ajustes',[['yo','Mi perfil'],['avisos','Notificaciones'],['alertas','Mis alertas'],['como','Cómo trabajamos']]]
 ];
@@ -1840,6 +1853,55 @@ function boeBlock(){if(!BOEJ||!BOEJ.dias)return '';const D=BOEJ.dias.filter(d=>(
 function sumBlock(){if(!SUM||!Array.isArray(SUM.items))return '';const d7=iso(new Date(Date.now()-7*864e5)),N=SUM.items.filter(x=>x.inicio&&x.inicio>=d7);
   return `<h2 id="v-sum">Problemas de suministro (AEMPS)</h2><p class="sub">${SUM.activos} problemas activos comunicados a la AEMPS; ${N.length} nuevo${N.length===1?'':'s'} en los últimos 7 días.</p><div class="card">${N.slice(0,15).map(x=>`<div class="it"><div class="meta"><span class="tag">Inicio ${fmtd(x.inicio)}</span>${x.fin_previsto?`<span>Fin previsto: ${fmtd(x.fin_previsto)}</span>`:''}${x.cn?`<span>CN ${esc(x.cn)}</span>`:''}</div><h3>${esc(x.nombre)}</h3>${x.observ?`<p class="sub" style="margin:0">${esc(x.observ)}</p>`:''}</div>`).join('')||'<p class="empty" style="padding:0">Sin problemas nuevos esta semana.</p>'}</div><p class="note">Fuente: <a href="https://cima.aemps.es/cima/publico/home.html" target="_blank" rel="noopener">AEMPS · CIMA</a> (datos abiertos). Actualizado ${esc(String(SUM.actualizado||'').replace('T',' ').replace('Z',' UTC'))}.</p>`}
 {const _reg=V.regulacion;V.regulacion=async()=>(await _reg())+boeBlock();const _vig=V.vigilancia;V.vigilancia=async()=>(await _vig())+sumBlock()}
+/* ---------- Patent Cliff: buscador por producto, compañía o área (FDA, EMA y ventas publicadas) ---------- */
+let PC=null,PCP=null,pcMode='producto',pcQ='',pcSel='',pcPick='';
+const PCM={producto:['Producto','Buscar producto o principio activo'],compania:['Compañía','Buscar compañía'],area:['Terapéutica','Buscar área terapéutica']};
+function pcLoad(){if(PC||PCP)return PCP;PCP=fetch((CFG.archivo?'':(CFG.base||''))+'data/patentcliff.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{PC=j&&Array.isArray(j.productos)?j:{productos:[]};PC.productos.forEach((p,i)=>{p._i=i;p._k=norm(p.n+' '+(p.a||''))});if(route==='patentes')render()}).catch(()=>{PC={productos:[],error:true};if(route==='patentes')render()});return PCP}
+const pcSales=p=>(p.bb&&typeof p.bb.sales_2025_musd==='number')?p.bb.sales_2025_musd:0;
+const pcCo=p=>(p.bb&&p.bb.company)||p.co||'';
+const pcCos=p=>pcCo(p).split(/\s*[;/]\s*/).map(x=>x.trim()).filter(Boolean);
+const pcArea=p=>(p.ar&&p.ar[0])||'';
+const pcBB=()=>(PC?PC.productos:[]).filter(p=>pcSales(p)>=1000);
+const pcD=s=>{s=String(s||'');const m=/^(\d{4})(?:-(\d{2}))?/.exec(s);if(!m)return s?esc(s):'—';return (m[2]?MES[+m[2]-1]+' ':'')+m[1]};
+function pcLoeUS(p){if(p.bb&&p.bb.loe_us)return {f:String(p.bb.loe_us),src:'según la compañía',url:p.bb.url_loe};if(p.us&&p.us.loe)return {f:p.us.loe,src:p.us.base?(p.us.base.startsWith('exclusividad de producto')?'12 años desde la licencia (biológico)':'FDA · Orange Book'):'FDA',url:p.us.url};return null}
+function pcLoeEU(p){if(p.bb&&p.bb.loe_eu)return {f:String(p.bb.loe_eu),src:'según la compañía',url:p.bb.url_loe};if(p.eu&&p.eu.prot)return {f:p.eu.prot,src:'estimación: 10 años desde la autorización',est:true,url:p.eu.url};return null}
+function pcEstado(p){const L=pcLoeUS(p),bio=p.us&&/^BLA/.test(p.us.ref||'');if(!L)return p.us&&p.us.gen?[bio?'Biosimilares aprobados':'Genéricos aprobados','g']:['Sin fecha','g'];const y=+String(L.f).slice(0,4),t=today(),dy=y-t.getFullYear();
+  if(String(L.f)<=iso(t).slice(0,String(L.f).length))return ['Genéricos posibles','g'];return dy<=3?['En riesgo','w']:['Protegido','']}
+function pcCard(p){const U=pcLoeUS(p),E=pcLoeEU(p),[est,ec]=pcEstado(p),S=pcSales(p),risk=ec==='w'?S:0,bio=p.us&&/^BLA/.test(p.us.ref||'');
+  const row=(k,v,sub)=>`<div class="pcr"><span>${k}</span><b>${v}${sub?`<small>${sub}</small>`:''}</b></div>`;
+  const T=[];if(p.us&&p.us.ap)T.push([p.us.ap,`Aprobación de la FDA`,'Primera indicación en EE. UU.']);if(p.eu&&p.eu.ap)T.push([p.eu.ap,'Aprobación en la UE (Comisión Europea)','Primera indicación en la UE']);
+  if(U)T.push([String(U.f),'Fin de la exclusividad en EE. UU.',U.src]);if(E)T.push([String(E.f),'Fin de la protección en la UE',E.src]);
+  if(p.us&&p.us.gen)T.push([p.us.gen,bio?'Primer biosimilar aprobado por la FDA':'Primer genérico aprobado por la FDA','La comercialización depende de patentes y acuerdos']);
+  else if(U)T.push([String(U.f).slice(0,4)+'-12',bio?'Entrada esperada de biosimilares':'Entrada esperada de genéricos','Tras el fin de la exclusividad en EE. UU.']);
+  T.sort((a,b)=>String(a[0]).localeCompare(String(b[0])));
+  const ind=p.us&&p.us.ind?p.us.ind:0;
+  return `<article class="pcc" id="pc-${p._i}"><div class="pch">${coLogo(pcCo(p),'m')}<div class="pcn"><b>${esc(p.n)}</b><span>${esc(p.a||'')}</span></div><span class="pcb ${ec}">${est}</span></div>
+  <div class="pct">${row('Exclusividad en EE. UU.',U?pcD(U.f):'Sin datos',U?esc(U.src):'')}${row('Exclusividad en la UE',E?(E.est?'~ ':'')+pcD(E.f):'Sin datos',E?esc(E.src):'')}${row('Otros mercados',p.bb&&p.bb.loe_other?esc(p.bb.loe_other):'Sin datos públicos fiables')}${row('Terapéutica',esc((p.ar||[]).join(' · ')||'Sin clasificar'))}${row('Compañía',esc(pcCo(p)||'—'))}${row('Ventas globales (2025)',S?S.toLocaleString('es-ES')+' M$':'No publicadas',S&&p.bb.sales_note?esc(p.bb.sales_note):'')}${row('Ventas en riesgo',risk?risk.toLocaleString('es-ES')+' M$':'—',risk?'Exclusividad en EE. UU. en los próximos 3 años':'')}</div>
+  <div class="pctl"><h3>Calendario y contexto</h3>${T.map(([f,t,s])=>`<div class="pci"><i></i><b>${pcD(f)}</b><span>${esc(t)}</span><small>${esc(s)}</small></div>`).join('')||'<p class="empty" style="padding:0">Sin fechas publicadas.</p>'}</div>
+  ${ind?`<p class="pcnote"><b>Nuevas indicaciones.</b> Tras la primera aprobación, la FDA ha aprobado ${ind} ${ind===1?'ampliación':'ampliaciones'} de eficacia (nuevas indicaciones o poblaciones).</p>`:''}
+  <details class="pcmore"><summary>Ver análisis completo</summary><div>${pcNews(p)}<p class="pcsrc">${[p.us&&p.us.url?link('Ficha en Drugs@FDA ('+esc(p.us.ref)+')',p.us.url):'',p.eu&&p.eu.url?link('Ficha EPAR de la EMA',p.eu.url):'',p.bb&&p.bb.url_sales?link('Fuente de las ventas',p.bb.url_sales):'',p.bb&&p.bb.url_loe?link('Fuente de las fechas de exclusividad',p.bb.url_loe):''].filter(Boolean).join(' · ')}</p></div></details></article>`}
+function pcNews(p){const A=(ARCH||itemsOf(data)),k=[p.n,(p.a||'').split(/[;,]/)[0]].filter(x=>x&&x.length>3).map(x=>norm(x.trim()));const H=A.filter(n=>{const t=hay(n);return k.some(x=>t.includes(x))}).slice(0,5);
+  return `<h4>En Pharma Debrief</h4>`+(H.length?`<ul class="pcnl">${H.map(n=>`<li>${n.url?link(n.titulo,n.url):esc(n.titulo)}<small>${esc([n.medio,n._f?fmtd(n._f):n.fecha?fmtd(n.fecha):''].filter(Boolean).join(' · '))}</small></li>`).join('')}</ul>`:'<p class="sub" style="margin:0 0 8px">Sin noticias recientes en el archivo.</p>')}
+function pcSug(){const q=norm(pcQ).trim();if(!PC||!q)return [];
+  if(pcMode==='producto'){const a=[],b=[];for(const p of PC.productos){const n=norm(p.n),i=norm(p.a||'');if(n.startsWith(q)||i.startsWith(q))a.push(p);else if(p._k.includes(q))b.push(p);if(a.length>=12)break}return a.concat(b).slice(0,12).map(p=>({k:'p'+p._i,t:p.n,s:[p.a,pcCo(p)].filter(Boolean).join(' · ')}))}
+  const m={};pcBB().forEach(p=>{(pcMode==='compania'?pcCos(p):[pcArea(p)]).forEach(v=>{if(v)(m[v]=m[v]||[]).push(p)})});
+  return Object.keys(m).filter(v=>norm(v).includes(q)).sort((x,y)=>m[y].length-m[x].length).slice(0,12).map(v=>({k:'g'+v,t:v,s:m[v].length+' blockbuster'+(m[v].length===1?'':'s')}))}
+function pcResults(){if(!PC)return '<p class="empty">Cargando la base de datos de FDA y EMA…</p>';if(PC.error||!PC.productos.length)return `<p class="empty">La base de datos del Patent Cliff aún no está disponible${CFG.archivo?'':' en esta copia; ábrela en la web app'}.</p>`;
+  if(pcSel){const p=PC.productos[+pcSel];return p?pcCard(p):''}
+  if(pcPick){const L=pcBB().filter(p=>pcMode==='compania'?pcCos(p).includes(pcPick):pcArea(p)===pcPick).sort((a,b)=>pcSales(b)-pcSales(a));
+    return `<p class="sub">${L.length} blockbuster${L.length===1?'':'s'} (más de 1.000 M$ de ventas mundiales en 2025) de <b>${esc(pcPick)}</b>, ordenados por ventas.</p>`+L.map(pcCard).join('')}
+  const B=pcBB().map(p=>[p,pcLoeUS(p)]).filter(([p,L])=>L&&String(L.f)>=iso(today()).slice(0,String(L.f).length)).sort((a,b)=>String(a[1].f).localeCompare(String(b[1].f))).slice(0,8);
+  return `<h2>Próximos vencimientos de blockbusters</h2><p class="sub">Busca cualquier medicamento innovador autorizado por la FDA o la EMA; por compañía o área se muestran solo los blockbusters.</p><div class="mrk">${B.map(([p,L])=>`<button type="button" class="pcl" data-pcp="${p._i}">${coLogo(pcCo(p),'s')}<span><b>${esc(p.n)}</b><small>${esc(p.a||'')} · ${esc(pcCo(p))}</small></span><em>${pcD(L.f)}<small>${pcSales(p).toLocaleString('es-ES')} M$</small></em></button>`).join('')}</div>`}
+function pcDrawSug(){const box=document.getElementById('pcs');if(!box)return;const S=pcSug();box.innerHTML=S.map(x=>`<button type="button" data-pcs="${esc(x.k)}"><b>${esc(x.t)}</b><small>${esc(x.s)}</small></button>`).join('');box.hidden=!S.length}
+V.patentes=async()=>{pcLoad();const tot=PC?PC.productos.length:0;
+  let s=head('patentes')+`<p class="sub">Cuándo pierden la exclusividad los medicamentos innovadores en EE. UU., la UE y otros mercados${tot?` · ${tot.toLocaleString('es-ES')} productos de FDA y EMA`:''}.</p>`;
+  s+=`<div class="seg pcseg" role="group" aria-label="Buscar por">${Object.entries(PCM).map(([k,[t]])=>`<button type="button" data-pcm="${k}" aria-pressed="${pcMode===k}">${t}</button>`).join('')}</div>`;
+  s+=`<div class="srch pcsr">${P('<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/>')}<input id="pcq" type="search" autocomplete="off" placeholder="${esc(PCM[pcMode][1])}" value="${esc(pcSel&&PC?PC.productos[+pcSel].n:pcPick||pcQ)}" aria-label="${esc(PCM[pcMode][1])}">${pcSel||pcPick||pcQ?'<button type="button" class="pcx" data-pcx aria-label="Borrar">×</button>':''}</div><div class="pcs" id="pcs" hidden></div>`;
+  if(pcMode==='area'&&!pcPick&&PC){const m={};pcBB().forEach(p=>{const a=pcArea(p);if(a)m[a]=(m[a]||0)+1});s+=`<div class="chips wrap">${Object.entries(m).sort((a,b)=>b[1]-a[1]).map(([a,n])=>`<button type="button" data-pcs="g${esc(a)}">${esc(a)}<em>${n}</em></button>`).join('')}</div>`}
+  s+=`<div id="pcres">${pcResults()}</div>`;
+  if(PC&&PC.nota)s+=`<p class="note">${esc(PC.nota)} Ventas: informes de las compañías (2025). Actualizado ${esc(String(PC.actualizado||'').slice(0,10))}.</p>`;
+  return s};
+document.addEventListener('input',e=>{if(e.target&&e.target.id==='pcq'){pcQ=e.target.value;pcSel='';pcPick='';pcDrawSug()}});
 V.archivo=async()=>{let s=head('archivo','Todas las ediciones publicadas.');
   if(!CFG.archivo)return s+'<p class="empty">El archivo está disponible en la web app.</p>';
   try{const j=await (await fetch('archivo/ediciones.json',{cache:'no-store'})).json();s+=`<div class="arc">${Object.entries(j).map(([d,e])=>`<a href="${e.html?'archivo/'+esc(d)+'.html':'?d='+esc(d)}"><b>${esc(e.label)}</b><span>${esc(e.kind||'')}</span></a>`).join('')}</div>`}catch(e){s+='<p class="empty">No se pudo cargar el archivo.</p>'}
@@ -2126,7 +2188,7 @@ function menu(){const P=PF();
 const openMenu=()=>{menu();document.body.classList.add('menu');$('#drawer').setAttribute('aria-hidden','false')};
 const closeMenu=()=>{document.body.classList.remove('menu');$('#drawer').setAttribute('aria-hidden','true')};
 const valid=r=>!!V[r];
-const alias=r=>r==='patentes'||String(r).startsWith('area-')?'pipeline':r==='safety'||r==='radar'?'vigilancia':r;
+const alias=r=>String(r).startsWith('area-')?'pipeline':r==='safety'||r==='radar'?'vigilancia':r;
 
 async function render(){
   if(!data){$('#main').innerHTML='<p class="empty">No hay edición disponible.</p>';return}
@@ -2175,6 +2237,10 @@ document.addEventListener('click',e=>{
   if(e.target.closest('[data-popx]')){popClose();return}
   const shx=e.target.closest('[data-shtxt],[data-shimg]');if(shx){const n=SHCUR;popClose();if(n){pdCount('evento/compartir-'+(shx.dataset.shtxt!==undefined?'texto':'imagen'),true,n.titulo);if(shx.dataset.shtxt!==undefined)shareText(n);else shareImg(n)}return}
   const mr=e.target.closest('[data-mna]');if(mr){if(LPF){LPF=false;return}if(POPK==='mna'+mr.dataset.mna)popClose();else mnaOpen(mr);return}
+  const pm=e.target.closest('[data-pcm]');if(pm){pcMode=pm.dataset.pcm;pcQ='';pcSel='';pcPick='';render();return}
+  const ps=e.target.closest('[data-pcs]');if(ps){const k=ps.dataset.pcs;if(k[0]==='p'){pcSel=k.slice(1);pcPick=''}else{pcPick=k.slice(1);pcSel=''}pcQ='';render().then(()=>{const r=document.getElementById('pcres');if(r)r.scrollIntoView({behavior:'smooth',block:'start'})});try{pdCount('evento/patentcliff-'+pcMode,true,k.slice(1))}catch(_){}return}
+  const pp=e.target.closest('[data-pcp]');if(pp){pcSel=pp.dataset.pcp;pcPick='';pcMode='producto';render().then(()=>scrollTo(0,0));return}
+  const px=e.target.closest('[data-pcx]');if(px){pcQ='';pcSel='';pcPick='';render();return}
   const mo=e.target.closest('[data-mord]');if(mo){morden=mo.dataset.mord;render();return}
   if(POPK&&!e.target.closest('#pop'))popClose();
   const sh=e.target.closest('[data-share]');if(sh){const n=SHR[+sh.dataset.share];if(n)sharePop(sh,n);return}
