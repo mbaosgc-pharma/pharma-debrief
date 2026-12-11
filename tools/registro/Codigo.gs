@@ -1,5 +1,5 @@
 /**
- * Pharma Debrief · registro de usuarios (Google Apps Script) · versión 2
+ * Pharma Debrief · registro de usuarios e interacciones (Google Apps Script) · versión 3
  *
  * Guarda en esta hoja de cálculo a cada persona que se registra en la app: nombre, apellidos, compañía e intereses.
  * Los datos técnicos (suscripción a los avisos y perfil) llegan cifrados desde la app: solo GitHub Actions puede leerlos,
@@ -7,7 +7,9 @@
  *
  * Instalación: en la hoja, Extensiones > Apps Script, pega este código y guarda. Implementar > Gestionar implementaciones >
  * lápiz > Versión: Nueva versión > Quién tiene acceso: Cualquier usuario > Implementar.
- * La pestaña «Registros» se crea sola. Se descarga como Excel desde Archivo > Descargar > Microsoft Excel (.xlsx).
+ * La pestaña «Registros» se crea sola.
+ * Versión 3: añade la pestaña «Interacciones» (se crea sola), con una fila por visita a una sección (una por sesión) y por cada
+ * acción (útil / no útil, compartir, añadir al calendario). Es anónima: no lleva nombre ni identificador de la persona. Se descarga como Excel desde Archivo > Descargar > Microsoft Excel (.xlsx).
  */
 const HOJA = 'Registros';
 const COLS = ['Fecha de alta', 'Última actualización', 'Nombre', 'Apellidos', 'Compañía', 'Áreas de interés',
@@ -31,6 +33,37 @@ function salida_(o) {
   return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON);
 }
 
+const HOJA_INT = 'Interacciones';
+const COLS_INT = ['Fecha', 'Acción', 'Sección', 'Pieza', 'Qué consulta', 'Dispositivo', 'App instalada'];
+
+function hojaInt_() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let h = ss.getSheetByName(HOJA_INT);
+  if (!h) h = ss.insertSheet(HOJA_INT);
+  const cab = h.getLastRow() ? h.getRange(1, 1, 1, h.getLastColumn()).getValues()[0] : [];
+  if (cab.slice(0, COLS_INT.length).join('|') !== COLS_INT.join('|')) {
+    h.getRange(1, 1, 1, COLS_INT.length).setValues([COLS_INT]);
+    h.setFrozenRows(1);
+    h.getRange(1, 1, 1, COLS_INT.length).setFontWeight('bold').setBackground('#1c3557').setFontColor('#ffffff');
+    h.getRange('A:A').setNumberFormat('dd/mm/yyyy hh:mm');
+  }
+  return h;
+}
+
+// Interacciones anónimas que envía la app en lotes (como mucho 50 por envío).
+function interacciones_(d) {
+  const ev = (Array.isArray(d.eventos) ? d.eventos : []).slice(0, 50);
+  if (!ev.length) return salida_({ ok: false, error: 'sin eventos' });
+  const filas = ev.map(x => {
+    const f = new Date(x.t);
+    return [isNaN(f) ? new Date() : f, txt_(x.tipo, 40), txt_(x.sec, 60), txt_(x.pieza, 200), txt_(x.perfil, 40),
+      txt_(x.disp, 20), txt_(x.inst, 4)];
+  });
+  const h = hojaInt_();
+  h.getRange(h.getLastRow() + 1, 1, filas.length, COLS_INT.length).setValues(filas);
+  return salida_({ ok: true, n: filas.length });
+}
+
 const txt_ = (v, n) => String(v == null ? '' : v).slice(0, n || 300);
 const lista_ = v => (Array.isArray(v) ? v : []).map(x => txt_(x, 120)).join(', ');
 
@@ -40,6 +73,7 @@ function doPost(e) {
   lock.waitLock(15000);
   try {
     const d = JSON.parse((e && e.postData && e.postData.contents) || '{}');
+    if (d.tipo === 'interacciones') return interacciones_(d);
     if (!d.id || !d.nombre || !d.apellidos) return salida_({ ok: false, error: 'faltan datos' });
     const h = hoja_();
     const n = Math.max(h.getLastRow() - 1, 0);
