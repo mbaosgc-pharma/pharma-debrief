@@ -1,0 +1,22 @@
+name: Biblioteca de logos
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: [Logos]
+    types: [completed]
+permissions:
+  contents: read
+jobs:
+  biblioteca:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construir la biblioteca (PNG en varios tamaños, claro y oscuro)
+        run: |
+          pip install --quiet pillow
+          python3 tools/biblioteca_logos.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: biblioteca-logos
+          path: biblioteca/
+          retention-days: 90
