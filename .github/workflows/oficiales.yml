@@ -1,0 +1,70 @@
+name: Fuentes oficiales (BOE y AEMPS)
+on:
+  schedule:
+    - cron: "50 5,10,15 * * 1-5"   # antes de la edición de las 06:13 (hora de Madrid en invierno) y dos veces más
+  push:
+    branches: [main]
+    paths: [tools/oficiales.py, .github/workflows/oficiales.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: oficiales
+  cancel-in-progress: false
+jobs:
+  oficiales:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fecha
+        id: d
+        run: echo "hoy=$(date -u +%F)" >> "$GITHUB_OUTPUT"
+      - name: ¿Ya se avisó hoy de un problema?
+        id: c
+        uses: actions/cache/restore@v4
+        with:
+          path: .avisado
+          key: aviso-oficiales-${{ steps.d.outputs.hoy }}
+      - name: Leer el sumario del BOE y los problemas de suministro de la AEMPS
+        id: leer
+        continue-on-error: true
+        run: python3 tools/oficiales.py
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/boe.json data/suministro.json 2>/dev/null || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Fuentes oficiales $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            if git pull --rebase -q origin main; then git push -q origin HEAD:main && break
+            else
+              git rebase --abort; git fetch -q origin main; git reset -q --hard origin/main
+              python3 tools/oficiales.py || true; git add data/boe.json data/suministro.json 2>/dev/null || true
+              git diff --cached --quiet && break
+              git commit -q -m "Fuentes oficiales $(date -u +%Y-%m-%dT%H:%MZ)"
+            fi
+            sleep 5
+          done
+      - name: Preparar aviso si una fuente ha fallado
+        if: steps.leer.outcome == 'failure' && github.event_name != 'push'
+        run: python3 tools/aviso.py "Fuentes oficiales" "No se ha podido leer el BOE o la AEMPS por sus datos abiertos; revisa la ejecución ${{ github.run_id }}." > aviso.json
+      - uses: actions/setup-node@v4
+        if: always() && hashFiles('aviso.json') != '' && steps.c.outputs.cache-hit != 'true'
+        with:
+          node-version: 20
+      - name: Avisar del problema al iPhone
+        if: always() && hashFiles('aviso.json') != '' && steps.c.outputs.cache-hit != 'true'
+        env:
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
+        run: |
+          cp aviso.json payload.json && cat payload.json
+          npm install --no-save --no-audit --no-fund web-push@3.6.7
+          node tools/send_push.js payload.json
+          mkdir -p .avisado && date -u > .avisado/fecha
+      - name: Recordar el aviso de hoy (como mucho uno al día)
+        if: always() && hashFiles('.avisado/fecha') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .avisado
+          key: aviso-oficiales-${{ steps.d.outputs.hoy }}
