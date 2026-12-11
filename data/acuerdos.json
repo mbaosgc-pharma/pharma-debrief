@@ -14,7 +14,14 @@
     "800 M$ por adelantado y hasta 750 M$ condicionados",
     "Incluye un hito de 150 M$ por la aprobación de olorofim en aspergilosis invasiva"
    ],
-   "url": "https://www.pharmexec.com/view/shionogi-acquires-f2g-eli-lilly-multi-target-collaboration-biolojic-design-metis-ai-research-biogen"
+   "url": "https://www.pharmexec.com/view/shionogi-acquires-f2g-eli-lilly-multi-target-collaboration-biolojic-design-metis-ai-research-biogen",
+   "activos": [
+    {
+     "nombre": "Olorofim",
+     "area": "Infecciosas (aspergilosis invasiva)",
+     "fase": "Solicitud de autorización (fase 3 completada)"
+    }
+   ]
   },
   {
    "fecha": "2026-11",
@@ -30,7 +37,24 @@
     "La mayor adquisición biofarmacéutica de 2026"
    ],
    "url": "https://www.labiotech.eu/?p=139094",
-   "alerta": true
+   "alerta": true,
+   "activos": [
+    {
+     "nombre": "Brinsupri (brensocatib)",
+     "area": "Respiratorio (bronquiectasias no FQ)",
+     "fase": "Comercializado (EE. UU., UE, Reino Unido, Japón)"
+    },
+    {
+     "nombre": "Arikayce (amikacina liposomal inhalada)",
+     "area": "Infecciosas respiratorias (MAC pulmonar)",
+     "fase": "Comercializado (EE. UU., UE, Japón)"
+    },
+    {
+     "nombre": "TPIP (treprostinil palmitil inhalado)",
+     "area": "Hipertensión pulmonar y enfermedad pulmonar fibrótica",
+     "fase": "Desarrollo avanzado"
+    }
+   ]
   },
   {
    "fecha": "2026-11",
@@ -44,7 +68,14 @@
    "puntos": [
     "2.200 M$ por adelantado y hasta 1.125 M$ en hitos"
    ],
-   "url": "https://www.labiotech.eu/?p=139094"
+   "url": "https://www.labiotech.eu/?p=139094",
+   "activos": [
+    {
+     "nombre": "OLN324 (biespecífico VEGF/Ang2)",
+     "area": "Oftalmología (DMAE húmeda, edema macular diabético)",
+     "fase": "Fase 3"
+    }
+   ]
   },
   {
    "fecha": "2026-11-19",
@@ -59,7 +90,14 @@
     "Pago inicial no revelado y hasta 2.500 M$ en opciones e hitos",
     "Royalties escalonados sobre ventas mundiales"
    ],
-   "url": "https://www.pharmexec.com/view/disco-abbvie-sign-gated-bispecific-deal"
+   "url": "https://www.pharmexec.com/view/disco-abbvie-sign-gated-bispecific-deal",
+   "activos": [
+    {
+     "nombre": "Biespecíficos «AND-gated»",
+     "area": "Oncología (tumores sólidos)",
+     "fase": "Preclínico / descubrimiento"
+    }
+   ]
   },
   {
    "fecha": "2026-11-04",
@@ -74,7 +112,14 @@
     "100 M$ por adelantado",
     "Hasta 1.370 M$ en hitos más royalties"
    ],
-   "url": "https://www.pharmexec.com/view/boehringer-ingelheim-licenses-six-oncology-programs-sino-nxera-licenses-ep4-agonist-abbvie"
+   "url": "https://www.pharmexec.com/view/boehringer-ingelheim-licenses-six-oncology-programs-sino-nxera-licenses-ep4-agonist-abbvie",
+   "activos": [
+    {
+     "nombre": "NXE0033744 (agonista EP4 oral)",
+     "area": "Inmunología (enfermedad inflamatoria intestinal)",
+     "fase": "Fase 1 completada"
+    }
+   ]
   },
   {
    "fecha": "2026-11",
@@ -89,7 +134,14 @@
     "15 M$ por adelantado y 38 M$ entre pago inicial e hitos cercanos",
     "Valor potencial total superior a 1.000 M$"
    ],
-   "url": "https://www.rttnews.com/3716299/innogen-pharmaceuticals-signs-licensing-deal-with-arcera-for-efsubaglutide-alfa.aspx"
+   "url": "https://www.rttnews.com/3716299/innogen-pharmaceuticals-signs-licensing-deal-with-arcera-for-efsubaglutide-alfa.aspx",
+   "activos": [
+    {
+     "nombre": "Efsubaglutida alfa (GLP-1 semanal)",
+     "area": "Diabetes tipo 2; obesidad",
+     "fase": "Comercializado en China (diabetes); fase 2 en obesidad"
+    }
+   ]
   },
   {
    "fecha": "2026-12-08",
@@ -110,7 +162,14 @@
     "Inteligencia artificial",
     "Diseño de fármacos"
    ],
-   "url": "https://finance.yahoo.com/healthcare/articles/chai-discovery-announces-partnership-gilead-130000579.html"
+   "url": "https://finance.yahoo.com/healthcare/articles/chai-discovery-announces-partnership-gilead-130000579.html",
+   "activos": [
+    {
+     "nombre": "Plataforma de diseño de fármacos con IA",
+     "area": "Toda la investigación temprana de Gilead",
+     "fase": "Descubrimiento"
+    }
+   ]
   },
   {
    "fecha": "2026-12-08",
@@ -131,7 +190,14 @@
     "Myqorzo",
     "Cardiología"
    ],
-   "url": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/"
+   "url": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/",
+   "activos": [
+    {
+     "nombre": "Myqorzo (aficamten)",
+     "area": "Cardiología (miocardiopatía hipertrófica obstructiva)",
+     "fase": "Comercializado (EE. UU.)"
+    }
+   ]
   },
   {
    "fecha": "2026-12-09",
@@ -157,7 +223,14 @@
    "url": "https://finance.yahoo.com/news/roche-looks-broaden-ms-legacy-173209521.html",
    "confirmacion": "confirmado",
    "alerta": false,
-   "cierre": true
+   "cierre": true,
+   "activos": [
+    {
+     "nombre": "PRO-1562 (remielinizante)",
+     "area": "Neurología (esclerosis múltiple)",
+     "fase": "Fase 1/2a"
+    }
+   ]
   },
   {
    "fecha": "2026-12-09",
@@ -182,7 +255,14 @@
    ],
    "url": "https://finance.yahoo.com/healthcare/articles/chinas-suzhou-ribo-signs-4-233818740.html",
    "confirmacion": "confirmado",
-   "alerta": false
+   "alerta": false,
+   "activos": [
+    {
+     "nombre": "Hasta seis programas de ARNi",
+     "area": "Nefrología, coagulación y otras enfermedades raras",
+     "fase": "Preclínico / fases tempranas"
+    }
+   ]
   },
   {
    "fecha": "2026-12-10",
@@ -217,6 +297,13 @@
      "t": "PharmExec: resumen de las operaciones de BMS y Bausch",
      "url": "https://www.pharmexec.com/view/bristol-myers-squibb-acquires-halia-therapeutics-bausch-health-bid--acquire-vanda-pharmaceuticals"
     }
+   ],
+   "activos": [
+    {
+     "nombre": "Ofirnoflast (HT-6184, inhibidor de NLRP3)",
+     "area": "Hematología (síndromes mielodisplásicos de bajo riesgo)",
+     "fase": "Fase 2a completada; fase 2b prevista"
+    }
    ]
   },
   {
@@ -242,7 +329,24 @@
    ],
    "url": "https://www.prnewswire.com/news-releases/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-in-an-all-cash-transaction-302962703.html",
    "confirmacion": "confirmado",
-   "alerta": false
+   "alerta": false,
+   "activos": [
+    {
+     "nombre": "Bysanti (milsaperidona)",
+     "area": "Psiquiatría",
+     "fase": "Aprobado (EE. UU.); lanzamiento próximo"
+    },
+    {
+     "nombre": "Fanapt (iloperidona) y Fanapt LAI",
+     "area": "Psiquiatría (esquizofrenia, trastorno bipolar)",
+     "fase": "Comercializado; formulación inyectable en desarrollo"
+    },
+    {
+     "nombre": "Nereus (tradipitant)",
+     "area": "Cinetosis (vómitos por movimiento)",
+     "fase": "Aprobado (EE. UU., 2025)"
+    }
+   ]
   },
   {
    "fecha": "2026-12-10",
@@ -270,7 +374,19 @@
    ],
    "url": "https://www.globenewswire.com/news-release/2026/12/10/3418981/0/en/ac-immune-announces-exclusive-global-licensing-agreement-with-kiniksa-pharmaceuticals-for-nlrp3-inhibitor-portfolio.html",
    "confirmacion": "confirmado",
-   "alerta": false
+   "alerta": false,
+   "activos": [
+    {
+     "nombre": "KPL-630 (antes ACI-19764, inhibidor oral de NLRP3)",
+     "area": "Cardiovascular e inflamación",
+     "fase": "Fase 1b; fase 2 en preparación"
+    },
+    {
+     "nombre": "Resto de la cartera NLRP3 de AC Immune",
+     "area": "Inflamación",
+     "fase": "Preclínico"
+    }
+   ]
   },
   {
    "fecha": "2026-12-11",
@@ -296,6 +412,13 @@
     "ARN",
     "Barrera hematoencefálica",
     "Neurología"
+   ],
+   "activos": [
+    {
+     "nombre": "Plataforma VECTrans (paso de la barrera hematoencefálica)",
+     "area": "Neurología (terapias de ARN)",
+     "fase": "Preclínico"
+    }
    ]
   },
   {
@@ -328,6 +451,13 @@
     "Administración oral",
     "China",
     "Licencias"
+   ],
+   "activos": [
+    {
+     "nombre": "RaniPill (cápsula robótica oral para biológicos)",
+     "area": "Plataforma de administración",
+     "fase": "Fase 1 (plataforma)"
+    }
    ]
   },
   {
@@ -354,6 +484,13 @@
     "Anticuerpos",
     "China",
     "Licencias"
+   ],
+   "activos": [
+    {
+     "nombre": "Anticuerpos humanos RenMice/RenSuper",
+     "area": "Varias dianas (sin moléculas publicadas)",
+     "fase": "Descubrimiento"
+    }
    ]
   }
  ]
