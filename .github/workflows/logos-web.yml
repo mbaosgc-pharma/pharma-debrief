@@ -1,0 +1,35 @@
+name: Logos (compañías sin logo)
+on:
+  workflow_dispatch:
+    inputs:
+      claves:
+        description: "Claves concretas (separadas por espacios) para volver a buscar; vacío = todas las pendientes"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths: [data/logos_pendientes.json, tools/fetch_logos_web.py]
+permissions:
+  contents: write
+concurrency:
+  group: logos-web
+  cancel-in-progress: false
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Buscar logos
+        run: |
+          sudo apt-get install -y -qq libcairo2 >/dev/null || true
+          pip install --quiet pillow cairosvg
+          python3 tools/fetch_logos_web.py ${{ github.event.inputs.claves }}
+          python3 tools/fit_logos.py > /dev/null || true
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add icons/logos data/logos_web_informe.json
+          git diff --cached --quiet || git commit -q -m "Logos: compañías que faltaban"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
