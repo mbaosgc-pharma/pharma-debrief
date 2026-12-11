@@ -758,8 +758,8 @@
  "zealand": {
   "tipo": "compania",
   "nombre": "Zealand Pharma",
-  "archivo": "Zealand Pharma logo.svg",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Zealand_Pharma_logo.svg",
+  "archivo": "Zealand Pharma logo.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Zealand_Pharma_logo.png",
   "file": "zealand.png",
   "r": 2.78,
   "dark": "zealand-d.png"
@@ -965,6 +965,14 @@
   "file": "apellis.png",
   "r": 1.0,
   "dark": "apellis-d.png"
+ },
+ "biohaven": {
+  "tipo": "compania",
+  "nombre": "Biohaven",
+  "fuente": "https://biohaven.b-cdn.net/wp-content/uploads/cropped-favicon-2026-192x192.jpg",
+  "file": "biohaven.png",
+  "r": 1.0,
+  "dark": "biohaven-d.png"
  },
  "legend": {
   "tipo": "compania",
@@ -1269,6 +1277,149 @@
   "fuente": "https://cdn.craft.cloud/fe68e1a2-b284-4f69-ba29-921f065edf17/builds/a343a881-8aae-4f7c-b9f7-1b1c24c25073/artifacts/assets/favicons/safari-pinned-tab.svg",
   "file": "uniqure.svg"
  },
+ "haleon": {
+  "tipo": "compania",
+  "nombre": "Haleon",
+  "archivo": "Haleon.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Haleon.svg",
+  "file": "haleon.png",
+  "r": 6.41,
+  "dark": "haleon-d.png"
+ },
+ "kenvue": {
+  "tipo": "compania",
+  "nombre": "Kenvue",
+  "archivo": "Kenvue Logo Black RGB.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Kenvue_Logo_Black_RGB.svg",
+  "file": "kenvue.png",
+  "r": 4.31,
+  "dark": "kenvue-d.png"
+ },
+ "bauschlomb": {
+  "tipo": "compania",
+  "nombre": "Bausch + Lomb",
+  "archivo": "Bausch and Lomb Logo 2010.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Bausch_and_Lomb_Logo_2010.svg",
+  "file": "bauschlomb.png",
+  "r": 10.42,
+  "dark": "bauschlomb-d.png"
+ },
+ "bbraun": {
+  "tipo": "compania",
+  "nombre": "B. Braun",
+  "archivo": "Bbraun.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Bbraun.svg",
+  "file": "bbraun.png",
+  "r": 5.0,
+  "dark": "bbraun-d.png"
+ },
+ "gehealthcare": {
+  "tipo": "compania",
+  "nombre": "GE HealthCare",
+  "archivo": "GE HealthCare logo 2023.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:GE_HealthCare_logo_2023.svg",
+  "file": "gehealthcare.png",
+  "r": 4.46,
+  "dark": "gehealthcare-d.png"
+ },
+ "alcon": {
+  "tipo": "compania",
+  "nombre": "Alcon",
+  "archivo": "Alcon Logo 2019.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Alcon_Logo_2019.svg",
+  "file": "alcon.png",
+  "r": 3.65,
+  "dark": "alcon-d.png"
+ },
+ "apotex": {
+  "tipo": "compania",
+  "nombre": "Apotex",
+  "archivo": "Apotexlogo.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Apotexlogo.png",
+  "file": "apotex.png",
+  "r": 3.54,
+  "dark": "apotex-d.png"
+ },
+ "cheplapharm": {
+  "tipo": "compania",
+  "nombre": "Cheplapharm",
+  "archivo": "Cheplapharm Arzneimittel logo.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Cheplapharm_Arzneimittel_logo.svg",
+  "file": "cheplapharm.png",
+  "r": 12.82,
+  "dark": "cheplapharm-d.png"
+ },
+ "bracco": {
+  "tipo": "compania",
+  "nombre": "Bracco Imaging",
+  "archivo": "Bracco Logo.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Bracco_Logo.svg",
+  "file": "bracco.png",
+  "r": 1.14,
+  "dark": "bracco-d.png"
+ },
+ "ani": {
+  "tipo": "compania",
+  "nombre": "ANI Pharmaceuticals",
+  "archivo": "Alex-and-ani-logo.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Alex-and-ani-logo.svg",
+  "file": "ani.png",
+  "r": 8.62,
+  "dark": "ani-d.png"
+ },
+ "advanz": {
+  "tipo": "compania",
+  "nombre": "Advanz Pharma",
+  "archivo": "Advanz_Pharma_Logo.svg",
+  "fuente": "https://en.wikipedia.org/wiki/File:Advanz_Pharma_Logo.svg",
+  "file": "advanz.png",
+  "r": 2.91,
+  "dark": "advanz-d.png"
+ },
+ "amneal": {
+  "tipo": "compania",
+  "nombre": "Amneal Pharmaceuticals",
+  "archivo": "Amneal Pharmaceuticals Logo.svg",
+  "fuente": "https://en.wikipedia.org/wiki/File:Amneal_Pharmaceuticals_Logo.svg",
+  "file": "amneal.png",
+  "r": 3.38,
+  "dark": "amneal-d.png"
+ },
+ "endo": {
+  "tipo": "compania",
+  "nombre": "Endo International",
+  "archivo": "Endo Pharmaceuticals Logo.png",
+  "fuente": "https://en.wikipedia.org/wiki/File:Endo_Pharmaceuticals_Logo.png",
+  "file": "endo.png",
+  "r": 3.62,
+  "dark": "endo-d.png"
+ },
+ "mallinckrodt": {
+  "tipo": "compania",
+  "nombre": "Mallinckrodt",
+  "archivo": "Mallinckrodt logo.png",
+  "fuente": "https://en.wikipedia.org/wiki/File:Mallinckrodt_logo.png",
+  "file": "mallinckrodt.png",
+  "r": 2.16,
+  "dark": "mallinckrodt-d.png"
+ },
+ "catalyst": {
+  "tipo": "compania",
+  "nombre": "Catalyst Pharmaceuticals",
+  "archivo": "General Catalyst Logo.svg",
+  "fuente": "https://commons.wikimedia.org/wiki/File:General_Catalyst_Logo.svg",
+  "file": "catalyst.png",
+  "r": 6.85,
+  "dark": "catalyst-d.png"
+ },
+ "keytruda": {
+  "tipo": "producto",
+  "nombre": "Keytruda",
+  "fuente": "https://www.keytruda.com/apple-touch-icon.png",
+  "file": "keytruda.png",
+  "r": 1.0,
+  "dark": "keytruda-d.png"
+ },
  "eliquis": {
   "tipo": "producto",
   "nombre": "Eliquis",
@@ -1296,13 +1447,5 @@
   "nombre": "Gardasil",
   "fuente": "https://www.gardasil9.com/wp-content/uploads/sites/2/2023/01/apple-touch-icon.svg",
   "file": "gardasil.svg"
- },
- "keytruda": {
-  "tipo": "producto",
-  "nombre": "Keytruda",
-  "fuente": "https://www.keytruda.com/apple-touch-icon.png",
-  "file": "keytruda.png",
-  "r": 1.0,
-  "dark": "keytruda-d.png"
  }
 }
