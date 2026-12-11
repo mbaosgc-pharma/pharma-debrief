@@ -70,7 +70,8 @@ HEAD = """<meta name="viewport" content="width=device-width, initial-scale=1, vi
 <meta property="og:url" content="https://mbaosgc-pharma.github.io/pharma-debrief/">
 <meta property="og:image" content="https://mbaosgc-pharma.github.io/pharma-debrief/icons/diario-512.png">
 <meta property="og:locale" content="es_ES">
-<meta name="twitter:card" content="summary">"""
+<meta name="twitter:card" content="summary">
+<script data-goatcounter="https://pharmadebrief.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="https://gc.zgo.at/count.js"></script>"""
 BUILD = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
 TAIL = """<script>
 {

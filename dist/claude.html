@@ -410,6 +410,10 @@ body.menu .drawer{transform:none}
 .foot{font-size:13px;color:var(--mut);border-top:1px solid var(--line);margin-top:28px;padding-top:12px}
 .foot p{margin:0 0 6px}
 .foot .aiw{font-size:12.5px;line-height:1.45}
+.uu{display:flex;align-items:center;gap:6px;margin-top:8px;font-size:12px;color:var(--mut)}
+.uu button{border:1px solid var(--line);background:var(--sf);color:var(--mut);border-radius:999px;width:30px;height:26px;display:grid;place-items:center;cursor:pointer;padding:0}
+.uu button svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.uu button[aria-pressed=true]{background:var(--acs);color:var(--ac);border-color:var(--ac)}
 .aiw0{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--mut);margin:6px 0 10px}
 .aiw0 svg{width:15px;height:15px;color:var(--ac)}
 .icsb{border:0;background:none;color:var(--ac);font:600 12.5px Figtree,sans-serif;padding:4px 0 0;cursor:pointer;display:inline-flex;gap:5px;align-items:center}
@@ -1357,6 +1361,16 @@ function temaOf(n){const X=(EXPL&&EXPL.explicadores)||[];if(!X.length)return nul
 const ICSH='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
 const ICQ='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h6"/></svg>';
 const SHR=[];
+/* ---------- analítica sin cookies (GoatCounter) y «¿Te ha sido útil?» ---------- */
+const GCQ=[];let GCT=null;
+const gcOff=()=>{try{return localStorage.getItem('pd-noanal')==='1'}catch(_){return false}};
+function pdCount(path,ev,title){if(!CFG.archivo||gcOff())return;GCQ.push({path:String(path).slice(0,200),title:String(title||path).slice(0,200),event:!!ev});gcFlush()}
+function gcFlush(){const g=window.goatcounter;if(g&&typeof g.count==='function'){while(GCQ.length){try{g.count(GCQ.shift())}catch(_){}}return}if(!GCT){let k=0;GCT=setInterval(()=>{k++;if((window.goatcounter&&window.goatcounter.count)||k>20){clearInterval(GCT);GCT=null;if(k<=20)gcFlush()}},1000)}}
+const UVK=n=>'u'+Math.abs([...String(n.url||n.titulo||'')].reduce((a,c)=>(a*31+c.charCodeAt(0))|0,7));
+const uVoted=n=>{try{return (JSON.parse(localStorage.getItem('pd-util')||'{}'))[UVK(n)]}catch(_){return undefined}};
+const utilBar=(n,sid)=>{if(!CFG.archivo)return '';const v=uVoted(n);return `<div class="uu"><span>¿Te ha sido útil?</span><button type="button" data-util="1" data-uid="${sid}" aria-pressed="${v===1}" aria-label="Sí, útil">${ICUP}</button><button type="button" data-util="0" data-uid="${sid}" aria-pressed="${v===0}" aria-label="No, poco útil">${ICDN}</button></div>`};
+const ICUP='<svg viewBox="0 0 24 24"><path d="M7 10v10H4V10zM7 10l4-7c1.5 0 2.5 1 2.2 2.6L12.6 9H19a2 2 0 0 1 2 2.3l-1.2 7A2 2 0 0 1 17.8 20H7"/></svg>';
+const ICDN='<svg viewBox="0 0 24 24"><path d="M17 14V4h3v10zM17 14l-4 7c-1.5 0-2.5-1-2.2-2.6l.6-3.4H5a2 2 0 0 1-2-2.3l1.2-7A2 2 0 0 1 6.2 4H17"/></svg>';
 function ucard(n,o){o=o||{};const full=!!o.full;const sec=o.sec||n._s||'actualidad',sid=SHR.push(n)-1,st=srcType(n),cf=conf(n),L=o.impact?lvl(n):0,P0=n.puntos||[];
   const label=o.label!==undefined?o.label:(n.ambito?AMB[n.ambito]:SEC[sec])||'';
   const tipoN=n.tipo==='norma'?'Norma':n.tipo==='jurisprudencia'?'Jurisprudencia':'';
@@ -1369,7 +1383,7 @@ function ucard(n,o){o=o||{};const full=!!o.full;const sec=o.sec||n._s||'actualid
    +`<button type="button" class="ush" data-share="${sid}" aria-label="Compartir">${ICSH}</button>`+(badges?`<div class="ub">${badges}</div>`:'')+(o.top||'')
    +`<h3>${n.alerta?WARN:''}${link(n.titulo,n.url)}</h3>`+(full&&!o.compact?tkchips(n):'')
    +(full&&!o.compact&&key?`<p class="uk">${esc(key)}</p>`:'')+(tm&&!o.compact?`<div class="uf"><button type="button" class="tq" data-tema="${esc(tm.id)}">${ICQ}¿Qué es ${esc(tm.corto)}?</button></div>`:'')
-   +(!o.compact&&det?`<details class="udt"><summary>Ver detalles</summary>${det}</details>`:'')+`</article>`}
+   +(!o.compact&&det?`<details class="udt"><summary>Ver detalles</summary>${det}</details>`:'')+(!o.compact?utilBar(n,sid):'')+`</article>`}
 const kwchips=n=>Array.isArray(n.keywords)&&n.keywords.length?`<div class="kws">${n.keywords.slice(0,4).map(k=>`<button type="button" data-kw="${esc(k)}">#${esc(k)}</button>`).join('')}</div>`:'';
 function item(n){return ucard(n,{sec:'actualidad'})}
 function trial(n){const P0=n.puntos||[];return ucard(n,{sec:'resultados',label:[n.area,n.modalidad,n.fase].filter(Boolean).join(' · '),key:P0[1]||P0[0]||'',why:n.significa?['Qué significa',n.significa]:null,extra:n.nct&&/^NCT\d{8}$/.test(n.nct)?`<div class="more"><a href="https://clinicaltrials.gov/study/${n.nct}" target="_blank" rel="noopener">${n.nct} en ClinicalTrials.gov</a></div>`:''})}
@@ -1753,7 +1767,7 @@ V.como=async()=>{
   sec('De dónde sale la información',`<ul class="pts"><li><b>Fuentes oficiales</b>: BOE y boletines autonómicos, Ministerio de Sanidad (CIPM, BIFIMED), AEMPS, EMA, Comisión Europea, FDA y ClinicalTrials.gov.</li><li><b>Notas de prensa</b> de compañías y organismos.</li><li><b>Medios</b> generales y especializados: redactamos titulares y resúmenes propios y breves, citamos siempre el medio y enlazamos al artículo original. No reproducimos artículos completos, imágenes ni capturas.</li><li>Cada pieza indica si está <b>confirmada</b> por la compañía o el organismo o si procede de <b>fuentes</b> no confirmadas.</li></ul>`)+
   sec('Inteligencia artificial',`<p>Las ediciones se elaboran automáticamente con inteligencia artificial (Claude, de Anthropic): lee las fuentes, selecciona, resume y clasifica. Puede cometer errores, por eso cada dato lleva su enlace a la fuente original y conviene comprobarla antes de usarlo.</p><p>Hay controles automáticos de calidad (validación de cada edición, avisos si una fuente falla o si una publicación se retrasa) y una fe de erratas pública.</p>`)+
   sec('Para qué sirve y para qué no',`<p>Pharma Debrief es un servicio de información para profesionales. No es asesoramiento médico, jurídico, regulatorio ni de inversión, no sustituye a la ficha técnica ni a la fuente oficial y no contiene publicidad de medicamentos. Las cotizaciones llegan con retraso y no son recomendaciones de compra o venta de valores.</p>`)+
-  sec('Tus datos',`<p>El perfil, las preferencias y la última visita se guardan en tu dispositivo. Si te registras o activas los avisos, se guardan tu nombre, tus áreas de interés y una suscripción técnica cifrada para enviarte los avisos. No usamos cookies publicitarias ni vendemos datos.</p>`)+
+  sec('Tus datos',`<p>El perfil, las preferencias y la última visita se guardan en tu dispositivo. Si te registras o activas los avisos, se guardan tu nombre, tus áreas de interés y una suscripción técnica cifrada para enviarte los avisos. No usamos cookies publicitarias ni vendemos datos.</p><p>Para saber qué secciones se usan, contamos las pantallas vistas y algunas acciones (compartir, añadir al calendario, «¿Te ha sido útil?») con GoatCounter, una analítica que no usa cookies ni identifica a las personas.</p>${CFG.archivo?`<p><button type="button" class="lnk" data-anal>${gcOff()?'Activar':'Desactivar'} la analítica en este dispositivo</button></p>`:''}`)+
   sec('Fe de erratas',E.length?E.slice(0,30).map(x=>`<div class="it"><div class="meta"><span class="tag">${fmtd(x.fecha)}</span></div><h3>${x.url?link(x.titulo,x.url):esc(x.titulo)}</h3><p class="sub">${esc(x.correccion||'')}</p></div>`).join(''):'<p class="empty" style="padding:0">Aún no hay correcciones publicadas.</p>')+
   `<p class="note">Si eres titular de un contenido enlazado y quieres que modifiquemos o retiremos una referencia, lo atenderemos en 48 horas.</p>`;
 };
@@ -2061,12 +2075,15 @@ async function render(){
   popClose();SHR.length=0;
   const h=await V[route]();
   $('#main').innerHTML=h+foot();
+  pdCount('/'+route,false,TITLES[route]||route);
   if(route==='buscar')drawSearch();
   refreshBadge();
 }
 function go(r){r=alias(r);if(r!=='yo'){FD=null;msOpen=false}route=valid(r)?r:'hoy';setHash(route);closeMenu();render();scrollTo(0,0)}
 document.addEventListener('click',e=>{
-  const ic=e.target.closest('[data-ics]');if(ic){e.preventDefault();try{icsGo(JSON.parse(ic.dataset.ics))}catch(_){}return}
+  const ic=e.target.closest('[data-ics]');if(ic){e.preventDefault();try{const o=JSON.parse(ic.dataset.ics);icsGo(o);pdCount('evento/calendario',true,o.t)}catch(_){}return}
+  const ub=e.target.closest('[data-util]');if(ub){const n=SHR[+ub.dataset.uid];if(n){const v=+ub.dataset.util;try{const m=JSON.parse(localStorage.getItem('pd-util')||'{}');m[UVK(n)]=v;localStorage.setItem('pd-util',JSON.stringify(m))}catch(_){}ub.parentNode.querySelectorAll('[data-util]').forEach(b=>b.setAttribute('aria-pressed',String(b===ub)));pdCount('evento/util-'+(v?'si':'no'),true,n.titulo);toast(v?'Gracias: nos ayuda a elegir mejor':'Gracias: lo tendremos en cuenta')}return}
+  const ga=e.target.closest('[data-anal]');if(ga){try{localStorage.setItem('pd-noanal',gcOff()?'0':'1')}catch(_){}render();return}
   const g=e.target.closest('[data-go]');if(g){e.preventDefault();go(g.dataset.go);return}
   const fo=e.target.closest('[data-fopen]');if(fo){fopen=fopen===fo.dataset.fopen?'':fo.dataset.fopen;render();return}
   const pf=e.target.closest('[data-perfil]');if(pf){setPerfil(pf.dataset.perfil);return}
@@ -2093,7 +2110,7 @@ document.addEventListener('click',e=>{
   if(e.target.closest('[data-nclr]')){amb='todo';ntema='todos';nq='';render();return}
   const cdy=e.target.closest('[data-cday]');if(cdy){if(POPK===cdy.dataset.cday)popClose();else popOpen(cdy);return}
   if(e.target.closest('[data-popx]')){popClose();return}
-  const shx=e.target.closest('[data-shtxt],[data-shimg]');if(shx){const n=SHCUR;popClose();if(n){if(shx.dataset.shtxt!==undefined)shareText(n);else shareImg(n)}return}
+  const shx=e.target.closest('[data-shtxt],[data-shimg]');if(shx){const n=SHCUR;popClose();if(n){pdCount('evento/compartir-'+(shx.dataset.shtxt!==undefined?'texto':'imagen'),true,n.titulo);if(shx.dataset.shtxt!==undefined)shareText(n);else shareImg(n)}return}
   if(POPK&&!e.target.closest('#pop'))popClose();
   const sh=e.target.closest('[data-share]');if(sh){const n=SHR[+sh.dataset.share];if(n)sharePop(sh,n);return}
   const tq=e.target.closest('[data-tema]');if(tq){temaSel=tq.dataset.tema;if(route==='temas'){render();scrollTo(0,0)}else go('temas');return}
