@@ -1,5 +1,5 @@
 {
-"_nota": "Compañías sin logo detectadas por la app (Patent Cliff, M&A y la edición). Las procesa tools/fetch_logos_web.py en GitHub Actions: Wikidata (P154) → web oficial (logo de cabecera o schema.org). 'clave' es la del índice de logos; 'nombre' se usa para la búsqueda y para que la app reconozca la compañía. 'buscar' (opcional) es el nombre con el que se busca si difiere.",
+"_nota": "Compañías sin logo detectadas por la app (Patent Cliff, M&A y la edición). Las procesa tools/fetch_logos_web.py en GitHub Actions: Wikidata (P154) → web oficial (logo de cabecera o schema.org). 'clave' es la del índice de logos; 'nombre' se usa para la búsqueda y para que la app reconozca la compañía. 'buscar' (opcional) es el nombre con el que se busca si difiere. 'logo_url': logo directo verificado (p. ej. de una nota de prensa oficial). 'rechazar': fragmentos de URL de imágenes revisadas y descartadas.",
 "companias": [
 {
 "clave": "biocytogen",
@@ -15,8 +15,7 @@
 "nombre": "Aerska",
 "peso": 200,
 "dominios": [
-"aerska.com",
-"aerska.bio"
+"aerska.com"
 ]
 },
 {
@@ -41,7 +40,8 @@
 "peso": 100,
 "dominios": [
 "arcellx.com"
-]
+],
+"logo_url": "https://mms.businesswire.com/media/20260223744889/en/2727604/21/Arcellx_Primary_Logo_R_Top_RGB_M01.jpg"
 },
 {
 "clave": "ollin",
@@ -58,9 +58,9 @@
 "nombre": "Arcera",
 "peso": 100,
 "dominios": [
-"arcera.ae",
-"arcera.com"
-]
+"arceralifesciences.com"
+],
+"buscar": "Arcera Life Sciences"
 },
 {
 "clave": "innogen",
@@ -78,7 +78,8 @@
 "peso": 100,
 "dominios": [
 "chaidiscovery.com"
-]
+],
+"logo_url": "https://mms.businesswire.com/media/20260713849009/en/2850151/4/Chai_Discovery_Full_Logo_OnLight%402x.jpg"
 },
 {
 "clave": "progentos",
@@ -96,7 +97,8 @@
 "ribolia.com",
 "ribolifescience.com"
 ],
-"buscar": "Ribo Life Science"
+"buscar": "Ribo Life Science",
+"logo_url": "https://mma.prnewswire.com/media/2804420/logo_Ribolia_Logo.jpg"
 },
 {
 "clave": "acimmune",
@@ -129,6 +131,9 @@
 "peso": 15,
 "dominios": [
 "cosettepharma.com"
+],
+"rechazar": [
+"Ryanodex"
 ]
 },
 {
@@ -189,7 +194,10 @@
 "dominios": [
 "curiumpharma.com"
 ],
-"buscar": "Curium Pharma"
+"buscar": "Curium Pharma",
+"rechazar": [
+"About-Curium"
+]
 },
 {
 "clave": "hqspecialty",
@@ -558,12 +566,18 @@
 {
 "clave": "alembic",
 "nombre": "Alembic Therapeutics",
-"peso": 3
+"peso": 3,
+"rechazar": [
+"alembicguitars"
+]
 },
 {
 "clave": "guerbet",
 "nombre": "Guerbet",
-"peso": 3
+"peso": 3,
+"rechazar": [
+"logo100"
+]
 },
 {
 "clave": "tris",
@@ -963,7 +977,11 @@
 {
 "clave": "eurofarma",
 "nombre": "Eurofarma",
-"peso": 2
+"peso": 2,
+"rechazar": [
+"Alunos",
+".jpg"
+]
 },
 {
 "clave": "inforlife",
@@ -1028,11 +1046,6 @@
 {
 "clave": "biocryst",
 "nombre": "Biocryst Pharmaceuticals",
-"peso": 2
-},
-{
-"clave": "serono",
-"nombre": "Serono",
 "peso": 2
 },
 {
@@ -1183,7 +1196,10 @@
 {
 "clave": "elusys",
 "nombre": "Elusys Therapeutics",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"elusys.com/#svg"
+]
 },
 {
 "clave": "ayrmid",
@@ -1288,7 +1304,10 @@
 {
 "clave": "chemoresearch",
 "nombre": "Chemo Research",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"wsimg.com"
+]
 },
 {
 "clave": "belpharma",
@@ -1438,7 +1457,10 @@
 {
 "clave": "aspenglobal",
 "nombre": "Aspen Global",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"nutritioncare.org"
+]
 },
 {
 "clave": "veroscience",
@@ -1513,7 +1535,10 @@
 {
 "clave": "vertical",
 "nombre": "Vertical Pharmaceuticals",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"Vertical_Inc"
+]
 },
 {
 "clave": "meridianmedicaltechnolog",
@@ -1563,7 +1588,10 @@
 {
 "clave": "nexus",
 "nombre": "Nexus Pharmaceuticals",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Nexus.svg"
+]
 },
 {
 "clave": "somerset",

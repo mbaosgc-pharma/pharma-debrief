@@ -7,7 +7,7 @@ Orden de búsqueda para cada compañía:
      <img>/<svg> de la cabecera marcado como «logo», og:image con «logo», y en último caso el icono grande de la web.
 Cada logo se guarda como icons/logos/<clave>.png y se añade a icons/logos/index.json (tools/fit_logos.py lo recorta
 y crea la variante oscura). Lo que no se encuentra queda en data/logos_web_informe.json."""
-import io, json, pathlib, re, sys, time, unicodedata, urllib.parse, urllib.request
+import io, json, urllib.error, pathlib, re, sys, time, unicodedata, urllib.parse, urllib.request
 from html.parser import HTMLParser
 from PIL import Image
 
@@ -22,7 +22,7 @@ UA = "Mozilla/5.0 (compatible; PharmaDebrief/1.0; +https://github.com/mbaosgc-ph
 WUA = "PharmaDebrief/1.0 (https://github.com/mbaosgc-pharma/pharma-debrief; logos de identificacion)"
 PHARMA = re.compile(r"pharma|biotech|biopharm|drug|medic|health|laborator|life scien|therapeut|vaccin|diagnos|cosmetic|radiopharm|generic|chemical|ophthalm|dermat|biolog", re.I)
 COMPANY = re.compile(r"company|compan|manufactur|business|enterprise|corporation|firm|subsidiary|empresa", re.I)
-SKIP = re.compile(r"footer|partner|client|award|certif|linkedin|twitter|facebook|youtube|instagram|tiktok|nasdaq|nyse|glassdoor|cookie|onetrust|badge|flag|icon-|sprite|placeholder|spacer|pixel|tracking|apple-app|google-play|app-store", re.I)
+SKIP = re.compile(r"supporter|investor|backer|portfolio|funded|footer|partner|client|award|certif|linkedin|twitter|facebook|youtube|instagram|tiktok|nasdaq|nyse|glassdoor|cookie|onetrust|badge|flag|icon-|sprite|placeholder|spacer|pixel|tracking|apple-app|google-play|app-store", re.I)
 
 
 def get(url, ua=UA, timeout=25):
@@ -33,7 +33,13 @@ def get(url, ua=UA, timeout=25):
 
 def api(host, **p):
     p.update(format="json")
-    return json.loads(get(f"https://{host}/w/api.php?" + urllib.parse.urlencode(p), WUA)[0])
+    for i in range(4):
+        try:
+            return json.loads(get(f"https://{host}/w/api.php?" + urllib.parse.urlencode(p), WUA)[0])
+        except urllib.error.HTTPError as ex:
+            if ex.code != 429 or i == 3:
+                raise
+            time.sleep(6 * (i + 1))
 
 
 def fold(s):
@@ -73,23 +79,61 @@ def wikidata(name):
             labels = [(e.get("labels", {}).get("en") or {}).get("value", "")] + [a["value"] for a in e.get("aliases", {}).get("en", [])]
             if not any(core(l)[: len(want)] == want or (core(l) and want[: len(core(l))] == core(l) and len(core(l)) >= 1 and len(core(l)[0]) >= 4) for l in labels if l):
                 continue
-            ok = PHARMA.search(desc) or (not strict and COMPANY.search(desc))
+            ok = PHARMA.search(desc) or (not strict and len(want) > 1 and COMPANY.search(desc))
             if not ok:
                 continue
             cl = e.get("claims", {})
             logo = next((c["mainsnak"]["datavalue"]["value"] for c in cl.get("P154", []) if c["mainsnak"].get("datavalue")), None)
+            if logo and not re.search(r"logo|\.svg$|\.png$", logo, re.I):
+                logo = None  # una foto, no un logotipo
             web = next((c["mainsnak"]["datavalue"]["value"] for c in cl.get("P856", []) if c["mainsnak"].get("datavalue")), None)
             if logo or web:
                 return logo, web
     return None, None
 
 
-def commons_png(fn):
-    pg = api("commons.wikimedia.org", action="query", titles="File:" + fn, prop="imageinfo", iiprop="url", iiurlwidth=600, formatversion="2")["query"]["pages"][0]
-    ii = (pg.get("imageinfo") or [None])[0]
-    if not ii:
+def wikipedia(name):
+    """Ficha de la Wikipedia en inglés: (fichero del logo, web oficial)."""
+    want = core(name)
+    if not want:
         return None, None
-    return get(ii.get("thumburl") or ii["url"], WUA)[0], ii.get("descriptionurl")
+    try:
+        hits = api("en.wikipedia.org", action="query", list="search", srsearch=f"{name} pharmaceutical company", srlimit=5)["query"]["search"]
+    except Exception:
+        return None, None
+    for h in hits:
+        tc = core(h["title"])
+        if not tc or tc[0] != want[0]:
+            continue
+        j = api("en.wikipedia.org", action="parse", page=h["title"], prop="wikitext", section=0, redirects=1)
+        wt = (j.get("parse") or {}).get("wikitext", {})
+        wt = wt.get("*", "") if isinstance(wt, dict) else wt
+        if not re.search(r"infobox (company|pharmaceutical|organization)", wt, re.I):
+            continue
+        m = re.search(r"\|\s*logo\s*=\s*(?:\[\[)?(?:File:|Image:)?\s*([^|\]\n{}<=]+?\.(?:svg|png))", wt, re.I)
+        w = re.search(r"\|\s*website\s*=\s*(?:\{\{\s*(?:URL|url|Official URL)\s*\|\s*)?(?:https?://)?([a-z0-9.-]+\.[a-z]{2,})", wt)
+        return (m.group(1).strip() if m else None), (w.group(1) if w else None)
+    return None, None
+
+
+def guesses(name):
+    w = core(name)
+    if not w or len(w[0]) < 4:
+        return []
+    j = "".join(w)
+    out = [f"{j}.com", f"{w[0]}pharma.com", f"{w[0]}pharmaceuticals.com", f"{w[0]}therapeutics.com", f"{w[0]}bio.com", f"{j}pharma.com"]
+    if len(w) > 1:
+        out.insert(1, f"{w[0]}.com")
+    return list(dict.fromkeys(out))
+
+
+def commons_png(fn):
+    for host in ("commons.wikimedia.org", "en.wikipedia.org"):
+        pg = api(host, action="query", titles="File:" + fn, prop="imageinfo", iiprop="url", iiurlwidth=600, formatversion="2")["query"]["pages"][0]
+        ii = (pg.get("imageinfo") or [None])[0]
+        if ii:
+            return get(ii.get("thumburl") or ii["url"], WUA)[0], ii.get("descriptionurl")
+    return None, None
 
 
 # ---------- web oficial ----------
@@ -135,12 +179,16 @@ def svg_blocks(html):
     return res
 
 
-def site_logo(base, name):
-    html_b, final, ctype = get(base)
+def site_logo(base, name, guessed=False, reject=()):
+    html_b, final, ctype = get(base, timeout=12 if guessed else 25)
     html = html_b.decode("utf-8", "replace")
     words = core(name)
     if words and words[0][:5] not in html.lower().replace(" ", ""):
         return None  # no parece la web de la compañía
+    if guessed:  # dominio deducido del nombre: el título debe nombrar la compañía y la web ser del sector
+        t = re.search(r"<title[^>]*>(.*?)</title>", html, re.S | re.I)
+        if not t or words[0][:5] not in "".join(fold(t.group(1))) or not PHARMA.search(re.sub(r"<[^>]+>", " ", html)[:200000]):
+            return None
     cands = []
     # 1) schema.org
     for m in re.finditer(r'"logo"\s*:\s*(?:\{[^{}]*?"(?:url|contentUrl)"\s*:\s*)?"([^"]+\.(?:svg|png|jpe?g|webp)[^"]*)"', html, re.I):
@@ -161,10 +209,11 @@ def site_logo(base, name):
         mark = " ".join([a.get("class", ""), a.get("id", ""), a.get("alt", ""), src]).lower()
         if SKIP.search(mark):
             continue
-        named = words and words[0] in " ".join(fold(a.get("alt", "") + " " + src))
-        if "logo" in mark or (ctx and named):
-            imgs.append((0 if "logo" in mark and ctx else 1, pos, src))
-    for _, _, src in sorted(imgs)[:3]:
+        named = bool(words) and words[0][:5] in "".join(fold(" ".join([a.get("alt", ""), a.get("class", ""), src])))
+        rank = 0 if named and ("logo" in mark or ctx) else 1 if "logo" in mark and ctx else 2 if "logo" in mark else 9
+        if rank < (1 if guessed else 9):
+            imgs.append((rank, pos[0], pos[1], src))
+    for *_, src in sorted(imgs)[:3]:
         cands.append(("img", src))
     for _, svg in svg_blocks(html)[:2]:
         cands.append(("svg", svg))
@@ -181,7 +230,11 @@ def site_logo(base, name):
                 best = (size, href)
     if best:
         cands.append(("icono", best[1]))
+    if guessed:
+        cands = [c for c in cands if c[0] in ("jsonld", "img")]
     for kind, c in cands:
+        if any(r in c for r in reject):
+            continue
         try:
             if kind == "svg":
                 data, src = c.encode(), final + "#svg-en-linea"
@@ -224,7 +277,7 @@ def to_image(data, src):
     if vis and a.getextrema()[0] < 200:
         lum = sum(0.299 * r + 0.587 * g + 0.114 * b for r, g, b, _ in vis) / len(vis)
         if lum > 225:
-            im.putdata([(30, 42, 58, al) for _, al in px])
+            im.putdata([(30, 42, 58, al) if al > 40 else (0, 0, 0, 0) for _, al in px])
     return im
 
 
@@ -240,23 +293,34 @@ def main():
             continue
         q = e.get("buscar") or name
         got = None
+        reject = tuple(e.get("rechazar") or ())
         try:
-            fn, web = wikidata(q)
+            if e.get("logo_url"):
+                im = to_image(get(e["logo_url"])[0], e["logo_url"])
+                if im is not None:
+                    got = (im, e["logo_url"], "directo")
+            fn, web = (None, None) if got else wikidata(q)
+            if fn and any(r in fn for r in reject):
+                fn = None
+            if not got and not fn and not web:
+                fn, web = wikipedia(q)
             if fn:
                 data, page = commons_png(fn)
                 if data:
                     got = (to_image(data, fn), page, "wikidata")
             if not got or got[0] is None:
                 got = None
-                for d in (e.get("dominios") or []) + ([web] if web else []):
+                doms = [(d, False) for d in (e.get("dominios") or []) + ([web] if web else [])]
+                doms += [(d, True) for d in guesses(q) if not any(d in x for x, _ in doms)]
+                for d, guessed in doms:
                     base = d if d.startswith("http") else f"https://{d}/"
-                    for b in (base, base.replace("https://", "https://www.", 1)) if "www." not in base else (base,):
+                    for b in (base,) if guessed or "www." in base else (base, base.replace("https://", "https://www.", 1)):
                         try:
-                            r = site_logo(b, q)
+                            r = site_logo(b, q, guessed, reject)
                         except Exception:
                             r = None
                         if r:
-                            got = r
+                            got = (r[0], r[1], r[2] + (" (dominio deducido)" if guessed else ""))
                             break
                     if got:
                         break

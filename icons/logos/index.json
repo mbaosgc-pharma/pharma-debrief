@@ -1457,15 +1457,6 @@
   "r": 4.05,
   "dark": "biocytogen-d.png"
  },
- "aerska": {
-  "tipo": "compania",
-  "nombre": "Aerska",
-  "file": "aerska.png",
-  "fuente": "https://cdn.prod.website-files.com/689223822062a164aff49efd/6b0f2c7a0c58df80e82c78b2_supporter-eqt.svg",
-  "via": "img",
-  "r": 3.24,
-  "dark": "aerska-d.png"
- },
  "vanda": {
   "tipo": "compania",
   "nombre": "Vanda Pharmaceuticals",
@@ -1492,15 +1483,6 @@
   "via": "jsonld",
   "r": 2.26,
   "dark": "ollin-d.png"
- },
- "arcera": {
-  "tipo": "compania",
-  "nombre": "Arcera",
-  "file": "arcera.png",
-  "fuente": "https://arcera.com/images/logo-acens.png",
-  "via": "img",
-  "r": 2.71,
-  "dark": "arcera-d.png"
  },
  "innogen": {
   "tipo": "compania",
@@ -1538,15 +1520,6 @@
   "r": 0.9,
   "dark": "azurity-d.png"
  },
- "cosette": {
-  "tipo": "compania",
-  "nombre": "Cosette Pharmaceuticals",
-  "file": "cosette.png",
-  "fuente": "https://cosettepharma.com/wp-content/uploads/2026/11/Ryanodex_Logo-uai-567x378.jpg",
-  "via": "img",
-  "r": 2.39,
-  "dark": "cosette-d.png"
- },
  "thea": {
   "tipo": "compania",
   "nombre": "Laboratoires Théa",
@@ -1555,15 +1528,6 @@
   "via": "jsonld",
   "r": 2.53,
   "dark": "thea-d.png"
- },
- "curium": {
-  "tipo": "compania",
-  "nombre": "Curium",
-  "file": "curium.png",
-  "fuente": "https://www.curiumpharma.com/wp-content/uploads/About-Curium-960x960.jpg",
-  "via": "img",
-  "r": 1.0,
-  "dark": "curium-d.png"
  },
  "menarini": {
   "tipo": "compania",
@@ -1772,24 +1736,6 @@
   "r": 2.51,
   "dark": "heron-d.png"
  },
- "alembic": {
-  "tipo": "compania",
-  "nombre": "Alembic Therapeutics",
-  "file": "alembic.png",
-  "fuente": "https://www.alembicguitars.com/assets/images/AlembicLogoFA.svg",
-  "via": "img",
-  "r": 0.86,
-  "dark": "alembic-d.png"
- },
- "guerbet": {
-  "tipo": "compania",
-  "nombre": "Guerbet",
-  "file": "guerbet.png",
-  "fuente": "https://www.guerbet.com/themes/custom/guerbet_theme/logo100en.svg",
-  "via": "img",
-  "r": 2.04,
-  "dark": "guerbet-d.png"
- },
  "tolmar": {
   "tipo": "compania",
   "nombre": "Tolmar",
@@ -1988,15 +1934,6 @@
   "r": 1.86,
   "dark": "lib-d.png"
  },
- "eurofarma": {
-  "tipo": "compania",
-  "nombre": "Eurofarma",
-  "file": "eurofarma.png",
-  "fuente": "https://commons.wikimedia.org/wiki/File:(2018.05.16)_Alunos_do_Senai_fazem_visita_a_Eurofarma.jpg",
-  "via": "wikidata",
-  "r": 1.5,
-  "dark": "eurofarma-d.png"
- },
  "paratek": {
   "tipo": "compania",
   "nombre": "Paratek Pharmaceuticals",
@@ -2023,15 +1960,6 @@
   "via": "wikidata",
   "r": 2.55,
   "dark": "biocryst-d.png"
- },
- "serono": {
-  "tipo": "compania",
-  "nombre": "Serono",
-  "file": "serono.png",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Serono_Logo.svg",
-  "via": "wikidata",
-  "r": 3.31,
-  "dark": "serono-d.png"
  },
  "deciphera": {
   "tipo": "compania",
@@ -2069,15 +1997,6 @@
   "r": 2.38,
   "dark": "besinshealthcareireland-d.png"
  },
- "elusys": {
-  "tipo": "compania",
-  "nombre": "Elusys Therapeutics",
-  "file": "elusys.png",
-  "fuente": "https://www.elusys.com/#svg-en-linea",
-  "via": "svg",
-  "r": 1.0,
-  "dark": "elusys-d.png"
- },
  "verastem": {
   "tipo": "compania",
   "nombre": "Verastem",
@@ -2086,15 +2005,6 @@
   "via": "wikidata",
   "r": 3.41,
   "dark": "verastem-d.png"
- },
- "chemoresearch": {
-  "tipo": "compania",
-  "nombre": "Chemo Research",
-  "file": "chemoresearch.png",
-  "fuente": "https://img1.wsimg.com/isteam/ip/static/pwa-app/logo-default.png/:/rs=w:180,h:180,m",
-  "via": "icono",
-  "r": 1.0,
-  "dark": "chemoresearch-d.png"
  },
  "pharmaessentia": {
   "tipo": "compania",
@@ -2168,24 +2078,6 @@
   "r": 4.02,
   "dark": "univarsolutions-d.png"
  },
- "aspenglobal": {
-  "tipo": "compania",
-  "nombre": "Aspen Global",
-  "file": "aspenglobal.png",
-  "fuente": "https://nutritioncare.org/wp-content/uploads/2024/10/ASPEN-Logo.svg",
-  "via": "jsonld",
-  "r": 3.97,
-  "dark": "aspenglobal-d.png"
- },
- "veroscience": {
-  "tipo": "compania",
-  "nombre": "Veroscience",
-  "file": "veroscience.png",
-  "fuente": "https://veroscience.com/wp-content/uploads/2020/12/logo-vero.png",
-  "via": "img",
-  "r": 5.67,
-  "dark": "veroscience-d.png"
- },
  "photocureasa": {
   "tipo": "compania",
   "nombre": "Photocure Asa",
@@ -2213,15 +2105,6 @@
   "r": 4.71,
   "dark": "tillotts-d.png"
  },
- "vertical": {
-  "tipo": "compania",
-  "nombre": "Vertical Pharmaceuticals",
-  "file": "vertical.png",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Vertical_Inc_logo.png",
-  "via": "wikidata",
-  "r": 0.11,
-  "dark": "vertical-d.png"
- },
  "ridgebackbiotherapeutics": {
   "tipo": "compania",
   "nombre": "Ridgeback Biotherapeutics",
@@ -2230,15 +2113,6 @@
   "via": "jsonld",
   "r": 4.05,
   "dark": "ridgebackbiotherapeutics-d.png"
- },
- "nexus": {
-  "tipo": "compania",
-  "nombre": "Nexus Pharmaceuticals",
-  "file": "nexus.png",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Nexus.svg",
-  "via": "wikidata",
-  "r": 4.17,
-  "dark": "nexus-d.png"
  },
  "xcovery": {
   "tipo": "compania",
