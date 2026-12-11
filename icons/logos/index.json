@@ -4201,5 +4201,554 @@
   "via": "img (dominio deducido)",
   "r": 2.21,
   "dark": "biotest-d.png"
+ },
+ "legacy": {
+  "tipo": "compania",
+  "nombre": "Legacy Pharma",
+  "file": "legacy.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Legacy_Motor_Club_logo.png",
+  "via": "wikidata",
+  "r": 3.32,
+  "dark": "legacy-d.png"
+ },
+ "casper": {
+  "tipo": "compania",
+  "nombre": "Casper Pharma",
+  "file": "casper.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:SVG_logo_of_Casper_%26_Mandrilaftalen.svg",
+  "via": "wikidata",
+  "r": 2.27,
+  "dark": "casper-d.png"
+ },
+ "curium": {
+  "tipo": "compania",
+  "nombre": "Curium",
+  "file": "curium.png",
+  "fuente": "https://www.curiumpharma.com/wp-content/uploads/fbrfg/favicon.svg",
+  "via": "icono",
+  "r": 1.0,
+  "dark": "curium-d.png"
+ },
+ "neuraxpharm": {
+  "tipo": "compania",
+  "nombre": "Neuraxpharm",
+  "file": "neuraxpharm.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Neuraxpharm_Logo.svg",
+  "via": "wikidata",
+  "r": 5.89,
+  "dark": "neuraxpharm-d.png"
+ },
+ "maia": {
+  "tipo": "compania",
+  "nombre": "Maia Pharmaceuticals",
+  "file": "maia.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Enzo_Nunes_Maia%27s_Logo.png",
+  "via": "wikidata",
+  "r": 1.0,
+  "dark": "maia-d.png"
+ },
+ "rosemont": {
+  "tipo": "compania",
+  "nombre": "Rosemont Pharmaceuticals",
+  "file": "rosemont.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Rosemont_college_penn_logo.png",
+  "via": "wikidata",
+  "r": 3.92,
+  "dark": "rosemont-d.png"
+ },
+ "avion": {
+  "tipo": "compania",
+  "nombre": "Avion Pharmaceuticals",
+  "file": "avion.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Logo_wordmark_Avion_Express_(Lithuania).png",
+  "via": "wikidata",
+  "r": 4.3,
+  "dark": "avion-d.png"
+ },
+ "cycle": {
+  "tipo": "compania",
+  "nombre": "Cycle Pharmaceuticals",
+  "file": "cycle.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Derby-cycle-logo_Lang.svg",
+  "via": "wikidata",
+  "r": 10.32,
+  "dark": "cycle-d.png"
+ },
+ "tris": {
+  "tipo": "compania",
+  "nombre": "Tris Pharma",
+  "file": "tris.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Logo_of_TriStar_Airlines.png",
+  "via": "wikidata",
+  "r": 1.31,
+  "dark": "tris-d.png"
+ },
+ "sentynl": {
+  "tipo": "compania",
+  "nombre": "Sentynl Therapeutics",
+  "file": "sentynl.png",
+  "fuente": "https://bloximages.chicago2.vip.townnews.com/sfexaminer.com/content/tncms/custom/image/f2ba2478-cfb6-11ec-8535-5331a0fe7c36.png?resize=990%2C342",
+  "via": "jsonld",
+  "r": 2.89,
+  "dark": "sentynl-d.png"
+ },
+ "strides": {
+  "tipo": "compania",
+  "nombre": "Strides Pharma",
+  "file": "strides.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Strideslogofinalsmall.svg",
+  "via": "wikidata",
+  "r": 2.93,
+  "dark": "strides-d.png"
+ },
+ "medicure": {
+  "tipo": "compania",
+  "nombre": "Medicure",
+  "file": "medicure.png",
+  "fuente": "https://www.medicure.com/images/image.php?v=1630421478&width=512&height=512&cropratio=1:1&image=/apple-touch-icon.png",
+  "via": "icono",
+  "r": 3.04,
+  "dark": "medicure-d.png"
+ },
+ "pai": {
+  "tipo": "compania",
+  "nombre": "Pai",
+  "file": "pai.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Johnny_%26_Associates_logo.png",
+  "via": "wikidata",
+  "r": 3.08,
+  "dark": "pai-d.png"
+ },
+ "galt": {
+  "tipo": "compania",
+  "nombre": "Galt Pharmaceuticals",
+  "file": "galt.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Galt_Couture_logo.png",
+  "via": "wikidata",
+  "r": 8.45,
+  "dark": "galt-d.png"
+ },
+ "alfasigma": {
+  "tipo": "compania",
+  "nombre": "Alfasigma",
+  "file": "alfasigma.png",
+  "fuente": "https://www.alfasigma.com/#svg-en-linea",
+  "via": "svg",
+  "r": 4.62,
+  "dark": "alfasigma-d.png"
+ },
+ "schering": {
+  "tipo": "compania",
+  "nombre": "Schering",
+  "file": "schering.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Schering-logo.png",
+  "via": "wikidata",
+  "r": 5.88,
+  "dark": "schering-d.png"
+ },
+ "nordicgroup": {
+  "tipo": "compania",
+  "nombre": "Nordic Group",
+  "file": "nordicgroup.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:HBO_Nordic_logo.svg",
+  "via": "wikidata",
+  "r": 1.4,
+  "dark": "nordicgroup-d.png"
+ },
+ "nuvodac": {
+  "tipo": "compania",
+  "nombre": "Nuvo Pharmaceuticals  Dac",
+  "file": "nuvodac.png",
+  "fuente": "https://cdn.sanity.io/images/5tjohpgu/production/30d454b17dd1c9c5992122646569e9b426ccbe77-2032x768.png?w=800&q=75&fit=max&fm=webp",
+  "via": "img (dominio deducido)",
+  "r": 2.64,
+  "dark": "nuvodac-d.png"
+ },
+ "nova": {
+  "tipo": "compania",
+  "nombre": "Nova Laboratories",
+  "file": "nova.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:NOVA_logo_full.svg",
+  "via": "wikidata",
+  "r": 5.11,
+  "dark": "nova-d.png"
+ },
+ "novapneuma": {
+  "tipo": "compania",
+  "nombre": "Nova Pneuma",
+  "file": "novapneuma.png",
+  "fuente": "https://www.novapharma.com/wp-content/uploads/2017/05/logo1.png",
+  "via": "jsonld (dominio deducido)",
+  "r": 2.06,
+  "dark": "novapneuma-d.png"
+ },
+ "sifi": {
+  "tipo": "compania",
+  "nombre": "SIFI",
+  "file": "sifi.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Sifi_Networks_Logo_Transparent.png",
+  "via": "wikidata",
+  "r": 1.0,
+  "dark": "sifi-d.png"
+ },
+ "elusys": {
+  "tipo": "compania",
+  "nombre": "Elusys Therapeutics",
+  "file": "elusys.png",
+  "fuente": "https://www.elusys.com/#svg-en-linea",
+  "via": "svg",
+  "r": 1.0,
+  "dark": "elusys-d.png"
+ },
+ "plano": {
+  "tipo": "compania",
+  "nombre": "Plano Pharmaceuticals",
+  "file": "plano.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Plano_High_School_logo_SVG.svg",
+  "via": "wikidata",
+  "r": 1.69,
+  "dark": "plano-d.png"
+ },
+ "purpose": {
+  "tipo": "compania",
+  "nombre": "Purpose Pharma",
+  "file": "purpose.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Accidentally_on_Purpose_logo.png",
+  "via": "wikidata",
+  "r": 4.0,
+  "dark": "purpose-d.png"
+ },
+ "bannerlifesciences": {
+  "tipo": "compania",
+  "nombre": "Banner Life Sciences",
+  "file": "bannerlifesciences.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:The_Banner_Saga_logo_transparent.png",
+  "via": "wikidata",
+  "r": 2.49,
+  "dark": "bannerlifesciences-d.png"
+ },
+ "chemoresearch": {
+  "tipo": "compania",
+  "nombre": "Chemo Research",
+  "file": "chemoresearch.png",
+  "fuente": "http://www.chemopharma.com/assets/Uploads/_resampled/ResizedImage300229-chemo-50er-logo-444-110.png",
+  "via": "img (dominio deducido)",
+  "r": 1.31,
+  "dark": "chemoresearch-d.png"
+ },
+ "sageproducts": {
+  "tipo": "compania",
+  "nombre": "Sage Products",
+  "file": "sageproducts.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Sage-x3_logo.png",
+  "via": "wikidata",
+  "r": 2.68,
+  "dark": "sageproducts-d.png"
+ },
+ "essential": {
+  "tipo": "compania",
+  "nombre": "Essential Pharma",
+  "file": "essential.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Essential_costa_rica_logo-01.png",
+  "via": "wikidata",
+  "r": 2.14,
+  "dark": "essential-d.png"
+ },
+ "aspenglobal": {
+  "tipo": "compania",
+  "nombre": "Aspen Global",
+  "file": "aspenglobal.png",
+  "fuente": "https://nutritioncare.org/#svg-en-linea",
+  "via": "svg",
+  "r": 8.96,
+  "dark": "aspenglobal-d.png"
+ },
+ "vertical": {
+  "tipo": "compania",
+  "nombre": "Vertical Pharmaceuticals",
+  "file": "vertical.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Chattogram_Wikimedia_Community_logo-vertical-en-black.svg",
+  "via": "wikidata",
+  "r": 1.15,
+  "dark": "vertical-d.png"
+ },
+ "carnegie": {
+  "tipo": "compania",
+  "nombre": "Carnegie Pharmaceuticals",
+  "file": "carnegie.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Carnegie_Hall_logo.png",
+  "via": "wikidata",
+  "r": 10.21,
+  "dark": "carnegie-d.png"
+ },
+ "nexus": {
+  "tipo": "compania",
+  "nombre": "Nexus Pharmaceuticals",
+  "file": "nexus.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:WWE_Nexus_logo.svg",
+  "via": "wikidata",
+  "r": 1.0,
+  "dark": "nexus-d.png"
+ },
+ "ascend": {
+  "tipo": "compania",
+  "nombre": "Ascend Therapeutics",
+  "file": "ascend.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:ASCEND_logo.svg",
+  "via": "wikidata",
+  "r": 0.66,
+  "dark": "ascend-d.png"
+ },
+ "akorn": {
+  "tipo": "compania",
+  "nombre": "Akorn",
+  "file": "akorn.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:AKORN_logo_II.png",
+  "via": "wikidata",
+  "r": 2.19,
+  "dark": "akorn-d.png"
+ },
+ "partner": {
+  "tipo": "compania",
+  "nombre": "Partner Therapeutics",
+  "file": "partner.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Coca-Cola_Europacific_Partners_(LOGO).png",
+  "via": "wikidata",
+  "r": 1.72,
+  "dark": "partner-d.png"
+ },
+ "lexicon": {
+  "tipo": "compania",
+  "nombre": "Lexicon Pharmaceuticals",
+  "file": "lexicon.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Lexicon_logo.svg",
+  "via": "wikidata",
+  "r": 2.23,
+  "dark": "lexicon-d.png"
+ },
+ "kuraoncology": {
+  "tipo": "compania",
+  "nombre": "Kura Oncology",
+  "file": "kuraoncology.png",
+  "fuente": "https://kuraoncology.com/wp-content/uploads/kura-favicon.svg",
+  "via": "icono",
+  "r": 1.01,
+  "dark": "kuraoncology-d.png"
+ },
+ "orchard": {
+  "tipo": "compania",
+  "nombre": "Orchard Therapeutics",
+  "file": "orchard.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:The_Orchard_logo.png",
+  "via": "wikidata",
+  "r": 15.17,
+  "dark": "orchard-d.png"
+ },
+ "teikoku": {
+  "tipo": "compania",
+  "nombre": "Teikoku Pharma",
+  "file": "teikoku.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Teikoku_Bank_logo.png",
+  "via": "wikidata",
+  "r": 5.11,
+  "dark": "teikoku-d.png"
+ },
+ "cardinalhealth414llccard": {
+  "tipo": "compania",
+  "nombre": "Cardinal Health",
+  "file": "cardinalhealth414llccard.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Cardinal_Health_Logo.svg",
+  "via": "wikidata",
+  "r": 2.82,
+  "dark": "cardinalhealth414llccard-d.png"
+ },
+ "alkem": {
+  "tipo": "compania",
+  "nombre": "Alkem Laboratories",
+  "file": "alkem.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Alkem_Laboratories_logo.png",
+  "via": "wikidata",
+  "r": 1.32,
+  "dark": "alkem-d.png"
+ },
+ "avondale": {
+  "tipo": "compania",
+  "nombre": "Avondale Pharmaceuticals",
+  "file": "avondale.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Avondale_University_College_logo.png",
+  "via": "wikidata",
+  "r": 2.52,
+  "dark": "avondale-d.png"
+ },
+ "pumabiotechnology": {
+  "tipo": "compania",
+  "nombre": "Puma Biotechnology",
+  "file": "pumabiotechnology.png",
+  "fuente": "https://pumabiotechnology.com/img/logo.png",
+  "via": "img",
+  "r": 2.93,
+  "dark": "pumabiotechnology-d.png"
+ },
+ "kramer": {
+  "tipo": "compania",
+  "nombre": "Kramer Laboratories",
+  "file": "kramer.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Logo_Kramer-Werke_GmbH.svg",
+  "via": "wikidata",
+  "r": 3.62,
+  "dark": "kramer-d.png"
+ },
+ "acer": {
+  "tipo": "compania",
+  "nombre": "Acer Therapeutics",
+  "file": "acer.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Acer_Logo.svg",
+  "via": "wikidata",
+  "r": 3.72,
+  "dark": "acer-d.png"
+ },
+ "dompefarmaceutici": {
+  "tipo": "compania",
+  "nombre": "Dompe Farmaceutici",
+  "file": "dompefarmaceutici.png",
+  "fuente": "https://dompe.com/#svg-en-linea",
+  "via": "svg",
+  "r": 1.0,
+  "dark": "dompefarmaceutici-d.png"
+ },
+ "carmel": {
+  "tipo": "compania",
+  "nombre": "Carmel Biosciences",
+  "file": "carmel.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Carmel_College_Logo.png",
+  "via": "wikidata",
+  "r": 0.75,
+  "dark": "carmel-d.png"
+ },
+ "armstrong": {
+  "tipo": "compania",
+  "nombre": "Armstrong Pharmaceuticals",
+  "file": "armstrong.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Stretch_armstrong_brand_logo.png",
+  "via": "wikidata",
+  "r": 2.39,
+  "dark": "armstrong-d.png"
+ },
+ "niagara": {
+  "tipo": "compania",
+  "nombre": "Niagara Pharmaceuticals",
+  "file": "niagara.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Niagara_United_Soccer_Club_Logo.png",
+  "via": "wikidata",
+  "r": 0.87,
+  "dark": "niagara-d.png"
+ },
+ "nextwave": {
+  "tipo": "compania",
+  "nombre": "Nextwave Pharmaceuticals",
+  "file": "nextwave.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:NextwaveStem_RGB_Logo_Vertical.png",
+  "via": "wikidata",
+  "r": 1.8,
+  "dark": "nextwave-d.png"
+ },
+ "hexal": {
+  "tipo": "compania",
+  "nombre": "Hexal",
+  "file": "hexal.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Hexal_logo.png",
+  "via": "wikidata",
+  "r": 0.83,
+  "dark": "hexal-d.png"
+ },
+ "pharminggroup": {
+  "tipo": "compania",
+  "nombre": "Pharming Group",
+  "file": "pharminggroup.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Pharming_logo.svg",
+  "via": "wikidata",
+  "r": 4.05,
+  "dark": "pharminggroup-d.png"
+ },
+ "dutchophthalmicresearchc": {
+  "tipo": "compania",
+  "nombre": "Dutch Ophthalmic Research Center",
+  "file": "dutchophthalmicresearchc.png",
+  "fuente": "https://dutchpharmaceuticals.com/assets/images/dutch-01.svg",
+  "via": "img (dominio deducido)",
+  "r": 1.05,
+  "dark": "dutchophthalmicresearchc-d.png"
+ },
+ "vera": {
+  "tipo": "compania",
+  "nombre": "Vera Therapeutics",
+  "file": "vera.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:WDR_Vera_Logo.svg",
+  "via": "wikidata",
+  "r": 2.12,
+  "dark": "vera-d.png"
+ },
+ "combe": {
+  "tipo": "compania",
+  "nombre": "Combe",
+  "file": "combe.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:CHE_Martigny-Combe_Logo.png",
+  "via": "wikidata",
+  "r": 3.78,
+  "dark": "combe-d.png"
+ },
+ "bostonscientificltdcork": {
+  "tipo": "compania",
+  "nombre": "Boston Scientific",
+  "file": "bostonscientificltdcork.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Boston_Scientific_Logo.svg",
+  "via": "wikidata",
+  "r": 2.89,
+  "dark": "bostonscientificltdcork-d.png"
+ },
+ "douglasamerica": {
+  "tipo": "compania",
+  "nombre": "Douglas Pharmaceuticals America",
+  "file": "douglasamerica.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Douglas_Logo_06.2018.svg",
+  "via": "wikidata",
+  "r": 5.36,
+  "dark": "douglasamerica-d.png"
+ },
+ "lenz": {
+  "tipo": "compania",
+  "nombre": "Lenz Therapeutics",
+  "file": "lenz.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Lenz-%26-Staehelin-Logo.svg",
+  "via": "wikidata",
+  "r": 18.82,
+  "dark": "lenz-d.png"
+ },
+ "tarsus": {
+  "tipo": "compania",
+  "nombre": "Tarsus Pharmaceuticals",
+  "file": "tarsus.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Tarsus_%C4%B0dman_Yurdu_Spor_Kul%C3%BCb%C3%BC_(logo).svg",
+  "via": "wikidata",
+  "r": 1.0,
+  "dark": "tarsus-d.png"
+ },
+ "antares": {
+  "tipo": "compania",
+  "nombre": "Antares Pharma",
+  "file": "antares.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Logo_Antares_Band_Mty.png",
+  "via": "wikidata",
+  "r": 1.72,
+  "dark": "antares-d.png"
+ },
+ "edenbridge": {
+  "tipo": "compania",
+  "nombre": "Edenbridge Pharmaceuticals",
+  "file": "edenbridge.png",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Edenbridge-logo.png",
+  "via": "wikidata",
+  "r": 4.0,
+  "dark": "edenbridge-d.png"
  }
 }
