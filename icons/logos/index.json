@@ -2231,15 +2231,6 @@
   "r": 0.98,
   "dark": "avyxa-d.png"
  },
- "curium": {
-  "tipo": "compania",
-  "nombre": "Curium",
-  "file": "curium.png",
-  "fuente": "https://www.curiumpharma.com/wp-content/uploads/Cancer-patient-with-children-2-960x475.jpg",
-  "via": "img",
-  "r": 2.02,
-  "dark": "curium-d.png"
- },
  "medtechproducts": {
   "tipo": "compania",
   "nombre": "Medtech Products",
@@ -2366,15 +2357,6 @@
   "r": 1.37,
   "dark": "proveca-d.png"
  },
- "rosemont": {
-  "tipo": "compania",
-  "nombre": "Rosemont Pharmaceuticals",
-  "file": "rosemont.png",
-  "fuente": "https://www.rosemontpharma.com/wp-content/themes/rosemont/resources/assets/images/a-small.png",
-  "via": "img (dominio deducido)",
-  "r": 1.0,
-  "dark": "rosemont-d.png"
- },
  "shinespect": {
   "tipo": "compania",
   "nombre": "Shine Spect",
@@ -2447,15 +2429,6 @@
   "r": 3.38,
   "dark": "genuslifesciences-d.png"
  },
- "sentynl": {
-  "tipo": "compania",
-  "nombre": "Sentynl Therapeutics",
-  "file": "sentynl.png",
-  "fuente": "https://upload.wikimedia.org/wikipedia/en/7/74/Pillsbury-logo.PNG",
-  "via": "jsonld (dominio deducido)",
-  "r": 1.7,
-  "dark": "sentynl-d.png"
- },
  "zydus": {
   "tipo": "compania",
   "nombre": "Zydus Lifesciences",
@@ -2465,15 +2438,6 @@
   "r": 1.63,
   "dark": "zydus-d.png"
  },
- "strides": {
-  "tipo": "compania",
-  "nombre": "Strides Pharma",
-  "file": "strides.png",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Strideslogofinalsmall.svg",
-  "via": "wikidata",
-  "r": 2.93,
-  "dark": "strides-d.png"
- },
  "neos": {
   "tipo": "compania",
   "nombre": "Neos Therapeutics",
@@ -2482,15 +2446,6 @@
   "via": "img (dominio deducido)",
   "r": 3.01,
   "dark": "neos-d.png"
- },
- "medicure": {
-  "tipo": "compania",
-  "nombre": "Medicure",
-  "file": "medicure.png",
-  "fuente": "https://www.medicure.com/images/image.php?v=4.6.3&width=2000&height=750&quality=80&webp=Y&image=https://www.medicure.com/wcm-docs/banners/Medicure_Desktop_BANNER_1_20260521142613.png",
-  "via": "img (dominio deducido)",
-  "r": 2.67,
-  "dark": "medicure-d.png"
  },
  "longgrove": {
   "tipo": "compania",
@@ -2546,15 +2501,6 @@
   "r": 6.96,
   "dark": "camurus-d.png"
  },
- "pai": {
-  "tipo": "compania",
-  "nombre": "Pai",
-  "file": "pai.png",
-  "fuente": "https://www.paipartners.com/wp-content/uploads/2023/10/pai-logo-black.png",
-  "via": "jsonld",
-  "r": 1.0,
-  "dark": "pai-d.png"
- },
  "bectondickinsonand": {
   "tipo": "compania",
   "nombre": "Becton Dickinson And",
@@ -2573,15 +2519,6 @@
   "r": 3.36,
   "dark": "dentsply-d.png"
  },
- "pharmacosmos": {
-  "tipo": "compania",
-  "nombre": "Pharmacosmos",
-  "file": "pharmacosmos.png",
-  "fuente": "https://pharmacosmos-kontainer.imgix.net/cdn/HFc1SqKBQP1E/PqgsAmOwQtnH/jerome-lm-snug-premium-nitrile-gloves-in-exact-hex-color-8dd9d9-9ae77aa8-05d7-4376-a77b-5e8a2097d86d.webp?w=744&h=406&q=80",
-  "via": "img",
-  "r": 1.89,
-  "dark": "pharmacosmos-d.png"
- },
  "ajenat": {
   "tipo": "compania",
   "nombre": "Ajenat Pharmaceuticals",
@@ -2590,15 +2527,6 @@
   "via": "jsonld (dominio deducido)",
   "r": 2.99,
   "dark": "ajenat-d.png"
- },
- "italfarmaco": {
-  "tipo": "compania",
-  "nombre": "Italfarmaco",
-  "file": "italfarmaco.png",
-  "fuente": "https://www.italfarmaco.com/wp-content/uploads/2024/06/Our-Mission-Italfarmaco-SpA-Corporate.webp",
-  "via": "img (dominio deducido)",
-  "r": 1.51,
-  "dark": "italfarmaco-d.png"
  },
  "xttrium": {
   "tipo": "compania",
@@ -2617,15 +2545,6 @@
   "via": "img (dominio deducido)",
   "r": 2.09,
   "dark": "lacer-d.png"
- },
- "alfasigma": {
-  "tipo": "compania",
-  "nombre": "Alfasigma",
-  "file": "alfasigma.png",
-  "fuente": "https://www.alfasigma.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2026/05/LabioCNRT1390-Modifica-2-2-740x640.jpg.webp",
-  "via": "img (dominio deducido)",
-  "r": 1.16,
-  "dark": "alfasigma-d.png"
  },
  "millicentmanufacturingpr": {
   "tipo": "compania",
@@ -2735,24 +2654,6 @@
   "r": 1.81,
   "dark": "averitas-d.png"
  },
- "nordicgroup": {
-  "tipo": "compania",
-  "nombre": "Nordic Group",
-  "file": "nordicgroup.png",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Nordic-capital-logo.png",
-  "via": "wikidata",
-  "r": 6.04,
-  "dark": "nordicgroup-d.png"
- },
- "nuvodac": {
-  "tipo": "compania",
-  "nombre": "Nuvo Pharmaceuticals  Dac",
-  "file": "nuvodac.png",
-  "fuente": "https://nuvo.com/apple-icon.png",
-  "via": "jsonld (dominio deducido)",
-  "r": 1.0,
-  "dark": "nuvodac-d.png"
- },
  "evofem": {
   "tipo": "compania",
   "nombre": "Evofem",
@@ -2761,15 +2662,6 @@
   "via": "jsonld (dominio deducido)",
   "r": 3.26,
   "dark": "evofem-d.png"
- },
- "nova": {
-  "tipo": "compania",
-  "nombre": "Nova Laboratories",
-  "file": "nova.png",
-  "fuente": "https://cdn.shopify.com/s/files/1/0293/9277/files/Fashion_Nova_Logo.png?v=1775255826",
-  "via": "jsonld (dominio deducido)",
-  "r": 8.33,
-  "dark": "nova-d.png"
  },
  "smithandnephew": {
   "tipo": "compania",
@@ -2861,15 +2753,6 @@
   "r": 1.82,
   "dark": "leadiantbiosci-d.png"
  },
- "novapneuma": {
-  "tipo": "compania",
-  "nombre": "Nova Pneuma",
-  "file": "novapneuma.png",
-  "fuente": "https://cdn.shopify.com/s/files/1/0293/9277/files/Fashion_Nova_Logo.png?v=1775255826",
-  "via": "jsonld (dominio deducido)",
-  "r": 8.33,
-  "dark": "novapneuma-d.png"
- },
  "sprout": {
   "tipo": "compania",
   "nombre": "Sprout Pharmaceuticals",
@@ -2896,15 +2779,6 @@
   "via": "img (dominio deducido)",
   "r": 4.36,
   "dark": "ammtek-d.png"
- },
- "elusys": {
-  "tipo": "compania",
-  "nombre": "Elusys Therapeutics",
-  "file": "elusys.png",
-  "fuente": "https://www.elusys.com/#svg-en-linea",
-  "via": "svg",
-  "r": 1.0,
-  "dark": "elusys-d.png"
  },
  "orapharma": {
   "tipo": "compania",
@@ -2942,15 +2816,6 @@
   "r": 2.51,
   "dark": "mcguff-d.png"
  },
- "purpose": {
-  "tipo": "compania",
-  "nombre": "Purpose Pharma",
-  "file": "purpose.png",
-  "fuente": "https://www.purpose.com/wp-content/uploads/2024/05/purpose-logo.png",
-  "via": "jsonld (dominio deducido)",
-  "r": 0.84,
-  "dark": "purpose-d.png"
- },
  "keryxbiopharmaceuticals": {
   "tipo": "compania",
   "nombre": "Keryx Biopharmaceuticals",
@@ -2968,24 +2833,6 @@
   "via": "jsonld (dominio deducido)",
   "r": 2.4,
   "dark": "kaleo-d.png"
- },
- "bannerlifesciences": {
-  "tipo": "compania",
-  "nombre": "Banner Life Sciences",
-  "file": "bannerlifesciences.png",
-  "fuente": "https://lag-assets-ctd2fugqc0ambvak.z03.azurefd.net/w2p-cms-1/21-6-1-bans-6-inch-logo-high-resolutionPANTONES-riot.jpg",
-  "via": "img (dominio deducido)",
-  "r": 5.33,
-  "dark": "bannerlifesciences-d.png"
- },
- "chemoresearch": {
-  "tipo": "compania",
-  "nombre": "Chemo Research",
-  "file": "chemoresearch.png",
-  "fuente": "http://www.chemopharma.com/assets/Uploads/_resampled/ResizedImage300229-chemo-50er-logo-444-110.png",
-  "via": "img (dominio deducido)",
-  "r": 1.31,
-  "dark": "chemoresearch-d.png"
  },
  "avetlifesciences": {
   "tipo": "compania",
@@ -3032,15 +2879,6 @@
   "r": 1.82,
   "dark": "leadiantireland-d.png"
  },
- "sageproducts": {
-  "tipo": "compania",
-  "nombre": "Sage Products",
-  "file": "sageproducts.png",
-  "fuente": "https://www.sagebio.com/sagebio.png",
-  "via": "img (dominio deducido)",
-  "r": 4.63,
-  "dark": "sageproducts-d.png"
- },
  "agephasro": {
   "tipo": "compania",
   "nombre": "Agepha Pharma s.r.o",
@@ -3067,24 +2905,6 @@
   "via": "jsonld (dominio deducido)",
   "r": 6.9,
   "dark": "securabio-d.png"
- },
- "aspenglobal": {
-  "tipo": "compania",
-  "nombre": "Aspen Global",
-  "file": "aspenglobal.png",
-  "fuente": "https://nutritioncare.org/#svg-en-linea",
-  "via": "svg",
-  "r": 8.96,
-  "dark": "aspenglobal-d.png"
- },
- "veroscience": {
-  "tipo": "compania",
-  "nombre": "Veroscience",
-  "file": "veroscience.png",
-  "fuente": "https://veroscience.com/wp-content/uploads/2020/12/logo-vero.png",
-  "via": "img (dominio deducido)",
-  "r": 5.67,
-  "dark": "veroscience-d.png"
  },
  "sagent": {
   "tipo": "compania",
@@ -3131,15 +2951,6 @@
   "r": 5.0,
   "dark": "biocodex-d.png"
  },
- "vertical": {
-  "tipo": "compania",
-  "nombre": "Vertical Pharmaceuticals",
-  "file": "vertical.png",
-  "fuente": "https://www.vertical.com/wp-content/uploads/2023/06/Logo.svg",
-  "via": "jsonld (dominio deducido)",
-  "r": 4.51,
-  "dark": "vertical-d.png"
- },
  "resilia": {
   "tipo": "compania",
   "nombre": "Resilia Pharmaceuticals",
@@ -3158,15 +2969,6 @@
   "r": 6.59,
   "dark": "substipharm-d.png"
  },
- "kalvista": {
-  "tipo": "compania",
-  "nombre": "Kalvista Pharmaceuticals",
-  "file": "kalvista.png",
-  "fuente": "https://www.kalvista.com/wp-content/themes/kVista23/images/Chiesi_Farmaceutici_S.p.A._-_KO-Logo.svg",
-  "via": "img (dominio deducido)",
-  "r": 3.8,
-  "dark": "kalvista-d.png"
- },
  "rarethyroid": {
   "tipo": "compania",
   "nombre": "Rare Thyroid Therapeutics",
@@ -3175,15 +2977,6 @@
   "via": "jsonld (dominio deducido)",
   "r": 4.55,
   "dark": "rarethyroid-d.png"
- },
- "nexus": {
-  "tipo": "compania",
-  "nombre": "Nexus Pharmaceuticals",
-  "file": "nexus.png",
-  "fuente": "https://www.nexus.com/wp-content/uploads/ampheno-nexus-logo.png",
-  "via": "jsonld (dominio deducido)",
-  "r": 1.77,
-  "dark": "nexus-d.png"
  },
  "somerset": {
   "tipo": "compania",
@@ -3247,15 +3040,6 @@
   "via": "wikidata",
   "r": 2.17,
   "dark": "piramalcriticalcare-d.png"
- },
- "curiumromania": {
-  "tipo": "compania",
-  "nombre": "Curium Romania",
-  "file": "curiumromania.png",
-  "fuente": "https://www.curiumpharma.com/wp-content/uploads/About-Curium-960x960.jpg",
-  "via": "img (dominio deducido)",
-  "r": 1.0,
-  "dark": "curiumromania-d.png"
  },
  "verobiotech": {
   "tipo": "compania",
@@ -3374,15 +3158,6 @@
   "r": 2.81,
   "dark": "millicent-d.png"
  },
- "anbex": {
-  "tipo": "compania",
-  "nombre": "Anbex",
-  "file": "anbex.png",
-  "fuente": "https://www.anbex.com/wp-content/uploads/2025/12/anbex-square.jpg",
-  "via": "jsonld (dominio deducido)",
-  "r": 1.98,
-  "dark": "anbex-d.png"
- },
  "scholarrock": {
   "tipo": "compania",
   "nombre": "Scholar Rock",
@@ -3473,15 +3248,6 @@
   "r": 3.83,
   "dark": "microbixbiosystems-d.png"
  },
- "kuraoncology": {
-  "tipo": "compania",
-  "nombre": "Kura Oncology",
-  "file": "kuraoncology.png",
-  "fuente": "https://kuraoncology.com/wp-content/uploads/slide_1_v1.jpg",
-  "via": "img",
-  "r": 1.0,
-  "dark": "kuraoncology-d.png"
- },
  "arcturuseurope": {
   "tipo": "compania",
   "nombre": "Arcturus Therapeutics Europe",
@@ -3500,15 +3266,6 @@
   "r": 4.03,
   "dark": "marius-d.png"
  },
- "berlex": {
-  "tipo": "compania",
-  "nombre": "Berlex Labs",
-  "file": "berlex.png",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Logo_Bayer_Health_Care_Pharmaceuticals_2011.png",
-  "via": "wikidata",
-  "r": 8.98,
-  "dark": "berlex-d.png"
- },
  "priovant": {
   "tipo": "compania",
   "nombre": "Priovant Therapeutics",
@@ -3526,15 +3283,6 @@
   "via": "img",
   "r": 9.29,
   "dark": "kowa-d.png"
- },
- "precisiondermatology": {
-  "tipo": "compania",
-  "nombre": "Precision Dermatology",
-  "file": "precisiondermatology.png",
-  "fuente": "https://precisiondermatology.ca/wp-content/uploads/2022/04/office_logo_full-web.jpg",
-  "via": "jsonld (dominio deducido)",
-  "r": 1.5,
-  "dark": "precisiondermatology-d.png"
  },
  "agephafz": {
   "tipo": "compania",
@@ -3617,15 +3365,6 @@
   "r": 3.53,
   "dark": "aurinia-d.png"
  },
- "cardinalhealth414llccard": {
-  "tipo": "compania",
-  "nombre": "Cardinal Health 414 LLC Cardinal Health Nuclear Pharmacy Services",
-  "file": "cardinalhealth414llccard.png",
-  "fuente": "https://img1.wsimg.com/isteam/ip/26d1f4ee-8016-418c-899d-08f758b5b042/Cardinal%20Logo-feb2d33.png/:/rs=h:96,cg:true,m/qt=q:95",
-  "via": "img (dominio deducido)",
-  "r": 2.16,
-  "dark": "cardinalhealth414llccard-d.png"
- },
  "intercept": {
   "tipo": "compania",
   "nombre": "Intercept Pharmaceuticals",
@@ -3698,15 +3437,6 @@
   "r": 3.75,
   "dark": "zevradenmark-d.png"
  },
- "hoffmanlaroche": {
-  "tipo": "compania",
-  "nombre": "Hoffman-La Roche",
-  "file": "hoffmanlaroche.png",
-  "fuente": "https://www.hoffman.com/wp-content/uploads/2022/12/THA_Arc.jpg",
-  "via": "jsonld (dominio deducido)",
-  "r": 1.0,
-  "dark": "hoffmanlaroche-d.png"
- },
  "sebelawomenshealth": {
   "tipo": "compania",
   "nombre": "Sebela Womens Health",
@@ -3751,15 +3481,6 @@
   "via": "wikidata",
   "r": 2.67,
   "dark": "perrigointernationaldac-d.png"
- },
- "pumabiotechnology": {
-  "tipo": "compania",
-  "nombre": "Puma Biotechnology",
-  "file": "pumabiotechnology.png",
-  "fuente": "https://www.pumabiotechnology.com/img/logo.png",
-  "via": "img",
-  "r": 2.93,
-  "dark": "pumabiotechnology-d.png"
  },
  "lantheus": {
   "tipo": "compania",
@@ -3824,24 +3545,6 @@
   "r": 4.05,
   "dark": "raynersurgical-d.png"
  },
- "tanabe": {
-  "tipo": "compania",
-  "nombre": "Tanabe Pharma",
-  "file": "tanabe.png",
-  "fuente": "https://www.tanabe-pharma.com/resources/apple-touch-icon.png",
-  "via": "icono",
-  "r": 1.65,
-  "dark": "tanabe-d.png"
- },
- "fidelitybiopharma": {
-  "tipo": "compania",
-  "nombre": "Fidelity Biopharma",
-  "file": "fidelitybiopharma.png",
-  "fuente": "https://www.fidelity.com/bin-public/060_www_fidelity_com/images/Fidelity-footer-logo.png",
-  "via": "jsonld (dominio deducido)",
-  "r": 4.56,
-  "dark": "fidelitybiopharma-d.png"
- },
  "septodont": {
   "tipo": "compania",
   "nombre": "Septodont",
@@ -3859,15 +3562,6 @@
   "via": "img (dominio deducido)",
   "r": 5.1,
   "dark": "iterum-d.png"
- },
- "dompefarmaceutici": {
-  "tipo": "compania",
-  "nombre": "Dompe Farmaceutici",
-  "file": "dompefarmaceutici.png",
-  "fuente": "https://www.dompe.com/#svg-en-linea",
-  "via": "svg",
-  "r": 1.0,
-  "dark": "dompefarmaceutici-d.png"
  },
  "stallergenes": {
   "tipo": "compania",
@@ -4004,15 +3698,6 @@
   "r": 2.67,
   "dark": "perrigo-d.png"
  },
- "armstrong": {
-  "tipo": "compania",
-  "nombre": "Armstrong Pharmaceuticals",
-  "file": "armstrong.png",
-  "fuente": "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/logos/projectworks-logo.svg",
-  "via": "img (dominio deducido)",
-  "r": 5.0,
-  "dark": "armstrong-d.png"
- },
  "chiron": {
   "tipo": "compania",
   "nombre": "Chiron",
@@ -4040,15 +3725,6 @@
   "r": 2.12,
   "dark": "methapharm-d.png"
  },
- "niagara": {
-  "tipo": "compania",
-  "nombre": "Niagara Pharmaceuticals",
-  "file": "niagara.png",
-  "fuente": "https://niagaratherapeutics.com/wp-content/uploads/2023/12/Niagara-Therapeutics-Inc-Logo-400.png",
-  "via": "img (dominio deducido)",
-  "r": 4.55,
-  "dark": "niagara-d.png"
- },
  "stason": {
   "tipo": "compania",
   "nombre": "Stason Pharmaceuticals",
@@ -4057,24 +3733,6 @@
   "via": "img (dominio deducido)",
   "r": 1.17,
   "dark": "stason-d.png"
- },
- "aphelion": {
-  "tipo": "compania",
-  "nombre": "Aphelion",
-  "file": "aphelion.png",
-  "fuente": "https://static.wixstatic.com/media/102361_a9a3e097368a465b965215aec5cec77b~mv2.png/v1/fill/w_300,h_101,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Aphelion-Edited_d400_PNG.png",
-  "via": "img (dominio deducido)",
-  "r": 2.97,
-  "dark": "aphelion-d.png"
- },
- "curiumpetfrance": {
-  "tipo": "compania",
-  "nombre": "Curium Pet France",
-  "file": "curiumpetfrance.png",
-  "fuente": "https://www.curiumpharma.com/wp-content/uploads/About-Curium-960x960.jpg",
-  "via": "img (dominio deducido)",
-  "r": 1.0,
-  "dark": "curiumpetfrance-d.png"
  },
  "laboratoiresjuvise": {
   "tipo": "compania",
@@ -4112,15 +3770,6 @@
   "r": 1.34,
   "dark": "humangenomesciences-d.png"
  },
- "eirgen": {
-  "tipo": "compania",
-  "nombre": "Eirgen Pharma",
-  "file": "eirgen.png",
-  "fuente": "https://static.wixstatic.com/media/dbb472_d8f2f61a5f4e4f9fb7c2e614aceda1f4~mv2.jpg/v1/crop/x_16,y_0,w_1594,h_601/fill/w_722,h_272,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Eirgen-Continents.jpg",
-  "via": "img (dominio deducido)",
-  "r": 2.87,
-  "dark": "eirgen-d.png"
- },
  "medlineindustries": {
   "tipo": "compania",
   "nombre": "Medline Industries",
@@ -4147,15 +3796,6 @@
   "via": "img (dominio deducido)",
   "r": 1.63,
   "dark": "gensco-d.png"
- },
- "berlinchemie": {
-  "tipo": "compania",
-  "nombre": "Berlin-Chemie",
-  "file": "berlinchemie.png",
-  "fuente": "https://www.berlin-chemie.de/content/dam/logo/menarini-berlinchemie/logo-neg.svg",
-  "via": "img",
-  "r": 6.25,
-  "dark": "berlinchemie-d.png"
  },
  "glenmarkspecialty": {
   "tipo": "compania",
@@ -4256,15 +3896,6 @@
   "r": 3.22,
   "dark": "aprecia-d.png"
  },
- "adamis": {
-  "tipo": "compania",
-  "nombre": "Adamis Pharmaceuticals",
-  "file": "adamis.png",
-  "fuente": "https://veldrive.com/FNHXACHY/logo-hoki178.webp?auto=format\\u0026fit=max\\u0026h=1200\\u0026w=1200",
-  "via": "jsonld",
-  "r": 1.42,
-  "dark": "adamis-d.png"
- },
  "corzamedical": {
   "tipo": "compania",
   "nombre": "Corza Medical",
@@ -4301,15 +3932,6 @@
   "r": 3.92,
   "dark": "alvogen-d.png"
  },
- "dutchophthalmicresearchc": {
-  "tipo": "compania",
-  "nombre": "Dutch Ophthalmic Research Center",
-  "file": "dutchophthalmicresearchc.png",
-  "fuente": "https://www.dutch.com/cdn/shop/files/dutch.png",
-  "via": "jsonld (dominio deducido)",
-  "r": 3.47,
-  "dark": "dutchophthalmicresearchc-d.png"
- },
  "tonix": {
   "tipo": "compania",
   "nombre": "Tonix Pharmaceuticals",
@@ -4318,15 +3940,6 @@
   "via": "img",
   "r": 2.51,
   "dark": "tonix-d.png"
- },
- "stebabiotech": {
-  "tipo": "compania",
-  "nombre": "STEBA Biotech",
-  "file": "stebabiotech.png",
-  "fuente": "http://impactbiotech.com/wp-content/uploads/2021/02/hero.png",
-  "via": "jsonld",
-  "r": 2.63,
-  "dark": "stebabiotech-d.png"
  },
  "sigatechnologies": {
   "tipo": "compania",
@@ -4436,15 +4049,6 @@
   "r": 1.06,
   "dark": "pari-d.png"
  },
- "bostonscientificltdcork": {
-  "tipo": "compania",
-  "nombre": "Boston Scientific Ltd  Cork",
-  "file": "bostonscientificltdcork.png",
-  "fuente": "https://bdc2020.o0bc.com/wp-content/uploads/2021/05/Boston.com-Logo-609cb231cf4d6.png",
-  "via": "jsonld (dominio deducido)",
-  "r": 3.22,
-  "dark": "bostonscientificltdcork-d.png"
- },
  "amarin": {
   "tipo": "compania",
   "nombre": "Amarin",
@@ -4453,15 +4057,6 @@
   "via": "wikidata",
   "r": 5.19,
   "dark": "amarin-d.png"
- },
- "douglasamerica": {
-  "tipo": "compania",
-  "nombre": "Douglas Pharmaceuticals America",
-  "file": "douglasamerica.png",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Douglas_Logo_06.2018.svg",
-  "via": "wikidata",
-  "r": 5.36,
-  "dark": "douglasamerica-d.png"
  },
  "nipponshinyaku": {
   "tipo": "compania",
@@ -4508,15 +4103,6 @@
   "r": 6.0,
   "dark": "polarean-d.png"
  },
- "auxiliumpharms": {
-  "tipo": "compania",
-  "nombre": "Auxilium Pharms",
-  "file": "auxiliumpharms.png",
-  "fuente": "https://auxiliumbio.com/wp-content/uploads/2022/01/Subtract-1-2.png",
-  "via": "jsonld (dominio deducido)",
-  "r": 1.0,
-  "dark": "auxiliumpharms-d.png"
- },
  "karyopharm": {
   "tipo": "compania",
   "nombre": "Karyopharm Therapeutics",
@@ -4534,15 +4120,6 @@
   "via": "jsonld (dominio deducido)",
   "r": 3.57,
   "dark": "fonseca-d.png"
- },
- "antares": {
-  "tipo": "compania",
-  "nombre": "Antares Pharma",
-  "file": "antares.png",
-  "fuente": "https://www.antares.com/wp-content/uploads/2026/01/Antares_Logo_Primary_Navy.svg",
-  "via": "jsonld (dominio deducido)",
-  "r": 6.98,
-  "dark": "antares-d.png"
  },
  "omeros": {
   "tipo": "compania",

@@ -116,6 +116,23 @@ def wikipedia(name):
     return None, None
 
 
+def commons_search(name):
+    """Fichero de Commons llamado «<compañía> logo» (sin versiones antiguas)."""
+    w = core(name)
+    if not w or len(w[0]) < 4:
+        return None
+    try:
+        hits = api("commons.wikimedia.org", action="query", list="search", srnamespace=6, srsearch=f"{' '.join(w)} logo", srlimit=15)["query"]["search"]
+    except Exception:
+        return None
+    for h in hits:
+        t = h["title"][5:]
+        tl = "".join(fold(t))
+        if "".join(w) in tl and "logo" in tl and re.search(r"\.(svg|png)$", t, re.I) and not re.search(r"\b(19|20)\d\d\b|old|former", t, re.I):
+            return t
+    return None
+
+
 def guesses(name):
     w = core(name)
     if not w or len(w[0]) < 4:
@@ -304,6 +321,8 @@ def main():
                 fn = None
             if not got and not fn and not web:
                 fn, web = wikipedia(q)
+            if not got and not fn:
+                fn = commons_search(q)
             if fn:
                 data, page = commons_png(fn)
                 if data:

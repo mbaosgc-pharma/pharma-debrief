@@ -196,7 +196,9 @@
 ],
 "buscar": "Curium Pharma",
 "rechazar": [
-"About-Curium"
+"About-Curium",
+"https://www.curiumpharma.com/wp-content/uploads/Cancer-patient-with-children-2-960x475.jpg",
+"www.curiumpharma.com"
 ]
 },
 {
@@ -516,7 +518,11 @@
 {
 "clave": "rosemont",
 "nombre": "Rosemont Pharmaceuticals",
-"peso": 3
+"peso": 3,
+"rechazar": [
+"https://www.rosemontpharma.com/wp-content/themes/rosemont/resources/assets/images/a-small.",
+"www.rosemontpharma.com"
+]
 },
 {
 "clave": "avion",
@@ -657,7 +663,14 @@
 {
 "clave": "sentynl",
 "nombre": "Sentynl Therapeutics",
-"peso": 3
+"peso": 3,
+"rechazar": [
+"Pillsbury-logo.PNG",
+"upload.wikimedia.org"
+],
+"dominios": [
+"sentynl.com"
+]
 },
 {
 "clave": "indivior",
@@ -691,7 +704,14 @@
 {
 "clave": "strides",
 "nombre": "Strides Pharma",
-"peso": 2
+"peso": 2,
+"rechazar": [
+"File:Strideslogofinalsmall.svg",
+"commons.wikimedia.org"
+],
+"dominios": [
+"strides.com"
+]
 },
 {
 "clave": "neos",
@@ -701,7 +721,14 @@
 {
 "clave": "medicure",
 "nombre": "Medicure",
-"peso": 2
+"peso": 2,
+"rechazar": [
+"https://www.medicure.com/images/image.php?v=4.6.3&width=2000&height=750&quality=80&webp=Y&",
+"www.medicure.com"
+],
+"dominios": [
+"medicure.com"
+]
 },
 {
 "clave": "longgrove",
@@ -756,7 +783,15 @@
 {
 "clave": "pai",
 "nombre": "Pai",
-"peso": 2
+"peso": 2,
+"rechazar": [
+"https://www.paipartners.com/wp-content/uploads/2023/10/pai-logo-black.png",
+"www.paipartners.com"
+],
+"buscar": "Pharmaceutical Associates",
+"dominios": [
+"pai-pharma.com"
+]
 },
 {
 "clave": "laboratoriossalvat",
@@ -781,7 +816,14 @@
 {
 "clave": "pharmacosmos",
 "nombre": "Pharmacosmos",
-"peso": 2
+"peso": 2,
+"rechazar": [
+"https://pharmacosmos-kontainer.imgix.net/cdn/HFc1SqKBQP1E/PqgsAmOwQtnH/jerome-lm-snug-prem",
+"pharmacosmos-kontainer.imgix.net"
+],
+"dominios": [
+"pharmacosmos.com"
+]
 },
 {
 "clave": "solubiomix",
@@ -822,7 +864,15 @@
 {
 "clave": "italfarmaco",
 "nombre": "Italfarmaco",
-"peso": 2
+"peso": 2,
+"rechazar": [
+"https://www.italfarmaco.com/wp-content/uploads/2024/06/Our-Mission-Italfarmaco-SpA-Corpora",
+"www.italfarmaco.com"
+],
+"dominios": [
+"italfarmacogroup.com",
+"italfarmaco.com"
+]
 },
 {
 "clave": "xttrium",
@@ -847,7 +897,14 @@
 {
 "clave": "alfasigma",
 "nombre": "Alfasigma",
-"peso": 2
+"peso": 2,
+"rechazar": [
+"https://www.alfasigma.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/",
+"www.alfasigma.com"
+],
+"dominios": [
+"alfasigma.com"
+]
 },
 {
 "clave": "amenariniinternationalli",
@@ -1011,12 +1068,24 @@
 {
 "clave": "nordicgroup",
 "nombre": "Nordic Group",
-"peso": 2
+"peso": 2,
+"rechazar": [
+"File:Nordic-capital-logo.png",
+"commons.wikimedia.org"
+],
+"buscar": "Nordic Pharma",
+"dominios": [
+"nordicpharma.com"
+]
 },
 {
 "clave": "nuvodac",
 "nombre": "Nuvo Pharmaceuticals  Dac",
-"peso": 2
+"peso": 2,
+"rechazar": [
+"https://nuvo.com/apple-icon.png",
+"nuvo.com"
+]
 },
 {
 "clave": "entasis",
@@ -1061,7 +1130,11 @@
 {
 "clave": "nova",
 "nombre": "Nova Laboratories",
-"peso": 2
+"peso": 2,
+"rechazar": [
+"https://cdn.shopify.com/s/files/1/0293/9277/files/Fashion_Nova_Logo.png?v=1775255826",
+"cdn.shopify.com"
+]
 },
 {
 "clave": "deciphera",
@@ -1141,7 +1214,11 @@
 {
 "clave": "novapneuma",
 "nombre": "Nova Pneuma",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://cdn.shopify.com/s/files/1/0293/9277/files/Fashion_Nova_Logo.png?v=1775255826",
+"cdn.shopify.com"
+]
 },
 {
 "clave": "sprout",
@@ -1198,7 +1275,12 @@
 "nombre": "Elusys Therapeutics",
 "peso": 1,
 "rechazar": [
-"elusys.com/#svg"
+"elusys.com/#svg",
+"https://www.elusys.com/#svg-en-linea",
+"www.elusys.com"
+],
+"dominios": [
+"elusys.com"
 ]
 },
 {
@@ -1254,7 +1336,11 @@
 {
 "clave": "purpose",
 "nombre": "Purpose Pharma",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://www.purpose.com/wp-content/uploads/2024/05/purpose-logo.png",
+"www.purpose.com"
+]
 },
 {
 "clave": "satsuma",
@@ -1289,7 +1375,11 @@
 {
 "clave": "bannerlifesciences",
 "nombre": "Banner Life Sciences",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://lag-assets-ctd2fugqc0ambvak.z03.azurefd.net/w2p-cms-1/21-6-1-bans-6-inch-logo-high",
+"lag-assets-ctd2fugqc0ambvak.z03.azurefd.net"
+]
 },
 {
 "clave": "melintasubsidiary",
@@ -1306,7 +1396,9 @@
 "nombre": "Chemo Research",
 "peso": 1,
 "rechazar": [
-"wsimg.com"
+"wsimg.com",
+"http://www.chemopharma.com/assets/Uploads/_resampled/ResizedImage300229-chemo-50er-logo-44",
+"www.chemopharma.com"
 ]
 },
 {
@@ -1387,7 +1479,11 @@
 {
 "clave": "sageproducts",
 "nombre": "Sage Products",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://www.sagebio.com/sagebio.png",
+"www.sagebio.com"
+]
 },
 {
 "clave": "mayoclinicpetradiochemis",
@@ -1459,13 +1555,19 @@
 "nombre": "Aspen Global",
 "peso": 1,
 "rechazar": [
+"nutritioncare.org",
+"https://nutritioncare.org/#svg-en-linea",
 "nutritioncare.org"
 ]
 },
 {
 "clave": "veroscience",
 "nombre": "Veroscience",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://veroscience.com/wp-content/uploads/2020/12/logo-vero.png",
+"veroscience.com"
+]
 },
 {
 "clave": "haiscousa",
@@ -1537,7 +1639,9 @@
 "nombre": "Vertical Pharmaceuticals",
 "peso": 1,
 "rechazar": [
-"Vertical_Inc"
+"Vertical_Inc",
+"https://www.vertical.com/wp-content/uploads/2023/06/Logo.svg",
+"www.vertical.com"
 ]
 },
 {
@@ -1573,7 +1677,14 @@
 {
 "clave": "kalvista",
 "nombre": "Kalvista Pharmaceuticals",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://www.kalvista.com/wp-content/themes/kVista23/images/Chiesi_Farmaceutici_S.p.A._-_KO",
+"www.kalvista.com"
+],
+"dominios": [
+"kalvista.com"
+]
 },
 {
 "clave": "lukaremedical",
@@ -1590,7 +1701,9 @@
 "nombre": "Nexus Pharmaceuticals",
 "peso": 1,
 "rechazar": [
-"File:Nexus.svg"
+"File:Nexus.svg",
+"https://www.nexus.com/wp-content/uploads/ampheno-nexus-logo.png",
+"www.nexus.com"
 ]
 },
 {
@@ -1706,7 +1819,11 @@
 {
 "clave": "curiumromania",
 "nombre": "Curium Romania",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://www.curiumpharma.com/wp-content/uploads/About-Curium-960x960.jpg",
+"www.curiumpharma.com"
+]
 },
 {
 "clave": "univiowahospsandclinicsp",
@@ -1872,7 +1989,11 @@
 {
 "clave": "anbex",
 "nombre": "Anbex",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://www.anbex.com/wp-content/uploads/2025/12/anbex-square.jpg",
+"www.anbex.com"
+]
 },
 {
 "clave": "scholarrock",
@@ -1952,7 +2073,14 @@
 {
 "clave": "kuraoncology",
 "nombre": "Kura Oncology",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://kuraoncology.com/wp-content/uploads/slide_1_v1.jpg",
+"kuraoncology.com"
+],
+"dominios": [
+"kuraoncology.com"
+]
 },
 {
 "clave": "arcturuseurope",
@@ -1977,11 +2105,6 @@
 {
 "clave": "hugel",
 "nombre": "Hugel",
-"peso": 1
-},
-{
-"clave": "berlex",
-"nombre": "Berlex Labs",
 "peso": 1
 },
 {
@@ -2017,7 +2140,11 @@
 {
 "clave": "precisiondermatology",
 "nombre": "Precision Dermatology",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://precisiondermatology.ca/wp-content/uploads/2022/04/office_logo_full-web.jpg",
+"precisiondermatology.ca"
+]
 },
 {
 "clave": "agephafz",
@@ -2081,8 +2208,16 @@
 },
 {
 "clave": "cardinalhealth414llccard",
-"nombre": "Cardinal Health 414 LLC Cardinal Health Nuclear Pharmacy Services",
-"peso": 1
+"nombre": "Cardinal Health",
+"peso": 1,
+"rechazar": [
+"https://img1.wsimg.com/isteam/ip/26d1f4ee-8016-418c-899d-08f758b5b042/Cardinal%20Logo-feb2",
+"img1.wsimg.com"
+],
+"buscar": "Cardinal Health",
+"dominios": [
+"cardinalhealth.com"
+]
 },
 {
 "clave": "intercept",
@@ -2147,11 +2282,6 @@
 {
 "clave": "zevradenmark",
 "nombre": "Zevra Denmark",
-"peso": 1
-},
-{
-"clave": "hoffmanlaroche",
-"nombre": "Hoffman-La Roche",
 "peso": 1
 },
 {
@@ -2232,7 +2362,14 @@
 {
 "clave": "pumabiotechnology",
 "nombre": "Puma Biotechnology",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://www.pumabiotechnology.com/img/logo.png",
+"www.pumabiotechnology.com"
+],
+"dominios": [
+"pumabiotechnology.com"
+]
 },
 {
 "clave": "lantheus",
@@ -2315,14 +2452,13 @@
 "peso": 1
 },
 {
-"clave": "tanabe",
-"nombre": "Tanabe Pharma",
-"peso": 1
-},
-{
 "clave": "fidelitybiopharma",
 "nombre": "Fidelity Biopharma",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://www.fidelity.com/bin-public/060_www_fidelity_com/images/Fidelity-footer-logo.png",
+"www.fidelity.com"
+]
 },
 {
 "clave": "xiamenlppharmacuetical",
@@ -2347,7 +2483,15 @@
 {
 "clave": "dompefarmaceutici",
 "nombre": "Dompe Farmaceutici",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://www.dompe.com/#svg-en-linea",
+"www.dompe.com"
+],
+"buscar": "Dompé",
+"dominios": [
+"dompe.com"
+]
 },
 {
 "clave": "bioprojet",
@@ -2462,7 +2606,11 @@
 {
 "clave": "armstrong",
 "nombre": "Armstrong Pharmaceuticals",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/logos/pro",
+"www.armstrong.com"
+]
 },
 {
 "clave": "chiron",
@@ -2492,7 +2640,11 @@
 {
 "clave": "niagara",
 "nombre": "Niagara Pharmaceuticals",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://niagaratherapeutics.com/wp-content/uploads/2023/12/Niagara-Therapeutics-Inc-Logo-4",
+"niagaratherapeutics.com"
+]
 },
 {
 "clave": "stason",
@@ -2507,12 +2659,20 @@
 {
 "clave": "aphelion",
 "nombre": "Aphelion",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://static.wixstatic.com/media/102361_a9a3e097368a465b965215aec5cec77b~mv2.png/v1/fill",
+"static.wixstatic.com"
+]
 },
 {
 "clave": "curiumpetfrance",
 "nombre": "Curium Pet France",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://www.curiumpharma.com/wp-content/uploads/About-Curium-960x960.jpg",
+"www.curiumpharma.com"
+]
 },
 {
 "clave": "laboratoiresjuvise",
@@ -2597,7 +2757,14 @@
 {
 "clave": "eirgen",
 "nombre": "Eirgen Pharma",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://static.wixstatic.com/media/dbb472_d8f2f61a5f4e4f9fb7c2e614aceda1f4~mv2.jpg/v1/crop",
+"static.wixstatic.com"
+],
+"dominios": [
+"eirgen.com"
+]
 },
 {
 "clave": "medlineindustries",
@@ -2637,11 +2804,6 @@
 {
 "clave": "gensco",
 "nombre": "Gensco Laboratories",
-"peso": 1
-},
-{
-"clave": "berlinchemie",
-"nombre": "Berlin-Chemie",
 "peso": 1
 },
 {
@@ -2787,7 +2949,11 @@
 {
 "clave": "adamis",
 "nombre": "Adamis Pharmaceuticals",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://veldrive.com/FNHXACHY/logo-hoki178.webp?auto=format\\u0026fit=max\\u0026h=1200\\u0026",
+"veldrive.com"
+]
 },
 {
 "clave": "corzamedical",
@@ -2842,7 +3008,11 @@
 {
 "clave": "dutchophthalmicresearchc",
 "nombre": "Dutch Ophthalmic Research Center",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://www.dutch.com/cdn/shop/files/dutch.png",
+"www.dutch.com"
+]
 },
 {
 "clave": "tonix",
@@ -2852,7 +3022,11 @@
 {
 "clave": "stebabiotech",
 "nombre": "STEBA Biotech",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"http://impactbiotech.com/wp-content/uploads/2021/02/hero.png",
+"impactbiotech.com"
+]
 },
 {
 "clave": "melintallcawhollyownedsu",
@@ -2951,8 +3125,16 @@
 },
 {
 "clave": "bostonscientificltdcork",
-"nombre": "Boston Scientific Ltd  Cork",
-"peso": 1
+"nombre": "Boston Scientific",
+"peso": 1,
+"rechazar": [
+"https://bdc2020.o0bc.com/wp-content/uploads/2021/05/Boston.com-Logo-609cb231cf4d6.png",
+"bdc2020.o0bc.com"
+],
+"buscar": "Boston Scientific",
+"dominios": [
+"bostonscientific.com"
+]
 },
 {
 "clave": "amarin",
@@ -2978,7 +3160,15 @@
 {
 "clave": "douglasamerica",
 "nombre": "Douglas Pharmaceuticals America",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Douglas_Logo_06.2018.svg",
+"commons.wikimedia.org"
+],
+"buscar": "Douglas Pharmaceuticals",
+"dominios": [
+"douglas.co.nz"
+]
 },
 {
 "clave": "pyros",
@@ -3058,7 +3248,11 @@
 {
 "clave": "auxiliumpharms",
 "nombre": "Auxilium Pharms",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://auxiliumbio.com/wp-content/uploads/2022/01/Subtract-1-2.png",
+"auxiliumbio.com"
+]
 },
 {
 "clave": "averoa",
@@ -3083,7 +3277,11 @@
 {
 "clave": "antares",
 "nombre": "Antares Pharma",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"https://www.antares.com/wp-content/uploads/2026/01/Antares_Logo_Primary_Navy.svg",
+"www.antares.com"
+]
 },
 {
 "clave": "omeros",
