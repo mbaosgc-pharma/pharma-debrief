@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-11T15:04:21+00:00 -->
+<!-- build-stamp 2026-12-11T15:04:38+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -1543,8 +1543,7 @@ function competHoy(){
   KC.forEach((v,k)=>{if(own&&(norm(k).includes(own)||own.includes(norm(k))))return;const r=pool.filter(n=>v.re.test([n.titulo,n.compania,n.comprador,n.objetivo,(n.keywords||[]).join(' '),(n.puntos||[]).join(' ')].join(' · '))).length;if(r)cnt.push([k,r,v.tk])});
   cnt.sort((a,b)=>b[1]-a[1]);const fut=allCats().filter(e=>ciHit(e)&&/^\d{4}-\d{2}/.test(String(e.fecha))&&String(e.fecha).slice(0,10)<=F30);
   let s=`<h2>Inteligencia competitiva</h2><div class="ci"><div class="yfoco">${yoFoco().slice(0,5).map(f=>`<span>${esc(f)}</span>`).join('')}</div>`;
-  s+=`<div class="cit3"><div><b>${H.length}</b><span>noticias hoy en tu foco</span></div><div><b>${fut.length}</b><span>fechas clave en 30 días</span></div><div><b>${cnt.length}</b><span>competidores activos este mes</span></div></div>`+enfPanel(pool);
-  if(cnt.length){const mx=cnt[0][1];s+=`<p class="msg" style="margin-top:0">Quién se mueve en tu foco</p>`+cnt.slice(0,4).map(([k,r,tk])=>`<div class="cil">${logo(TL[tk]||[],k,'s')}<span><i style="width:${Math.max(8,r/mx*100)}%"></i></span><em>${r}</em></div>`).join('')}
+  s+=`<div class="cit3"><div><b>${H.length}</b><span>noticias hoy en tu foco</span></div><div><b>${fut.length}</b><span>fechas clave en 30 días</span></div><div><b>${cnt.length}</b><span>competidores activos este mes</span></div></div>`;
   const top=sortRel(H).slice(0,2);
   if(top.length)s+=`<ul class="cih">${top.map(n=>`<li><small>${esc(yoWhy(n))}</small>${n.url?`<a href="${url(n.url)}" target="_blank" rel="noopener">${esc(n.titulo)}</a>`:esc(n.titulo)}</li>`).join('')}</ul>`;
   else if(fut[0])s+=`<ul class="cih"><li><small>Próxima fecha · ${fmtd(String(fut[0].fecha).slice(0,10))}</small>${esc(fut[0].t)}</li></ul>`;
@@ -2274,7 +2273,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-11T15:04:21+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-11T15:04:38+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
