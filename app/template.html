@@ -1676,14 +1676,17 @@ V.pipeline=()=>{const Pt=PAT||{},BB=Pt.blockbusters||[],OT=Pt.otros||[];
   if(pcg!=='pharma')s+=`<h2>Blockbusters biotech</h2><p class="sub">Amgen, Gilead, Vertex, Regeneron y argenx. Ventas de 2025.</p>`+BB.filter(isB).map(bbRow).join('');
   return s+`<p class="note">${esc(Pt.nota||'')} Actualizado el ${fmtd(Pt.actualizado)}.</p>`};
 /* ---------- compañías → logo (alias y nombres de data/logos.json) ---------- */
-const COAL={'roche':'roche','msd':'merck','merck & co':'merck','merck sharp':'merck','bristol myers':'bms','bristol-myers':'bms','bms':'bms','johnson & johnson':'jnj','j&j':'jnj','janssen':'jnj','eli lilly':'lilly','lilly':'lilly','novo nordisk':'novo','genentech':'roche','hoffmann':'roche','boehringer':'boehringer','beigene':'beone','beone':'beone','merck kgaa':'merckkgaa','emd serono':'merckkgaa','glaxosmithkline':'gsk','sobi':'sobi','swedish orphan':'sobi'};
+const COAL={'hospira':'pfizer','pf prism':'pfizer','pharmacia':'pfizer','wyeth':'pfizer','upjohn':'viatris','mylan':'viatris','viiv':'gsk','genzyme':'sanofi','chattem':'sanofi','american regent':'daiichi','luitpold':'daiichi','kite pharma':'gilead','celgene':'bms','juno':'bms','allergan':'abbvie','pharmacyclics':'abbvie','alexion':'astrazeneca','medimmune':'astrazeneca','genentech':'roche','loxo':'lilly','acerta':'astrazeneca','shire':'takeda','baxalta':'takeda','actelion':'jnj','centocor':'jnj','ortho':'jnj','novartis':'novartis','sandoz':'sandoz','biogen':'biogen','organon':'organon','haleon':'haleon','kenvue':'kenvue','bausch & lomb':'bauschlomb','bausch and lomb':'bauschlomb','b braun':'bbraun','ge healthcare':'gehealthcare','roche':'roche','msd':'merck','merck & co':'merck','merck sharp':'merck','bristol myers':'bms','bristol-myers':'bms','bms':'bms','johnson & johnson':'jnj','j&j':'jnj','janssen':'jnj','eli lilly':'lilly','lilly':'lilly','novo nordisk':'novo','genentech':'roche','hoffmann':'roche','boehringer':'boehringer','beigene':'beone','beone':'beone','merck kgaa':'merckkgaa','emd serono':'merckkgaa','glaxosmithkline':'gsk','sobi':'sobi','swedish orphan':'sobi'};
 const CORX=/\b(inc|plc|ag|sa|se|nv|ltd|limited|co|company|corporation|corp|pharmaceuticals?|pharma|biosciences?|biologics|therapeutics|group|holdings?|laboratories|laboratorios|life sciences?|and company|& co)\b\.?/g;
 let COIX=null;
 function coKey(name){const t=norm(name).replace(/[.,]/g,'').trim();if(!t)return '';
   for(const a in COAL)if(t===a||t.startsWith(a+' ')||t.startsWith(a))return COAL[a];
   if(!COIX){COIX=Object.entries(LOGOS||{}).filter(([k,v])=>v&&v.tipo==='compania').map(([k,v])=>[k,norm(v.nombre||k).replace(/\(.*?\)/g,'').replace(/[.,]/g,'').replace(CORX,'').replace(/\s+/g,' ').trim()]).filter(x=>x[1].length>1)}
   const tc=t.replace(CORX,'').replace(/\s+/g,' ').trim();
-  const h=COIX.find(([k,n])=>tc===n||tc.startsWith(n+' ')||n.startsWith(tc+' '));return h?h[0]:''}
+  let h=COIX.find(([k,n])=>tc===n||tc.startsWith(n+' ')||n.startsWith(tc+' '));
+  if(!h){const sp=' '+tc+' ';h=COIX.find(([k,n])=>n.length>=5&&sp.includes(' '+n+' '))}
+  if(!h){const f=tc.split(' ')[0];if(f.length>=5&&!/^(pharma|medical|american|united|general|health|global|international|national|laboratoires?|bio|biotech)$/.test(f))h=COIX.find(([k,n])=>n.split(' ')[0]===f)}
+  return h?h[0]:''}
 const coLogo=(name,cls)=>{const k=coKey(name);return logo(k?[k]:[],name,cls||'m')};
 /* ---------- M&A: ranking por valor con logos; nube con los activos al pulsar ---------- */
 let MNAL=[],morden='valor',LPF=false,LPT=null;
