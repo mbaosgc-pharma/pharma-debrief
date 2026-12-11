@@ -1,0 +1,2636 @@
+{
+"nuevos": [
+"biocytogen",
+"aerska",
+"vanda",
+"kiniksa",
+"ollin",
+"arcera",
+"innogen",
+"progentos",
+"acimmune",
+"azurity",
+"cosette",
+"thea",
+"curium",
+"menarini",
+"acrotech",
+"merz",
+"orion",
+"immedica",
+"eton",
+"vantive",
+"alkermes",
+"collegium",
+"accord",
+"santen",
+"padagis",
+"reckitt",
+"ibsa",
+"helsinn",
+"lorealusaproducts",
+"solventum",
+"eagle",
+"zentiva",
+"supernus",
+"norgine",
+"amphastar",
+"heron",
+"alembic",
+"guerbet",
+"tolmar",
+"scilex",
+"ptc",
+"pacira",
+"primus",
+"taiho",
+"tersera",
+"hope",
+"indivior",
+"vivus",
+"phathom",
+"orphalan",
+"theratechnologies",
+"amicus",
+"springworks",
+"molnlyckehealthcare",
+"ardelyx",
+"telix",
+"urogen",
+"upshersmith",
+"corcept",
+"lib",
+"eurofarma",
+"paratek",
+"mundipharma",
+"biocryst",
+"serono",
+"deciphera",
+"idorsia",
+"mannkind",
+"besinshealthcareireland",
+"elusys",
+"verastem",
+"chemoresearch",
+"pharmaessentia",
+"hiprahumanhealth",
+"medrx",
+"tg",
+"lavipharm",
+"kedrion",
+"aft",
+"univarsolutions",
+"aspenglobal",
+"veroscience",
+"photocureasa",
+"lantheusmedicalimaging",
+"tillotts",
+"vertical",
+"ridgebackbiotherapeutics",
+"nexus",
+"xcovery",
+"veloxis",
+"ratiopharm",
+"biolitec",
+"aveo",
+"novimmune",
+"inflarx"
+],
+"sin_logo": [
+{
+"clave": "arcellx",
+"nombre": "Arcellx",
+"error": "sin logo"
+},
+{
+"clave": "chaidiscovery",
+"nombre": "Chai Discovery",
+"error": "sin logo"
+},
+{
+"clave": "suzhouribolifescience",
+"nombre": "Suzhou Ribo Life Science",
+"error": "sin logo"
+},
+{
+"clave": "harrow",
+"nombre": "Harrow Health",
+"error": "sin logo"
+},
+{
+"clave": "waylis",
+"nombre": "Waylis Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "mayne",
+"nombre": "Mayne Pharma",
+"error": "sin logo"
+},
+{
+"clave": "avyxa",
+"nombre": "Avyxa",
+"error": "sin logo"
+},
+{
+"clave": "legacy",
+"nombre": "Legacy Pharma",
+"error": "sin logo"
+},
+{
+"clave": "phhealth",
+"nombre": "Ph Health",
+"error": "sin logo"
+},
+{
+"clave": "almatica",
+"nombre": "Almatica Pharma",
+"error": "sin logo"
+},
+{
+"clave": "casper",
+"nombre": "Casper Pharma",
+"error": "sin logo"
+},
+{
+"clave": "hqspecialty",
+"nombre": "Hq Specialty Pharma",
+"error": "sin logo"
+},
+{
+"clave": "medtechproducts",
+"nombre": "Medtech Products",
+"error": "sin logo"
+},
+{
+"clave": "validus",
+"nombre": "Validus Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "journey",
+"nombre": "Journey Medical",
+"error": "sin logo"
+},
+{
+"clave": "btg",
+"nombre": "Btg",
+"error": "sin logo"
+},
+{
+"clave": "exelasciences",
+"nombre": "Exela Pharma Sciences",
+"error": "sin logo"
+},
+{
+"clave": "usantibiotics",
+"nombre": "Us Antibiotics",
+"error": "sin logo"
+},
+{
+"clave": "cmpdevelopment",
+"nombre": "Cmp Development",
+"error": "sin logo"
+},
+{
+"clave": "provepharm",
+"nombre": "Provepharm",
+"error": "sin logo"
+},
+{
+"clave": "knoa",
+"nombre": "Knoa Pharma",
+"error": "sin logo"
+},
+{
+"clave": "jubilantdraximage",
+"nombre": "Jubilant Draximage",
+"error": "sin logo"
+},
+{
+"clave": "lipomed",
+"nombre": "Lipomed",
+"error": "sin logo"
+},
+{
+"clave": "missionpharmacal",
+"nombre": "Mission Pharmacal",
+"error": "sin logo"
+},
+{
+"clave": "chartwellrxsciences",
+"nombre": "Chartwell Rx Sciences",
+"error": "sin logo"
+},
+{
+"clave": "rising",
+"nombre": "Rising Pharma",
+"error": "sin logo"
+},
+{
+"clave": "atnahsnetherlands",
+"nombre": "Atnahs Pharma Netherlands",
+"error": "sin logo"
+},
+{
+"clave": "neuraxpharm",
+"nombre": "Neuraxpharm",
+"error": "sin logo"
+},
+{
+"clave": "bionpharma",
+"nombre": "Bionpharma",
+"error": "sin logo"
+},
+{
+"clave": "noven",
+"nombre": "Noven Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "esjay",
+"nombre": "Esjay Pharma",
+"error": "sin logo"
+},
+{
+"clave": "pharmaand",
+"nombre": "pharmaand",
+"error": "sin logo"
+},
+{
+"clave": "glaukos",
+"nombre": "Glaukos",
+"error": "sin logo"
+},
+{
+"clave": "twi",
+"nombre": "Twi Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "rigel",
+"nombre": "Rigel Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "feinsteininstitutemedica",
+"nombre": "Feinstein Institute Medical Research",
+"error": "sin logo"
+},
+{
+"clave": "atnahs",
+"nombre": "Atnahs Pharma",
+"error": "sin logo"
+},
+{
+"clave": "maia",
+"nombre": "Maia Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "proveca",
+"nombre": "Proveca Pharma",
+"error": "sin logo"
+},
+{
+"clave": "rosemont",
+"nombre": "Rosemont Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "avion",
+"nombre": "Avion Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "lxoireland",
+"nombre": "Lxo Ireland",
+"error": "sin logo"
+},
+{
+"clave": "duchesnay",
+"nombre": "Duchesnay",
+"error": "sin logo"
+},
+{
+"clave": "shinespect",
+"nombre": "Shine Spect",
+"error": "sin logo"
+},
+{
+"clave": "leadiant",
+"nombre": "Leadiant Biosciences",
+"error": "sin logo"
+},
+{
+"clave": "cycle",
+"nombre": "Cycle Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "isotex",
+"nombre": "Iso Tex",
+"error": "sin logo"
+},
+{
+"clave": "radneurim",
+"nombre": "RAD Neurim Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "cipher",
+"nombre": "Cipher Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "tris",
+"nombre": "Tris Pharma",
+"error": "sin logo"
+},
+{
+"clave": "phoenix",
+"nombre": "Phoenix Labs",
+"error": "sin logo"
+},
+{
+"clave": "theramexireland",
+"nombre": "Theramex Ireland",
+"error": "sin logo"
+},
+{
+"clave": "laboratoirehra",
+"nombre": "Laboratoire Hra Pharma",
+"error": "sin logo"
+},
+{
+"clave": "genuslifesciences",
+"nombre": "Genus Lifesciences",
+"error": "sin logo"
+},
+{
+"clave": "theravia",
+"nombre": "THERAVIA",
+"error": "sin logo"
+},
+{
+"clave": "sentynl",
+"nombre": "Sentynl Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "zydus",
+"nombre": "Zydus Lifesciences",
+"error": "sin logo"
+},
+{
+"clave": "bpi",
+"nombre": "Bpi Labs",
+"error": "HTTP Error 429: Too Many Requests"
+},
+{
+"clave": "strides",
+"nombre": "Strides Pharma",
+"error": "sin logo"
+},
+{
+"clave": "neos",
+"nombre": "Neos Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "medicure",
+"nombre": "Medicure",
+"error": "sin logo"
+},
+{
+"clave": "longgrove",
+"nombre": "Long Grove Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "mdd",
+"nombre": "Mdd",
+"error": "sin logo"
+},
+{
+"clave": "rhodes",
+"nombre": "Rhodes Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "scienture",
+"nombre": "Scienture",
+"error": "sin logo"
+},
+{
+"clave": "pharmaxiseurope",
+"nombre": "Pharmaxis Europe",
+"error": "sin logo"
+},
+{
+"clave": "blueearthdiagnostics",
+"nombre": "Blue Earth Diagnostics",
+"error": "sin logo"
+},
+{
+"clave": "blueprintmedicines",
+"nombre": "Blueprint Medicines",
+"error": "sin logo"
+},
+{
+"clave": "laboratoiresdelbert",
+"nombre": "Laboratoires Delbert",
+"error": "sin logo"
+},
+{
+"clave": "camurus",
+"nombre": "Camurus",
+"error": "sin logo"
+},
+{
+"clave": "extrovis",
+"nombre": "Extrovis",
+"error": "sin logo"
+},
+{
+"clave": "pai",
+"nombre": "Pai",
+"error": "sin logo"
+},
+{
+"clave": "laboratoriossalvat",
+"nombre": "Laboratorios Salvat",
+"error": "sin logo"
+},
+{
+"clave": "bectondickinsonand",
+"nombre": "Becton Dickinson And",
+"error": "sin logo"
+},
+{
+"clave": "dentsply",
+"nombre": "Dentsply Pharmaceutical",
+"error": "sin logo"
+},
+{
+"clave": "carwinassociates",
+"nombre": "Carwin Pharmaceutical Associates",
+"error": "sin logo"
+},
+{
+"clave": "pharmacosmos",
+"nombre": "Pharmacosmos",
+"error": "sin logo"
+},
+{
+"clave": "solubiomix",
+"nombre": "Solubiomix",
+"error": "sin logo"
+},
+{
+"clave": "xeris",
+"nombre": "Xeris Biopharma",
+"error": "sin logo"
+},
+{
+"clave": "jmolner",
+"nombre": "J Molner",
+"error": "sin logo"
+},
+{
+"clave": "hilldermaceuticals",
+"nombre": "Hill Dermaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "ajenat",
+"nombre": "Ajenat Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "galt",
+"nombre": "Galt Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "italfarmaco",
+"nombre": "Italfarmaco",
+"error": "sin logo"
+},
+{
+"clave": "xttrium",
+"nombre": "Xttrium Laboratories",
+"error": "sin logo"
+},
+{
+"clave": "lacer",
+"nombre": "Lacer Pharma",
+"error": "sin logo"
+},
+{
+"clave": "qolmedical",
+"nombre": "Qol Medical",
+"error": "sin logo"
+},
+{
+"clave": "alfasigma",
+"nombre": "Alfasigma",
+"error": "sin logo"
+},
+{
+"clave": "amenariniinternationalli",
+"nombre": "A. Menarini International Licensing",
+"error": "sin logo"
+},
+{
+"clave": "millicentmanufacturingpr",
+"nombre": "Millicent Manufacturing Pr",
+"error": "sin logo"
+},
+{
+"clave": "serb",
+"nombre": "SERB",
+"error": "sin logo"
+},
+{
+"clave": "deproco",
+"nombre": "Deproco",
+"error": "sin logo"
+},
+{
+"clave": "telixinnovations",
+"nombre": "Telix Innovations",
+"error": "sin logo"
+},
+{
+"clave": "medexus",
+"nombre": "Medexus Pharma",
+"error": "sin logo"
+},
+{
+"clave": "dexceltechnologies",
+"nombre": "Dexcel Pharma Technologies",
+"error": "sin logo"
+},
+{
+"clave": "schering",
+"nombre": "Schering",
+"error": "sin logo"
+},
+{
+"clave": "novitium",
+"nombre": "Novitium Pharma",
+"error": "sin logo"
+},
+{
+"clave": "evolus",
+"nombre": "Evolus",
+"error": "sin logo"
+},
+{
+"clave": "viforfreseniusmedicalcar",
+"nombre": "Vifor Fresenius Medical Care Renal Pharma France",
+"error": "sin logo"
+},
+{
+"clave": "biovitrum",
+"nombre": "Biovitrum",
+"error": "sin logo"
+},
+{
+"clave": "melinta",
+"nombre": "Melinta Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "vifor",
+"nombre": "Vifor",
+"error": "sin logo"
+},
+{
+"clave": "karohealthcare",
+"nombre": "Karo Healthcare",
+"error": "sin logo"
+},
+{
+"clave": "saptalis",
+"nombre": "Saptalis Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "inforlife",
+"nombre": "Inforlife",
+"error": "sin logo"
+},
+{
+"clave": "rempexincawhollyownedsub",
+"nombre": "Rempex Pharmaceuticals Inc A Wholly Owned Sub Of Melinta Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "omnivium",
+"nombre": "Omnivium Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "averitas",
+"nombre": "Averitas Pharma",
+"error": "sin logo"
+},
+{
+"clave": "esperion",
+"nombre": "Esperion Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "nordicgroup",
+"nombre": "Nordic Group",
+"error": "sin logo"
+},
+{
+"clave": "nuvodac",
+"nombre": "Nuvo Pharmaceuticals  Dac",
+"error": "sin logo"
+},
+{
+"clave": "entasis",
+"nombre": "Entasis Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "strongbridgedublin",
+"nombre": "Strongbridge Dublin",
+"error": "sin logo"
+},
+{
+"clave": "liebelflarsheim",
+"nombre": "Liebel-Flarsheim",
+"error": "sin logo"
+},
+{
+"clave": "acertis",
+"nombre": "Acertis Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "evofem",
+"nombre": "Evofem",
+"error": "sin logo"
+},
+{
+"clave": "nova",
+"nombre": "Nova Laboratories",
+"error": "sin logo"
+},
+{
+"clave": "smithandnephew",
+"nombre": "Smith And Nephew",
+"error": "sin logo"
+},
+{
+"clave": "osmotica",
+"nombre": "Osmotica Pharmaceutical",
+"error": "sin logo"
+},
+{
+"clave": "hisamitsu",
+"nombre": "Hisamitsu Pharmaceutical",
+"error": "sin logo"
+},
+{
+"clave": "sciarra",
+"nombre": "Sciarra Laboratories",
+"error": "sin logo"
+},
+{
+"clave": "exeltis",
+"nombre": "Exeltis",
+"error": "sin logo"
+},
+{
+"clave": "fondazionetelethonets",
+"nombre": "Fondazione Telethon ETS",
+"error": "sin logo"
+},
+{
+"clave": "akceaireland",
+"nombre": "Akcea Therapeutics Ireland",
+"error": "sin logo"
+},
+{
+"clave": "jeromestevens",
+"nombre": "Jerome Stevens Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "verity",
+"nombre": "Verity Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "tonixmedicines",
+"nombre": "Tonix Medicines",
+"error": "sin logo"
+},
+{
+"clave": "shieldtxuk",
+"nombre": "Shield Tx Uk",
+"error": "sin logo"
+},
+{
+"clave": "avet",
+"nombre": "Avet Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "leadiantbiosci",
+"nombre": "Leadiant Biosci",
+"error": "sin logo"
+},
+{
+"clave": "novapneuma",
+"nombre": "Nova Pneuma",
+"error": "sin logo"
+},
+{
+"clave": "sprout",
+"nombre": "Sprout Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "sifi",
+"nombre": "SIFI",
+"error": "sin logo"
+},
+{
+"clave": "interferonsciences",
+"nombre": "Interferon Sciences",
+"error": "sin logo"
+},
+{
+"clave": "altaire",
+"nombre": "Altaire Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "biofrontera",
+"nombre": "Biofrontera",
+"error": "sin logo"
+},
+{
+"clave": "ammtek",
+"nombre": "Ammtek",
+"error": "sin logo"
+},
+{
+"clave": "sucampoamericas",
+"nombre": "Sucampo Pharma Americas",
+"error": "sin logo"
+},
+{
+"clave": "altorllcanindirectwholly",
+"nombre": "Altor Bioscience, LLC, An Indirect Wholly-Owned Su",
+"error": "sin logo"
+},
+{
+"clave": "ayrmid",
+"nombre": "Ayrmid Pharma",
+"error": "sin logo"
+},
+{
+"clave": "intrabio",
+"nombre": "Intrabio",
+"error": "sin logo"
+},
+{
+"clave": "60degrees",
+"nombre": "60 Degrees Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "orapharma",
+"nombre": "Orapharma",
+"error": "sin logo"
+},
+{
+"clave": "plano",
+"nombre": "Plano Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "amivas",
+"nombre": "Amivas",
+"error": "sin logo"
+},
+{
+"clave": "amivasireland",
+"nombre": "Amivas Ireland",
+"error": "sin logo"
+},
+{
+"clave": "chemischefabrikkreussler",
+"nombre": "Chemische Fabrik Kreussler &",
+"error": "sin logo"
+},
+{
+"clave": "mcguff",
+"nombre": "Mcguff Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "map77",
+"nombre": "Map77",
+"error": "sin logo"
+},
+{
+"clave": "purpose",
+"nombre": "Purpose Pharma",
+"error": "sin logo"
+},
+{
+"clave": "satsuma",
+"nombre": "Satsuma Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "autolus",
+"nombre": "Autolus",
+"error": "sin logo"
+},
+{
+"clave": "keryxbiopharmaceuticals",
+"nombre": "Keryx Biopharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "kaleo",
+"nombre": "Kaleo",
+"error": "sin logo"
+},
+{
+"clave": "commavesubllcawhollyowne",
+"nombre": "Commave Sub LLC A Wholly Owned Sub Of Collegium Pharmaceutical",
+"error": "sin logo"
+},
+{
+"clave": "bannerlifesciences",
+"nombre": "Banner Life Sciences",
+"error": "sin logo"
+},
+{
+"clave": "melintasubsidiary",
+"nombre": "Melinta Subsidiary",
+"error": "sin logo"
+},
+{
+"clave": "zhuhaibeihaibiotech",
+"nombre": "Zhuhai Beihai Biotech",
+"error": "sin logo"
+},
+{
+"clave": "belpharma",
+"nombre": "Belpharma",
+"error": "sin logo"
+},
+{
+"clave": "avetlifesciences",
+"nombre": "Avet Lifesciences",
+"error": "sin logo"
+},
+{
+"clave": "theracosbio",
+"nombre": "Theracosbio",
+"error": "sin logo"
+},
+{
+"clave": "braeburn",
+"nombre": "Braeburn",
+"error": "sin logo"
+},
+{
+"clave": "acacia",
+"nombre": "Acacia Pharma",
+"error": "sin logo"
+},
+{
+"clave": "milestone",
+"nombre": "Milestone Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "cstoneireland",
+"nombre": "Cstone Pharmaceuticals Ireland",
+"error": "sin logo"
+},
+{
+"clave": "laboratoirefrancaisdufra",
+"nombre": "Laboratoire Francais du Fractionnement et des Biotechnologies",
+"error": "sin logo"
+},
+{
+"clave": "leadiantireland",
+"nombre": "Leadiant Biosciences Ireland",
+"error": "sin logo"
+},
+{
+"clave": "chirhoclin",
+"nombre": "Chirhoclin",
+"error": "sin logo"
+},
+{
+"clave": "sageproducts",
+"nombre": "Sage Products",
+"error": "sin logo"
+},
+{
+"clave": "mayoclinicpetradiochemis",
+"nombre": "Mayo Clinic Pet Radiochemistry Facility",
+"error": "sin logo"
+},
+{
+"clave": "discuremedical",
+"nombre": "Discure Medical",
+"error": "sin logo"
+},
+{
+"clave": "sterimax",
+"nombre": "Sterimax",
+"error": "sin logo"
+},
+{
+"clave": "abraxisproducts",
+"nombre": "Abraxis Pharmaceutical Products",
+"error": "sin logo"
+},
+{
+"clave": "heritagelifesciencesbarb",
+"nombre": "Heritage Life Sciences Barbados",
+"error": "sin logo"
+},
+{
+"clave": "agephasro",
+"nombre": "Agepha Pharma s.r.o",
+"error": "sin logo"
+},
+{
+"clave": "essential",
+"nombre": "Essential Pharma",
+"error": "sin logo"
+},
+{
+"clave": "meitheal",
+"nombre": "Meitheal Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "securabio",
+"nombre": "Secura Bio",
+"error": "sin logo"
+},
+{
+"clave": "acomadvancedcenteroncolo",
+"nombre": "A.C.O.M. - Advanced Center Oncology",
+"error": "sin logo"
+},
+{
+"clave": "haiscousa",
+"nombre": "Haisco-Usa Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "ontarget",
+"nombre": "On Target Laboratories",
+"error": "sin logo"
+},
+{
+"clave": "sagent",
+"nombre": "Sagent Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "tildesciences",
+"nombre": "Tilde Sciences",
+"error": "sin logo"
+},
+{
+"clave": "revance",
+"nombre": "Revance Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "cormedix",
+"nombre": "Cormedix",
+"error": "sin logo"
+},
+{
+"clave": "be",
+"nombre": "Be Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "mitem",
+"nombre": "Mitem Pharma",
+"error": "sin logo"
+},
+{
+"clave": "oculartherapeutix",
+"nombre": "Ocular Therapeutix",
+"error": "sin logo"
+},
+{
+"clave": "biocodex",
+"nombre": "Biocodex",
+"error": "sin logo"
+},
+{
+"clave": "meridianmedicaltechnolog",
+"nombre": "Meridian Medical Technologies",
+"error": "sin logo"
+},
+{
+"clave": "laboratoireaguettant",
+"nombre": "Laboratoire Aguettant",
+"error": "sin logo"
+},
+{
+"clave": "carnegie",
+"nombre": "Carnegie Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "resilia",
+"nombre": "Resilia Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "substipharm",
+"nombre": "Substipharm",
+"error": "sin logo"
+},
+{
+"clave": "kalvista",
+"nombre": "Kalvista Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "lukaremedical",
+"nombre": "Lukare Medical",
+"error": "sin logo"
+},
+{
+"clave": "rarethyroid",
+"nombre": "Rare Thyroid Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "somerset",
+"nombre": "Somerset Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "corstasis",
+"nombre": "Corstasis Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "emmausmedical",
+"nombre": "Emmaus Medical",
+"error": "sin logo"
+},
+{
+"clave": "itmmedicalisotopes",
+"nombre": "ITM Medical Isotopes",
+"error": "sin logo"
+},
+{
+"clave": "vicuron",
+"nombre": "Vicuron",
+"error": "sin logo"
+},
+{
+"clave": "luyeinnomind",
+"nombre": "Luye Innomind Pharma",
+"error": "sin logo"
+},
+{
+"clave": "ascend",
+"nombre": "Ascend Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "alkabelloa",
+"nombre": "ALK-Abelló A",
+"error": "sin logo"
+},
+{
+"clave": "giskit",
+"nombre": "Giskit Pharma",
+"error": "sin logo"
+},
+{
+"clave": "fabrekramer",
+"nombre": "Fabre Kramer Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "salerno",
+"nombre": "Salerno Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "sterisciencepte",
+"nombre": "Steriscience Pte",
+"error": "sin logo"
+},
+{
+"clave": "stealthbiotherapeutics",
+"nombre": "Stealth Biotherapeutics",
+"error": "sin logo"
+},
+{
+"clave": "clinigenhealthcare",
+"nombre": "Clinigen Healthcare",
+"error": "sin logo"
+},
+{
+"clave": "scpharmaceuticalsincawho",
+"nombre": "Scpharmaceuticals Inc A Wholly Owned Sub Of Mannkind",
+"error": "sin logo"
+},
+{
+"clave": "aadi",
+"nombre": "Aadi Biosciences",
+"error": "sin logo"
+},
+{
+"clave": "piramalcriticalcare",
+"nombre": "Piramal Critical Care",
+"error": "sin logo"
+},
+{
+"clave": "curiumromania",
+"nombre": "Curium Romania",
+"error": "sin logo"
+},
+{
+"clave": "univiowahospsandclinicsp",
+"nombre": "Univ Iowa Hosps And Clinics Pet Imaging Center",
+"error": "sin logo"
+},
+{
+"clave": "univcalifornialosangeles",
+"nombre": "Univ California Los Angeles",
+"error": "sin logo"
+},
+{
+"clave": "gennisium",
+"nombre": "Gennisium Pharma",
+"error": "sin logo"
+},
+{
+"clave": "verobiotech",
+"nombre": "Vero Biotech",
+"error": "sin logo"
+},
+{
+"clave": "sfldeutschland",
+"nombre": "SFL Pharmaceuticals Deutschland",
+"error": "sin logo"
+},
+{
+"clave": "lajolla",
+"nombre": "La Jolla Pharma",
+"error": "sin logo"
+},
+{
+"clave": "nxdevelopment",
+"nombre": "Nx Development",
+"error": "sin logo"
+},
+{
+"clave": "photonamicgmbhcokg",
+"nombre": "Photonamic GmbH & Co. KG",
+"error": "sin logo"
+},
+{
+"clave": "sicorbiotech",
+"nombre": "Sicor Biotech",
+"error": "sin logo"
+},
+{
+"clave": "infaiinstitutfurbiomediz",
+"nombre": "INFAI, Institut für biomedizinische Analytik  NMR-Imaging",
+"error": "sin logo"
+},
+{
+"clave": "prm",
+"nombre": "Prm Pharma",
+"error": "sin logo"
+},
+{
+"clave": "dynavax",
+"nombre": "Dynavax Technologies",
+"error": "sin logo"
+},
+{
+"clave": "delcathsystems",
+"nombre": "Delcath Systems",
+"error": "sin logo"
+},
+{
+"clave": "holostem",
+"nombre": "Holostem",
+"error": "sin logo"
+},
+{
+"clave": "aicurisantiinfectivecure",
+"nombre": "Aicuris Anti-Infective Cures",
+"error": "sin logo"
+},
+{
+"clave": "akorn",
+"nombre": "Akorn",
+"error": "sin logo"
+},
+{
+"clave": "nobelpharma",
+"nombre": "Nobelpharma",
+"error": "sin logo"
+},
+{
+"clave": "nuvationbio",
+"nombre": "Nuvation Bio",
+"error": "sin logo"
+},
+{
+"clave": "renew",
+"nombre": "Renew Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "meridianisrael",
+"nombre": "Meridian Bioscience Israel",
+"error": "sin logo"
+},
+{
+"clave": "shineeurope",
+"nombre": "Shine Europe",
+"error": "sin logo"
+},
+{
+"clave": "alimerasciences",
+"nombre": "Alimera Sciences",
+"error": "sin logo"
+},
+{
+"clave": "rhythm",
+"nombre": "Rhythm Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "shorlaoncology",
+"nombre": "Shorla Oncology",
+"error": "sin logo"
+},
+{
+"clave": "partner",
+"nombre": "Partner Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "medtronicbiopharma",
+"nombre": "Medtronic BioPharma",
+"error": "sin logo"
+},
+{
+"clave": "ony",
+"nombre": "Ony",
+"error": "sin logo"
+},
+{
+"clave": "lexicon",
+"nombre": "Lexicon Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "istitutogentili",
+"nombre": "Istituto Gentili",
+"error": "sin logo"
+},
+{
+"clave": "millicent",
+"nombre": "Millicent Pharma",
+"error": "sin logo"
+},
+{
+"clave": "anbex",
+"nombre": "Anbex",
+"error": "sin logo"
+},
+{
+"clave": "scholarrock",
+"nombre": "Scholar Rock",
+"error": "sin logo"
+},
+{
+"clave": "anpharmprzedsiebiorstwof",
+"nombre": "\"Anpharm\" Przedsiębiorstwo Farmaceutyczne",
+"error": "sin logo"
+},
+{
+"clave": "standardhomeopathic",
+"nombre": "Standard Homeopathic",
+"error": "sin logo"
+},
+{
+"clave": "uswm",
+"nombre": "Uswm",
+"error": "sin logo"
+},
+{
+"clave": "rpharm",
+"nombre": "R-Pharm",
+"error": "sin logo"
+},
+{
+"clave": "idorsiadeutschland",
+"nombre": "Idorsia Pharmaceuticals Deutschland",
+"error": "sin logo"
+},
+{
+"clave": "thrombogenics",
+"nombre": "Thrombogenics",
+"error": "sin logo"
+},
+{
+"clave": "pharmingtechnologies",
+"nombre": "Pharming Technologies",
+"error": "sin logo"
+},
+{
+"clave": "ironshoreincawhollyowned",
+"nombre": "Ironshore Pharmaceuticals Inc A Wholly Owned Sub Of Collegium Pharmaceutical",
+"error": "sin logo"
+},
+{
+"clave": "drfalk",
+"nombre": "Dr. Falk Pharma",
+"error": "sin logo"
+},
+{
+"clave": "shorla",
+"nombre": "Shorla Pharma",
+"error": "sin logo"
+},
+{
+"clave": "aytu",
+"nombre": "Aytu Bioscience",
+"error": "sin logo"
+},
+{
+"clave": "orpheliasas",
+"nombre": "Orphelia Pharma S.A.S",
+"error": "sin logo"
+},
+{
+"clave": "immunocore",
+"nombre": "Immunocore",
+"error": "sin logo"
+},
+{
+"clave": "microbixbiosystems",
+"nombre": "Microbix Biosystems",
+"error": "sin logo"
+},
+{
+"clave": "kuraoncology",
+"nombre": "Kura Oncology",
+"error": "sin logo"
+},
+{
+"clave": "arcturuseurope",
+"nombre": "Arcturus Therapeutics Europe",
+"error": "sin logo"
+},
+{
+"clave": "strenatus",
+"nombre": "St Renatus",
+"error": "sin logo"
+},
+{
+"clave": "marius",
+"nombre": "Marius Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "sqinnovation",
+"nombre": "Sq Innovation",
+"error": "sin logo"
+},
+{
+"clave": "hugel",
+"nombre": "Hugel",
+"error": "sin logo"
+},
+{
+"clave": "berlex",
+"nombre": "Berlex Labs",
+"error": "sin logo"
+},
+{
+"clave": "invagen",
+"nombre": "Invagen Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "orchard",
+"nombre": "Orchard Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "teikoku",
+"nombre": "Teikoku Pharma",
+"error": "sin logo"
+},
+{
+"clave": "medicines360",
+"nombre": "Medicines360",
+"error": "sin logo"
+},
+{
+"clave": "priovant",
+"nombre": "Priovant Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "kowa",
+"nombre": "Kowa",
+"error": "sin logo"
+},
+{
+"clave": "precisiondermatology",
+"nombre": "Precision Dermatology",
+"error": "sin logo"
+},
+{
+"clave": "agephafz",
+"nombre": "Agepha Pharma Fz",
+"error": "sin logo"
+},
+{
+"clave": "aton",
+"nombre": "Aton Pharma",
+"error": "sin logo"
+},
+{
+"clave": "coherus",
+"nombre": "Coherus Biosciences",
+"error": "sin logo"
+},
+{
+"clave": "biocorrx",
+"nombre": "Biocorrx Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "cosmotechnologies",
+"nombre": "Cosmo Technologies",
+"error": "sin logo"
+},
+{
+"clave": "lantheuseu",
+"nombre": "Lantheus EU",
+"error": "sin logo"
+},
+{
+"clave": "lumicell",
+"nombre": "Lumicell",
+"error": "sin logo"
+},
+{
+"clave": "innate",
+"nombre": "Innate Pharma",
+"error": "sin logo"
+},
+{
+"clave": "viridian",
+"nombre": "Viridian Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "aurinia",
+"nombre": "Aurinia Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "billevaps",
+"nombre": "Billev Pharma Aps",
+"error": "sin logo"
+},
+{
+"clave": "estetrasprl",
+"nombre": "Estetra SPRL",
+"error": "sin logo"
+},
+{
+"clave": "cardinalhealth414llccard",
+"nombre": "Cardinal Health 414 LLC Cardinal Health Nuclear Pharmacy Services",
+"error": "sin logo"
+},
+{
+"clave": "intercept",
+"nombre": "Intercept Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "rengeneron",
+"nombre": "Rengeneron Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "elevar",
+"nombre": "Elevar Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "outlooknlbv",
+"nombre": "Outlook Therapeutics NL B. V",
+"error": "sin logo"
+},
+{
+"clave": "alkem",
+"nombre": "Alkem Laboratories",
+"error": "sin logo"
+},
+{
+"clave": "lifsadrugs",
+"nombre": "Lifsa Drugs",
+"error": "sin logo"
+},
+{
+"clave": "avondale",
+"nombre": "Avondale Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "lannett",
+"nombre": "Lannett",
+"error": "sin logo"
+},
+{
+"clave": "qbiomed",
+"nombre": "Q Biomed",
+"error": "sin logo"
+},
+{
+"clave": "pharmalucence",
+"nombre": "Pharmalucence",
+"error": "sin logo"
+},
+{
+"clave": "rafa",
+"nombre": "Rafa Laboratories",
+"error": "sin logo"
+},
+{
+"clave": "danco",
+"nombre": "Danco Laboratories",
+"error": "sin logo"
+},
+{
+"clave": "zevradenmark",
+"nombre": "Zevra Denmark",
+"error": "sin logo"
+},
+{
+"clave": "hoffmanlaroche",
+"nombre": "Hoffman-La Roche",
+"error": "sin logo"
+},
+{
+"clave": "sebelawomenshealth",
+"nombre": "Sebela Womens Health",
+"error": "sin logo"
+},
+{
+"clave": "chimerix",
+"nombre": "Chimerix",
+"error": "sin logo"
+},
+{
+"clave": "aucta",
+"nombre": "Aucta Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "grunenthal",
+"nombre": "Grunenthal",
+"error": "sin logo"
+},
+{
+"clave": "medicinesdevelopmentforg",
+"nombre": "Medicines Development For Global Health",
+"error": "sin logo"
+},
+{
+"clave": "vancocinitalia",
+"nombre": "Vancocin Italia",
+"error": "sin logo"
+},
+{
+"clave": "kanchanhealthcare",
+"nombre": "Kanchan Healthcare",
+"error": "sin logo"
+},
+{
+"clave": "elanpharm",
+"nombre": "Elan Pharm",
+"error": "sin logo"
+},
+{
+"clave": "orexigenireland",
+"nombre": "Orexigen Therapeutics Ireland",
+"error": "sin logo"
+},
+{
+"clave": "napo",
+"nombre": "Napo Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "perrigointernationaldac",
+"nombre": "Perrigo Pharma International Dac",
+"error": "sin logo"
+},
+{
+"clave": "acerus",
+"nombre": "Acerus Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "ars",
+"nombre": "Ars Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "brepcobiopharma",
+"nombre": "BrePco Biopharma",
+"error": "sin logo"
+},
+{
+"clave": "theragnostics",
+"nombre": "Theragnostics",
+"error": "sin logo"
+},
+{
+"clave": "pumabiotechnology",
+"nombre": "Puma Biotechnology",
+"error": "sin logo"
+},
+{
+"clave": "lantheus",
+"nombre": "Lantheus Biosciences",
+"error": "sin logo"
+},
+{
+"clave": "mediwound",
+"nombre": "Mediwound",
+"error": "sin logo"
+},
+{
+"clave": "chartwellmolecules",
+"nombre": "Chartwell Molecules",
+"error": "sin logo"
+},
+{
+"clave": "uspharma",
+"nombre": "Uspharma",
+"error": "sin logo"
+},
+{
+"clave": "pohlboskamp",
+"nombre": "Pohl Boskamp",
+"error": "sin logo"
+},
+{
+"clave": "evushealthsolutions",
+"nombre": "Evus Health Solutions",
+"error": "sin logo"
+},
+{
+"clave": "kramer",
+"nombre": "Kramer Laboratories",
+"error": "sin logo"
+},
+{
+"clave": "dialysissupplies",
+"nombre": "Dialysis Supplies",
+"error": "sin logo"
+},
+{
+"clave": "dayonebiopharmaceuticals",
+"nombre": "Day One Biopharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "laboratoriosfarmaceutico",
+"nombre": "Laboratorios Farmacéuticos Rovi",
+"error": "sin logo"
+},
+{
+"clave": "acer",
+"nombre": "Acer Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "handaoncology",
+"nombre": "Handa Oncology",
+"error": "sin logo"
+},
+{
+"clave": "raynersurgical",
+"nombre": "Rayner Surgical",
+"error": "sin logo"
+},
+{
+"clave": "ocuvex",
+"nombre": "Ocuvex Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "mddusoperationsllcasubof",
+"nombre": "Mdd Us Operations LLC A Sub Of Supernus Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "sigmatau",
+"nombre": "Sigma Tau",
+"error": "sin logo"
+},
+{
+"clave": "tanabe",
+"nombre": "Tanabe Pharma",
+"error": "sin logo"
+},
+{
+"clave": "fidelitybiopharma",
+"nombre": "Fidelity Biopharma",
+"error": "sin logo"
+},
+{
+"clave": "xiamenlppharmacuetical",
+"nombre": "Xiamen Lp Pharmacuetical",
+"error": "sin logo"
+},
+{
+"clave": "pierrel",
+"nombre": "Pierrel",
+"error": "sin logo"
+},
+{
+"clave": "septodont",
+"nombre": "Septodont",
+"error": "sin logo"
+},
+{
+"clave": "iterum",
+"nombre": "Iterum Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "dompefarmaceutici",
+"nombre": "Dompe Farmaceutici",
+"error": "sin logo"
+},
+{
+"clave": "bioprojet",
+"nombre": "Bioprojet Pharma",
+"error": "sin logo"
+},
+{
+"clave": "stallergenes",
+"nombre": "Stallergenes",
+"error": "sin logo"
+},
+{
+"clave": "crinetics",
+"nombre": "Crinetics Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "coopersurgical",
+"nombre": "Coopersurgical",
+"error": "sin logo"
+},
+{
+"clave": "gruenenthal",
+"nombre": "Gruenenthal",
+"error": "sin logo"
+},
+{
+"clave": "fennec",
+"nombre": "Fennec Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "oncopeptides",
+"nombre": "Oncopeptides",
+"error": "sin logo"
+},
+{
+"clave": "digestivecare",
+"nombre": "Digestive Care",
+"error": "sin logo"
+},
+{
+"clave": "medunikcanada",
+"nombre": "Medunik Canada",
+"error": "sin logo"
+},
+{
+"clave": "paragonbioteck",
+"nombre": "Paragon Bioteck",
+"error": "sin logo"
+},
+{
+"clave": "fera",
+"nombre": "Fera Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "handa",
+"nombre": "Handa Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "foundationconsumerhealth",
+"nombre": "Foundation Consumer Healthcare",
+"error": "sin logo"
+},
+{
+"clave": "crescita",
+"nombre": "Crescita Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "amicustherap",
+"nombre": "Amicus Therap",
+"error": "sin logo"
+},
+{
+"clave": "allegiancehealthcare",
+"nombre": "Allegiance Healthcare",
+"error": "sin logo"
+},
+{
+"clave": "laboratoiressmb",
+"nombre": "Laboratoires SMB",
+"error": "sin logo"
+},
+{
+"clave": "davisandgeckdivamericanc",
+"nombre": "Davis And Geck Div American Cyanamid",
+"error": "sin logo"
+},
+{
+"clave": "allerquest",
+"nombre": "Allerquest",
+"error": "sin logo"
+},
+{
+"clave": "perrigo",
+"nombre": "Perrigo Pharma",
+"error": "sin logo"
+},
+{
+"clave": "professionaldisposables",
+"nombre": "Professional Disposables",
+"error": "sin logo"
+},
+{
+"clave": "carmel",
+"nombre": "Carmel Biosciences",
+"error": "sin logo"
+},
+{
+"clave": "armstrong",
+"nombre": "Armstrong Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "chiron",
+"nombre": "Chiron",
+"error": "sin logo"
+},
+{
+"clave": "cytogen",
+"nombre": "Cytogen",
+"error": "sin logo"
+},
+{
+"clave": "kindevadrugdelivery",
+"nombre": "Kindeva Drug Delivery",
+"error": "sin logo"
+},
+{
+"clave": "methapharm",
+"nombre": "Methapharm",
+"error": "sin logo"
+},
+{
+"clave": "cisbiointl",
+"nombre": "Cis Bio Intl",
+"error": "sin logo"
+},
+{
+"clave": "niagara",
+"nombre": "Niagara Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "stason",
+"nombre": "Stason Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "progenics",
+"nombre": "Progenics Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "aphelion",
+"nombre": "Aphelion",
+"error": "sin logo"
+},
+{
+"clave": "curiumpetfrance",
+"nombre": "Curium Pet France",
+"error": "sin logo"
+},
+{
+"clave": "laboratoiresjuvise",
+"nombre": "Laboratoires Juvise Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "richeneurope",
+"nombre": "Richen Europe",
+"error": "sin logo"
+},
+{
+"clave": "agios",
+"nombre": "Agios Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "nanjingdelovabiotech",
+"nombre": "Nanjing Delova Biotech",
+"error": "sin logo"
+},
+{
+"clave": "orasis",
+"nombre": "Orasis Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "cisbio",
+"nombre": "CIS bio",
+"error": "sin logo"
+},
+{
+"clave": "nextwave",
+"nombre": "Nextwave Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "nextwaveincasuboftris",
+"nombre": "Nextwave Pharmaceuticals Inc A Sub Of Tris Pharma",
+"error": "sin logo"
+},
+{
+"clave": "amenariniindustriefarmac",
+"nombre": "A. Menarini Industrie Farmaceutiche Riunite",
+"error": "sin logo"
+},
+{
+"clave": "nortonwaterford",
+"nombre": "Norton Waterford",
+"error": "sin logo"
+},
+{
+"clave": "heylchemischpharmazeutis",
+"nombre": "Heyl Chemisch Pharmazeutishe Fabrik",
+"error": "sin logo"
+},
+{
+"clave": "kamatpharmatech",
+"nombre": "Kamat Pharmatech",
+"error": "sin logo"
+},
+{
+"clave": "aophealth",
+"nombre": "Aop Health",
+"error": "sin logo"
+},
+{
+"clave": "lxoirelanddesignatedacti",
+"nombre": "Lxo Ireland Designated Activity",
+"error": "sin logo"
+},
+{
+"clave": "humangenomesciences",
+"nombre": "Human Genome Sciences",
+"error": "sin logo"
+},
+{
+"clave": "eirgen",
+"nombre": "Eirgen Pharma",
+"error": "sin logo"
+},
+{
+"clave": "medlineindustries",
+"nombre": "Medline Industries",
+"error": "sin logo"
+},
+{
+"clave": "ekrtherap",
+"nombre": "Ekr Therap",
+"error": "sin logo"
+},
+{
+"clave": "celcuity",
+"nombre": "Celcuity",
+"error": "sin logo"
+},
+{
+"clave": "syndax",
+"nombre": "Syndax Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "1a",
+"nombre": "1 A Pharma",
+"error": "sin logo"
+},
+{
+"clave": "hexal",
+"nombre": "Hexal",
+"error": "sin logo"
+},
+{
+"clave": "harmreduction",
+"nombre": "Harm Reduction Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "gensco",
+"nombre": "Gensco Laboratories",
+"error": "sin logo"
+},
+{
+"clave": "berlinchemie",
+"nombre": "Berlin-Chemie",
+"error": "sin logo"
+},
+{
+"clave": "pharminggroup",
+"nombre": "Pharming Group",
+"error": "sin logo"
+},
+{
+"clave": "glenmarkspecialty",
+"nombre": "Glenmark Specialty",
+"error": "sin logo"
+},
+{
+"clave": "shandongluye",
+"nombre": "Shandong Luye Pharmaceutical",
+"error": "sin logo"
+},
+{
+"clave": "geron",
+"nombre": "Geron",
+"error": "sin logo"
+},
+{
+"clave": "evivebiotechnology",
+"nombre": "Evive Biotechnology",
+"error": "sin logo"
+},
+{
+"clave": "famygenlifesciences",
+"nombre": "Famygen Life Sciences",
+"error": "sin logo"
+},
+{
+"clave": "cnxireland",
+"nombre": "CNX Therapeutics Ireland",
+"error": "sin logo"
+},
+{
+"clave": "clinuvel",
+"nombre": "Clinuvel",
+"error": "sin logo"
+},
+{
+"clave": "brillian",
+"nombre": "Brillian Pharma",
+"error": "sin logo"
+},
+{
+"clave": "advicenne",
+"nombre": "Advicenne",
+"error": "sin logo"
+},
+{
+"clave": "serumlifescienceeurope",
+"nombre": "Serum Life Science Europe",
+"error": "sin logo"
+},
+{
+"clave": "currax",
+"nombre": "Currax Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "intersectent",
+"nombre": "Intersect Ent",
+"error": "sin logo"
+},
+{
+"clave": "arbor",
+"nombre": "Arbor Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "sarfez",
+"nombre": "Sarfez Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "medefil",
+"nombre": "Medefil",
+"error": "sin logo"
+},
+{
+"clave": "cardinalhealth418",
+"nombre": "Cardinal Health 418",
+"error": "sin logo"
+},
+{
+"clave": "botanixsb",
+"nombre": "Botanix Sb",
+"error": "sin logo"
+},
+{
+"clave": "altathera",
+"nombre": "Altathera Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "medacgesellschaftfuerkli",
+"nombre": "Medac Gesellschaft fuer klinische Spezialpraeparate mbH",
+"error": "sin logo"
+},
+{
+"clave": "codon",
+"nombre": "CO.DON",
+"error": "sin logo"
+},
+{
+"clave": "aprecia",
+"nombre": "Aprecia Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "novadaqtechnologiesulc",
+"nombre": "Novadaq Technologies Ulc",
+"error": "sin logo"
+},
+{
+"clave": "novatech",
+"nombre": "Novatech",
+"error": "sin logo"
+},
+{
+"clave": "owp",
+"nombre": "Owp Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "qolmedcl",
+"nombre": "Qol Medcl",
+"error": "sin logo"
+},
+{
+"clave": "extroviseu",
+"nombre": "Extrovis EU",
+"error": "sin logo"
+},
+{
+"clave": "cpinternationalcv",
+"nombre": "Cp Pharmaceuticals International Cv",
+"error": "sin logo"
+},
+{
+"clave": "adamis",
+"nombre": "Adamis Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "corzamedical",
+"nombre": "Corza Medical",
+"error": "sin logo"
+},
+{
+"clave": "talicia",
+"nombre": "Talicia",
+"error": "sin logo"
+},
+{
+"clave": "calliditas",
+"nombre": "Calliditas Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "cerveautechnologiesincal",
+"nombre": "Cerveau Technologies Inc A Lantheus",
+"error": "sin logo"
+},
+{
+"clave": "cyclomedicaaustralia",
+"nombre": "Cyclomedica Australia",
+"error": "sin logo"
+},
+{
+"clave": "draximage",
+"nombre": "Draximage",
+"error": "sin logo"
+},
+{
+"clave": "sigatechnologiesnetherla",
+"nombre": "SIGA Technologies Netherlands",
+"error": "sin logo"
+},
+{
+"clave": "adienne",
+"nombre": "Adienne",
+"error": "sin logo"
+},
+{
+"clave": "almaject",
+"nombre": "Almaject",
+"error": "sin logo"
+},
+{
+"clave": "alvogen",
+"nombre": "Alvogen",
+"error": "sin logo"
+},
+{
+"clave": "dutchophthalmicresearchc",
+"nombre": "Dutch Ophthalmic Research Center",
+"error": "sin logo"
+},
+{
+"clave": "tonix",
+"nombre": "Tonix Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "stebabiotech",
+"nombre": "STEBA Biotech",
+"error": "sin logo"
+},
+{
+"clave": "melintallcawhollyownedsu",
+"nombre": "Melinta Therapeutics LLC A Wholly Owned Sub Of Cormedix",
+"error": "sin logo"
+},
+{
+"clave": "sigatechnologies",
+"nombre": "Siga Technologies",
+"error": "sin logo"
+},
+{
+"clave": "evervalinject",
+"nombre": "Ever Valinject",
+"error": "sin logo"
+},
+{
+"clave": "medacgesellschaftfurklin",
+"nombre": "medac Gesellschaft für klinische Spezialpräparate mbH",
+"error": "sin logo"
+},
+{
+"clave": "scipharmsarl",
+"nombre": "SciPharm Sàrl",
+"error": "sin logo"
+},
+{
+"clave": "impel",
+"nombre": "Impel Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "vera",
+"nombre": "Vera Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "prestigebiopharmabelgium",
+"nombre": "Prestige Biopharma Belgium",
+"error": "sin logo"
+},
+{
+"clave": "agile",
+"nombre": "Agile Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "radiushealth",
+"nombre": "Radius Health",
+"error": "sin logo"
+},
+{
+"clave": "checkpoint",
+"nombre": "Checkpoint Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "vielabio",
+"nombre": "Viela Bio",
+"error": "sin logo"
+},
+{
+"clave": "rvl",
+"nombre": "Rvl Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "therakosdevelopment",
+"nombre": "Therakos Development",
+"error": "sin logo"
+},
+{
+"clave": "bioneteurope",
+"nombre": "BioNet Europe",
+"error": "sin logo"
+},
+{
+"clave": "akebia",
+"nombre": "Akebia Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "combe",
+"nombre": "Combe",
+"error": "sin logo"
+},
+{
+"clave": "neurelis",
+"nombre": "Neurelis",
+"error": "sin logo"
+},
+{
+"clave": "pari",
+"nombre": "Pari Pharma",
+"error": "sin logo"
+},
+{
+"clave": "bostonscientificltdcork",
+"nombre": "Boston Scientific Ltd  Cork",
+"error": "sin logo"
+},
+{
+"clave": "amarin",
+"nombre": "Amarin",
+"error": "sin logo"
+},
+{
+"clave": "mcmvaccine",
+"nombre": "MCM Vaccine",
+"error": "sin logo"
+},
+{
+"clave": "plx",
+"nombre": "Plx Pharma",
+"error": "sin logo"
+},
+{
+"clave": "onesourcespecialtypte",
+"nombre": "Onesource Specialty Pte",
+"error": "sin logo"
+},
+{
+"clave": "douglasamerica",
+"nombre": "Douglas Pharmaceuticals America",
+"error": "sin logo"
+},
+{
+"clave": "pyros",
+"nombre": "Pyros Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "nipponshinyaku",
+"nombre": "Nippon Shinyaku",
+"error": "sin logo"
+},
+{
+"clave": "viokace",
+"nombre": "Viokace",
+"error": "sin logo"
+},
+{
+"clave": "agouron",
+"nombre": "Agouron Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "monarch",
+"nombre": "Monarch Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "dorc",
+"nombre": "Dorc",
+"error": "sin logo"
+},
+{
+"clave": "mycovia",
+"nombre": "Mycovia Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "lenz",
+"nombre": "Lenz Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "harmonymanagement",
+"nombre": "Harmony Biosciences Management",
+"error": "sin logo"
+},
+{
+"clave": "mc2",
+"nombre": "Mc2 Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "sklifescience",
+"nombre": "Sk Life Science",
+"error": "sin logo"
+},
+{
+"clave": "tarsus",
+"nombre": "Tarsus Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "hongkongkingfriendindust",
+"nombre": "Hong Kong King Friend Industrial",
+"error": "sin logo"
+},
+{
+"clave": "polarean",
+"nombre": "Polarean",
+"error": "sin logo"
+},
+{
+"clave": "tetraphase",
+"nombre": "Tetraphase Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "auxiliumpharms",
+"nombre": "Auxilium Pharms",
+"error": "sin logo"
+},
+{
+"clave": "averoa",
+"nombre": "Averoa",
+"error": "sin logo"
+},
+{
+"clave": "x4",
+"nombre": "X4 Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "karyopharm",
+"nombre": "Karyopharm Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "fonseca",
+"nombre": "Fonseca Biosciences",
+"error": "sin logo"
+},
+{
+"clave": "antares",
+"nombre": "Antares Pharma",
+"error": "sin logo"
+},
+{
+"clave": "omeros",
+"nombre": "Omeros",
+"error": "sin logo"
+},
+{
+"clave": "verrica",
+"nombre": "Verrica Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "liquidiatechnologies",
+"nombre": "Liquidia Technologies",
+"error": "sin logo"
+},
+{
+"clave": "visus",
+"nombre": "Visus Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "wockhardtbio",
+"nombre": "Wockhardt Bio",
+"error": "sin logo"
+},
+{
+"clave": "bialportelaca",
+"nombre": "BIAL - Portela & Ca",
+"error": "sin logo"
+},
+{
+"clave": "rileyconsumercare",
+"nombre": "Riley Consumer Care",
+"error": "sin logo"
+},
+{
+"clave": "dizal",
+"nombre": "Dizal Pharmaceutical",
+"error": "sin logo"
+},
+{
+"clave": "lnhc",
+"nombre": "Lnhc",
+"error": "sin logo"
+},
+{
+"clave": "cordexbiologics",
+"nombre": "Cordex Biologics",
+"error": "sin logo"
+},
+{
+"clave": "eurand",
+"nombre": "Eurand Pharma",
+"error": "sin logo"
+},
+{
+"clave": "istx",
+"nombre": "Istx",
+"error": "sin logo"
+},
+{
+"clave": "zmi",
+"nombre": "Zmi Pharma",
+"error": "sin logo"
+},
+{
+"clave": "arcutisbiotherapeutics",
+"nombre": "Arcutis Biotherapeutics",
+"error": "sin logo"
+},
+{
+"clave": "edenbridge",
+"nombre": "Edenbridge Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "adventapharmadwc",
+"nombre": "Adventapharma Dwc",
+"error": "sin logo"
+},
+{
+"clave": "alphacognition",
+"nombre": "Alpha Cognition",
+"error": "sin logo"
+},
+{
+"clave": "zurex",
+"nombre": "Zurex Pharma",
+"error": "sin logo"
+},
+{
+"clave": "biotest",
+"nombre": "Biotest",
+"error": "sin logo"
+},
+{
+"clave": "adc",
+"nombre": "ADC Therapeutics",
+"error": "sin logo"
+}
+]
+}
