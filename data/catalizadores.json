@@ -1,22 +1,6 @@
 {
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "eventos": [
-  {
-   "fecha": "2026-12-07",
-   "fin": "2026-12-10",
-   "tipo": "CHMP",
-   "t": "Reunión de diciembre del CHMP (EMA): opiniones sobre nuevas autorizaciones",
-   "url": "https://www.ema.europa.eu/sk/events/committee-medicinal-products-human-use-chmp-07-10-december-2026"
-  },
-  {
-   "fecha": "2026-12-10",
-   "fin": null,
-   "tipo": "Lectura",
-   "t": "Neflamapimod · primeros datos de la fase 2a RESTORE en ictus isquémico",
-   "compania": "CervoMed",
-   "ticker": "CRVO",
-   "url": "https://www.globenewswire.com/news-release/2026/12/09/3418718/0/en/cervomed-announces-2027-strategic-priorities-and-anticipated-milestones.html"
-  },
   {
    "fecha": "2026-12-11",
    "tipo": "Lectura",
@@ -41,6 +25,15 @@
    "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html"
   },
   {
+   "fecha": "2026-12-12",
+   "fin": null,
+   "tipo": "Lectura",
+   "t": "Anito-cel · datos a dos años de iMMagine-1 en mieloma (ASH)",
+   "compania": "Gilead / Arcellx",
+   "ticker": "GILD",
+   "url": "https://www.biospace.com/drug-development/gilead-car-t-verdict-looms-over-ash-as-multiple-myeloma-showdown-shapes-up"
+  },
+  {
    "fecha": "2026-12-14",
    "fin": null,
    "tipo": "Lectura",
@@ -58,6 +51,15 @@
    "compania": "Immutep",
    "ticker": "IMMP",
    "url": "https://www.globenewswire.com/news-release/2026/12/10/3418796/0/en/immutep-announces-final-overall-survival-results-reinforcing-the-potential-of-chemo-free-therapy-in-first-line-pd-l1-negative-head-and-neck-cancer.html"
+  },
+  {
+   "fecha": "2026-12-14",
+   "fin": null,
+   "tipo": "Lectura",
+   "t": "Cemdisiran + pozelimab frente a Ultomiris en HPN · ACCESS-1 (ASH)",
+   "compania": "Regeneron",
+   "ticker": "REGN",
+   "url": "https://www.biospace.com/drug-development/gilead-car-t-verdict-looms-over-ash-as-multiple-myeloma-showdown-shapes-up"
   },
   {
    "fecha": "2026-12-15",
@@ -111,6 +113,22 @@
    "tipo": "Congreso",
    "t": "J.P. Morgan Healthcare Conference, San Francisco",
    "url": "https://www.novartis.com/investors/event-calendar"
+  },
+  {
+   "fecha": "2027-01-25",
+   "fin": "2027-01-28",
+   "tipo": "CHMP",
+   "t": "Reunión de enero del CHMP (EMA): opiniones sobre nuevas autorizaciones",
+   "url": "https://www.ema.europa.eu/system/files/documents/other/final-chmp-dates-2027-2028_en.pdf"
+  },
+  {
+   "fecha": "2027-01-28",
+   "fin": null,
+   "tipo": "Resultados",
+   "t": "Sanofi: resultados del T4 y del año 2026",
+   "compania": "Sanofi",
+   "ticker": "SNY",
+   "url": "https://www.sanofi.com/en/investors/financial-results-and-events/financial-results/q4-results-2026"
   },
   {
    "fecha": "2027-02-02",
