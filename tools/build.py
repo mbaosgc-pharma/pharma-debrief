@@ -40,6 +40,24 @@ if _raw.lstrip().startswith("<"):
                 n["ambito"] = old_amb[n["url"]]
 else:
     ed = json.loads(_raw)
+# Global: nunca repetir piezas ya publicadas en ediciones anteriores (misma URL o mismo titular)
+def _gkey(t):
+    return " ".join(str(t or "").lower().split())
+_prev_u, _prev_t = set(), set()
+for _f in sorted((root / "archivo").glob("????-??-??.json"))[-15:]:
+    if _f.stem >= str(ed.get("fecha", "")):
+        continue
+    try:
+        for _n in json.loads(_f.read_text(encoding="utf-8")).get("global", []) or []:
+            _prev_u.add(_n.get("url"))
+            _prev_t.add(_gkey(_n.get("titulo")))
+    except Exception:
+        pass
+if ed.get("global"):
+    _antes = len(ed["global"])
+    ed["global"] = [n for n in ed["global"] if n.get("url") not in _prev_u and _gkey(n.get("titulo")) not in _prev_t]
+    if len(ed["global"]) < _antes:
+        print(f"Global: {_antes - len(ed['global'])} piezas ya publicadas en ediciones anteriores, retiradas")
 pipe = json.loads((root / "data" / "pipeline.json").read_text(encoding="utf-8"))
 errs = validate(ed) + validate(pipe, kind="pipeline")
 if errs:
