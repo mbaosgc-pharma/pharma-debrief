@@ -21,9 +21,25 @@ def api(host, **p):
     return json.loads(get(f"https://{host}/w/api.php?" + urllib.parse.urlencode(p)))
 
 
+def wikitext(title):
+    j = api("en.wikipedia.org", action="parse", page=title, prop="wikitext", section=0, redirects=1)
+    if "parse" in j:
+        return j["parse"]["wikitext"]
+    # el título no existe: se busca el artículo (p. ej. «Insmed» -> «Insmed Incorporated»)
+    first = re.split(r"[ (]", title)[0].lower()
+    for r in api("en.wikipedia.org", action="query", list="search", srsearch=title + " company", srlimit=5)["query"]["search"]:
+        if first in r["title"].lower():
+            j = api("en.wikipedia.org", action="parse", page=r["title"], prop="wikitext", section=0, redirects=1)
+            if "parse" in j:
+                return j["parse"]["wikitext"]
+    return ""
+
+
 def infobox_logo(title):
-    wt = api("en.wikipedia.org", action="parse", page=title, prop="wikitext", section=0, redirects=1)["parse"]["wikitext"]
+    wt = wikitext(title)
     m = re.search(r"\|\s*logo\s*=\s*(?:\[\[)?(?:File:|Image:)?\s*([^|\]\n{}<=]+?\.(?:svg|png|jpe?g|gif))", wt, re.I)
+    if not m:  # algunas fichas usan «image» para el logotipo
+        m = re.search(r"\|\s*image\s*=\s*(?:\[\[)?(?:File:|Image:)?\s*([^|\]\n{}<=]*logo[^|\]\n{}<=]*?\.(?:svg|png))", wt, re.I)
     return m.group(1).strip() if m else None
 
 
@@ -96,6 +112,14 @@ def save(key, data, ext, meta):
 for key, kind, name in jobs:
     try:
         if kind == "producto":
+            fn = commons_search(name)
+            if fn:
+                url, thumb, page = file_info(fn)
+                if url:
+                    save(key, get(thumb or url), "png", {"tipo": kind, "nombre": name, "archivo": fn, "fuente": page})
+                    print("OK", key, fn)
+                    time.sleep(0.4)
+                    continue
             src = site_icon(dom.get(key, key + ".com"))
             path = (src or "").lower().split("?")[0]
             if not src or path.endswith(".ico"):
@@ -111,6 +135,16 @@ for key, kind, name in jobs:
                 fn = cand
                 break
         fn = fn or infobox_logo(name)
+        if not fn:  # Commons: «<nombre> logo»
+            fn = commons_search(re.sub(r"\s*\(.*?\)", "", name).replace(" Pharmaceuticals", "").replace(" Therapeutics", "").strip())
+        if not fn and dom.get(key):  # web oficial de la compañía
+            src = site_icon(dom[key])
+            path = (src or "").lower().split("?")[0]
+            if src and not path.endswith(".ico"):
+                save(key, get(src), "svg" if path.endswith(".svg") else "png", {"tipo": kind, "nombre": name, "fuente": src})
+                print("OK (web)", key, src)
+                time.sleep(0.4)
+                continue
         if not fn:
             fallos.append(f"{key}: sin logo encontrado")
             continue
