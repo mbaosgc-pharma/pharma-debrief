@@ -61,7 +61,16 @@ HEAD = """<meta name="viewport" content="width=device-width, initial-scale=1, vi
 <meta http-equiv="Cache-Control" content="no-cache">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/diario-180.png">
-<link rel="icon" type="image/png" sizes="192x192" href="icons/diario-192.png">"""
+<link rel="icon" type="image/png" sizes="192x192" href="icons/diario-192.png">
+<meta name="description" content="Inteligencia farmacéutica diaria para profesionales en España: CIPM e IPT, regulación, ensayos, M&amp;A y bolsa, con avisos personales y la fuente en cada dato.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pharma Debrief">
+<meta property="og:title" content="Pharma Debrief · Inteligencia farmacéutica diaria">
+<meta property="og:description" content="Lo que ha pasado en lo tuyo, qué significa y qué vigilar después. Cada mañana antes de las 08:00, con fuente en cada dato.">
+<meta property="og:url" content="https://mbaosgc-pharma.github.io/pharma-debrief/">
+<meta property="og:image" content="https://mbaosgc-pharma.github.io/pharma-debrief/icons/diario-512.png">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">"""
 BUILD = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")
 TAIL = """<script>
 {

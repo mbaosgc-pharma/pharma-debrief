@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-11T12:52:44+00:00 -->
+<!-- build-stamp 2026-12-11T14:18:34+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -14,6 +14,15 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/diario-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/diario-192.png">
+<meta name="description" content="Inteligencia farmacéutica diaria para profesionales en España: CIPM e IPT, regulación, ensayos, M&amp;A y bolsa, con avisos personales y la fuente en cada dato.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pharma Debrief">
+<meta property="og:title" content="Pharma Debrief · Inteligencia farmacéutica diaria">
+<meta property="og:description" content="Lo que ha pasado en lo tuyo, qué significa y qué vigilar después. Cada mañana antes de las 08:00, con fuente en cada dato.">
+<meta property="og:url" content="https://mbaosgc-pharma.github.io/pharma-debrief/">
+<meta property="og:image" content="https://mbaosgc-pharma.github.io/pharma-debrief/icons/diario-512.png">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
 <title>Pharma Debrief</title>
 <meta name="claude:search" content="App móvil en español de inteligencia farmacéutica: noticias del sector, mercados de las grandes farmacéuticas y biotech, entorno global, calendario, catalizadores, patentes y alertas. Se lee en el móvil con una barra inferior y un menú lateral que se abre deslizando el dedo.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -426,6 +435,12 @@ body.menu .drawer{transform:none}
 .arc a span{color:var(--mut);font-size:14px;text-align:right}
 .foot{font-size:13px;color:var(--mut);border-top:1px solid var(--line);margin-top:28px;padding-top:12px}
 .foot p{margin:0 0 6px}
+.foot .aiw{font-size:12.5px;line-height:1.45}
+.aiw0{display:flex;align-items:center;gap:6px;font-size:12.5px;color:var(--mut);margin:6px 0 10px}
+.aiw0 svg{width:15px;height:15px;color:var(--ac)}
+.icsb{border:0;background:none;color:var(--ac);font:600 12.5px Figtree,sans-serif;padding:4px 0 0;cursor:pointer;display:inline-flex;gap:5px;align-items:center}
+.icsb svg{width:15px;height:15px}
+h3.bdh{font-size:14px;color:var(--mut);margin:14px 0 4px;text-transform:capitalize}
 
 .cal{display:block!important;margin-top:6px}
 .cms{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:580px}
@@ -1124,6 +1139,7 @@ const IC={
  safety:P('<path d="M12 3.5 2.8 19.5h18.4z"/><path d="M12 10v4M12 17h.01"/>'),
  cartera:P('<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/>'),
  temas:P('<path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2zM4 19V5M8 7h6M8 11h6"/>'),
+ como:P('<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.8h.01"/>'),
  vigilancia:P('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/><path d="M12 12l5.5-5.5"/>'),
  radar:P('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/><path d="M12 12l5.5-5.5"/>'),
  avisos:P('<path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>'),
@@ -1137,7 +1153,7 @@ const MENU=[
  ['Inversión',[['catalizadores','Catalizadores'],['mna','M&A y licencias']]],
  ['Industria',[['pipeline','Pipeline y Patent Cliff'],['ensayos','Ensayos clínicos'],['acceso','Market Access España'],['regulacion','Regulación'],['vigilancia','Seguridad y tecnología']]],
  ['Herramientas',[['cartera','Mi cartera'],['archivo','Ediciones anteriores']]],
- ['Ajustes',[['yo','Mi perfil'],['avisos','Notificaciones'],['alertas','Mis alertas']]]
+ ['Ajustes',[['yo','Mi perfil'],['avisos','Notificaciones'],['alertas','Mis alertas'],['como','Cómo trabajamos']]]
 ];
 const TITLES=Object.assign({buscar:'Buscar',hoy:'Hoy',noticias:'Noticias',global:'Global',mercados:'Mercados',compet:'Inteligencia competitiva',temas:'Temas clave'},Object.fromEntries(MENU.flatMap(g=>g[1])));
 
@@ -1406,7 +1422,14 @@ function leaf(f,col){
   const m=/^(\d{4})-(\d{2})$/.exec(f||'');
   return `<div class="leaf" ${col?`style="--lc:${col}"`:''}><b>${m?MES[+m[2]-1]:''}</b><span class="y">${m?m[1]:esc(f||'')}</span></div>`;
 }
-const catCard=e=>`<div class="evc">${leaf(e.fecha,e.tipo==='PDUFA'?'var(--bl)':'')}<div><strong>${e.alerta?WARN:''}${link(e.t,e.url)}</strong><p>${esc(e.tipo||'')}${e.compania?' · '+esc(e.compania):''}${e.ticker?' ('+esc(e.ticker)+')':''}${e.fin?' · hasta el '+fmtd(e.fin):''}${e.aprox?' · fecha aproximada':''}</p></div></div>`;
+/* ---------- añadir al calendario (.ics) ---------- */
+const icsBtn=e=>/^\d{4}-\d{2}-\d{2}$/.test(String(e.fecha||''))&&!e.aprox?`<button type="button" class="icsb" data-ics="${esc(JSON.stringify({f:e.fecha,fin:e.fin||'',t:e.t||'',u:e.url||'',d:[e.tipo,e.compania].filter(Boolean).join(' · ')}))}">${P('<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 9.5h16M8.5 3v4M15.5 3v4M12 12.5v5M9.5 15h5"/>')}Añadir al calendario</button>`:'';
+function icsFile(o){const ymd=s=>String(s).replace(/-/g,''),nx=s=>{const d=new Date(s+'T12:00:00');d.setDate(d.getDate()+1);return iso(d).replace(/-/g,'')},tx=s=>String(s||'').replace(/\\/g,'\\\\').replace(/([,;])/g,'\\$1').replace(/\r?\n/g,'\\n'),st=new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+/,'');
+  const fold=l=>{let o='',x=l;while(x.length>73){o+=x.slice(0,73)+'\r\n ';x=x.slice(73)}return o+x};
+  const L=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Pharma Debrief//ES','CALSCALE:GREGORIAN','METHOD:PUBLISH','BEGIN:VEVENT','UID:'+ymd(o.f)+'-'+Math.abs([...String(o.t)].reduce((a,c)=>(a*31+c.charCodeAt(0))|0,7))+'@pharma-debrief','DTSTAMP:'+st,'DTSTART;VALUE=DATE:'+ymd(o.f),'DTEND;VALUE=DATE:'+nx(o.fin||o.f),'SUMMARY:'+tx(o.t),'DESCRIPTION:'+tx([o.d,o.u?'Fuente: '+o.u:'','Pharma Debrief'].filter(Boolean).join('\n'))].concat(o.u?['URL:'+o.u]:[]).concat(['END:VEVENT','END:VCALENDAR']);
+  return L.map(fold).join('\r\n')+'\r\n'}
+function icsGo(o){try{const b=new Blob([icsFile(o)],{type:'text/calendar;charset=utf-8'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=(String(o.t).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^\w]+/g,'-').replace(/^-|-$/g,'').slice(0,50)||'evento')+'.ics';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(u);a.remove()},1500);toast('Evento descargado: ábrelo para añadirlo a tu calendario')}catch(_){toast('No se ha podido crear el evento')}}
+const catCard=e=>`<div class="evc">${leaf(e.fecha,e.tipo==='PDUFA'?'var(--bl)':'')}<div><strong>${e.alerta?WARN:''}${link(e.t,e.url)}</strong><p>${esc(e.tipo||'')}${e.compania?' · '+esc(e.compania):''}${e.ticker?' ('+esc(e.ticker)+')':''}${e.fin?' · hasta el '+fmtd(e.fin):''}${e.aprox?' · fecha aproximada':''}</p>${icsBtn(e)}</div></div>`;
 
 /* calendario original: mes con días marcados + hojas de calendario + "Más adelante" */
 function calendar(C){
@@ -1424,7 +1447,7 @@ function calendar(C){
     return `<div class="mo"><h3>${new Date(y,m,1).toLocaleString('es-ES',{month:'long'})} <span>${y}</span></h3><div class="gd">${g}</div></div>`};
   const inMonths=exact.filter(c=>shown.has(c.fecha.slice(0,7)));
   const later=C.filter(c=>!inMonths.includes(c));
-  const card=c=>`<div class="evc" id="c-${esc(c.fecha)}">${leaf(c.fecha,isEs(c)?'var(--bl)':'')}<div><strong>${c.url?link(c.t,c.url):esc(c.t)}</strong><p>${esc(AMB[c.ambito]||'')}${c.aprox?' · fecha aproximada':''}</p></div></div>`;
+  const card=c=>`<div class="evc" id="c-${esc(c.fecha)}">${leaf(c.fecha,isEs(c)?'var(--bl)':'')}<div><strong>${c.url?link(c.t,c.url):esc(c.t)}</strong><p>${esc(AMB[c.ambito]||'')}${c.aprox?' · fecha aproximada':''}</p>${icsBtn(c)}</div></div>`;
   let s=`<div class="cal"><div class="cms">${months.map(grid).join('')}</div><div class="lgd2"><span><s style="background:var(--ac)"></s>Europa e internacional</span><span><s style="background:var(--bl)"></s>España</span><span><s style="outline:1.5px solid var(--ac)"></s>Hoy</span></div>${inMonths.length?`<div class="evs">${inMonths.map(card).join('')}</div>`:'<p class="empty">Sin fechas este mes.</p>'}</div>`;
   if(later.length)s+=`<h2>Más adelante</h2><div class="evs">${later.map(card).join('')}</div>`;
   return s;
@@ -1508,6 +1531,7 @@ V.hoy=()=>{
   const P=PF(),AH=alertHits().filter(a=>a.hits.length),cie=/cierre/i.test(data.tipo||''),K=claveDia(),IT=itemsOf(data);
   const nF=yoOn()?IT.filter(n=>yoHit(n)).length:0,nA=IT.filter(n=>n.alerta).length,nV=NEWV.size+NEW.size;
   let s=`<section class="hero"><p>${yoName()?`<span class="hola">Hola, ${esc(yoName())}</span> · `:''}${esc(data.etiqueta||'')}${cie&&data.actualizado?' · actualizado al cierre, '+esc(data.actualizado):''}</p><h1>Hoy</h1>${K?`<a class="hk" ${url(K.url)?`href="${url(K.url)}" target="_blank" rel="noopener"`:''}><small>La clave del día</small><b>${esc(K.t)}</b></a>`:''}<div class="hn"><span><b>${IT.length}</b> noticias</span>${nV?`<span><b>${nV}</b> nuevas</span>`:''}${nF?`<span><b>${nF}</b> en tu foco</span>`:''}<span><b>${nA}</b> alerta${nA===1?'':'s'}</span></div></section>`;
+  s+=`<p class="aiw0">${P('<path d="M12 3l1.8 4.6L18.5 9l-4.7 1.6L12 15l-1.8-4.4L5.5 9l4.7-1.4z"/><path d="M18 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/>')}<span>Elaborado con IA a partir de fuentes enlazadas · <a href="#como" data-go="como">Cómo trabajamos</a></span></p>`;
   if(nV)s+=`<div class="nvb"><i></i><div><b>${nV} novedad${nV>1?'es':''} desde tu última visita</b><span>Marcadas con un punto azul y la etiqueta «Nuevo».</span></div></div>`;
   if(AH.length)s+=`<h2>Tus alertas</h2><div class="card">${AH.slice(0,4).map(alertRow).join('')}<a class="go" href="#alertas" data-go="alertas" style="margin-top:8px"><span>Ver todas</span>${CHEV}</a></div>`;
   const CI=CART.length?IT.filter(inCart):[];
@@ -1744,6 +1768,27 @@ V.vigilancia=async()=>{const H=(data.actualidad||[]).concat(data.aprobaciones||[
   let s=head('vigilancia')+`<p class="sub">Los riesgos de seguridad de los medicamentos y las tecnologías que marcan la actualidad, en una sola vista.</p>`;
   s+=`<div class="vsum"><a href="#v-seg" data-jump="v-seg"><small>Seguridad hoy</small><b>${H.length?H.length+' aviso'+(H.length>1?'s':''):'Sin avisos'}</b><span>${H.length?esc(String(H[0].titulo).slice(0,70))+'…':'Ninguna alerta nueva en esta edición'}</span></a><a href="#v-tec" data-jump="v-tec"><small>Tecnología más presente</small><b>${T.length?esc(T[0].nombre):'—'}</b><span>${T.length?T[0].n+' menciones en '+esc((RADAR&&RADAR.dias)||30)+' días':'Aún sin datos'}</span></a></div>`;
   return s+(await safetyBlock())+radarBlock()};
+/* ---------- Cómo trabajamos: fuentes, horarios, IA, correcciones ---------- */
+let ERR=null,SUM=null,BOEJ=null;
+V.como=async()=>{
+  if(CFG.archivo&&!ERR){try{ERR=await (await fetch('data/erratas.json',{cache:'no-store'})).json()}catch(_){ERR={erratas:[]}}}
+  const E=(ERR&&ERR.erratas)||[];
+  const sec=(t,x)=>`<h2>${t}</h2><div class="card">${x}</div>`;
+  return head('como')+`<p class="sub">Qué fuentes usamos, cuándo se publica, cómo interviene la inteligencia artificial y cómo corregimos errores.</p>`+
+  sec('Cuándo se publica',`<ul class="pts"><li>Edición diaria de lunes a viernes antes de las 08:00 (hora de Madrid).</li><li>Actualizaciones cada dos horas entre las 09:47 y las 19:47, y cierre a las 22:13 con la sesión de Wall Street.</li><li>Cotizaciones cada 30 minutos en horario de mercado; notas de la CIPM e IPT tres veces al día; BOE y problemas de suministro de la AEMPS por sus datos abiertos.</li></ul>`)+
+  sec('De dónde sale la información',`<ul class="pts"><li><b>Fuentes oficiales</b>: BOE y boletines autonómicos, Ministerio de Sanidad (CIPM, BIFIMED), AEMPS, EMA, Comisión Europea, FDA y ClinicalTrials.gov.</li><li><b>Notas de prensa</b> de compañías y organismos.</li><li><b>Medios</b> generales y especializados: redactamos titulares y resúmenes propios y breves, citamos siempre el medio y enlazamos al artículo original. No reproducimos artículos completos, imágenes ni capturas.</li><li>Cada pieza indica si está <b>confirmada</b> por la compañía o el organismo o si procede de <b>fuentes</b> no confirmadas.</li></ul>`)+
+  sec('Inteligencia artificial',`<p>Las ediciones se elaboran automáticamente con inteligencia artificial (Claude, de Anthropic): lee las fuentes, selecciona, resume y clasifica. Puede cometer errores, por eso cada dato lleva su enlace a la fuente original y conviene comprobarla antes de usarlo.</p><p>Hay controles automáticos de calidad (validación de cada edición, avisos si una fuente falla o si una publicación se retrasa) y una fe de erratas pública.</p>`)+
+  sec('Para qué sirve y para qué no',`<p>Pharma Debrief es un servicio de información para profesionales. No es asesoramiento médico, jurídico, regulatorio ni de inversión, no sustituye a la ficha técnica ni a la fuente oficial y no contiene publicidad de medicamentos. Las cotizaciones llegan con retraso y no son recomendaciones de compra o venta de valores.</p>`)+
+  sec('Tus datos',`<p>El perfil, las preferencias y la última visita se guardan en tu dispositivo. Si te registras o activas los avisos, se guardan tu nombre, tus áreas de interés y una suscripción técnica cifrada para enviarte los avisos. No usamos cookies publicitarias ni vendemos datos.</p>`)+
+  sec('Fe de erratas',E.length?E.slice(0,30).map(x=>`<div class="it"><div class="meta"><span class="tag">${fmtd(x.fecha)}</span></div><h3>${x.url?link(x.titulo,x.url):esc(x.titulo)}</h3><p class="sub">${esc(x.correccion||'')}</p></div>`).join(''):'<p class="empty" style="padding:0">Aún no hay correcciones publicadas.</p>')+
+  `<p class="note">Si eres titular de un contenido enlazado y quieres que modifiquemos o retiremos una referencia, lo atenderemos en 48 horas.</p>`;
+};
+/* ---------- datos abiertos: BOE (Sanidad y medicamentos) y suministro (AEMPS · CIMA) ---------- */
+function boeBlock(){if(!BOEJ||!BOEJ.dias)return '';const D=BOEJ.dias.filter(d=>(d.items||[]).length).slice(0,3);if(!D.length)return '';
+  return `<h2 id="r-boe">BOE: Sanidad y medicamentos</h2><p class="sub">Disposiciones de los últimos días leídas del BOE por su API de datos abiertos.</p>`+D.map(d=>`<h3 class="bdh">${fmtd(d.fecha)}</h3><div class="card">${d.items.slice(0,12).map(x=>`<div class="it"><div class="meta"><span class="tag">${esc(String(x.seccion||'').replace(/^[IVX]+\.\s*/,'').slice(0,40)||'BOE')}</span><span>${esc(x.departamento||'')}</span></div><h3>${x.url_html||x.url_pdf?link(x.titulo,x.url_html||x.url_pdf):esc(x.titulo)}</h3></div>`).join('')}</div>`).join('')+`<p class="note">Fuente: BOE · API del sumario. Actualizado ${esc(String(BOEJ.actualizado||'').replace('T',' ').replace('Z',' UTC'))}.</p>`}
+function sumBlock(){if(!SUM||!Array.isArray(SUM.items))return '';const d7=iso(new Date(Date.now()-7*864e5)),N=SUM.items.filter(x=>x.inicio&&x.inicio>=d7);
+  return `<h2 id="v-sum">Problemas de suministro (AEMPS)</h2><p class="sub">${SUM.activos} problemas activos comunicados a la AEMPS; ${N.length} nuevo${N.length===1?'':'s'} en los últimos 7 días.</p><div class="card">${N.slice(0,15).map(x=>`<div class="it"><div class="meta"><span class="tag">Inicio ${fmtd(x.inicio)}</span>${x.fin_previsto?`<span>Fin previsto: ${fmtd(x.fin_previsto)}</span>`:''}${x.cn?`<span>CN ${esc(x.cn)}</span>`:''}</div><h3>${esc(x.nombre)}</h3>${x.observ?`<p class="sub" style="margin:0">${esc(x.observ)}</p>`:''}</div>`).join('')||'<p class="empty" style="padding:0">Sin problemas nuevos esta semana.</p>'}</div><p class="note">Fuente: <a href="https://cima.aemps.es/cima/publico/home.html" target="_blank" rel="noopener">AEMPS · CIMA</a> (datos abiertos). Actualizado ${esc(String(SUM.actualizado||'').replace('T',' ').replace('Z',' UTC'))}.</p>`}
+{const _reg=V.regulacion;V.regulacion=async()=>(await _reg())+boeBlock();const _vig=V.vigilancia;V.vigilancia=async()=>(await _vig())+sumBlock()}
 V.archivo=async()=>{let s=head('archivo','Todas las ediciones publicadas.');
   if(!CFG.archivo)return s+'<p class="empty">El archivo está disponible en la web app.</p>';
   try{const j=await (await fetch('archivo/ediciones.json',{cache:'no-store'})).json();s+=`<div class="arc">${Object.entries(j).map(([d,e])=>`<a href="${e.html?'archivo/'+esc(d)+'.html':'?d='+esc(d)}"><b>${esc(e.label)}</b><span>${esc(e.kind||'')}</span></a>`).join('')}</div>`}catch(e){s+='<p class="empty">No se pudo cargar el archivo.</p>'}
@@ -2023,7 +2068,7 @@ function refreshBadge(){const H=alertHits(),b=document.getElementById('abadge');
   const vis=getV(),n=route==='alertas'?0:H.reduce((t,{a,hits})=>t+hits.filter(x=>!vis.has(hkey(a,x))).length,0);
   if(b){b.hidden=!n;b.textContent=n>99?'99+':n}
   const bt=b&&b.closest('button');if(bt)bt.setAttribute('aria-label',n?`Mis alertas: ${n} novedad${n===1?'':'es'}`:'Mis alertas')}
-const foot=()=>`<div class="foot">${data.fuentes?`<p>${esc(data.fuentes)}</p>`:''}${data.actualizado?`<p>Actualizado: ${esc(data.actualizado)} (hora de Madrid).</p>`:''}</div>`;
+const foot=()=>`<div class="foot">${data.fuentes?`<p>${esc(data.fuentes)}</p>`:''}${data.actualizado?`<p>Actualizado: ${esc(data.actualizado)} (hora de Madrid).</p>`:''}<p class="aiw">Edición elaborada automáticamente con inteligencia artificial (Claude, de Anthropic) a partir de las fuentes enlazadas en cada pieza; puede contener errores: comprueba siempre la fuente original. Información para profesionales: no es asesoramiento médico, jurídico, regulatorio ni de inversión.${/^(mercados|catalizadores|mna|pipeline|compet)$/.test(route)?' Cotizaciones con retraso (Yahoo Finance): no son una recomendación de compra o venta de valores.':''} <a href="#como" data-go="como">Cómo trabajamos</a></p></div>`;
 function menu(){const P=PF();
   $('#menulist').innerHTML=MENU.map(([g,its])=>`<div class="grp"><p>${esc(g)}</p>${its.map(([k,t])=>`<a href="#${k}" data-go="${k}" ${route===k?'aria-current="page"':''}>${IC[k]}<span>${esc(t)}</span>${CHEV}</a>`).join('')}${g==='Ajustes'?`<a href="#" data-perfil-open>${IC[P.ic]||IC.hoy}<span>Qué consulto: ${esc(P.c)}</span>${CHEV}</a>`:''}</div>`).join('')+
   `<div class="mapr"><p>Apariencia</p><div class="seg" role="group" aria-label="Modo">${[['auto','Automático'],['light','Claro'],['dark','Oscuro']].map(([k,t])=>`<button type="button" data-tema-ui="${k}" aria-pressed="${TEMA===k}">${t}</button>`).join('')}</div><div class="seg" role="group" aria-label="Tamaño de letra">${[[1,'A'],[1.1,'A+'],[1.2,'A++']].map(([k,t])=>`<button type="button" data-letra="${k}" aria-pressed="${LETRA===k}">${t}</button>`).join('')}</div></div>`}
@@ -2047,6 +2092,7 @@ async function render(){
 }
 function go(r){r=alias(r);if(r!=='yo'){FD=null;msOpen=false}route=valid(r)?r:'hoy';setHash(route);closeMenu();render();scrollTo(0,0)}
 document.addEventListener('click',e=>{
+  const ic=e.target.closest('[data-ics]');if(ic){e.preventDefault();try{icsGo(JSON.parse(ic.dataset.ics))}catch(_){}return}
   const g=e.target.closest('[data-go]');if(g){e.preventDefault();go(g.dataset.go);return}
   const fo=e.target.closest('[data-fopen]');if(fo){fopen=fopen===fo.dataset.fopen?'':fo.dataset.fopen;render();return}
   const pf=e.target.closest('[data-perfil]');if(pf){setPerfil(pf.dataset.perfil);return}
@@ -2184,6 +2230,8 @@ tabbar();setTimeout(()=>{if(needWel())showWelcome()},0);setTimeout(()=>{regFlush
 try{const raw=localStorage.getItem('pd-vistos'),cur=itemsOf(data||{}).map(n=>n.url).filter(Boolean);if(raw){const seen=new Set(JSON.parse(raw));cur.forEach(u=>{if(!seen.has(u))NEWV.add(u)});cur.forEach(u=>seen.add(u));localStorage.setItem('pd-vistos',JSON.stringify([...seen].slice(-900)))}else localStorage.setItem('pd-vistos',JSON.stringify(cur))}catch(_){}
 const qd=new URLSearchParams(location.search).get('d');
 if(CFG.archivo&&!COND){fetch('data/condiciones.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.c){COND=j.c;if(route==='ensayos')render()}}).catch(()=>{})}
+if(CFG.archivo){fetch('data/boe.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.dias){BOEJ=j;if(route==='regulacion')render()}}).catch(()=>{})}
+if(CFG.archivo){fetch('data/suministro.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.items){SUM=j;if(route==='vigilancia')render()}}).catch(()=>{})}
 if(CFG.archivo){fetch('data/acceso.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.cipm){ACC=j;if(route==='acceso'||route==='hoy'||route==='compet')render()}}).catch(()=>{})}
 if(CFG.archivo){fetch('data/ensayos_ct.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.enfermedades){CT=j;if(route==='ensayos')render()}}).catch(()=>{})}
 if(CFG.archivo&&!qd){fetch('data/mercados.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.pharma){LIVE=j;TKRE=null;if(route==='mercados'||route==='hoy'||route==='noticias')render()}}).catch(()=>{})}
@@ -2195,7 +2243,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-11T12:52:44+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-11T14:18:34+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}

@@ -9,7 +9,7 @@ import datetime, json, pathlib, re, sys, time, urllib.request, urllib.error
 
 root = pathlib.Path(__file__).resolve().parent.parent
 UA = {"User-Agent": "PharmaDebrief/1.0 (+https://mbaosgc-pharma.github.io/pharma-debrief/)", "Accept": "application/json"}
-RX_MED = re.compile(r"medicament|farmac|sanitari|aemps|vacun|ensayos? cl[ií]nic|estupefacient|psicotr[oó]p|biocid|cosm[eé]tic", re.I)
+RX_MED = re.compile(r"medicament|farmac|aemps|productos? sanitari|vacun|ensayos? cl[ií]nic|estupefacient|psicotr[oó]p", re.I)
 
 
 def get(url, tries=3):
@@ -68,7 +68,14 @@ def boe():
         j = json.loads(body)
         todos = []
         boe_items(j.get("data", j), {}, todos)
-        sel = [x for x in todos if "SANIDAD" in x["departamento"].upper() or RX_MED.search(x["titulo"])]
+        def interesa(x):
+            if re.search(r"extrav[ií]o|Facultad de|Universidad de", x["titulo"]):
+                return False  # anuncios de títulos extraviados y planes de estudios
+            if RX_MED.search(x["titulo"]):
+                return True
+            # del Ministerio de Sanidad, todo salvo nombramientos y oposiciones
+            return "SANIDAD" in x["departamento"].upper() and not x["seccion"].startswith("II.")
+        sel = [x for x in todos if interesa(x)]
         dias[f.isoformat()] = {"fecha": f.isoformat(), "total": len(todos), "items": sel}
         leidos += 1
         print(f"BOE {f}: {len(todos)} disposiciones, {len(sel)} de sanidad o medicamentos")
