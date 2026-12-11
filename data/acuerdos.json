@@ -329,6 +329,32 @@
     "China",
     "Licencias"
    ]
+  },
+  {
+   "fecha": "2026-12-11",
+   "tipo": "Licencia",
+   "comprador": "Sanofi",
+   "objetivo": "Biocytogen",
+   "titulo": "Sanofi licencia anticuerpos humanos de la plataforma RenMice de Biocytogen para varias dianas",
+   "importe": "Pago inicial e hitos no revelados",
+   "valor_musd": null,
+   "area": "Plataforma tecnológica",
+   "areas": [],
+   "puntos": [
+    "Licencia de secuencias de anticuerpos totalmente humanos de la biblioteca RenMice/RenSuper de Biocytogen",
+    "Para múltiples dianas terapéuticas, sin moléculas concretas publicadas",
+    "Biocytogen cobra un pago inicial e hitos; importes no revelados"
+   ],
+   "url": "https://www.biospace.com/press-releases/biocytogen-enters-into-a-multi-antibody-binder-license-agreement-with-sanofi",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Sanofi",
+    "Biocytogen",
+    "Anticuerpos",
+    "China",
+    "Licencias"
+   ]
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-11",
  "etiqueta": "Viernes 11 de diciembre de 2026",
- "tipo": "Edición diaria y semanal · actualizada a las 13:52",
- "actualizado": "13:52",
+ "tipo": "Edición diaria y semanal · actualizada a las 15:53",
+ "actualizado": "15:53",
  "resumen": [
   {
    "t": "El CHMP recomienda diez nuevos medicamentos, entre ellos la vacuna de ARNm contra la gripe de Moderna, la PCSK9 oral de MSD y el primer tratamiento para la FOP; rechaza pimicotinib de Merck KGaA",
@@ -80,6 +80,85 @@
   }
  ],
  "actualidad": [
+  {
+   "id": "u16",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "areas": [
+    "obesidad"
+   ],
+   "titulo": "El SNS gastó un 23 % más en Ozempic en 2025, que se afianza como el fármaco más costoso de la receta pública",
+   "medio": "EFE (vía Infobae)",
+   "fecha": "2026-12-11",
+   "url": "https://www.infobae.com/espana/agencias/2026/12/11/el-sistema-publico-gasto-un-23-mas-en-ozempic-que-se-afianza-como-el-farmaco-mas-costoso/",
+   "puntos": [
+    "Informe de Sanidad 'Prestación Farmacéutica en el SNS 2025'",
+    "Semaglutida (Ozempic y Rybelsus, solo financiada en diabetes tipo 2): 496,2 M€, +22,8 %, quinto año de subida",
+    "El gasto total en receta sube un 3,8 %, hasta 14.390 M€ (+524 M€)",
+    "Le siguen apixabán (373,4 M€) y dapagliflozina (356 M€)"
+   ],
+   "porque": "Los GLP-1 son ya la primera partida de la receta pública, un argumento de peso en cualquier debate sobre su financiación en obesidad.",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Ozempic",
+    "Semaglutida",
+    "Gasto farmacéutico",
+    "Receta",
+    "Ministerio de Sanidad",
+    "Market Access"
+   ]
+  },
+  {
+   "id": "u17",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "titulo": "La AEMPS licita por 2,6 millones la modernización de BIFAP, su base de datos de historias clínicas para investigación",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-11",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261211/la-aemps-destina-millones-modernizar-su-base-de-datos-medicamentos-facilitar-la-investigacion/368147_0.html",
+   "puntos": [
+    "Valor estimado de 2,6 M€ con prórrogas (1,3 M€ de licitación sin IVA, en dos lotes)",
+    "BIFAP reúne más de 30 millones de historias clínicas pseudonimizadas y está integrada en DARWIN EU",
+    "Ofertas hasta el 23 de diciembre; se enmarca en el Espacio Europeo de Datos de Salud"
+   ],
+   "porque": "Refuerza la capacidad de la AEMPS para estudios con datos de vida real, útiles en farmacovigilancia y evaluación.",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "AEMPS",
+    "BIFAP",
+    "Datos de vida real",
+    "Espacio Europeo de Datos de Salud",
+    "DARWIN EU"
+   ]
+  },
+  {
+   "id": "u18",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "titulo": "Sun Pharma cierra la compra de Organon a 14 dólares por acción, que deja de cotizar en Nueva York",
+   "medio": "Investing.com",
+   "fecha": "2026-12-11",
+   "url": "https://www.investing.com/news/company-news/sun-pharma-completes-14pershare-acquisition-of-organon-93CH-5082109",
+   "puntos": [
+    "Organon pasa a ser filial al 100 % de Sun Pharma; la operación se anunció el 26 de abril",
+    "Pago en efectivo de 14 dólares por acción; el valor sale del NYSE",
+    "El grupo combinado suma más de 55.000 empleados en 150 países"
+   ],
+   "porque": "Sun Pharma gana escala global en salud de la mujer, biosimilares y marcas establecidas, con presencia comercial también en España.",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Sun Pharma",
+    "Organon",
+    "Fusiones y adquisiciones",
+    "Biosimilares"
+   ]
+  },
   {
    "id": "u6",
    "ambito": "ccaa",
@@ -916,6 +995,28 @@
  ],
  "aprobaciones": [
   {
+   "titulo": "La FDA amplía tres meses la revisión de relacorilant de Corcept en síndrome de Cushing: nueva fecha PDUFA el 17 de marzo de 2027",
+   "medio": "Reuters (vía KFGO)",
+   "fecha": "2026-12-11",
+   "tema": "regulacion",
+   "areas": [],
+   "url": "https://kfgo.com/2026/12/11/us-fda-extends-review-of-corcepts-hormonal-disorder-drug/",
+   "puntos": [
+    "La fecha PDUFA pasa del 17 de diciembre de 2026 al 17 de marzo de 2027",
+    "Corcept llevaba semanas negociando la ficha técnica; la FDA pide más tiempo para completar la revisión",
+    "Reenvío tras la negativa de diciembre de 2025; la acción sube más de un 24 % antes de la apertura"
+   ],
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Corcept",
+    "Relacorilant",
+    "FDA",
+    "PDUFA",
+    "Síndrome de Cushing"
+   ]
+  },
+  {
    "titulo": "El CHMP recomienda diez nuevos medicamentos en diciembre, entre ellos la vacuna de ARNm contra la gripe de Moderna y el primer tratamiento para la FOP",
    "medio": "El Global",
    "fecha": "2026-12-11",
@@ -1125,7 +1226,7 @@
     "bolsa": "SIX Swiss",
     "fecha": "2026-12-11",
     "apertura": 392.0,
-    "cierre": 392.9,
+    "cierre": 393.0,
     "prev": 394.5,
     "moneda": "CHF",
     "estado": "en sesión",
@@ -1137,9 +1238,9 @@
      407.3,
      406.4,
      394.5,
-     392.9
+     393.0
     ],
-    "var": -0.41
+    "var": -0.38
    },
    {
     "nombre": "Merck & Co.",
@@ -2139,6 +2240,32 @@
   }
  ],
  "acuerdos": [
+  {
+   "fecha": "2026-12-11",
+   "tipo": "Licencia",
+   "comprador": "Sanofi",
+   "objetivo": "Biocytogen",
+   "titulo": "Sanofi licencia anticuerpos humanos de la plataforma RenMice de Biocytogen para varias dianas",
+   "importe": "Pago inicial e hitos no revelados",
+   "valor_musd": null,
+   "area": "Plataforma tecnológica",
+   "areas": [],
+   "puntos": [
+    "Licencia de secuencias de anticuerpos totalmente humanos de la biblioteca RenMice/RenSuper de Biocytogen",
+    "Para múltiples dianas terapéuticas, sin moléculas concretas publicadas",
+    "Biocytogen cobra un pago inicial e hitos; importes no revelados"
+   ],
+   "url": "https://www.biospace.com/press-releases/biocytogen-enters-into-a-multi-antibody-binder-license-agreement-with-sanofi",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Sanofi",
+    "Biocytogen",
+    "Anticuerpos",
+    "China",
+    "Licencias"
+   ]
+  },
   {
    "fecha": "2026-12-10",
    "tipo": "Licencia",
