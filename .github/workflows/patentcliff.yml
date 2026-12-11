@@ -1,0 +1,44 @@
+name: Patent Cliff (FDA y EMA)
+on:
+  schedule:
+    - cron: "40 4 * * 1"   # cada lunes: Orange Book, Drugs@FDA y EMA se actualizan como mucho mensualmente
+  push:
+    branches: [main]
+    paths: [tools/patentcliff.py, data/blockbusters.json, .github/workflows/patentcliff.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: patentcliff
+  cancel-in-progress: false
+jobs:
+  patentcliff:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Construir la base de datos (Orange Book, Drugs@FDA, EMA y ventas publicadas)
+        run: |
+          pip install --quiet openpyxl
+          python3 tools/patentcliff.py
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/patentcliff.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Patent Cliff $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+      - name: Avisar si falla
+        if: failure() && github.event_name != 'push'
+        run: python3 tools/aviso.py "Patent Cliff" "No se ha podido actualizar la base de datos de FDA y EMA; revisa la ejecución ${{ github.run_id }}." > payload.json
+      - uses: actions/setup-node@v4
+        if: failure() && github.event_name != 'push'
+        with:
+          node-version: 20
+      - name: Enviar el aviso
+        if: failure() && github.event_name != 'push'
+        env:
+          PUSH_CONFIG: ${{ secrets.PUSH_CONFIG }}
+        run: |
+          npm install --no-save --no-audit --no-fund web-push@3.6.7
+          node tools/send_push.js payload.json
