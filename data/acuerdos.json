@@ -297,6 +297,38 @@
     "Barrera hematoencefálica",
     "Neurología"
    ]
+  },
+  {
+   "fecha": "2026-12-10",
+   "tipo": "Licencia",
+   "comprador": "Innovent Biologics",
+   "objetivo": "Rani Therapeutics",
+   "titulo": "Innovent licencia la cápsula robótica RaniPill de Rani para administrar biológicos por vía oral en China",
+   "importe": "Hasta 1.440 M$ (reparto entre pago inicial e hitos no publicado)",
+   "valor_musd": 1440,
+   "area": "Plataforma tecnológica",
+   "areas": [],
+   "puntos": [
+    "Licencia de la plataforma RaniPill, que sustituye inyecciones de biológicos por una cápsula oral",
+    "Valor total de hasta 1.440 M$; Innovent la llevará al mercado chino",
+    "La acción de Rani sube más de un 20 %; el mismo día cerró una colocación directa de 35 M$"
+   ],
+   "url": "https://news.apps.myallies.com/article/648979/rani-therapeutics-shares-surge-after-1-44-billion-licensing-deal-with-innovent",
+   "alerta": false,
+   "enlaces": [
+    {
+     "t": "Colocación de 35 M$ (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/10/3419243/0/en/rani-therapeutics-holdings-inc-announces-pricing-of-35-million-registered-direct-offering-of-class-a-common-stock-priced-at-the-market-under-nasdaq-rules.html"
+    }
+   ],
+   "keywords": [
+    "Rani Therapeutics",
+    "Innovent",
+    "RaniPill",
+    "Administración oral",
+    "China",
+    "Licencias"
+   ]
   }
  ]
 }

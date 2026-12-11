@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-11",
  "etiqueta": "Viernes 11 de diciembre de 2026",
- "tipo": "Edición diaria y semanal · actualizada a las 09:52",
- "actualizado": "09:52",
+ "tipo": "Edición diaria y semanal · actualizada a las 11:54",
+ "actualizado": "11:54",
  "resumen": [
   {
    "t": "La Comisión Europea aprueba Yuviwel (navepegritida) de Ascendis, primer tratamiento semanal para la acondroplasia infantil en la UE, con lanzamiento en Alemania a principios de 2027",
@@ -80,6 +80,138 @@
   }
  ],
  "actualidad": [
+  {
+   "id": "u1",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "titulo": "Reino Unido estudia rebajar lo que las farmacéuticas devuelven al NHS para atraer inversión",
+   "medio": "Reuters (vía Investing.com)",
+   "fecha": "2026-12-11",
+   "url": "https://www.investing.com/news/stock-market-news/uk-weighs-nhs-drug-rebate-cuts-to-attract-pharma-investment-reuters-93CH-5081304",
+   "puntos": [
+    "Documentos obtenidos por Reuters: propuestas de un grupo de trabajo del Gobierno y nueve laboratorios, entre ellos AstraZeneca, GSK y Lilly",
+    "Las devoluciones sumaron 2.400 M£ en 2025 (23 % de las ventas), frente a 600 M£ cinco años antes; este año, 14,5 %",
+    "Plantean pilotos que podrían bajar a cero la tasa de devolución de una cartera; el próximo acuerdo de precios, desde 2029"
+   ],
+   "porque": "Una rebaja del 'clawback' mejoraría los márgenes en Reino Unido y el atractivo del país para ensayos y fabricación.",
+   "alerta": false,
+   "confirmacion": "fuentes",
+   "enlaces": [
+    {
+     "t": "Global Banking & Finance Review (Reuters)",
+     "url": "https://www.globalbankingandfinance.com/exclusive-uk-weighs-cutting-drugmakers-repayment-bill-spur/"
+    }
+   ],
+   "keywords": [
+    "Reino Unido",
+    "NHS",
+    "VPAG",
+    "Market Access",
+    "AstraZeneca",
+    "GSK"
+   ]
+  },
+  {
+   "id": "u2",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [
+    "obesidad"
+   ],
+   "titulo": "Novo Nordisk invertirá más de 200 millones de libras en ensayos de obesidad y diabetes en Reino Unido",
+   "medio": "Reuters (vía MarketScreener)",
+   "fecha": "2026-12-11",
+   "url": "https://www.marketscreener.com/news/novo-to-invest-over-260-million-in-uk-obesity-and-diabetes-research-ce7850d8dd8bf425",
+   "puntos": [
+    "Más de 200 M£ (unos 260 M$) en cinco años para ampliar sus ensayos clínicos en el país",
+    "Quiere que Reino Unido pase de cerca del 3,5 % a alrededor del 10 % de sus pacientes en ensayos a final de la década",
+    "Incluye hasta 20 M£ para servicios del NHS y una vía rápida para iniciar ensayos en 100 días"
+   ],
+   "porque": "Llega mientras Londres negocia incentivos de precio para frenar la salida de inversión farmacéutica.",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Novo Nordisk",
+    "Reino Unido",
+    "Ensayos clínicos",
+    "Obesidad",
+    "Inversión"
+   ]
+  },
+  {
+   "id": "u3",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "titulo": "PPE, socialistas y liberales sellan su hoja de ruta hasta 2029 con la Ley de Biotecnología como bandera sanitaria",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-11",
+   "url": "https://www.redaccionmedica.com/politica/internacional/20261211/la-alianza-proeuropea-sella-su-hoja-de-ruta-sanitaria-hasta-con-la-ley-biotecnologia-como-bandera/368124_0.html",
+   "puntos": [
+    "Acuerdo de mitad de legislatura 2027-2029 firmado por Weber (PPE), García Pérez (S&D) y Hayer (Renew)",
+    "Prioridades: aprobar la Biotech Act I y II y cerrar la Ley de Medicamentos Críticos y la revisión de productos sanitarios",
+    "Piden vigilar los aranceles farmacéuticos de EE. UU. frente al techo pactado del 15 % y proteger la sanidad en el presupuesto 2028-2034"
+   ],
+   "porque": "Da mayoría estable en el Parlamento Europeo a las normas que más afectan a la industria en los próximos tres años.",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Parlamento Europeo",
+    "Biotech Act",
+    "Ley de Medicamentos Críticos",
+    "Aranceles",
+    "UE"
+   ]
+  },
+  {
+   "id": "u4",
+   "ambito": "ccaa",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "titulo": "Madrid espera aprobar definitivamente su Ley de Farmacia 'para Reyes'",
+   "medio": "Infosalus (Europa Press)",
+   "fecha": "2026-12-11",
+   "url": "https://infosalus.com/actualidad/noticia-matute-espera-tener-aprobada-definitivamente-ley-farmacia-reyes-20261211104403.html",
+   "puntos": [
+    "La consejera de Sanidad, Fátima Matute, prevé la aprobación definitiva hacia el 6 de enero",
+    "Ley de Ordenación y Atención Farmacéutica de la Comunidad de Madrid",
+    "Regula, entre otras cosas, la entrega de medicamentos a domicilio y la apertura flexible 24 horas"
+   ],
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Comunidad de Madrid",
+    "Ley de Farmacia",
+    "Oficinas de farmacia",
+    "Dispensación a domicilio"
+   ]
+  },
+  {
+   "id": "u5",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "titulo": "China ya se lleva el 56 % del valor de las licencias biotecnológicas de 2026 y la patronal BIO pide un plan en EE. UU.",
+   "medio": "The Catalyst Brief",
+   "fecha": "2026-12-11",
+   "url": "https://www.thecatalystbrief.com/article/bio-pushes-seven-point-advance-plan-as-china-captures-56-of-2026-biotech-licensing-value",
+   "puntos": [
+    "Según Truist: 59.000 M$ en licencias para compañías chinas frente a 35.000 M$ para las de EE. UU.; en 2021 eran el 10 %",
+    "Unos 21.000 M$ ya pagados por adelantado y hasta 239.000 M$ más en hitos",
+    "BIO propone un plan de siete puntos que incluye una Oficina de Biotecnología en la Casa Blanca"
+   ],
+   "porque": "Refuerza la presión política en Washington sobre las licencias de activos chinos, clave en la estrategia de 'business development' de las grandes farmacéuticas.",
+   "alerta": false,
+   "keywords": [
+    "China",
+    "Licencias",
+    "BIO",
+    "Biotech",
+    "BIOSECURE"
+   ]
+  },
   {
    "id": "n1",
    "ambito": "estatal",
@@ -775,8 +907,8 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 1413.68,
-    "min": 1363.96,
+    "max": 1413.88,
+    "min": 1363.87,
     "serie": [
      1424.07,
      1428.54,
@@ -792,14 +924,14 @@
     "logo": "jnj",
     "producto": "Oncología e inmunología",
     "fecha": "2026-12-10",
-    "apertura": 264.3,
+    "apertura": 264.31,
     "cierre": 257.19,
     "prev": 266.58,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 265.4,
-    "min": 256.73,
+    "min": 256.7,
     "serie": [
      268.29,
      267.91,
@@ -838,23 +970,23 @@
     "logo": "roche",
     "producto": "Oncología y diagnóstico",
     "bolsa": "SIX Swiss",
-    "fecha": "2026-12-10",
-    "apertura": 401.1,
-    "cierre": 394.5,
-    "prev": 406.4,
+    "fecha": "2026-12-11",
+    "apertura": 392.0,
+    "cierre": 392.1,
+    "prev": 394.5,
     "moneda": "CHF",
-    "estado": "cerrado",
+    "estado": "en sesión",
     "fuente": "Yahoo Finance",
-    "max": 402.4,
-    "min": 394.2,
+    "max": 392.8,
+    "min": 390.2,
     "serie": [
-     409.5,
      406.5,
      407.3,
      406.4,
-     394.5
+     394.5,
+     392.1
     ],
-    "var": -2.93
+    "var": -0.61
    },
    {
     "nombre": "Merck & Co.",
@@ -868,7 +1000,7 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 141.94,
+    "max": 141.96,
     "min": 139.28,
     "serie": [
      144.56,
@@ -960,7 +1092,7 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 28.97,
+    "max": 28.98,
     "min": 28.01,
     "serie": [
      28.86,
@@ -1025,13 +1157,13 @@
     "logo": "gilead",
     "producto": "Lenacapavir, anito-cel",
     "fecha": "2026-12-10",
-    "apertura": 169.91,
+    "apertura": 171.0,
     "cierre": 169.39,
     "prev": 171.57,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 170.55,
+    "max": 171.0,
     "min": 168.78,
     "serie": [
      174.92,
@@ -1054,7 +1186,7 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 540.0,
+    "max": 540.5,
     "min": 522.91,
     "serie": [
      547.34,
@@ -1094,7 +1226,7 @@
     "logo": "argenx",
     "producto": "Vyvgart (FcRn)",
     "fecha": "2026-12-10",
-    "apertura": 1187.16,
+    "apertura": 1185.33,
     "cierre": 1145.47,
     "prev": 1191.43,
     "moneda": "USD",
@@ -1117,7 +1249,7 @@
     "logo": "moderna",
     "producto": "Vacunas de ARNm",
     "fecha": "2026-12-10",
-    "apertura": 247.0,
+    "apertura": 246.75,
     "cierre": 238.7,
     "prev": 250.36,
     "moneda": "USD",
@@ -1147,7 +1279,7 @@
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 445.15,
-    "min": 438.85,
+    "min": 438.75,
     "serie": [
      451.11,
      452.62,
@@ -1192,7 +1324,7 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 178.1,
+    "max": 178.11,
     "min": 171.97,
     "serie": [
      176.68,
@@ -1855,6 +1987,38 @@
  ],
  "acuerdos": [
   {
+   "fecha": "2026-12-10",
+   "tipo": "Licencia",
+   "comprador": "Innovent Biologics",
+   "objetivo": "Rani Therapeutics",
+   "titulo": "Innovent licencia la cápsula robótica RaniPill de Rani para administrar biológicos por vía oral en China",
+   "importe": "Hasta 1.440 M$ (reparto entre pago inicial e hitos no publicado)",
+   "valor_musd": 1440,
+   "area": "Plataforma tecnológica",
+   "areas": [],
+   "puntos": [
+    "Licencia de la plataforma RaniPill, que sustituye inyecciones de biológicos por una cápsula oral",
+    "Valor total de hasta 1.440 M$; Innovent la llevará al mercado chino",
+    "La acción de Rani sube más de un 20 %; el mismo día cerró una colocación directa de 35 M$"
+   ],
+   "url": "https://news.apps.myallies.com/article/648979/rani-therapeutics-shares-surge-after-1-44-billion-licensing-deal-with-innovent",
+   "alerta": false,
+   "enlaces": [
+    {
+     "t": "Colocación de 35 M$ (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/10/3419243/0/en/rani-therapeutics-holdings-inc-announces-pricing-of-35-million-registered-direct-offering-of-class-a-common-stock-priced-at-the-market-under-nasdaq-rules.html"
+    }
+   ],
+   "keywords": [
+    "Rani Therapeutics",
+    "Innovent",
+    "RaniPill",
+    "Administración oral",
+    "China",
+    "Licencias"
+   ]
+  },
+  {
    "fecha": "2026-12-11",
    "tipo": "Licencia",
    "comprador": "Aerska",
@@ -1881,5 +2045,5 @@
    ]
   }
  ],
- "fuentes": "Fuentes revisadas: Redacción Médica (listado de últimas noticias y artículos), Diariofarma, Infosalus, Faus Moliner, notas de prensa (GlobeNewswire, PR Newswire, BioSpace), Fierce Pharma, Fierce Biotech y BioPharma Dive (copias del 10 de diciembre), BioSpace, STAT, Reuters, AP, ABC News, Xinhua, Sanofi y EMA (calendarios), Parlamento Europeo y Sanidad (calendario de la CIPM). No accesibles (lectura rechazada por permisos y sin resultados útiles por búsqueda): BOE del día, AEMPS (alertas, retiradas y suministro), FDA (sala de prensa), EMA (noticias), Farmaindustria, Gaceta Médica, El Global, ConSalud, Médicos y Pacientes, Diario Médico y Endpoints. Sin noticias del 11 de diciembre en Fierce ni BioPharma Dive a la hora de cierre. Alertas y retiradas de la AEMPS revisadas vía COF de Madrid: sin novedades desde el 2 de diciembre. Las opiniones del CHMP de diciembre se publicarán hoy. Actualización de las 09:52: WebSearch, notas de prensa (GlobeNewswire), Medical Daily y Europa Press; las portadas sectoriales y de agencias (FDA, EMA, AEMPS, BOE) siguen sin poder leerse directamente."
+ "fuentes": "Fuentes revisadas: Redacción Médica (listado de últimas noticias y artículos), Diariofarma, Infosalus, Faus Moliner, notas de prensa (GlobeNewswire, PR Newswire, BioSpace), Fierce Pharma, Fierce Biotech y BioPharma Dive (copias del 10 de diciembre), BioSpace, STAT, Reuters, AP, ABC News, Xinhua, Sanofi y EMA (calendarios), Parlamento Europeo y Sanidad (calendario de la CIPM). No accesibles (lectura rechazada por permisos y sin resultados útiles por búsqueda): BOE del día, AEMPS (alertas, retiradas y suministro), FDA (sala de prensa), EMA (noticias), Farmaindustria, Gaceta Médica, El Global, ConSalud, Médicos y Pacientes, Diario Médico y Endpoints. Sin noticias del 11 de diciembre en Fierce ni BioPharma Dive a la hora de cierre. Alertas y retiradas de la AEMPS revisadas vía COF de Madrid: sin novedades desde el 2 de diciembre. Las opiniones del CHMP de diciembre se publicarán hoy. Actualización de las 09:52: WebSearch, notas de prensa (GlobeNewswire), Medical Daily y Europa Press; las portadas sectoriales y de agencias (FDA, EMA, AEMPS, BOE) siguen sin poder leerse directamente. Actualización de las 11:54: WebSearch, Redacción Médica (últimas noticias), Infosalus, ConSalud, Reuters (vía Investing.com y MarketScreener) y The Catalyst Brief; los destacados del CHMP de diciembre aún no estaban publicados."
 }
