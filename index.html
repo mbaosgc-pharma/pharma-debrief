@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-11T05:30:45+00:00 -->
+<!-- build-stamp 2026-12-11T08:26:35+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -1155,7 +1155,7 @@ try{let q=new URLSearchParams(location.search).get('perfil');q=POLD[q]||q;if(q&&
 const PF=()=>PERF[PERFIL||'general'];
 const GEN=()=>!PERFIL||PERFIL==='general';
 function closeWelcome(){const w=document.getElementById('wel');if(w){w.hidden=true;w.innerHTML=''}document.body.style.overflow=''}
-function setPerfil(k){if(!PERF[k])return;const ch=PERFIL!==k;PERFIL=k;try{localStorage.setItem('pd-perfil',k)}catch(_){}closeWelcome();if(ch&&yoReg())regSend();if(!valid(route))route='hoy';setHash(route);render();scrollTo(0,0)}
+function setPerfil(k){if(!PERF[k])return;const ch=PERFIL!==k;PERFIL=k;try{localStorage.setItem('pd-perfil',k)}catch(_){}closeWelcome();if(ch&&yoReg())regSend();if(!valid(route))route='hoy';setHash(route);render();scrollTo(0,0);if(route==='yo'&&ch)toast('Guardado: la app abrirá con '+PERF[k].n)}
 const yoFoco=()=>{const y=YO||{};return (y.compania?[y.compania]:[]).concat(y.enf||[],(AREAS||[]).filter(a=>(y.areas||[]).includes(a.id)).map(a=>a.n),y.otros||[])};
 let WSTEP=0;
 const yoReg=()=>!!(YO&&YO.nombre&&YO.apellidos);
@@ -1165,9 +1165,9 @@ const pushOk=()=>!!CFG.archivo&&'serviceWorker' in navigator&&'PushManager' in w
 const pushHint=()=>CFG.archivo&&IOS&&!STANDALONE?`<p class="ihint">Para recibir avisos en el iPhone, abre la app desde su icono: en Safari pulsa Compartir › «Añadir a pantalla de inicio» y entra desde ahí.</p>`:'';
 function showWelcome(){const w=document.getElementById('wel');if(!w)return;closeMenu();
   if(!yoReg()){WSTEP=1;if(!FD)fdInit()}else WSTEP=2;
-  const st=`<div class="wsteps" aria-hidden="true"><i class="on"></i><i class="${WSTEP>=2?'on':''}"></i><i></i></div><p class="welk">Paso ${WSTEP} de 3</p>`;
+  const st=WSTEP===2&&PERFIL?'':`<div class="wsteps" aria-hidden="true"><i class="on"></i><i class="${WSTEP>=2?'on':''}"></i><i></i></div><p class="welk">Paso ${WSTEP} de 3</p>`;
   if(WSTEP===1)w.innerHTML=`<div class="col">${st}<h1>Regístrate</h1><p class="sub">Solo la primera vez. Así adaptamos las noticias, la competencia y los avisos a tu trabajo.</p>${regForm('wel')}${pushHint()}</div>`;
-  else w.innerHTML=`<div class="col">${st}<h1>${yoName()?'Hola, '+esc(yoName())+'. ':''}¿Qué quieres consultar?</h1><p class="sub">Te mostramos primero lo que más te interesa.</p><div class="pfs">${Object.entries(PERF).map(([k,p])=>`<button type="button" class="pf" data-perfil="${k}" aria-pressed="${PERFIL===k}"><span class="pi">${IC[p.ic]||IC.hoy}</span><span class="pt"><b>${esc(p.n)}</b><span>${esc(p.d)}</span></span>${PERFIL===k?'<span class="pfl">Último</span>':CHEV}</button>`).join('')}</div><button type="button" class="wlink" data-yo-open>Editar mi registro</button></div>`;
+  else w.innerHTML=`<div class="col">${st}<h1>${yoName()?'Hola, '+esc(yoName())+'. ':''}¿Qué quieres consultar?</h1><p class="sub">Te mostramos primero lo que más te interesa. Se guarda en este móvil y puedes cambiarlo en Mi perfil.</p><div class="pfs">${Object.entries(PERF).map(([k,p])=>`<button type="button" class="pf" data-perfil="${k}" aria-pressed="${PERFIL===k}"><span class="pi">${IC[p.ic]||IC.hoy}</span><span class="pt"><b>${esc(p.n)}</b><span>${esc(p.d)}</span></span>${PERFIL===k?'<span class="pfl">Actual</span>':CHEV}</button>`).join('')}</div><button type="button" class="wlink" data-yo-open>Editar mi registro</button></div>`;
   w.hidden=false;document.body.style.overflow='hidden';w.scrollTop=0}
 function tabbar(){const c=document.querySelector('.tabbar .col');if(!c)return;c.innerHTML=TABS.map(k=>`<button type="button" data-go="${k}">${IC[k]}${TABL[k]}</button>`).join('');const tb=c.querySelector(`[data-go="${route}"]`);if(tb)tb.setAttribute('aria-current','page')}
 
@@ -1872,7 +1872,7 @@ V.avisos=()=>{const y=(YO&&YO.av)||{},perm=window.Notification?Notification.perm
 
 
 /* ---------- Mi perfil ---------- */
-V.yo=()=>{if(!FD)fdInit();return head('yo')+`<p class="sub">Tus datos y tus intereses. Adaptan Hoy, la inteligencia competitiva y los avisos.</p>`+regForm('page')+(YO?`<p style="margin:24px 0 0"><button type="button" class="lnk" data-yoreset>Borrar mi registro de este móvil</button></p>`:'')};
+V.yo=()=>{if(!FD)fdInit();return head('yo')+`<p class="sub">Tus datos y tus intereses. Adaptan Hoy, la inteligencia competitiva y los avisos.</p>`+`<h2>Qué consultas</h2><p class="sub">La app abre siempre con esta vista. Cámbiala cuando quieras.</p><div class="pfs">${Object.entries(PERF).map(([k,q])=>`<button type="button" class="pf" data-perfil="${k}" aria-pressed="${(PERFIL||'general')===k}"><span class="pi">${IC[q.ic]||IC.hoy}</span><span class="pt"><b>${esc(q.n)}</b><span>${esc(q.d)}</span></span>${(PERFIL||'general')===k?'<span class="pfl">Actual</span>':''}</button>`).join('')}</div><h2>Tus datos</h2>`+regForm('page')+(YO?`<p style="margin:24px 0 0"><button type="button" class="lnk" data-yoreset>Borrar mi registro de este móvil</button></p>`:'')};
 const KNOWNCO=()=>{const {ph,bt,M}=mk();const m=new Map();ph.concat(bt,M.radar||[]).forEach(r=>{const al=[r.nombre].concat(TKA[r.ticker]||[]);m.set(r.nombre,{tk:r.ticker,re:new RegExp('(^|[^\\p{L}])('+al.filter(Boolean).map(rxq).join('|')+')(?![\\p{L}])','iu')})});return m};
 V.compet=async()=>{MP=[];
   if(!yoOn())return head('compet')+`<p class="sub">La inteligencia competitiva se adapta a tu trabajo: si tu compañía no está en oncología, no verás oncología.</p><div class="card"><p style="margin:0 0 10px">Para empezar, crea tu ficha con tu compañía, tus áreas terapéuticas y tus enfermedades de interés.</p><button type="button" class="ybtn" data-go="yo">${IC.yo}Crear mi perfil</button></div>`;
@@ -2178,8 +2178,9 @@ document.addEventListener('input',e=>{if(e.target.id==='f-asq'){const k=norm(e.t
 window.addEventListener('hashchange',()=>{const k=alias(location.hash.slice(1));if(k!==route&&valid(k)){route=k;render()}});
 
 const h0=alias(location.hash.slice(1));if(valid(h0)){route=h0;if(h0!==location.hash.slice(1))setHash(h0)}
-tabbar();setTimeout(showWelcome,0);setTimeout(()=>{regFlush();pushCheck()},1500);
-{let hid=0;document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>30*60*1000){hid=0;showWelcome()}})}aplicaApariencia();
+const needWel=()=>!yoReg()||!PERFIL;
+tabbar();setTimeout(()=>{if(needWel())showWelcome()},0);setTimeout(()=>{regFlush();pushCheck()},1500);
+{let hid=0;document.addEventListener('visibilitychange',()=>{if(document.hidden)hid=Date.now();else if(hid&&Date.now()-hid>30*60*1000){hid=0;if(needWel())showWelcome()}})}aplicaApariencia();
 try{const raw=localStorage.getItem('pd-vistos'),cur=itemsOf(data||{}).map(n=>n.url).filter(Boolean);if(raw){const seen=new Set(JSON.parse(raw));cur.forEach(u=>{if(!seen.has(u))NEWV.add(u)});cur.forEach(u=>seen.add(u));localStorage.setItem('pd-vistos',JSON.stringify([...seen].slice(-900)))}else localStorage.setItem('pd-vistos',JSON.stringify(cur))}catch(_){}
 const qd=new URLSearchParams(location.search).get('d');
 if(CFG.archivo&&!COND){fetch('data/condiciones.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{if(j&&j.c){COND=j.c;if(route==='ensayos')render()}}).catch(()=>{})}
@@ -2194,7 +2195,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-11T05:30:45+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-11T08:26:35+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}

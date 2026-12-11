@@ -12,7 +12,12 @@ root = pathlib.Path(__file__).resolve().parent.parent
 WEB = "https://mbaosgc-pharma.github.io/pharma-debrief/"
 modo = (sys.argv[1:] or ["manana"])[0]
 ahora = datetime.datetime.now(ZoneInfo("Europe/Madrid"))
-hoy = ahora.date().isoformat()
+dia = ahora.date()
+# GitHub retrasa a veces la ejecución nocturna (23:45) más allá de medianoche: si la de "noche"
+# arranca de madrugada, revisa la edición del día anterior, que es la que corresponde.
+if modo == "noche" and ahora.hour < 12:
+    dia -= datetime.timedelta(days=1)
+hoy = dia.isoformat()
 problemas = []
 
 # 1. Web publicada (lo que ve el iPhone)
@@ -36,7 +41,7 @@ try:
     mk = json.loads((root / "data" / "mercados.json").read_text(encoding="utf-8"))
     act = datetime.datetime.fromisoformat(mk["actualizado"].replace("Z", "+00:00"))
     horas = (datetime.datetime.now(datetime.timezone.utc) - act).total_seconds() / 3600
-    limite = 62 if ahora.weekday() == 0 else 26  # los lunes, el último dato es el cierre del viernes
+    limite = 62 if dia.weekday() == 0 else 26  # los lunes, el último dato es el cierre del viernes
     if horas > limite:
         problemas.append(f"cotizaciones sin actualizar desde hace {int(horas)} h")
 except Exception as e:  # noqa: BLE001
