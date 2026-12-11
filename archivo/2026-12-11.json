@@ -1,13 +1,13 @@
 {
  "fecha": "2026-12-11",
  "etiqueta": "Viernes 11 de diciembre de 2026",
- "tipo": "Edición diaria y semanal · actualizada a las 11:54",
- "actualizado": "11:54",
+ "tipo": "Edición diaria y semanal · actualizada a las 13:52",
+ "actualizado": "13:52",
  "resumen": [
   {
-   "t": "La Comisión Europea aprueba Yuviwel (navepegritida) de Ascendis, primer tratamiento semanal para la acondroplasia infantil en la UE, con lanzamiento en Alemania a principios de 2027",
-   "url": "https://www.globenewswire.com/news-release/2026/12/10/3419662/0/en/european-commission-approves-yuviwel-navepegritide-for-the-treatment-of-achondroplasia-in-children.html",
-   "alerta": false
+   "t": "El CHMP recomienda diez nuevos medicamentos, entre ellos la vacuna de ARNm contra la gripe de Moderna, la PCSK9 oral de MSD y el primer tratamiento para la FOP; rechaza pimicotinib de Merck KGaA",
+   "url": "https://elglobalfarma.com/industria/chmp-recomendacion-aprobacion-medicamentos-diciembre/",
+   "alerta": true
   },
   {
    "t": "Inluriyo de Lilly alarga 11 meses la supervivencia en cáncer de mama ESR1 mutado (EMBER-3) sin alcanzar el umbral estadístico; Kisqali llega al 91,9 % a seis años (NATALEE)",
@@ -80,6 +80,79 @@
   }
  ],
  "actualidad": [
+  {
+   "id": "u6",
+   "ambito": "ccaa",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "titulo": "La Comunitat Valenciana amplía en 150,8 millones el crédito para pagar las recetas de octubre",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-11",
+   "url": "https://www.redaccionmedica.com/autonomias/comunitat-valenciana/20261211/sanidad-amplia-en-millones-el-credito-para-pagar-los-medicamentos-con-receta/368132_0.html",
+   "puntos": [
+    "Resolución publicada en el DOGV para cubrir la factura de farmacia de octubre",
+    "La partida de recetas pasa de 1.468,7 a 1.619,5 millones (+10,3 %)",
+    "Sanidad lo atribuye al aumento de la demanda; no detalla de dónde sale la financiación"
+   ],
+   "porque": "Refleja la presión del gasto farmacéutico en las autonomías al cierre del ejercicio.",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Comunitat Valenciana",
+    "Gasto farmacéutico",
+    "Receta",
+    "Presupuestos"
+   ]
+  },
+  {
+   "id": "u7",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "titulo": "2026 cierra con 55 compras de biotecnológicas y casi 170.000 millones de dólares en M&A, máximo en siete años",
+   "medio": "BioPharma Dive (vía Yahoo Finance)",
+   "fecha": "2026-12-11",
+   "url": "https://finance.yahoo.com/healthcare/articles/week-charts-biotech-m-ipos-120000629.html",
+   "puntos": [
+    "55 adquisiciones con al menos 50 M$ por adelantado, la cifra más alta de la década; nueve superan los 5.000 M$",
+    "30 salidas a bolsa de biotecnológicas que captan 8.200 M$, el mejor año desde 2021",
+    "34 compras se cerraron en el primer semestre y 21 en el segundo"
+   ],
+   "porque": "Confirma el apetito de las grandes farmacéuticas por comprar pipeline ante el patent cliff.",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "M&A",
+    "Salidas a bolsa",
+    "Biotecnología",
+    "Patent Cliff"
+   ]
+  },
+  {
+   "id": "u8",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "titulo": "Niroda nace con 195 millones de dólares para competir con Journavx de Vertex en dolor",
+   "medio": "BioPharma Dive (vía Yahoo Finance)",
+   "fecha": "2026-12-11",
+   "url": "https://finance.yahoo.com/healthcare/articles/niroda-well-funded-pain-drugmaker-113000121.html",
+   "puntos": [
+    "Creada por Population Health Partners; inversores como F-Prime, NEA y Tencent",
+    "Su candidato NR-2501 (inhibidor de NaV1.8, origen en Corea y China) entra en fase 2 en dolor agudo",
+    "Segundo programa: combinación con NR-2507, dirigido a NaV1.7"
+   ],
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Niroda",
+    "Vertex",
+    "Journavx",
+    "Dolor",
+    "NaV1.8",
+    "Financiación"
+   ]
+  },
   {
    "id": "u1",
    "ambito": "internacional",
@@ -843,6 +916,86 @@
  ],
  "aprobaciones": [
   {
+   "titulo": "El CHMP recomienda diez nuevos medicamentos en diciembre, entre ellos la vacuna de ARNm contra la gripe de Moderna y el primer tratamiento para la FOP",
+   "medio": "El Global",
+   "fecha": "2026-12-11",
+   "tema": "regulacion",
+   "alerta": true,
+   "areas": [
+    "oncologia"
+   ],
+   "url": "https://elglobalfarma.com/industria/chmp-recomendacion-aprobacion-medicamentos-diciembre/",
+   "puntos": [
+    "Positivos: mFlusiva (Moderna, gripe estacional ≥50 años), Pasatru (Regeneron, FOP), Lipfendra y Secorzio (MSD, enlicitida) y Tachymist (etripamil)",
+    "Oncología: Beqalzi (sonrotoclax, BeOne; linfoma de células del manto, condicional), Talemqi (taletrectinib, Eisai) y el biosimilar Bevqolva (bevacizumab)",
+    "También Ambelvist (gadoquatrane, Bayer) y Yorlivi (ácido norucólico, Dr. Falk; colangitis esclerosante primaria, condicional)",
+    "Opinión negativa para Pimjetmi (pimicotinib, Merck KGaA) en tumor tenosinovial de células gigantes; Bayer retira la extensión de Verquvo"
+   ],
+   "porque": "Las decisiones de la Comisión Europea llegarán en unos dos meses y abren la puerta a las solicitudes de precio y financiación en España.",
+   "confirmacion": "confirmado",
+   "enlaces": [
+    {
+     "t": "Regeneron: Pasatru (GlobeNewswire)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/11/3419794/0/en/pasatru-garetosmab-recommended-for-eu-approval-by-the-chmp-to-prevent-heterotopic-ossification-ho-in-adults-with-fibrodysplasia-ossificans-progressiva-fop.html"
+    }
+   ],
+   "keywords": [
+    "CHMP",
+    "EMA",
+    "Moderna",
+    "Regeneron",
+    "MSD",
+    "Vacuna de la gripe"
+   ]
+  },
+  {
+   "titulo": "MSD obtiene el visto bueno del CHMP para Lipfendra (enlicitida), que sería el primer inhibidor oral de PCSK9 en la UE",
+   "medio": "Business Wire (MSD, vía Yahoo Finance)",
+   "fecha": "2026-12-11",
+   "tema": "regulacion",
+   "alerta": false,
+   "url": "https://finance.yahoo.com/healthcare/articles/merck-receives-positive-eu-chmp-121000971.html",
+   "puntos": [
+    "Comprimido diario de 20 mg en hipercolesterolemia primaria (familiar heterocigota o no) o dislipemia mixta",
+    "CORALreef Lipids: el LDL-c baja un 57 % a la semana 24 frente a una subida del 3 % con placebo",
+    "La FDA lo aprobó en julio de 2026; decisión de la Comisión Europea en los próximos dos meses"
+   ],
+   "porque": "Una PCSK9 en pastilla compite por un mercado cardiovascular amplio hasta ahora reservado a inyectables como Repatha y Praluent.",
+   "confirmacion": "confirmado",
+   "keywords": [
+    "MSD",
+    "Lipfendra",
+    "Enlicitida",
+    "PCSK9",
+    "Colesterol",
+    "CHMP"
+   ]
+  },
+  {
+   "titulo": "El CHMP recomienda Gazyvaro (obinutuzumab) de Roche en nefropatía membranosa primaria, sin tratamiento aprobado en la UE",
+   "medio": "GlobeNewswire (Roche)",
+   "fecha": "2026-12-11",
+   "tema": "regulacion",
+   "alerta": false,
+   "areas": [
+    "inmunologia"
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419845/0/en/chmp-recommends-eu-approval-of-roche-s-gazyva-gazyvaro-for-primary-membranous-nephropathy.html",
+   "puntos": [
+    "Adultos con nefropatía membranosa primaria y riesgo moderado o alto de pérdida de función renal",
+    "MAJESTY (142 pacientes): remisión completa a 104 semanas del 37 % frente al 6 % con tacrolimus",
+    "Hasta 8.000 casos nuevos al año en la UE; la FDA ya aprobó esta indicación"
+   ],
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Roche",
+    "Gazyvaro",
+    "Obinutuzumab",
+    "Nefropatía membranosa",
+    "CHMP"
+   ]
+  },
+  {
    "titulo": "La Comisión Europea aprueba Yuviwel (navepegritida) de Ascendis para la acondroplasia infantil",
    "medio": "GlobeNewswire (Ascendis Pharma)",
    "fecha": "2026-12-10",
@@ -972,21 +1125,21 @@
     "bolsa": "SIX Swiss",
     "fecha": "2026-12-11",
     "apertura": 392.0,
-    "cierre": 392.1,
+    "cierre": 392.9,
     "prev": 394.5,
     "moneda": "CHF",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
-    "max": 392.8,
+    "max": 394.5,
     "min": 390.2,
     "serie": [
      406.5,
      407.3,
      406.4,
      394.5,
-     392.1
+     392.9
     ],
-    "var": -0.61
+    "var": -0.41
    },
    {
     "nombre": "Merck & Co.",
