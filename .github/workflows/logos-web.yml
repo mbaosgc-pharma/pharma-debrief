@@ -6,9 +6,6 @@ on:
         description: "Claves concretas (separadas por espacios) para volver a buscar; vacío = todas las pendientes"
         required: false
         default: ""
-  push:
-    branches: [main]
-    paths: [data/logos_pendientes.json, tools/fetch_logos_web.py]
 permissions:
   contents: write
 concurrency:

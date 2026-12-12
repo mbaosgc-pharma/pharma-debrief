@@ -157,7 +157,11 @@
 {
 "clave": "legacy",
 "nombre": "Legacy Pharma",
-"peso": 12
+"peso": 12,
+"rechazar": [
+"File:Legacy_Motor_Club_logo.png",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "phhealth",
@@ -185,7 +189,11 @@
 {
 "clave": "casper",
 "nombre": "Casper Pharma",
-"peso": 9
+"peso": 9,
+"rechazar": [
+"File:SVG_logo_of_Casper_%26_Mandrilaftal",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "curium",
@@ -198,6 +206,8 @@
 "rechazar": [
 "About-Curium",
 "https://www.curiumpharma.com/wp-content/uploads/Cancer-patient-with-children-2-960x475.jpg",
+"www.curiumpharma.com",
+"https://www.curiumpharma.com/wp-content/uploads/fbrfg/favicon.svg",
 "www.curiumpharma.com"
 ]
 },
@@ -503,7 +513,11 @@
 {
 "clave": "maia",
 "nombre": "Maia Pharmaceuticals",
-"peso": 3
+"peso": 3,
+"rechazar": [
+"File:Enzo_Nunes_Maia%27s_Logo.png",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "heron",
@@ -521,13 +535,19 @@
 "peso": 3,
 "rechazar": [
 "https://www.rosemontpharma.com/wp-content/themes/rosemont/resources/assets/images/a-small.",
-"www.rosemontpharma.com"
+"www.rosemontpharma.com",
+"File:Rosemont_college_penn_logo.png",
+"commons.wikimedia.org"
 ]
 },
 {
 "clave": "avion",
 "nombre": "Avion Pharmaceuticals",
-"peso": 3
+"peso": 3,
+"rechazar": [
+"File:Logo_wordmark_Avion_Express_(Lithua",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "lxoireland",
@@ -552,7 +572,11 @@
 {
 "clave": "cycle",
 "nombre": "Cycle Pharmaceuticals",
-"peso": 3
+"peso": 3,
+"rechazar": [
+"File:Derby-cycle-logo_Lang.svg",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "isotex",
@@ -588,7 +612,11 @@
 {
 "clave": "tris",
 "nombre": "Tris Pharma",
-"peso": 3
+"peso": 3,
+"rechazar": [
+"File:Logo_of_TriStar_Airlines.png",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "phoenix",
@@ -666,7 +694,9 @@
 "peso": 3,
 "rechazar": [
 "Pillsbury-logo.PNG",
-"upload.wikimedia.org"
+"upload.wikimedia.org",
+"https://bloximages.chicago2.vip.townnews.com/sfexaminer.com/content/tncms/custom/image/f2b",
+"bloximages.chicago2.vip.townnews.com"
 ],
 "dominios": [
 "sentynl.com"
@@ -706,6 +736,8 @@
 "nombre": "Strides Pharma",
 "peso": 2,
 "rechazar": [
+"File:Strideslogofinalsmall.svg",
+"commons.wikimedia.org",
 "File:Strideslogofinalsmall.svg",
 "commons.wikimedia.org"
 ],
@@ -786,7 +818,9 @@
 "peso": 2,
 "rechazar": [
 "https://www.paipartners.com/wp-content/uploads/2023/10/pai-logo-black.png",
-"www.paipartners.com"
+"www.paipartners.com",
+"File:Johnny_%26_Associates_logo.png",
+"commons.wikimedia.org"
 ],
 "buscar": "Pharmaceutical Associates",
 "dominios": [
@@ -859,7 +893,11 @@
 {
 "clave": "galt",
 "nombre": "Galt Pharmaceuticals",
-"peso": 2
+"peso": 2,
+"rechazar": [
+"File:Galt_Couture_logo.png",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "italfarmaco",
@@ -1071,6 +1109,8 @@
 "peso": 2,
 "rechazar": [
 "File:Nordic-capital-logo.png",
+"commons.wikimedia.org",
+"File:HBO_Nordic_logo.svg",
 "commons.wikimedia.org"
 ],
 "buscar": "Nordic Pharma",
@@ -1084,7 +1124,9 @@
 "peso": 2,
 "rechazar": [
 "https://nuvo.com/apple-icon.png",
-"nuvo.com"
+"nuvo.com",
+"https://cdn.sanity.io/images/5tjohpgu/production/30d454b17dd1c9c5992122646569e9b426ccbe77-",
+"cdn.sanity.io"
 ]
 },
 {
@@ -1133,7 +1175,9 @@
 "peso": 2,
 "rechazar": [
 "https://cdn.shopify.com/s/files/1/0293/9277/files/Fashion_Nova_Logo.png?v=1775255826",
-"cdn.shopify.com"
+"cdn.shopify.com",
+"File:NOVA_logo_full.svg",
+"commons.wikimedia.org"
 ]
 },
 {
@@ -1217,7 +1261,9 @@
 "peso": 1,
 "rechazar": [
 "https://cdn.shopify.com/s/files/1/0293/9277/files/Fashion_Nova_Logo.png?v=1775255826",
-"cdn.shopify.com"
+"cdn.shopify.com",
+"https://www.novapharma.com/wp-content/uploads/2017/05/logo1.png",
+"www.novapharma.com"
 ]
 },
 {
@@ -1233,7 +1279,11 @@
 {
 "clave": "sifi",
 "nombre": "SIFI",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Sifi_Networks_Logo_Transparent.png",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "interferonsciences",
@@ -1277,6 +1327,8 @@
 "rechazar": [
 "elusys.com/#svg",
 "https://www.elusys.com/#svg-en-linea",
+"www.elusys.com",
+"https://www.elusys.com/#svg-en-linea",
 "www.elusys.com"
 ],
 "dominios": [
@@ -1306,7 +1358,11 @@
 {
 "clave": "plano",
 "nombre": "Plano Pharmaceuticals",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Plano_High_School_logo_SVG.svg",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "amivas",
@@ -1339,7 +1395,9 @@
 "peso": 1,
 "rechazar": [
 "https://www.purpose.com/wp-content/uploads/2024/05/purpose-logo.png",
-"www.purpose.com"
+"www.purpose.com",
+"File:Accidentally_on_Purpose_logo.png",
+"commons.wikimedia.org"
 ]
 },
 {
@@ -1378,7 +1436,9 @@
 "peso": 1,
 "rechazar": [
 "https://lag-assets-ctd2fugqc0ambvak.z03.azurefd.net/w2p-cms-1/21-6-1-bans-6-inch-logo-high",
-"lag-assets-ctd2fugqc0ambvak.z03.azurefd.net"
+"lag-assets-ctd2fugqc0ambvak.z03.azurefd.net",
+"File:The_Banner_Saga_logo_transparent.pn",
+"commons.wikimedia.org"
 ]
 },
 {
@@ -1397,6 +1457,8 @@
 "peso": 1,
 "rechazar": [
 "wsimg.com",
+"http://www.chemopharma.com/assets/Uploads/_resampled/ResizedImage300229-chemo-50er-logo-44",
+"www.chemopharma.com",
 "http://www.chemopharma.com/assets/Uploads/_resampled/ResizedImage300229-chemo-50er-logo-44",
 "www.chemopharma.com"
 ]
@@ -1482,7 +1544,9 @@
 "peso": 1,
 "rechazar": [
 "https://www.sagebio.com/sagebio.png",
-"www.sagebio.com"
+"www.sagebio.com",
+"File:Sage-x3_logo.png",
+"commons.wikimedia.org"
 ]
 },
 {
@@ -1523,7 +1587,11 @@
 {
 "clave": "essential",
 "nombre": "Essential Pharma",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Essential_costa_rica_logo-01.png",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "aft",
@@ -1555,6 +1623,8 @@
 "nombre": "Aspen Global",
 "peso": 1,
 "rechazar": [
+"nutritioncare.org",
+"https://nutritioncare.org/#svg-en-linea",
 "nutritioncare.org",
 "https://nutritioncare.org/#svg-en-linea",
 "nutritioncare.org"
@@ -1641,7 +1711,9 @@
 "rechazar": [
 "Vertical_Inc",
 "https://www.vertical.com/wp-content/uploads/2023/06/Logo.svg",
-"www.vertical.com"
+"www.vertical.com",
+"File:Chattogram_Wikimedia_Community_logo",
+"commons.wikimedia.org"
 ]
 },
 {
@@ -1657,7 +1729,11 @@
 {
 "clave": "carnegie",
 "nombre": "Carnegie Pharmaceuticals",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Carnegie_Hall_logo.png",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "ridgebackbiotherapeutics",
@@ -1703,7 +1779,9 @@
 "rechazar": [
 "File:Nexus.svg",
 "https://www.nexus.com/wp-content/uploads/ampheno-nexus-logo.png",
-"www.nexus.com"
+"www.nexus.com",
+"File:WWE_Nexus_logo.svg",
+"commons.wikimedia.org"
 ]
 },
 {
@@ -1754,7 +1832,11 @@
 {
 "clave": "ascend",
 "nombre": "Ascend Therapeutics",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:ASCEND_logo.svg",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "alkabelloa",
@@ -1959,7 +2041,11 @@
 {
 "clave": "partner",
 "nombre": "Partner Therapeutics",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Coca-Cola_Europacific_Partners_(LOG",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "medtronicbiopharma",
@@ -1974,7 +2060,11 @@
 {
 "clave": "lexicon",
 "nombre": "Lexicon Pharmaceuticals",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Lexicon_logo.svg",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "istitutogentili",
@@ -2115,12 +2205,20 @@
 {
 "clave": "orchard",
 "nombre": "Orchard Therapeutics",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:The_Orchard_logo.png",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "teikoku",
 "nombre": "Teikoku Pharma",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Teikoku_Bank_logo.png",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "medicines360",
@@ -2252,7 +2350,11 @@
 {
 "clave": "avondale",
 "nombre": "Avondale Pharmaceuticals",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Avondale_University_College_logo.pn",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "lannett",
@@ -2365,7 +2467,9 @@
 "peso": 1,
 "rechazar": [
 "https://www.pumabiotechnology.com/img/logo.png",
-"www.pumabiotechnology.com"
+"www.pumabiotechnology.com",
+"https://pumabiotechnology.com/img/logo.png",
+"pumabiotechnology.com"
 ],
 "dominios": [
 "pumabiotechnology.com"
@@ -2404,7 +2508,11 @@
 {
 "clave": "kramer",
 "nombre": "Kramer Laboratories",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Logo_Kramer-Werke_GmbH.svg",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "dialysissupplies",
@@ -2424,7 +2532,11 @@
 {
 "clave": "acer",
 "nombre": "Acer Therapeutics",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Acer_Logo.svg",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "handaoncology",
@@ -2486,7 +2598,9 @@
 "peso": 1,
 "rechazar": [
 "https://www.dompe.com/#svg-en-linea",
-"www.dompe.com"
+"www.dompe.com",
+"https://dompe.com/#svg-en-linea",
+"dompe.com"
 ],
 "buscar": "Dompé",
 "dominios": [
@@ -2601,7 +2715,11 @@
 {
 "clave": "carmel",
 "nombre": "Carmel Biosciences",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Carmel_College_Logo.png",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "armstrong",
@@ -2609,7 +2727,9 @@
 "peso": 1,
 "rechazar": [
 "https://www.armstrong.com/content/dam/armstrongceilings/commercial/north-america/logos/pro",
-"www.armstrong.com"
+"www.armstrong.com",
+"File:Stretch_armstrong_brand_logo.png",
+"commons.wikimedia.org"
 ]
 },
 {
@@ -2643,7 +2763,9 @@
 "peso": 1,
 "rechazar": [
 "https://niagaratherapeutics.com/wp-content/uploads/2023/12/Niagara-Therapeutics-Inc-Logo-4",
-"niagaratherapeutics.com"
+"niagaratherapeutics.com",
+"File:Niagara_United_Soccer_Club_Logo.png",
+"commons.wikimedia.org"
 ]
 },
 {
@@ -2712,7 +2834,11 @@
 {
 "clave": "nextwave",
 "nombre": "Nextwave Pharmaceuticals",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:NextwaveStem_RGB_Logo_Vertical.png",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "nextwaveincasuboftris",
@@ -3011,7 +3137,9 @@
 "peso": 1,
 "rechazar": [
 "https://www.dutch.com/cdn/shop/files/dutch.png",
-"www.dutch.com"
+"www.dutch.com",
+"https://dutchpharmaceuticals.com/assets/images/dutch-01.svg",
+"dutchpharmaceuticals.com"
 ]
 },
 {
@@ -3061,7 +3189,11 @@
 {
 "clave": "vera",
 "nombre": "Vera Therapeutics",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:WDR_Vera_Logo.svg",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "prestigebiopharmabelgium",
@@ -3111,7 +3243,11 @@
 {
 "clave": "combe",
 "nombre": "Combe",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:CHE_Martigny-Combe_Logo.png",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "neurelis",
@@ -3163,6 +3299,8 @@
 "peso": 1,
 "rechazar": [
 "File:Douglas_Logo_06.2018.svg",
+"commons.wikimedia.org",
+"File:Douglas_Logo_06.2018.svg",
 "commons.wikimedia.org"
 ],
 "buscar": "Douglas Pharmaceuticals",
@@ -3208,7 +3346,11 @@
 {
 "clave": "lenz",
 "nombre": "Lenz Therapeutics",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Lenz-%26-Staehelin-Logo.svg",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "harmonymanagement",
@@ -3228,7 +3370,11 @@
 {
 "clave": "tarsus",
 "nombre": "Tarsus Pharmaceuticals",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Tarsus_%C4%B0dman_Yurdu_Spor_Kul%C3",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "hongkongkingfriendindust",
@@ -3280,7 +3426,9 @@
 "peso": 1,
 "rechazar": [
 "https://www.antares.com/wp-content/uploads/2026/01/Antares_Logo_Primary_Navy.svg",
-"www.antares.com"
+"www.antares.com",
+"File:Logo_Antares_Band_Mty.png",
+"commons.wikimedia.org"
 ]
 },
 {
@@ -3356,7 +3504,11 @@
 {
 "clave": "edenbridge",
 "nombre": "Edenbridge Pharmaceuticals",
-"peso": 1
+"peso": 1,
+"rechazar": [
+"File:Edenbridge-logo.png",
+"commons.wikimedia.org"
+]
 },
 {
 "clave": "adventapharmadwc",
