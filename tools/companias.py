@@ -256,6 +256,9 @@ def main():
                 cap = 0
             if sym and cap:
                 CMC[sym] = (cap, r.get("Name") or r.get("name") or "")
+                nmk = "name:" + slug(r.get("Name") or r.get("name") or "")
+                if nmk not in CMC or CMC[nmk][0] < cap:
+                    CMC[nmk] = (cap, r.get("Name") or "")
     FX = {}
     if not Q:
         for c in curs:
@@ -276,9 +279,9 @@ def main():
             meta = meta or {}
             cur = q.get("currency") or meta.get("currency")
             px = q.get("regularMarketPrice") or meta.get("regularMarketPrice")
-            prev_close = q.get("regularMarketPreviousClose") or meta.get("chartPreviousClose")
+            prev_close = q.get("regularMarketPreviousClose") or (serie[-2] if len(serie) > 1 else None)
             cap = q.get("marketCap")
-            cmc = CMC.get(t.upper()) if not cap else None
+            cmc = (CMC.get(t.upper()) or CMC.get("name:" + s) or CMC.get("name:" + slug(name))) if not cap else None
             fx = fx_usd(q.get("financialCurrency") if False else cur, Q)
             rec.update({"ticker": t, "bolsa": q.get("fullExchangeName") or meta.get("exchangeName"), "moneda": cur, "precio": px,
                         "var": round((px / prev_close - 1) * 100, 2) if px and prev_close else None,
