@@ -313,7 +313,10 @@ def main():
         reject = tuple(e.get("rechazar") or ())
         try:
             if e.get("logo_url"):
-                im = to_image(get(e["logo_url"])[0], e["logo_url"])
+                try:
+                    im = to_image(get(e["logo_url"], timeout=40)[0], e["logo_url"])
+                except Exception:
+                    im = None
                 if im is not None:
                     got = (im, e["logo_url"], "directo")
             fn, web = (None, None) if got else wikidata(q)
