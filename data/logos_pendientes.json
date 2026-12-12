@@ -40,8 +40,7 @@
 "peso": 100,
 "dominios": [
 "arcellx.com"
-],
-"logo_url": "https://mms.businesswire.com/media/20260223744889/en/2727604/21/Arcellx_Primary_Logo_R_Top_RGB_M01.jpg"
+]
 },
 {
 "clave": "ollin",
@@ -201,7 +200,7 @@
 {
 "clave": "curium",
 "nombre": "Curium",
-"peso": 8,
+"peso": 100,
 "dominios": [
 "curiumpharma.com"
 ],
@@ -1104,7 +1103,10 @@
 {
 "clave": "esperion",
 "nombre": "Esperion Therapeutics",
-"peso": 2
+"peso": 100,
+"dominios": [
+"esperion.com"
+]
 },
 {
 "clave": "nordicgroup",
@@ -1755,8 +1757,8 @@
 },
 {
 "clave": "kalvista",
-"nombre": "Kalvista Pharmaceuticals",
-"peso": 1,
+"nombre": "KalVista Pharmaceuticals",
+"peso": 100,
 "rechazar": [
 "https://www.kalvista.com/wp-content/themes/kVista23/images/Chiesi_Farmaceutici_S.p.A._-_KO",
 "www.kalvista.com"
@@ -3373,10 +3375,13 @@
 {
 "clave": "tarsus",
 "nombre": "Tarsus Pharmaceuticals",
-"peso": 1,
+"peso": 100,
 "rechazar": [
 "File:Tarsus_%C4%B0dman_Yurdu_Spor_Kul%C3",
 "commons.wikimedia.org"
+],
+"dominios": [
+"tarsusrx.com"
 ]
 },
 {
@@ -3425,13 +3430,16 @@
 },
 {
 "clave": "antares",
-"nombre": "Antares Pharma",
-"peso": 1,
+"nombre": "Antares Therapeutics",
+"peso": 100,
 "rechazar": [
 "https://www.antares.com/wp-content/uploads/2026/01/Antares_Logo_Primary_Navy.svg",
 "www.antares.com",
 "File:Logo_Antares_Band_Mty.png",
 "commons.wikimedia.org"
+],
+"dominios": [
+"antarestx.com"
 ]
 },
 {
@@ -3472,7 +3480,10 @@
 {
 "clave": "dizal",
 "nombre": "Dizal Pharmaceutical",
-"peso": 1
+"peso": 100,
+"dominios": [
+"dizalpharma.com"
+]
 },
 {
 "clave": "lnhc",
@@ -3538,6 +3549,1100 @@
 "clave": "adc",
 "nombre": "ADC Therapeutics",
 "peso": 1
+},
+{
+"clave": "35",
+"nombre": "35Pharma",
+"peso": 100,
+"dominios": [
+"35pharma.com"
+]
+},
+{
+"clave": "4e",
+"nombre": "4E Therapeutics",
+"peso": 100,
+"dominios": [
+"4etherapeutics.com"
+]
+},
+{
+"clave": "abbisko",
+"nombre": "Abbisko Therapeutics",
+"peso": 100,
+"dominios": [
+"abbisko.com"
+]
+},
+{
+"clave": "abogen",
+"nombre": "Abogen Biosciences",
+"peso": 100,
+"dominios": [
+"abogenbio.com"
+]
+},
+{
+"clave": "actio",
+"nombre": "Actio Biosciences",
+"peso": 100,
+"dominios": [
+"actiobio.com"
+]
+},
+{
+"clave": "airnexis",
+"nombre": "AirNexis",
+"peso": 100,
+"dominios": [
+"airnexis.com"
+]
+},
+{
+"clave": "ajax",
+"nombre": "Ajax Therapeutics",
+"peso": 100,
+"dominios": [
+"ajaxtherapeutics.com"
+]
+},
+{
+"clave": "alector",
+"nombre": "Alector",
+"peso": 100,
+"dominios": [
+"alector.com"
+]
+},
+{
+"clave": "alentis",
+"nombre": "Alentis Therapeutics",
+"peso": 100,
+"dominios": [
+"alentis.ch"
+]
+},
+{
+"clave": "alkeus",
+"nombre": "Alkeus Pharmaceuticals",
+"peso": 100,
+"dominios": [
+"alkeus.com"
+]
+},
+{
+"clave": "alphamaboncology",
+"nombre": "Alphamab Oncology",
+"peso": 100,
+"dominios": [
+"alphamabonc.com"
+]
+},
+{
+"clave": "alteogen",
+"nombre": "Alteogen",
+"peso": 100,
+"dominios": [
+"alteogen.com"
+]
+},
+{
+"clave": "alzecure",
+"nombre": "AlzeCure Pharma",
+"peso": 100,
+"dominios": [
+"alzecurepharma.se"
+]
+},
+{
+"clave": "antengene",
+"nombre": "Antengene",
+"peso": 100,
+"dominios": [
+"antengene.com"
+]
+},
+{
+"clave": "apogee",
+"nombre": "Apogee Therapeutics",
+"peso": 100,
+"dominios": [
+"apogeetherapeutics.com"
+]
+},
+{
+"clave": "archimed",
+"nombre": "ArchiMed",
+"peso": 100,
+"dominios": [
+"archimed.group"
+]
+},
+{
+"clave": "asahikasei",
+"nombre": "Asahi Kasei",
+"peso": 100,
+"dominios": [
+"asahi-kasei.com"
+]
+},
+{
+"clave": "ascidian",
+"nombre": "Ascidian Therapeutics",
+"peso": 100,
+"dominios": [
+"ascidian-tx.com"
+]
+},
+{
+"clave": "ataibeckley",
+"nombre": "AtaiBeckley",
+"peso": 100,
+"dominios": [
+"atai.com"
+]
+},
+{
+"clave": "atavistik",
+"nombre": "Atavistik Bio",
+"peso": 100,
+"dominios": [
+"atavistik.com"
+]
+},
+{
+"clave": "audax",
+"nombre": "Audax Biosciences",
+"peso": 100,
+"dominios": [
+"audaxbio.com"
+]
+},
+{
+"clave": "avere",
+"nombre": "Avere Therapeutics",
+"peso": 100,
+"dominios": [
+"averetx.com"
+]
+},
+{
+"clave": "biolojicdesign",
+"nombre": "Biolojic Design",
+"peso": 100,
+"dominios": [
+"biolojic.com"
+]
+},
+{
+"clave": "c4",
+"nombre": "C4 Therapeutics",
+"peso": 100,
+"dominios": [
+"c4therapeutics.com"
+]
+},
+{
+"clave": "cspc",
+"nombre": "CSPC",
+"peso": 100,
+"dominios": [
+"cspc.com.hk"
+]
+},
+{
+"clave": "cvccapitalpartners",
+"nombre": "CVC Capital Partners",
+"peso": 100,
+"dominios": [
+"cvc.com"
+]
+},
+{
+"clave": "calytrix",
+"nombre": "Calytrix Bio",
+"peso": 100,
+"dominios": [
+"calytrixbio.com"
+]
+},
+{
+"clave": "candid",
+"nombre": "Candid Therapeutics",
+"peso": 100,
+"dominios": [
+"candidrx.com"
+]
+},
+{
+"clave": "centessa",
+"nombre": "Centessa Pharmaceuticals",
+"peso": 100,
+"dominios": [
+"centessa.com"
+]
+},
+{
+"clave": "chimagen",
+"nombre": "Chimagen Biosciences",
+"peso": 100,
+"dominios": [
+"chimagen.com"
+]
+},
+{
+"clave": "corium",
+"nombre": "Corium Therapeutics",
+"peso": 100,
+"dominios": [
+"coriumtx.com"
+]
+},
+{
+"clave": "curevo",
+"nombre": "Curevo",
+"peso": 100,
+"dominios": [
+"curevovaccine.com"
+]
+},
+{
+"clave": "darkblue",
+"nombre": "Dark Blue Therapeutics",
+"peso": 100,
+"dominios": [
+"darkbluetx.com"
+]
+},
+{
+"clave": "dualitas",
+"nombre": "Dualitas Therapeutics",
+"peso": 100,
+"dominios": [
+"dualitas.com"
+]
+},
+{
+"clave": "duality",
+"nombre": "DualityBio",
+"peso": 100,
+"dominios": [
+"dualitybiologics.com"
+]
+},
+{
+"clave": "earendillabs",
+"nombre": "Earendil Labs",
+"peso": 100,
+"dominios": [
+"earendillabs.com"
+]
+},
+{
+"clave": "edgewise",
+"nombre": "Edgewise Therapeutics",
+"peso": 100,
+"dominios": [
+"edgewisetx.com"
+]
+},
+{
+"clave": "emalex",
+"nombre": "Emalex Biosciences",
+"peso": 100,
+"dominios": [
+"emalexbiosciences.com"
+]
+},
+{
+"clave": "envisagenics",
+"nombre": "Envisagenics",
+"peso": 100,
+"dominios": [
+"envisagenics.com"
+]
+},
+{
+"clave": "everest",
+"nombre": "Everest Medicines",
+"peso": 100,
+"dominios": [
+"everestmedicines.com"
+]
+},
+{
+"clave": "evommune",
+"nombre": "Evommune",
+"peso": 100,
+"dominios": [
+"evommune.com"
+]
+},
+{
+"clave": "excellergy",
+"nombre": "Excellergy",
+"peso": 100,
+"dominios": [
+"excellergy.com"
+]
+},
+{
+"clave": "firefly",
+"nombre": "Firefly Bio",
+"peso": 100,
+"dominios": [
+"fireflybio.com"
+]
+},
+{
+"clave": "forte",
+"nombre": "Forte Biosciences",
+"peso": 100,
+"dominios": [
+"fortebiorx.com"
+]
+},
+{
+"clave": "frontierbiotechnologies",
+"nombre": "Frontier Biotechnologies",
+"peso": 100,
+"dominios": [
+"frontierbiotech.com"
+]
+},
+{
+"clave": "gameto",
+"nombre": "Gameto",
+"peso": 100,
+"dominios": [
+"gameto.com"
+]
+},
+{
+"clave": "generatebio",
+"nombre": "Generate Biomedicines",
+"peso": 100,
+"dominios": [
+"generatebiomedicines.com"
+]
+},
+{
+"clave": "genesismolecularai",
+"nombre": "Genesis Molecular AI",
+"peso": 100,
+"dominios": [
+"genesistherapeutics.ai"
+]
+},
+{
+"clave": "genhouse",
+"nombre": "Genhouse Bio",
+"peso": 100,
+"dominios": [
+"genhousebio.com"
+]
+},
+{
+"clave": "georgiamune",
+"nombre": "Georgiamune",
+"peso": 100,
+"dominios": [
+"georgiamune.com"
+]
+},
+{
+"clave": "hutchmed",
+"nombre": "HUTCHMED",
+"peso": 100,
+"dominios": [
+"hutch-med.com"
+]
+},
+{
+"clave": "haisco",
+"nombre": "Haisco Pharmaceutical",
+"peso": 100,
+"dominios": [
+"haisco.com"
+]
+},
+{
+"clave": "hansoh",
+"nombre": "Hansoh Pharma",
+"peso": 100,
+"dominios": [
+"hspharm.com"
+]
+},
+{
+"clave": "harbourbiomed",
+"nombre": "Harbour BioMed",
+"peso": 100,
+"dominios": [
+"harbourbiomed.com"
+]
+},
+{
+"clave": "hengrui",
+"nombre": "Hengrui",
+"peso": 100,
+"dominios": [
+"hengrui.com"
+]
+},
+{
+"clave": "hinova",
+"nombre": "Hinova Pharmaceuticals",
+"peso": 100,
+"dominios": [
+"hinovapharma.com"
+]
+},
+{
+"clave": "huahuihealth",
+"nombre": "Huahui Health",
+"peso": 100,
+"dominios": [
+"huahuihealth.com"
+]
+},
+{
+"clave": "itmisotopetechnologiesmu",
+"nombre": "ITM Isotope Technologies Munich",
+"peso": 100,
+"dominios": [
+"itm-radiopharma.com"
+]
+},
+{
+"clave": "iambic",
+"nombre": "Iambic Therapeutics",
+"peso": 100,
+"dominios": [
+"iambic.ai"
+]
+},
+{
+"clave": "inceptive",
+"nombre": "Inceptive",
+"peso": 100,
+"dominios": [
+"inceptive.life"
+]
+},
+{
+"clave": "innocare",
+"nombre": "InnoCare Pharma",
+"peso": 100,
+"dominios": [
+"innocarepharma.com"
+]
+},
+{
+"clave": "insilicomedicine",
+"nombre": "Insilico Medicine",
+"peso": 100,
+"dominios": [
+"insilico.com"
+]
+},
+{
+"clave": "intra",
+"nombre": "IntraBio",
+"peso": 100,
+"dominios": [
+"intrabio.com"
+]
+},
+{
+"clave": "kali",
+"nombre": "Kali Therapeutics",
+"peso": 100,
+"dominios": [
+"kalitx.com"
+]
+},
+{
+"clave": "kallyope",
+"nombre": "Kallyope",
+"peso": 100,
+"dominios": [
+"kallyope.com"
+]
+},
+{
+"clave": "kartos",
+"nombre": "Kartos Therapeutics",
+"peso": 100,
+"dominios": [
+"kartosthera.com"
+]
+},
+{
+"clave": "kashiv",
+"nombre": "Kashiv Biosciences",
+"peso": 100,
+"dominios": [
+"kashivbiosciences.com"
+]
+},
+{
+"clave": "kelonia",
+"nombre": "Kelonia Therapeutics",
+"peso": 100,
+"dominios": [
+"kelonia.com"
+]
+},
+{
+"clave": "limmatech",
+"nombre": "LimmaTech Biologics",
+"peso": 100,
+"dominios": [
+"limmatech.com"
+]
+},
+{
+"clave": "loqus23",
+"nombre": "LoQus23 Therapeutics",
+"peso": 100,
+"dominios": [
+"loqus23.com"
+]
+},
+{
+"clave": "metistech",
+"nombre": "METiS TechBio",
+"peso": 100,
+"dominios": [
+"metistx.com"
+]
+},
+{
+"clave": "medicus",
+"nombre": "Medicus Pharma",
+"peso": 100,
+"dominios": [
+"medicuspharma.com"
+]
+},
+{
+"clave": "memo",
+"nombre": "Memo Therapeutics",
+"peso": 100,
+"dominios": [
+"memo-therapeutics.com"
+]
+},
+{
+"clave": "merida",
+"nombre": "Merida Biosciences",
+"peso": 100,
+"dominios": [
+"meridabio.com"
+]
+},
+{
+"clave": "modellaai",
+"nombre": "Modella AI",
+"peso": 100,
+"dominios": [
+"modella.ai"
+]
+},
+{
+"clave": "myricx",
+"nombre": "Myricx Bio",
+"peso": 100,
+"dominios": [
+"myricxbio.com"
+]
+},
+{
+"clave": "nanexa",
+"nombre": "Nanexa",
+"peso": 100,
+"dominios": [
+"nanexa.com"
+]
+},
+{
+"clave": "neurona",
+"nombre": "Neurona Therapeutics",
+"peso": 100,
+"dominios": [
+"neuronatherapeutics.com"
+]
+},
+{
+"clave": "neurotech",
+"nombre": "Neurotech Pharmaceuticals",
+"peso": 100,
+"dominios": [
+"neurotechusa.com"
+]
+},
+{
+"clave": "nimbus",
+"nombre": "Nimbus Therapeutics",
+"peso": 100,
+"dominios": [
+"nimbustx.com"
+]
+},
+{
+"clave": "nurix",
+"nombre": "Nurix Therapeutics",
+"peso": 100,
+"dominios": [
+"nurixtx.com"
+]
+},
+{
+"clave": "nuvectis",
+"nombre": "Nuvectis Pharma",
+"peso": 100,
+"dominios": [
+"nuvectis.com"
+]
+},
+{
+"clave": "obi",
+"nombre": "OBI Pharma",
+"peso": 100,
+"dominios": [
+"obipharma.com"
+]
+},
+{
+"clave": "omniose",
+"nombre": "Omniose",
+"peso": 100,
+"dominios": [
+"omniose.com"
+]
+},
+{
+"clave": "orbis",
+"nombre": "Orbis Medicines",
+"peso": 100,
+"dominios": [
+"orbismedicines.com"
+]
+},
+{
+"clave": "orna",
+"nombre": "Orna Therapeutics",
+"peso": 100,
+"dominios": [
+"ornatx.com"
+]
+},
+{
+"clave": "ouro",
+"nombre": "Ouro Medicines",
+"peso": 100,
+"dominios": [
+"ouromedicines.com"
+]
+},
+{
+"clave": "parabilis",
+"nombre": "Parabilis Medicines",
+"peso": 100,
+"dominios": [
+"parabilismed.com"
+]
+},
+{
+"clave": "pathosai",
+"nombre": "Pathos AI",
+"peso": 100,
+"dominios": [
+"pathos.com"
+]
+},
+{
+"clave": "pepstar",
+"nombre": "PepStar Therapeutics",
+"peso": 100,
+"dominios": [
+"pepstartx.com"
+]
+},
+{
+"clave": "perfuse",
+"nombre": "Perfuse Therapeutics",
+"peso": 100,
+"dominios": [
+"perfusetherapeutics.com"
+]
+},
+{
+"clave": "profluent",
+"nombre": "Profluent",
+"peso": 100,
+"dominios": [
+"profluent.bio"
+]
+},
+{
+"clave": "quantumcell",
+"nombre": "QuantumCell",
+"peso": 100,
+"dominios": [
+"quantumcell.com"
+]
+},
+{
+"clave": "rapt",
+"nombre": "RAPT Therapeutics",
+"peso": 100,
+"dominios": [
+"rapt.com"
+]
+},
+{
+"clave": "raythera",
+"nombre": "RayThera",
+"peso": 100,
+"dominios": [
+"raythera.com"
+]
+},
+{
+"clave": "remegen",
+"nombre": "RemeGen",
+"peso": 100,
+"dominios": [
+"remegen.com"
+]
+},
+{
+"clave": "repertoireimmune",
+"nombre": "Repertoire Immune Medicines",
+"peso": 100,
+"dominios": [
+"repertoire.com"
+]
+},
+{
+"clave": "ribolifescience",
+"nombre": "Ribo Life Science",
+"peso": 100,
+"dominios": [
+"ribolia.com"
+]
+},
+{
+"clave": "rona",
+"nombre": "Rona Therapeutics",
+"peso": 100,
+"dominios": [
+"ronatherapeutics.com"
+]
+},
+{
+"clave": "sailbio",
+"nombre": "Sail Biomedicines",
+"peso": 100,
+"dominios": [
+"sailbiomedicines.com"
+]
+},
+{
+"clave": "sanegene",
+"nombre": "SanegeneBio",
+"peso": 100,
+"dominios": [
+"sanegenebio.com"
+]
+},
+{
+"clave": "scibrunch",
+"nombre": "SciBrunch Therapeutics",
+"peso": 100,
+"dominios": [
+"scibrunch.com"
+]
+},
+{
+"clave": "scineuro",
+"nombre": "SciNeuro",
+"peso": 100,
+"dominios": [
+"scineuropharma.com"
+]
+},
+{
+"clave": "seamless",
+"nombre": "Seamless Therapeutics",
+"peso": 100,
+"dominios": [
+"seamlesstx.com"
+]
+},
+{
+"clave": "seawolf",
+"nombre": "Seawolf Therapeutics",
+"peso": 100,
+"dominios": [
+"seawolftx.com"
+]
+},
+{
+"clave": "sentivera",
+"nombre": "Sentivera",
+"peso": 100,
+"dominios": [
+"sentivera.com"
+]
+},
+{
+"clave": "silence",
+"nombre": "Silence Therapeutics",
+"peso": 100,
+"dominios": [
+"silence-therapeutics.com"
+]
+},
+{
+"clave": "simcere",
+"nombre": "Simcere",
+"peso": 100,
+"dominios": [
+"simcere.com"
+]
+},
+{
+"clave": "sinobiopharm",
+"nombre": "Sino Biopharm",
+"peso": 100,
+"dominios": [
+"sinobiopharm.com"
+]
+},
+{
+"clave": "siran",
+"nombre": "SiranBio",
+"peso": 100,
+"dominios": [
+"siranbio.com"
+]
+},
+{
+"clave": "soleno",
+"nombre": "Soleno Therapeutics",
+"peso": 100,
+"dominios": [
+"soleno.life"
+]
+},
+{
+"clave": "solsticeoncology",
+"nombre": "Solstice Oncology",
+"peso": 100,
+"dominios": [
+"solsticeoncology.com"
+]
+},
+{
+"clave": "spero",
+"nombre": "Spero Therapeutics",
+"peso": 100,
+"dominios": [
+"sperotherapeutics.com"
+]
+},
+{
+"clave": "starna",
+"nombre": "Starna Therapeutics",
+"peso": 100,
+"dominios": [
+"starnatx.com"
+]
+},
+{
+"clave": "stipple",
+"nombre": "Stipple Bio",
+"peso": 100,
+"dominios": [
+"stipplebio.com"
+]
+},
+{
+"clave": "synnovation",
+"nombre": "Synnovation Therapeutics",
+"peso": 100,
+"dominios": [
+"synnovationtx.com"
+]
+},
+{
+"clave": "terns",
+"nombre": "Terns Pharmaceuticals",
+"peso": 100,
+"dominios": [
+"ternspharma.com"
+]
+},
+{
+"clave": "theravancebio",
+"nombre": "Theravance Biopharma",
+"peso": 100,
+"dominios": [
+"theravance.com"
+]
+},
+{
+"clave": "transcend",
+"nombre": "Transcend Therapeutics",
+"peso": 100,
+"dominios": [
+"transcendtherapeutics.com"
+]
+},
+{
+"clave": "tubulis",
+"nombre": "Tubulis",
+"peso": 100,
+"dominios": [
+"tubulis.com"
+]
+},
+{
+"clave": "unnaturalproducts",
+"nombre": "Unnatural Products",
+"peso": 100,
+"dominios": [
+"unnaturalproducts.com"
+]
+},
+{
+"clave": "vaccinecompany",
+"nombre": "Vaccine Company",
+"peso": 100,
+"dominios": [
+"vaccine.co"
+]
+},
+{
+"clave": "vega",
+"nombre": "Vega Therapeutics",
+"peso": 100,
+"dominios": [
+"vegatx.com"
+]
+},
+{
+"clave": "ventyx",
+"nombre": "Ventyx Biosciences",
+"peso": 100,
+"dominios": [
+"ventyxbio.com"
+]
+},
+{
+"clave": "virbiotechnology",
+"nombre": "Vir Biotechnology",
+"peso": 100,
+"dominios": [
+"vir.bio"
+]
+},
+{
+"clave": "vivtex",
+"nombre": "Vivtex",
+"peso": 100,
+"dominios": [
+"vivtex.com"
+]
+},
+{
+"clave": "zelgen",
+"nombre": "Zelgen",
+"peso": 100,
+"dominios": [
+"zelgen.com"
+]
+},
+{
+"clave": "zymeworks",
+"nombre": "Zymeworks",
+"peso": 100,
+"dominios": [
+"zymeworks.com"
+]
+},
+{
+"clave": "irenixmedical",
+"nombre": "iRenix Medical",
+"peso": 100,
+"dominios": [
+"irenixmedical.com"
+]
+},
+{
+"clave": "insitro",
+"nombre": "insitro",
+"peso": 100,
+"dominios": [
+"insitro.com"
+]
+},
+{
+"clave": "mabxience",
+"nombre": "mAbxience",
+"peso": 100,
+"dominios": [
+"mabxience.com"
+]
+},
+{
+"clave": "disco",
+"nombre": "DISCO Pharmaceuticals",
+"peso": 100,
+"dominios": [
+"discopharma.de"
+],
+"rechazar": [
+"DISCO_LOGO_OFICIAL"
+]
+},
+{
+"clave": "rani",
+"nombre": "Rani Therapeutics",
+"peso": 100,
+"dominios": [
+"ranitherapeutics.com"
+],
+"rechazar": [
+"Rani_logo-ar"
+]
+},
+{
+"clave": "star",
+"nombre": "Star Therapeutics",
+"peso": 100,
+"dominios": [
+"startherapeutics.com"
+]
+},
+{
+"clave": "stemline",
+"nombre": "Stemline Therapeutics",
+"peso": 100,
+"dominios": [
+"stemline.com"
+]
+},
+{
+"clave": "gbl",
+"nombre": "GBL",
+"peso": 100,
+"dominios": [
+"gbl.com"
+]
 }
 ]
 }

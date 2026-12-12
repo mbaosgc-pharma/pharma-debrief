@@ -926,15 +926,6 @@
   "r": 2.2,
   "dark": "cytokinetics-d.png"
  },
- "rani": {
-  "tipo": "compania",
-  "nombre": "Rani Therapeutics",
-  "archivo": "Rani logo-ar.png",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Rani_logo-ar.png",
-  "file": "rani.png",
-  "r": 1.04,
-  "dark": "rani-d.png"
- },
  "nxera": {
   "tipo": "compania",
   "nombre": "Nxera Pharma",
@@ -1175,15 +1166,6 @@
   "file": "apnimed.png",
   "r": 1.75,
   "dark": "apnimed-d.png"
- },
- "disco": {
-  "tipo": "compania",
-  "nombre": "DISCO Pharmaceuticals",
-  "archivo": "DISCO LOGO OFICIAL.svg",
-  "fuente": "https://commons.wikimedia.org/wiki/File:DISCO_LOGO_OFICIAL.svg",
-  "file": "disco.png",
-  "r": 3.45,
-  "dark": "disco-d.png"
  },
  "dyne": {
   "tipo": "compania",
