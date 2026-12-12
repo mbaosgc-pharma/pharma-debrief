@@ -3799,7 +3799,8 @@
 ],
 "rechazar": [
 "bg-1.png",
-"bg-1"
+"bg-1",
+"bg-2.png"
 ],
 "solo_web": true
 },
@@ -4457,7 +4458,8 @@
 ],
 "rechazar": [
 "20231031102610I0Ccgx.jpg",
-"20231031102610"
+"20231031102610",
+"20240604234458krJiRH.jpg"
 ],
 "solo_web": true
 },
@@ -4668,7 +4670,8 @@
 "rechazar": [
 "zymeworks-logo.svg",
 "www.zymeworks.com",
-"zymeworks"
+"zymeworks",
+"#svg-en-linea"
 ],
 "solo_web": true
 },
@@ -4833,7 +4836,8 @@
 ],
 "rechazar": [
 "File:Star_wars_logo_alternate.svg",
-"commons.wikimedia.org"
+"commons.wikimedia.org",
+"STAR_LOGO3.1-01.png"
 ],
 "solo_web": true
 },

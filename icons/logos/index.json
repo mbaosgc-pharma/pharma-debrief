@@ -4994,15 +4994,6 @@
   "r": 2.83,
   "dark": "audax-d.png"
  },
- "calytrix": {
-  "tipo": "compania",
-  "nombre": "Calytrix Bio",
-  "file": "calytrix.png",
-  "fuente": "https://www.calytrixbio.com/wp-content/uploads/2026/05/bg-2.png",
-  "via": "img",
-  "r": 0.59,
-  "dark": "calytrix-d.png"
- },
  "forte": {
   "tipo": "compania",
   "nombre": "Forte Biosciences",
@@ -5066,15 +5057,6 @@
   "r": 4.72,
   "dark": "profluent-d.png"
  },
- "remegen": {
-  "tipo": "compania",
-  "nombre": "RemeGen",
-  "file": "remegen.png",
-  "fuente": "https://www.remegen.cn/uploadfile/2024/06/04/20240604234458krJiRH.jpg",
-  "via": "img",
-  "r": 1.9,
-  "dark": "remegen-d.png"
- },
  "repertoireimmune": {
   "tipo": "compania",
   "nombre": "Repertoire Immune Medicines",
@@ -5092,15 +5074,6 @@
   "via": "img",
   "r": 4.1,
   "dark": "rona-d.png"
- },
- "theravancebio": {
-  "tipo": "compania",
-  "nombre": "Theravance Biopharma",
-  "file": "theravancebio.png",
-  "fuente": "https://www.zymeworks.com/#svg-en-linea",
-  "via": "svg",
-  "r": 2.8,
-  "dark": "theravancebio-d.png"
  },
  "transcend": {
   "tipo": "compania",
@@ -5128,14 +5101,5 @@
   "via": "img",
   "r": 2.0,
   "dark": "rani-d.png"
- },
- "star": {
-  "tipo": "compania",
-  "nombre": "Star Therapeutics",
-  "file": "star.png",
-  "fuente": "https://startherapeutics.com/wp-content/uploads/2020/05/STAR_LOGO3.1-01.png",
-  "via": "jsonld",
-  "r": 3.6,
-  "dark": "star-d.png"
  }
 }
