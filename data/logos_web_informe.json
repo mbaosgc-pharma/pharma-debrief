@@ -1,11 +1,281 @@
 {
 "nuevos": [
-"chaidiscovery"
+"curium",
+"tarsus",
+"antares",
+"35",
+"abogen",
+"actio",
+"airnexis",
+"ajax",
+"alector",
+"alentis",
+"alkeus",
+"alzecure",
+"antengene",
+"apogee",
+"archimed",
+"asahikasei",
+"ataibeckley",
+"atavistik",
+"audax",
+"avere",
+"biolojicdesign",
+"c4",
+"cspc",
+"cvccapitalpartners",
+"calytrix",
+"candid",
+"centessa",
+"corium",
+"darkblue",
+"duality",
+"earendillabs",
+"edgewise",
+"envisagenics",
+"everest",
+"evommune",
+"excellergy",
+"forte",
+"frontierbiotechnologies",
+"gameto",
+"generatebio",
+"genesismolecularai",
+"genhouse",
+"georgiamune",
+"hansoh",
+"hengrui",
+"huahuihealth",
+"itmisotopetechnologiesmu",
+"iambic",
+"inceptive",
+"innocare",
+"insilicomedicine",
+"kali",
+"kallyope",
+"kartos",
+"kashiv",
+"limmatech",
+"loqus23",
+"metistech",
+"medicus",
+"memo",
+"merida",
+"myricx",
+"nanexa",
+"neurona",
+"neurotech",
+"nimbus",
+"nurix",
+"nuvectis",
+"obi",
+"omniose",
+"orbis",
+"orna",
+"ouro",
+"parabilis",
+"pathosai",
+"profluent",
+"rapt",
+"remegen",
+"repertoireimmune",
+"rona",
+"sanegene",
+"scibrunch",
+"scineuro",
+"seamless",
+"seawolf",
+"silence",
+"simcere",
+"sinobiopharm",
+"soleno",
+"solsticeoncology",
+"spero",
+"starna",
+"synnovation",
+"terns",
+"theravancebio",
+"transcend",
+"tubulis",
+"unnaturalproducts",
+"vaccinecompany",
+"vega",
+"virbiotechnology",
+"vivtex",
+"zelgen",
+"zymeworks",
+"insitro",
+"mabxience",
+"disco",
+"rani",
+"star",
+"stemline",
+"gbl"
 ],
 "sin_logo": [
 {
 "clave": "arcellx",
 "nombre": "Arcellx",
+"error": "sin logo"
+},
+{
+"clave": "chaidiscovery",
+"nombre": "Chai Discovery",
+"error": "sin logo"
+},
+{
+"clave": "esperion",
+"nombre": "Esperion Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "kalvista",
+"nombre": "KalVista Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "dizal",
+"nombre": "Dizal Pharmaceutical",
+"error": "sin logo"
+},
+{
+"clave": "4e",
+"nombre": "4E Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "abbisko",
+"nombre": "Abbisko Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "alphamaboncology",
+"nombre": "Alphamab Oncology",
+"error": "sin logo"
+},
+{
+"clave": "alteogen",
+"nombre": "Alteogen",
+"error": "sin logo"
+},
+{
+"clave": "ascidian",
+"nombre": "Ascidian Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "chimagen",
+"nombre": "Chimagen Biosciences",
+"error": "sin logo"
+},
+{
+"clave": "curevo",
+"nombre": "Curevo",
+"error": "sin logo"
+},
+{
+"clave": "dualitas",
+"nombre": "Dualitas Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "emalex",
+"nombre": "Emalex Biosciences",
+"error": "sin logo"
+},
+{
+"clave": "firefly",
+"nombre": "Firefly Bio",
+"error": "sin logo"
+},
+{
+"clave": "hutchmed",
+"nombre": "HUTCHMED",
+"error": "sin logo"
+},
+{
+"clave": "haisco",
+"nombre": "Haisco Pharmaceutical",
+"error": "sin logo"
+},
+{
+"clave": "harbourbiomed",
+"nombre": "Harbour BioMed",
+"error": "sin logo"
+},
+{
+"clave": "hinova",
+"nombre": "Hinova Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "intra",
+"nombre": "IntraBio",
+"error": "sin logo"
+},
+{
+"clave": "kelonia",
+"nombre": "Kelonia Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "modellaai",
+"nombre": "Modella AI",
+"error": "sin logo"
+},
+{
+"clave": "pepstar",
+"nombre": "PepStar Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "perfuse",
+"nombre": "Perfuse Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "quantumcell",
+"nombre": "QuantumCell",
+"error": "sin logo"
+},
+{
+"clave": "raythera",
+"nombre": "RayThera",
+"error": "sin logo"
+},
+{
+"clave": "ribolifescience",
+"nombre": "Ribo Life Science",
+"error": "sin logo"
+},
+{
+"clave": "sailbio",
+"nombre": "Sail Biomedicines",
+"error": "sin logo"
+},
+{
+"clave": "sentivera",
+"nombre": "Sentivera",
+"error": "sin logo"
+},
+{
+"clave": "siran",
+"nombre": "SiranBio",
+"error": "sin logo"
+},
+{
+"clave": "stipple",
+"nombre": "Stipple Bio",
+"error": "sin logo"
+},
+{
+"clave": "ventyx",
+"nombre": "Ventyx Biosciences",
+"error": "sin logo"
+},
+{
+"clave": "irenixmedical",
+"nombre": "iRenix Medical",
 "error": "sin logo"
 }
 ]
