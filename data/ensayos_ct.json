@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T07:56+00:00",
+ "actualizado": "2026-12-12T07:43+00:00",
  "fuente": "ClinicalTrials.gov",
  "enfermedades": [
   {
@@ -205,20 +205,21 @@
      ]
     },
     {
-     "nct": "NCT04072952",
-     "titulo": "A Phase 1/2 Trial of ARV-471 Alone and in Combination With Palbociclib (IBRANCE®) in Participants With ER+/HER2- Locally Advanced or Metastatic Breast Cancer",
-     "fase": "Fase 1 / Fase 2",
-     "estado": "Completado",
-     "patrocinador": "Arvinas Estrogen Receptor, Inc.",
-     "n": 219,
+     "nct": "NCT05132582",
+     "titulo": "A Study of Tucatinib or Placebo With Trastuzumab and Pertuzumab for Metastatic HER2+ Breast Cancer",
+     "fase": "Fase 3",
+     "estado": "Activo, sin reclutar",
+     "patrocinador": "Seagen, a wholly owned subsidiary of Pfizer",
+     "n": 654,
      "resultados": "2026-09-29",
-     "fin": "2024-09-13",
+     "fin": "2025-09-05",
      "intervenciones": [
-      "Vepdegestrant",
-      "Palbociclib"
+      "Tucatinib",
+      "Trastuzumab",
+      "Pertuzumab"
      ],
      "condiciones": [
-      "Breast Cancer"
+      "HER2 Positive Breast Cancer"
      ]
     }
    ]
@@ -228,6 +229,24 @@
    "nombre": "Cáncer de pulmón",
    "q": "lung cancer",
    "estudios": [
+    {
+     "nct": "NCT05450692",
+     "titulo": "A Phase III Study of Ceralasertib Plus Durvalumab Versus Docetaxel in Patients With Non Small Cell Lung Cancer (NSCLC) Whose Disease Progressed On or After Prior Anti PD (L)1 Therapy And Platinum Based Chemotherapy",
+     "fase": "Fase 3",
+     "estado": "Activo, sin reclutar",
+     "patrocinador": "AstraZeneca",
+     "n": 594,
+     "resultados": "2026-12-11",
+     "fin": "2025-10-06",
+     "intervenciones": [
+      "Ceralasertib",
+      "Durvalumab",
+      "Docetaxel"
+     ],
+     "condiciones": [
+      "Advanced or Metastatic Non-Small Cell Lung Cancer"
+     ]
+    },
     {
      "nct": "NCT04074967",
      "titulo": "Study of ARRY-614 Plus Either Nivolumab or Nivolumab+Ipilimumab",
@@ -374,24 +393,6 @@
      ]
     },
     {
-     "nct": "NCT04165083",
-     "titulo": "KEYMAKER-U01 Substudy 2: Efficacy and Safety Study of Pembrolizumab (MK-3475) When Used With Investigational Agents in Treatment-naïve Participants With Anti-programmed Cell Death Receptor Ligand 1 (PD-L1) Positive Advanced Non-small Cell Lung Cancer (NSCLC) (MK-3475-01B/KEYMAKER-U01B)",
-     "fase": "Fase 2",
-     "estado": "Completado",
-     "patrocinador": "Merck Sharp & Dohme LLC",
-     "n": 100,
-     "resultados": "2026-10-29",
-     "fin": "2025-10-31",
-     "intervenciones": [
-      "Pembrolizumab",
-      "MK-4830",
-      "MK-0482"
-     ],
-     "condiciones": [
-      "Carcinoma, Non-Small-Cell Lung"
-     ]
-    },
-    {
      "nct": "NCT06171789",
      "titulo": "PRO1107 in Patients With Advanced Solid Tumors",
      "fase": "Fase 1 / Fase 2",
@@ -410,6 +411,24 @@
      ]
     },
     {
+     "nct": "NCT04165083",
+     "titulo": "KEYMAKER-U01 Substudy 2: Efficacy and Safety Study of Pembrolizumab (MK-3475) When Used With Investigational Agents in Treatment-naïve Participants With Anti-programmed Cell Death Receptor Ligand 1 (PD-L1) Positive Advanced Non-small Cell Lung Cancer (NSCLC) (MK-3475-01B/KEYMAKER-U01B)",
+     "fase": "Fase 2",
+     "estado": "Completado",
+     "patrocinador": "Merck Sharp & Dohme LLC",
+     "n": 100,
+     "resultados": "2026-10-29",
+     "fin": "2025-10-31",
+     "intervenciones": [
+      "Pembrolizumab",
+      "MK-4830",
+      "MK-0482"
+     ],
+     "condiciones": [
+      "Carcinoma, Non-Small-Cell Lung"
+     ]
+    },
+    {
      "nct": "NCT03371979",
      "titulo": "Pegzilarginase and Pembrolizumab for Extensive Disease Small Cell Lung Cancer",
      "fase": "Fase 1 / Fase 2",
@@ -425,24 +444,6 @@
      "condiciones": [
       "Small-cell Lung Cancer"
      ]
-    },
-    {
-     "nct": "NCT05305365",
-     "titulo": "Study Assessing QBS72S For Treating Brain Metastases",
-     "fase": "Fase 2",
-     "estado": "Activo, sin reclutar",
-     "patrocinador": "Melanie Hayden Gephart",
-     "n": 21,
-     "resultados": "2026-10-20",
-     "fin": "2025-06-20",
-     "intervenciones": [
-      "QBS72S"
-     ],
-     "condiciones": [
-      "Brain Metastases",
-      "Breast Cancer",
-      "Lung Cancer"
-     ]
     }
    ]
   },
@@ -451,6 +452,22 @@
    "nombre": "Cáncer de próstata",
    "q": "prostate cancer",
    "estudios": [
+    {
+     "nct": "NCT04984343",
+     "titulo": "Randomized Trial of Five or Two MRI-Guided Adaptive Radiotherapy Treatments for Prostate Cancer",
+     "fase": "Fase 2",
+     "estado": "Terminado",
+     "patrocinador": "Weill Medical College of Cornell University",
+     "n": 36,
+     "resultados": "2026-12-11",
+     "fin": "2025-12-31",
+     "intervenciones": [
+      "Radiation Therapy"
+     ],
+     "condiciones": [
+      "Prostate Cancer"
+     ]
+    },
     {
      "nct": "NCT05005728",
      "titulo": "XmAb20717 (Vudalimab) Alone or in Combination With Chemotherapy or Targeted Therapy in Participants With Metastatic Castration-Resistant Prostate Cancer",
@@ -562,6 +579,22 @@
      ]
     },
     {
+     "nct": "NCT01913106",
+     "titulo": "HSV-tk + Valacyclovir Therapy in Combination With Brachytherapy for Recurrent Prostate Cancer",
+     "fase": "Fase 1 / Fase 2",
+     "estado": "Completado",
+     "patrocinador": "The Methodist Hospital Research Institute",
+     "n": 4,
+     "resultados": "2026-11-04",
+     "fin": "2016-12",
+     "intervenciones": [
+      "HSV-tk with Valacyclovir & Brachytherapy"
+     ],
+     "condiciones": [
+      "Prostatic Neoplasms"
+     ]
+    },
+    {
      "nct": "NCT04720157",
      "titulo": "An International Prospective Open-label, Randomized, Phase III Study Comparing 177Lu-PSMA-617 in Combination With Standard of Care (SoC), Versus SoC Alone, in Adult Male Patients With Metastatic Hormone Sensitive Prostate Cancer (mHSPC)",
      "fase": "Fase 3",
@@ -574,22 +607,6 @@
       "177Lu-PSMA-617",
       "68Ga-PSMA-11",
       "ARDT"
-     ],
-     "condiciones": [
-      "Prostatic Neoplasms"
-     ]
-    },
-    {
-     "nct": "NCT01913106",
-     "titulo": "HSV-tk + Valacyclovir Therapy in Combination With Brachytherapy for Recurrent Prostate Cancer",
-     "fase": "Fase 1 / Fase 2",
-     "estado": "Completado",
-     "patrocinador": "The Methodist Hospital Research Institute",
-     "n": 4,
-     "resultados": "2026-11-04",
-     "fin": "2016-12",
-     "intervenciones": [
-      "HSV-tk with Valacyclovir & Brachytherapy"
      ],
      "condiciones": [
       "Prostatic Neoplasms"
@@ -652,23 +669,6 @@
       "Prostate Adenocarcinoma",
       "Stage IV Prostate Cancer AJCC v8"
      ]
-    },
-    {
-     "nct": "NCT04422132",
-     "titulo": "Randomized Phase II Trial of Salvage Radiotherapy for Prostate Cancer In 4 Weeks v. 2 Weeks",
-     "fase": "Fase 2",
-     "estado": "Activo, sin reclutar",
-     "patrocinador": "Weill Medical College of Cornell University",
-     "n": 137,
-     "resultados": "2026-10-14",
-     "fin": "2025-12-31",
-     "intervenciones": [
-      "5 days Radiation Therapy (32.5 Gy in 5 fractions)",
-      "20 days Radiation therapy (55 Gy in 20 fractions)"
-     ],
-     "condiciones": [
-      "Prostate Cancer"
-     ]
     }
    ]
   },
@@ -713,24 +713,6 @@
      ]
     },
     {
-     "nct": "NCT02542657",
-     "titulo": "Ixazomib With Pomalidomide, Clarithromycin and Dexamethasone in Treating Patients With Multiple Myeloma",
-     "fase": "Fase 1 / Fase 2",
-     "estado": "Completado",
-     "patrocinador": "Joseph Tuscano",
-     "n": 32,
-     "resultados": "2026-11-02",
-     "fin": "2022-12-07",
-     "intervenciones": [
-      "Clarithromycin",
-      "Dexamethasone",
-      "Ixazomib Citrate"
-     ],
-     "condiciones": [
-      "Myeloma"
-     ]
-    },
-    {
      "nct": "NCT05497804",
      "titulo": "Combination Treatment Therapy Approaches for the Treatment of High-Risk Multiple Myeloma, REACH Trial",
      "fase": "Fase 2",
@@ -747,6 +729,24 @@
      "condiciones": [
       "ISS Stage III Plasma Cell Myeloma",
       "Multiple Myeloma"
+     ]
+    },
+    {
+     "nct": "NCT02542657",
+     "titulo": "Ixazomib With Pomalidomide, Clarithromycin and Dexamethasone in Treating Patients With Multiple Myeloma",
+     "fase": "Fase 1 / Fase 2",
+     "estado": "Completado",
+     "patrocinador": "Joseph Tuscano",
+     "n": 32,
+     "resultados": "2026-11-02",
+     "fin": "2022-12-07",
+     "intervenciones": [
+      "Clarithromycin",
+      "Dexamethasone",
+      "Ixazomib Citrate"
+     ],
+     "condiciones": [
+      "Myeloma"
      ]
     },
     {
@@ -924,22 +924,6 @@
      ]
     },
     {
-     "nct": "NCT04601831",
-     "titulo": "'Re-Priming' RT After Incomplete Response to CAR-T in R/R NHL",
-     "fase": "Fase 1 / Fase 2",
-     "estado": "Completado",
-     "patrocinador": "University of Texas Southwestern Medical Center",
-     "n": 14,
-     "resultados": "2026-12-08",
-     "fin": "2024-08-06",
-     "intervenciones": [
-      "Focal radiation therapy (RT)"
-     ],
-     "condiciones": [
-      "Non-Hodgkin Lymphoma"
-     ]
-    },
-    {
      "nct": "NCT03179930",
      "titulo": "Combination Therapy With Entinostat and Pembrolizumab in Relapsed and Refractory Lymphomas",
      "fase": "Fase 2",
@@ -959,21 +943,19 @@
      ]
     },
     {
-     "nct": "NCT03677154",
-     "titulo": "Trial of Mosunetuzumab (BTCT4465A) as Consolidation Therapy in Participants With Diffuse Large B-Cell Lymphoma Following First-Line Immunochemotherapy and as Monotherapy or in Combination With Polatuzumab Vedotin in Elderly/Unfit Participants With Previously Untreated Diffuse Large B-Cell Lymphoma",
+     "nct": "NCT04601831",
+     "titulo": "'Re-Priming' RT After Incomplete Response to CAR-T in R/R NHL",
      "fase": "Fase 1 / Fase 2",
      "estado": "Completado",
-     "patrocinador": "Hoffmann-La Roche",
-     "n": 188,
-     "resultados": "2026-11-30",
-     "fin": "2025-08-07",
+     "patrocinador": "University of Texas Southwestern Medical Center",
+     "n": 14,
+     "resultados": "2026-12-08",
+     "fin": "2024-08-06",
      "intervenciones": [
-      "Mosunetuzumab Intravenous (IV)",
-      "Mosunetuzumab Subcutaneous (SC)",
-      "Polatuzumab Vedotin"
+      "Focal radiation therapy (RT)"
      ],
      "condiciones": [
-      "Diffuse Large B-cell Lymphoma"
+      "Non-Hodgkin Lymphoma"
      ]
     },
     {
@@ -996,6 +978,24 @@
      ]
     },
     {
+     "nct": "NCT03677154",
+     "titulo": "Trial of Mosunetuzumab (BTCT4465A) as Consolidation Therapy in Participants With Diffuse Large B-Cell Lymphoma Following First-Line Immunochemotherapy and as Monotherapy or in Combination With Polatuzumab Vedotin in Elderly/Unfit Participants With Previously Untreated Diffuse Large B-Cell Lymphoma",
+     "fase": "Fase 1 / Fase 2",
+     "estado": "Completado",
+     "patrocinador": "Hoffmann-La Roche",
+     "n": 188,
+     "resultados": "2026-11-30",
+     "fin": "2025-08-07",
+     "intervenciones": [
+      "Mosunetuzumab Intravenous (IV)",
+      "Mosunetuzumab Subcutaneous (SC)",
+      "Polatuzumab Vedotin"
+     ],
+     "condiciones": [
+      "Diffuse Large B-cell Lymphoma"
+     ]
+    },
+    {
      "nct": "NCT05721222",
      "titulo": "Trial of PRO1160 (GEN1160) in Relapsed or Refractory Non-Hodgkin Lymphoma (NHL) (PRO1160-001)",
      "fase": "Fase 1 / Fase 2",
@@ -1011,25 +1011,6 @@
       "Renal Cell Carcinoma",
       "Nasopharyngeal Carcinoma",
       "Non Hodgkin Lymphoma"
-     ]
-    },
-    {
-     "nct": "NCT06484920",
-     "titulo": "A Phase II Study of the Combination of Pembrolizumab and ATRA Combination Treatment of Relapsed HL and B-NHL",
-     "fase": "Fase 2",
-     "estado": "Terminado",
-     "patrocinador": "Rita Assi",
-     "n": 1,
-     "resultados": "2026-11-17",
-     "fin": "2025-06-03",
-     "intervenciones": [
-      "ATRA",
-      "Pembrolizumab"
-     ],
-     "condiciones": [
-      "Relapsed Hodgkin Lymphoma",
-      "Refractory Hodgkin Lymphoma",
-      "Relapsed Non-Hodgkin Lymphoma"
      ]
     },
     {
@@ -1050,6 +1031,25 @@
       "CD19 Positive",
       "Philadelphia Chromosome Positive",
       "Recurrent Acute Lymphoblastic Leukemia"
+     ]
+    },
+    {
+     "nct": "NCT06484920",
+     "titulo": "A Phase II Study of the Combination of Pembrolizumab and ATRA Combination Treatment of Relapsed HL and B-NHL",
+     "fase": "Fase 2",
+     "estado": "Terminado",
+     "patrocinador": "Rita Assi",
+     "n": 1,
+     "resultados": "2026-11-17",
+     "fin": "2025-06-03",
+     "intervenciones": [
+      "ATRA",
+      "Pembrolizumab"
+     ],
+     "condiciones": [
+      "Relapsed Hodgkin Lymphoma",
+      "Refractory Hodgkin Lymphoma",
+      "Relapsed Non-Hodgkin Lymphoma"
      ]
     },
     {
@@ -1105,23 +1105,19 @@
      ]
     },
     {
-     "nct": "NCT03712202",
-     "titulo": "Brentuximab Vedotin and Nivolumab in Treating Patients With Early Stage Classic Hodgkin Lymphoma",
-     "fase": "Fase 2",
-     "estado": "Activo, sin reclutar",
-     "patrocinador": "City of Hope Medical Center",
-     "n": 159,
+     "nct": "NCT04817761",
+     "titulo": "SPARK-ALL: Calaspargase Pegol in Adults With ALL",
+     "fase": "Fase 2 / Fase 3",
+     "estado": "Terminado",
+     "patrocinador": "Institut de Recherches Internationales Servier",
+     "n": 42,
      "resultados": "2026-10-29",
-     "fin": "2024-11-30",
+     "fin": "2025-04-06",
      "intervenciones": [
-      "Bleomycin",
-      "Brentuximab Vedotin",
-      "Dacarbazine"
+      "Calaspargase pegol (S95015)"
      ],
      "condiciones": [
-      "Ann Arbor Stage I Hodgkin Lymphoma",
-      "Ann Arbor Stage I Mixed Cellularity Classic Hodgkin Lymphoma",
-      "Ann Arbor Stage I Nodular Sclerosis Classic Hodgkin Lymphoma"
+      "Acute Lymphoblastic Leukemia"
      ]
     }
    ]
@@ -1354,6 +1350,24 @@
    "q": "melanoma",
    "estudios": [
     {
+     "nct": "NCT04700072",
+     "titulo": "Substudy 02D: Safety and Efficacy of Pembrolizumab in Combination With Investigational Agents or Pembrolizumab Alone in Participants With Melanoma Brain Metastasis (MK-3475-02D/KEYMAKER-U02)",
+     "fase": "Fase 1 / Fase 2",
+     "estado": "Completado",
+     "patrocinador": "Merck Sharp & Dohme LLC",
+     "n": 56,
+     "resultados": "2026-12-07",
+     "fin": "2025-10-17",
+     "intervenciones": [
+      "Pembrolizumab",
+      "Pembrolizumab/Quavonlimab",
+      "Lenvatinib"
+     ],
+     "condiciones": [
+      "Melanoma"
+     ]
+    },
+    {
      "nct": "NCT04074967",
      "titulo": "Study of ARRY-614 Plus Either Nivolumab or Nivolumab+Ipilimumab",
      "fase": "Fase 1 / Fase 2",
@@ -1371,24 +1385,6 @@
       "Renal Cell Carcinoma",
       "Melanoma",
       "Solid Tumor"
-     ]
-    },
-    {
-     "nct": "NCT04700072",
-     "titulo": "Substudy 02D: Safety and Efficacy of Pembrolizumab in Combination With Investigational Agents or Pembrolizumab Alone in Participants With Melanoma Brain Metastasis (MK-3475-02D/KEYMAKER-U02)",
-     "fase": "Fase 1 / Fase 2",
-     "estado": "Completado",
-     "patrocinador": "Merck Sharp & Dohme LLC",
-     "n": 56,
-     "resultados": "2026-12-07",
-     "fin": "2025-10-17",
-     "intervenciones": [
-      "Pembrolizumab",
-      "Pembrolizumab/Quavonlimab",
-      "Lenvatinib"
-     ],
-     "condiciones": [
-      "Melanoma"
      ]
     },
     {
@@ -1485,23 +1481,6 @@
      ]
     },
     {
-     "nct": "NCT02678572",
-     "titulo": "Percutaneous Hepatic Perfusion in Patients With Hepatic-dominant Ocular Melanoma",
-     "fase": "Fase 3",
-     "estado": "Completado",
-     "patrocinador": "Delcath Systems Inc.",
-     "n": 102,
-     "resultados": "2026-09-10",
-     "fin": "2023-05-18",
-     "intervenciones": [
-      "Melphalan/HDS"
-     ],
-     "condiciones": [
-      "Ocular Melanoma",
-      "Uveal Melanoma"
-     ]
-    },
-    {
      "nct": "NCT01029873",
      "titulo": "QUILT-2.008: Study of ALT-801 With Cisplatin in Patients With Metastatic Melanoma",
      "fase": "Fase 1 / Fase 2",
@@ -1532,6 +1511,23 @@
      ],
      "condiciones": [
       "Advanced Melanoma"
+     ]
+    },
+    {
+     "nct": "NCT02678572",
+     "titulo": "Percutaneous Hepatic Perfusion in Patients With Hepatic-dominant Ocular Melanoma",
+     "fase": "Fase 3",
+     "estado": "Completado",
+     "patrocinador": "Delcath Systems Inc.",
+     "n": 102,
+     "resultados": "2026-09-10",
+     "fin": "2023-05-18",
+     "intervenciones": [
+      "Melphalan/HDS"
+     ],
+     "condiciones": [
+      "Ocular Melanoma",
+      "Uveal Melanoma"
      ]
     },
     {
@@ -1578,6 +1574,24 @@
    "nombre": "Obesidad",
    "q": "obesity",
    "estudios": [
+    {
+     "nct": "NCT06584916",
+     "titulo": "A Study of Orforglipron for the Maintenance of Body Weight Reduction in Participants Who Have Obesity or Overweight With Weight-Related Comorbidities (ATTAIN-MAINTAIN)",
+     "fase": "Fase 3",
+     "estado": "Completado",
+     "patrocinador": "Eli Lilly and Company",
+     "n": 376,
+     "resultados": "2026-12-11",
+     "fin": "2025-11-21",
+     "intervenciones": [
+      "Orforglipron",
+      "Placebo"
+     ],
+     "condiciones": [
+      "Obesity",
+      "Overweight"
+     ]
+    },
     {
      "nct": "NCT05931367",
      "titulo": "A Study of Retatrutide (LY3437943) Once Weekly in Participants Who Have Obesity or Overweight and Osteoarthritis of the Knee",
@@ -1770,23 +1784,6 @@
       "Overweight or Obesity",
       "CKD",
       "Type 2 Diabetes"
-     ]
-    },
-    {
-     "nct": "NCT04873245",
-     "titulo": "Lifestyle Counseling and Medication for Adolescent Weight Management",
-     "fase": "Fase 2",
-     "estado": "Completado",
-     "patrocinador": "University of Minnesota",
-     "n": 121,
-     "resultados": "2026-11-06",
-     "fin": "2026-06-29",
-     "intervenciones": [
-      "Intensive Behavioral Program",
-      "Semaglutide and Behavioral Program"
-     ],
-     "condiciones": [
-      "Obesity, Childhood"
      ]
     }
    ]
@@ -3369,12 +3366,12 @@
      ]
     },
     {
-     "nct": "NCT05507203",
-     "titulo": "ABTECT-1 - ABX464 Treatment Evaluation for Ulcerative Colitis Therapy -1",
+     "nct": "NCT05507216",
+     "titulo": "ABTECT-2 - ABX464 Treatment Evaluation for Ulcerative Colitis Therapy -2",
      "fase": "Fase 3",
      "estado": "Completado",
      "patrocinador": "Abivax S.A.",
-     "n": 639,
+     "n": 636,
      "resultados": "2026-09-10",
      "fin": "2025-06-24",
      "intervenciones": [
@@ -3386,12 +3383,12 @@
      ]
     },
     {
-     "nct": "NCT05507216",
-     "titulo": "ABTECT-2 - ABX464 Treatment Evaluation for Ulcerative Colitis Therapy -2",
+     "nct": "NCT05507203",
+     "titulo": "ABTECT-1 - ABX464 Treatment Evaluation for Ulcerative Colitis Therapy -1",
      "fase": "Fase 3",
      "estado": "Completado",
      "patrocinador": "Abivax S.A.",
-     "n": 636,
+     "n": 639,
      "resultados": "2026-09-10",
      "fin": "2025-06-24",
      "intervenciones": [
@@ -3523,20 +3520,21 @@
      ]
     },
     {
-     "nct": "NCT03616821",
-     "titulo": "Placebo-Controlled Study of Brazikumab in Participants With Moderately to Severely Active Ulcerative Colitis",
-     "fase": "Fase 2",
+     "nct": "NCT03759288",
+     "titulo": "An Active and Placebo-Controlled Study of Brazikumab in Participants With Moderately to Severely Active Crohn's Disease",
+     "fase": "Fase 2 / Fase 3",
      "estado": "Terminado",
      "patrocinador": "AstraZeneca",
-     "n": 242,
+     "n": 89,
      "resultados": "2026-06-23",
-     "fin": "2023-10-23",
+     "fin": "2023-10-18",
      "intervenciones": [
-      "Brazikumab",
-      "Placebo"
+      "Brazikumab low dose",
+      "Brazikumab high dose",
+      "Humira®"
      ],
      "condiciones": [
-      "Ulcerative Colitis",
+      "Crohn's Disease",
       "IBD"
      ]
     }
@@ -3977,6 +3975,23 @@
    "q": "multiple sclerosis",
    "estudios": [
     {
+     "nct": "NCT05378100",
+     "titulo": "Ketamine for Multiple Sclerosis Fatigue",
+     "fase": "Fase 2",
+     "estado": "Completado",
+     "patrocinador": "Johns Hopkins University",
+     "n": 110,
+     "resultados": "2026-12-11",
+     "fin": "2026-04-17",
+     "intervenciones": [
+      "Ketamine",
+      "Midazolam"
+     ],
+     "condiciones": [
+      "Multiple Sclerosis Fatigue"
+     ]
+    },
+    {
      "nct": "NCT06220669",
      "titulo": "A Study of LY3541860 in Adult Participants With Relapsing Multiple Sclerosis",
      "fase": "Fase 2",
@@ -4168,22 +4183,6 @@
      ],
      "condiciones": [
       "Relapsing-Remitting Multiple Sclerosis"
-     ]
-    },
-    {
-     "nct": "NCT05084638",
-     "titulo": "Study to Assess the Effect of Ofatumumab in Treatment Naïve, Very Early RRMS Patients Benchmarked Against Healthy Controls.",
-     "fase": "Fase 4",
-     "estado": "Completado",
-     "patrocinador": "Novartis Pharmaceuticals",
-     "n": 180,
-     "resultados": "2026-02-27",
-     "fin": "2025-02-04",
-     "intervenciones": [
-      "Ofatumumab"
-     ],
-     "condiciones": [
-      "Relapse Remitting Multiple Sclerosis"
      ]
     }
    ]
@@ -4937,22 +4936,6 @@
      ],
      "condiciones": [
       "Inherited Mitochondrial Disease"
-     ]
-    },
-    {
-     "nct": "NCT04686786",
-     "titulo": "An Open-label Extension Trial of CVL-865 as Adjunctive Therapy in the Treatment of Focal Onset Seizures",
-     "fase": "Fase 2",
-     "estado": "Terminado",
-     "patrocinador": "AbbVie",
-     "n": 105,
-     "resultados": "2025-12-11",
-     "fin": "2024-12-05",
-     "intervenciones": [
-      "CVL-865"
-     ],
-     "condiciones": [
-      "Seizures"
      ]
     }
    ]
