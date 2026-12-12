@@ -74,7 +74,7 @@ Reglas generales
   "catalizadores": [                                   // eventos NUEVOS que mueven cotizaciones (se acumulan en data/catalizadores.json)
     {"fecha": "2027-01-15", "fin": null, "tipo": "PDUFA", "t": "Fármaco · indicación", "compania": "…", "ticker": "…", "url": "https://…", "alerta": false}
   ],                                                   // tipo: PDUFA | CHMP | Congreso | Lectura (datos de ensayo anunciados) | Resultados (trimestrales)
-  "acuerdos": [                                        // M&A y licencias NUEVAS (se acumulan 6 meses en data/acuerdos.json)
+  "acuerdos": [                                        // M&A y licencias NUEVAS (se acumulan desde el 1 de enero del año anterior en data/acuerdos.json)
     {"fecha": "2026-12-08", "tipo": "Adquisición", "comprador": "…", "objetivo": "…", "titulo": "…", "importe": "1.200 M$ + hasta 300 M$",
      "valor_musd": 1500, "area": "Oncología", "areas": ["oncologia"], "puntos": ["…", "…"], "url": "https://…", "alerta": false}
   ],                                                   // tipo: Adquisición | Licencia. valor_musd: total anunciado en millones de dólares, o null si no se publica
@@ -92,7 +92,7 @@ Etiquetas (secciones del menú)
 Ficheros de datos que mantiene la tarea
 - `data/catalizadores.json`: congresos y fechas que no son PDUFA (las PDUFA salen de `data/pipeline.json`). build.py añade los de la edición y borra los pasados.
 - Resultados trimestrales: cuando una de las 15 compañías de `data/watchlist.json` publique la fecha de su próxima presentación de resultados (earnings call), añádela a `catalizadores` con tipo "Resultados", `compania` y `ticker`. Las alertas de la app de tipo "Resultados" se basan en esas fechas.
-- `data/acuerdos.json`: build.py añade los de la edición (por URL) y borra los de más de 6 meses.
+- `data/acuerdos.json`: build.py añade los de la edición (si no están ya por URL ni por comprador + objetivo + mes) y conserva todo desde el 1 de enero del año anterior. La app muestra el top 5 por valor y la lista mes a mes desde enero.
 - `data/congresos.json`: congresos médicos y de industria para el calendario de Hoy (nombre, especialidad, fecha, fin, lugar, url). Añade los nuevos cuando se publiquen sus fechas, solo con fuente (web del congreso o fuente fiable); build.py ignora los ya pasados. Especialidades: Oncología, Hematología, Cardiología, Neumología, Endocrinología y obesidad, Neurología, Reumatología, Dermatología, Digestivo y hepatología, Nefrología, Infecciosas, Psiquiatría, Farmacia hospitalaria, Industria e inversión. Pendientes de fecha confirmada: SEOM, SEPAR, SEN y SEFH 2027, IDWeek 2027.
 - `data/patentes.json` (Patent Cliff): solo datos verificados con su fuente (`url`). Revísalo el primer día laborable de cada mes; añade un fármaco solo si hay fuente sobre la fecha de pérdida de exclusividad y `ventas` solo si las ventas están publicadas.
 
@@ -145,3 +145,11 @@ Campos y ficheros añadidos (diciembre de 2026)
 - Pestaña propia «Patent Cliff» (menú › Industria) con buscador por producto (marca o principio activo, todos los innovadores de FDA y EMA), compañía o área terapéutica (estas dos muestran solo blockbusters, > 1.000 M$ de ventas mundiales).
 - `data/patentcliff.json` lo genera `tools/patentcliff.py` cada lunes (workflow «Patent Cliff (FDA y EMA)»): Orange Book (patentes y exclusividades), Drugs@FDA (primera aprobación y ampliaciones de eficacia), informe de medicamentos de la EMA (autorización en la UE, área, titular) y `data/blockbusters.json`.
 - `data/blockbusters.json` (`productos`: brand, inn, company, area, sales_2025_musd, sales_note, url_sales, loe_us, loe_eu, loe_other, url_loe): ventas mundiales y fechas de pérdida de exclusividad **publicadas por las compañías**, con fuente. Cuando una noticia o un informe anual cambie una fecha o publique ventas nuevas, actualízalo aquí (solo con fuente); las fechas de la compañía prevalecen sobre las calculadas.
+
+## M&A: criterio, nombres y ficha de compañía (diciembre de 2026)
+- Criterio de inclusión: compras o fusiones de al menos 500 M$ (pago inicial más contingentes), licencias o colaboraciones de al menos 1.000 M$ (pago inicial más hitos) y compras sin importe revelado de grandes farmacéuticas. Solo biofarmacia (sin tecnología médica, diagnóstico, CDMO ni salud animal).
+- `comprador` y `objetivo`: nombre común de la compañía, igual que en las operaciones ya registradas en `data/acuerdos.json` ("Eli Lilly", "Merck & Co.", "Roche", "Gilead", "Bristol Myers Squibb"); sin "Inc." ni "plc". Si hace falta un matiz, va entre paréntesis ("Edgewise Therapeutics (negocio de distrofias musculares)"). La app usa ese nombre para el logo y para la ficha de la compañía.
+- `fase` de cada activo: una de "Preclínico", "Fase 1", "Fase 1/2", "Fase 2", "Fase 2/3", "Fase 3", "Registro" o "Comercializado" (la ficha de la compañía la usa para la cartera en desarrollo adquirida).
+- `estado` (opcional): "Completada", "Pendiente" o "Cancelada".
+- Ficha de compañía (en la nube de la operación, al tocar una compañía): bolsa y capitalización (`data/companias.json`, workflow `companias.yml`, Yahoo Finance), cartera comercial (Patent Cliff: FDA y EMA), cartera en desarrollo (ensayos activos de fase 1 a 3 en ClinicalTrials.gov como patrocinador principal, más los activos adquiridos y las PDUFA de `data/pipeline.json`) y sus operaciones. Los tickers y nombres de patrocinador se mantienen en `data/companias_cfg.json`: si una compañía cotizada nueva entra en una operación, añade su ticker de Yahoo.
+- Línea de tiempo del medicamento (desde la ficha, el buscador o BIFIMED en Market Access): autorizaciones FDA y UE, nuevas indicaciones en EE. UU., IPT, CIPM, entrada prevista en el Nomenclátor, PDUFA, operaciones y pérdida de exclusividad. No hay que editar nada: sale de los datos.
