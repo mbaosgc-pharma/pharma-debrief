@@ -11,7 +11,7 @@ Genera:
   archivo/AAAA-MM-DD.json copia de la edición
   archivo/ediciones.json  registro de ediciones
 Usa data/pipeline.json para el calendario de fármacos (PDUFA por trimestres)."""
-import datetime, json, pathlib, subprocess, sys
+import datetime, json, pathlib, re, subprocess, sys, unicodedata
 
 root = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(root / "tools"))
@@ -126,14 +126,17 @@ for e in ed.get("catalizadores", []) or []:
 cat["eventos"] = sorted([e for e in cat["eventos"] if str(e.get("fin") or e.get("fecha")) >= hoy[:len(str(e.get("fin") or e.get("fecha")))]],
                         key=lambda e: str(e.get("fecha")))
 cat["actualizado"] = hoy
-# acuerdos: acumulado de los últimos ~6 meses
+# acuerdos: acumulado desde el 1 de enero del año anterior (la app los agrupa por mes)
 mna = _load("acuerdos.json", {"acuerdos": []})
-known = {a.get("url") for a in mna["acuerdos"]}
+_fold = lambda x: "".join(c for c in unicodedata.normalize("NFD", x.lower()) if unicodedata.category(c) != "Mn")
+_dk = lambda a: (_fold(re.sub(r"\s*\(.*?\)", "", str(a.get("comprador", "")))).split()[:1], _fold(re.sub(r"\s*\(.*?\)", "", str(a.get("objetivo", "")))).split()[:1], str(a.get("fecha", ""))[:7])
+known = {a.get("url") for a in mna["acuerdos"]} | {str(_dk(a)) for a in mna["acuerdos"]}
 for a in ed.get("acuerdos", []) or []:
-    if a.get("url") not in known:
+    if a.get("url") not in known and str(_dk(a)) not in known:
         mna["acuerdos"].append(a)
-lim = (datetime.date.fromisoformat(hoy) - datetime.timedelta(days=183)).isoformat()
-mna["acuerdos"] = [a for a in mna["acuerdos"] if str(a.get("fecha", "")) >= lim[:len(str(a.get("fecha", "")))]]
+        known |= {a.get("url"), str(_dk(a))}
+lim = f"{int(hoy[:4]) - 1}-01-01"
+mna["acuerdos"] = sorted([a for a in mna["acuerdos"] if str(a.get("fecha", "")) >= lim[:len(str(a.get("fecha", "")))]], key=lambda a: str(a.get("fecha", "")), reverse=True)
 mna["actualizado"] = hoy
 pat = _load("patentes.json", {"farmacos": []})
 cong = _load("congresos.json", {"congresos": []})

@@ -1,266 +1,71 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
+ "desde": "2026-01-01",
+ "criterio": "Compras de al menos 500 M$ y licencias de al menos 1.000 M$ (pago inicial más hitos), más compras sin importe revelado de grandes farmacéuticas. Biofarmacia: sin tecnología médica, diagnóstico ni CDMO.",
  "acuerdos": [
   {
-   "fecha": "2026-12-01",
-   "tipo": "Adquisición",
-   "comprador": "Shionogi",
-   "objetivo": "F2G",
-   "titulo": "Shionogi compra F2G y se queda con el antifúngico olorofim",
-   "importe": "800 M$ + hasta 750 M$",
-   "valor_musd": 1550,
-   "area": "Infecciosas",
-   "puntos": [
-    "800 M$ por adelantado y hasta 750 M$ condicionados",
-    "Incluye un hito de 150 M$ por la aprobación de olorofim en aspergilosis invasiva"
-   ],
-   "url": "https://www.pharmexec.com/view/shionogi-acquires-f2g-eli-lilly-multi-target-collaboration-biolojic-design-metis-ai-research-biogen",
-   "activos": [
-    {
-     "nombre": "Olorofim",
-     "area": "Infecciosas (aspergilosis invasiva)",
-     "fase": "Solicitud de autorización (fase 3 completada)"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11",
-   "tipo": "Adquisición",
-   "comprador": "Sanofi",
-   "objetivo": "Insmed",
-   "titulo": "Sanofi compra Insmed por 41.000 M$, la mayor operación del año",
-   "importe": "41.000 M$",
-   "valor_musd": 41000,
-   "area": "Respiratorio",
-   "puntos": [
-    "Dos fármacos comercializados, entre ellos Brinsupri para la bronquiectasia",
-    "La mayor adquisición biofarmacéutica de 2026"
-   ],
-   "url": "https://www.labiotech.eu/?p=139094",
-   "alerta": true,
-   "activos": [
-    {
-     "nombre": "Brinsupri (brensocatib)",
-     "area": "Respiratorio (bronquiectasias no FQ)",
-     "fase": "Comercializado (EE. UU., UE, Reino Unido, Japón)"
-    },
-    {
-     "nombre": "Arikayce (amikacina liposomal inhalada)",
-     "area": "Infecciosas respiratorias (MAC pulmonar)",
-     "fase": "Comercializado (EE. UU., UE, Japón)"
-    },
-    {
-     "nombre": "TPIP (treprostinil palmitil inhalado)",
-     "area": "Hipertensión pulmonar y enfermedad pulmonar fibrótica",
-     "fase": "Desarrollo avanzado"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11",
-   "tipo": "Adquisición",
-   "comprador": "Johnson & Johnson",
-   "objetivo": "Ollin Biosciences",
-   "titulo": "J&J compra Ollin Biosciences (oftalmología)",
-   "importe": "2.200 M$ + hasta 1.125 M$",
-   "valor_musd": 3325,
-   "area": "Oftalmología",
-   "puntos": [
-    "2.200 M$ por adelantado y hasta 1.125 M$ en hitos"
-   ],
-   "url": "https://www.labiotech.eu/?p=139094",
-   "activos": [
-    {
-     "nombre": "OLN324 (biespecífico VEGF/Ang2)",
-     "area": "Oftalmología (DMAE húmeda, edema macular diabético)",
-     "fase": "Fase 3"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11-19",
+   "fecha": "2026-12-11",
    "tipo": "Licencia",
-   "comprador": "AbbVie",
-   "objetivo": "DISCO Pharmaceuticals",
-   "titulo": "AbbVie y DISCO: biespecíficos AND-gated para tumores sólidos",
-   "importe": "Hasta 2.500 M$",
-   "valor_musd": 2500,
-   "area": "Oncología",
-   "puntos": [
-    "Pago inicial no revelado y hasta 2.500 M$ en opciones e hitos",
-    "Royalties escalonados sobre ventas mundiales"
-   ],
-   "url": "https://www.pharmexec.com/view/disco-abbvie-sign-gated-bispecific-deal",
-   "activos": [
-    {
-     "nombre": "Biespecíficos «AND-gated»",
-     "area": "Oncología (tumores sólidos)",
-     "fase": "Preclínico / descubrimiento"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11-04",
-   "tipo": "Licencia",
-   "comprador": "AbbVie",
-   "objetivo": "Nxera Pharma",
-   "titulo": "AbbVie licencia el agonista EP4 de Nxera para la enfermedad inflamatoria intestinal",
-   "importe": "100 M$ + hasta 1.370 M$",
-   "valor_musd": 1470,
-   "area": "Inmunología",
-   "puntos": [
-    "100 M$ por adelantado",
-    "Hasta 1.370 M$ en hitos más royalties"
-   ],
-   "url": "https://www.pharmexec.com/view/boehringer-ingelheim-licenses-six-oncology-programs-sino-nxera-licenses-ep4-agonist-abbvie",
-   "activos": [
-    {
-     "nombre": "NXE0033744 (agonista EP4 oral)",
-     "area": "Inmunología (enfermedad inflamatoria intestinal)",
-     "fase": "Fase 1 completada"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-11",
-   "tipo": "Licencia",
-   "comprador": "Arcera",
-   "objetivo": "Innogen Pharmaceuticals",
-   "titulo": "Arcera licencia la efsubaglutida alfa de Innogen",
-   "importe": "15 M$ + >1.000 M$ total",
+   "comprador": "Aerska",
+   "objetivo": "Vect-Horus",
+   "titulo": "Aerska licencia la plataforma VECTrans de Vect-Horus para llevar fármacos de ARN al cerebro",
+   "importe": "No desvelado (pago inicial, hitos y royalties)",
    "valor_musd": null,
-   "area": "Obesidad y diabetes",
-   "puntos": [
-    "15 M$ por adelantado y 38 M$ entre pago inicial e hitos cercanos",
-    "Valor potencial total superior a 1.000 M$"
-   ],
-   "url": "https://www.rttnews.com/3716299/innogen-pharmaceuticals-signs-licensing-deal-with-arcera-for-efsubaglutide-alfa.aspx",
-   "activos": [
-    {
-     "nombre": "Efsubaglutida alfa (GLP-1 semanal)",
-     "area": "Diabetes tipo 2; obesidad",
-     "fase": "Comercializado en China (diabetes); fase 2 en obesidad"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-08",
-   "tipo": "Licencia",
-   "comprador": "Gilead",
-   "objetivo": "Chai Discovery",
-   "titulo": "Gilead se alía con Chai Discovery para diseñar fármacos con IA en toda su investigación temprana",
-   "importe": "No revelado",
-   "valor_musd": null,
-   "area": "Plataforma (IA)",
-   "puntos": [
-    "Gilead aplicará los modelos de Chai a sus programas de I+D temprana",
-    "Tras una prueba en laboratorio con ligandos de afinidad picomolar"
-   ],
-   "keywords": [
-    "Gilead",
-    "Chai Discovery",
-    "Inteligencia artificial",
-    "Diseño de fármacos"
-   ],
-   "url": "https://finance.yahoo.com/healthcare/articles/chai-discovery-announces-partnership-gilead-130000579.html",
-   "activos": [
-    {
-     "nombre": "Plataforma de diseño de fármacos con IA",
-     "area": "Toda la investigación temprana de Gilead",
-     "fase": "Descubrimiento"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-08",
-   "tipo": "Licencia",
-   "comprador": "Medison",
-   "objetivo": "Cytokinetics",
-   "titulo": "Cytokinetics firma con Medison para vender Myqorzo fuera de EE. UU., Europa, China y Japón",
-   "importe": "No revelado",
-   "valor_musd": null,
-   "area": "Cardiología",
-   "puntos": [
-    "Medison comercializará el fármaco para la miocardiopatía en nuevos mercados",
-    "Territorios y condiciones no publicados"
-   ],
-   "keywords": [
-    "Cytokinetics",
-    "Medison",
-    "Myqorzo",
-    "Cardiología"
-   ],
-   "url": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/",
-   "activos": [
-    {
-     "nombre": "Myqorzo (aficamten)",
-     "area": "Cardiología (miocardiopatía hipertrófica obstructiva)",
-     "fase": "Comercializado (EE. UU.)"
-    }
-   ]
-  },
-  {
-   "fecha": "2026-12-09",
-   "tipo": "Adquisición",
-   "comprador": "Roche",
-   "objetivo": "Progentos Therapeutics",
-   "titulo": "Roche compra Progentos por hasta 1.450 M$ para regenerar la mielina en la esclerosis múltiple",
-   "importe": "Hasta 1.450 M$ (pago inicial no revelado + hitos)",
-   "valor_musd": 1450,
    "area": "Neurología",
+   "areas": [],
    "puntos": [
-    "PRO-1562 busca reparar la mielina, no solo frenar recaídas e inflamación",
-    "Fase 1/2a de dosis única ascendente; primer paciente dosificado en noviembre de 2026",
-    "Progentos, de Massachusetts, contaba con Forbion y Mission BioCapital"
+    "Licencia mundial y exclusiva de VECTrans, que permite a terapias de ARN administradas por vía sistémica cruzar la barrera hematoencefálica",
+    "Para una primera diana del sistema nervioso central, con opción a ampliar a otras",
+    "Vect-Horus (Marsella, spin-off del CNRS y Aix-Marseille) cobrará pago inicial, hitos y royalties; importes no publicados"
    ],
-   "keywords": [
-    "Roche",
-    "Progentos",
-    "Esclerosis múltiple",
-    "Remielinización",
-    "Adquisición"
-   ],
-   "url": "https://finance.yahoo.com/news/roche-looks-broaden-ms-legacy-173209521.html",
-   "confirmacion": "confirmado",
+   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419733/0/en/vect-horus-announces-collaboration-option-and-license-agreement-with-aerska-to-develop-rna-medicines-for-cns-diseases.html",
    "alerta": false,
-   "cierre": true,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Vect-Horus",
+    "Aerska",
+    "ARN",
+    "Barrera hematoencefálica",
+    "Neurología"
+   ],
    "activos": [
     {
-     "nombre": "PRO-1562 (remielinizante)",
-     "area": "Neurología (esclerosis múltiple)",
-     "fase": "Fase 1/2a"
+     "nombre": "Plataforma VECTrans (paso de la barrera hematoencefálica)",
+     "area": "Neurología (terapias de ARN)",
+     "fase": "Preclínico"
     }
    ]
   },
   {
-   "fecha": "2026-12-09",
+   "fecha": "2026-12-11",
    "tipo": "Licencia",
-   "comprador": "Sobi",
-   "objetivo": "Suzhou Ribo Life Science",
-   "titulo": "Sobi licencia hasta seis programas de ARNi de la china Suzhou Ribo por hasta 4.400 M$",
-   "importe": "100 M$ por adelantado + opciones e hitos, hasta 4.400 M$",
-   "valor_musd": 4400,
-   "area": "Enfermedades raras (ARNi)",
+   "comprador": "Sanofi",
+   "objetivo": "Biocytogen",
+   "titulo": "Sanofi licencia anticuerpos humanos de la plataforma RenMice de Biocytogen para varias dianas",
+   "importe": "Pago inicial e hitos no revelados",
+   "valor_musd": null,
+   "area": "Plataforma tecnológica",
+   "areas": [],
    "puntos": [
-    "Derechos sobre hasta seis programas, entre ellos nefrología y trastornos de la coagulación",
-    "Sobi elige cada programa tras hitos tempranos; Ribo financia el desarrollo hasta entonces",
-    "Ribo conserva China para dos activos cardiometabólicos, como SR122 en lípidos"
+    "Licencia de secuencias de anticuerpos totalmente humanos de la biblioteca RenMice/RenSuper de Biocytogen",
+    "Para múltiples dianas terapéuticas, sin moléculas concretas publicadas",
+    "Biocytogen cobra un pago inicial e hitos; importes no revelados"
    ],
+   "url": "https://www.biospace.com/press-releases/biocytogen-enters-into-a-multi-antibody-binder-license-agreement-with-sanofi",
+   "alerta": false,
+   "confirmacion": "confirmado",
    "keywords": [
-    "Sobi",
-    "Suzhou Ribo",
-    "ARNi",
+    "Sanofi",
+    "Biocytogen",
+    "Anticuerpos",
     "China",
     "Licencias"
    ],
-   "url": "https://finance.yahoo.com/healthcare/articles/chinas-suzhou-ribo-signs-4-233818740.html",
-   "confirmacion": "confirmado",
-   "alerta": false,
    "activos": [
     {
-     "nombre": "Hasta seis programas de ARNi",
-     "area": "Nefrología, coagulación y otras enfermedades raras",
-     "fase": "Preclínico / fases tempranas"
+     "nombre": "Anticuerpos humanos RenMice/RenSuper",
+     "area": "Varias dianas (sin moléculas publicadas)",
+     "fase": "Descubrimiento"
     }
    ]
   },
@@ -389,39 +194,6 @@
    ]
   },
   {
-   "fecha": "2026-12-11",
-   "tipo": "Licencia",
-   "comprador": "Aerska",
-   "objetivo": "Vect-Horus",
-   "titulo": "Aerska licencia la plataforma VECTrans de Vect-Horus para llevar fármacos de ARN al cerebro",
-   "importe": "No desvelado (pago inicial, hitos y royalties)",
-   "valor_musd": null,
-   "area": "Neurología",
-   "areas": [],
-   "puntos": [
-    "Licencia mundial y exclusiva de VECTrans, que permite a terapias de ARN administradas por vía sistémica cruzar la barrera hematoencefálica",
-    "Para una primera diana del sistema nervioso central, con opción a ampliar a otras",
-    "Vect-Horus (Marsella, spin-off del CNRS y Aix-Marseille) cobrará pago inicial, hitos y royalties; importes no publicados"
-   ],
-   "url": "https://www.globenewswire.com/news-release/2026/12/11/3419733/0/en/vect-horus-announces-collaboration-option-and-license-agreement-with-aerska-to-develop-rna-medicines-for-cns-diseases.html",
-   "alerta": false,
-   "confirmacion": "confirmado",
-   "keywords": [
-    "Vect-Horus",
-    "Aerska",
-    "ARN",
-    "Barrera hematoencefálica",
-    "Neurología"
-   ],
-   "activos": [
-    {
-     "nombre": "Plataforma VECTrans (paso de la barrera hematoencefálica)",
-     "area": "Neurología (terapias de ARN)",
-     "fase": "Preclínico"
-    }
-   ]
-  },
-  {
    "fecha": "2026-12-10",
    "tipo": "Licencia",
    "comprador": "Innovent Biologics",
@@ -461,35 +233,3869 @@
    ]
   },
   {
-   "fecha": "2026-12-11",
-   "tipo": "Licencia",
-   "comprador": "Sanofi",
-   "objetivo": "Biocytogen",
-   "titulo": "Sanofi licencia anticuerpos humanos de la plataforma RenMice de Biocytogen para varias dianas",
-   "importe": "Pago inicial e hitos no revelados",
-   "valor_musd": null,
-   "area": "Plataforma tecnológica",
-   "areas": [],
+   "fecha": "2026-12-09",
+   "tipo": "Adquisición",
+   "comprador": "Roche",
+   "objetivo": "Progentos Therapeutics",
+   "titulo": "Roche compra Progentos por hasta 1.450 M$ para regenerar la mielina en la esclerosis múltiple",
+   "importe": "Hasta 1.450 M$ (pago inicial no revelado + hitos)",
+   "valor_musd": 1450,
+   "area": "Neurología",
    "puntos": [
-    "Licencia de secuencias de anticuerpos totalmente humanos de la biblioteca RenMice/RenSuper de Biocytogen",
-    "Para múltiples dianas terapéuticas, sin moléculas concretas publicadas",
-    "Biocytogen cobra un pago inicial e hitos; importes no revelados"
+    "PRO-1562 busca reparar la mielina, no solo frenar recaídas e inflamación",
+    "Fase 1/2a de dosis única ascendente; primer paciente dosificado en noviembre de 2026",
+    "Progentos, de Massachusetts, contaba con Forbion y Mission BioCapital"
    ],
-   "url": "https://www.biospace.com/press-releases/biocytogen-enters-into-a-multi-antibody-binder-license-agreement-with-sanofi",
-   "alerta": false,
-   "confirmacion": "confirmado",
    "keywords": [
-    "Sanofi",
-    "Biocytogen",
-    "Anticuerpos",
+    "Roche",
+    "Progentos",
+    "Esclerosis múltiple",
+    "Remielinización",
+    "Adquisición"
+   ],
+   "url": "https://finance.yahoo.com/news/roche-looks-broaden-ms-legacy-173209521.html",
+   "confirmacion": "confirmado",
+   "alerta": false,
+   "cierre": true,
+   "activos": [
+    {
+     "nombre": "PRO-1562 (remielinizante)",
+     "area": "Neurología (esclerosis múltiple)",
+     "fase": "Fase 1/2a"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-09",
+   "tipo": "Licencia",
+   "comprador": "Sobi",
+   "objetivo": "Suzhou Ribo Life Science",
+   "titulo": "Sobi licencia hasta seis programas de ARNi de la china Suzhou Ribo por hasta 4.400 M$",
+   "importe": "100 M$ por adelantado + opciones e hitos, hasta 4.400 M$",
+   "valor_musd": 4400,
+   "area": "Enfermedades raras (ARNi)",
+   "puntos": [
+    "Derechos sobre hasta seis programas, entre ellos nefrología y trastornos de la coagulación",
+    "Sobi elige cada programa tras hitos tempranos; Ribo financia el desarrollo hasta entonces",
+    "Ribo conserva China para dos activos cardiometabólicos, como SR122 en lípidos"
+   ],
+   "keywords": [
+    "Sobi",
+    "Suzhou Ribo",
+    "ARNi",
     "China",
     "Licencias"
    ],
+   "url": "https://finance.yahoo.com/healthcare/articles/chinas-suzhou-ribo-signs-4-233818740.html",
+   "confirmacion": "confirmado",
+   "alerta": false,
    "activos": [
     {
-     "nombre": "Anticuerpos humanos RenMice/RenSuper",
-     "area": "Varias dianas (sin moléculas publicadas)",
+     "nombre": "Hasta seis programas de ARNi",
+     "area": "Nefrología, coagulación y otras enfermedades raras",
+     "fase": "Preclínico / fases tempranas"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-08",
+   "tipo": "Licencia",
+   "comprador": "Gilead",
+   "objetivo": "Chai Discovery",
+   "titulo": "Gilead se alía con Chai Discovery para diseñar fármacos con IA en toda su investigación temprana",
+   "importe": "No revelado",
+   "valor_musd": null,
+   "area": "Plataforma (IA)",
+   "puntos": [
+    "Gilead aplicará los modelos de Chai a sus programas de I+D temprana",
+    "Tras una prueba en laboratorio con ligandos de afinidad picomolar"
+   ],
+   "keywords": [
+    "Gilead",
+    "Chai Discovery",
+    "Inteligencia artificial",
+    "Diseño de fármacos"
+   ],
+   "url": "https://finance.yahoo.com/healthcare/articles/chai-discovery-announces-partnership-gilead-130000579.html",
+   "activos": [
+    {
+     "nombre": "Plataforma de diseño de fármacos con IA",
+     "area": "Toda la investigación temprana de Gilead",
      "fase": "Descubrimiento"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-08",
+   "tipo": "Licencia",
+   "comprador": "Medison",
+   "objetivo": "Cytokinetics",
+   "titulo": "Cytokinetics firma con Medison para vender Myqorzo fuera de EE. UU., Europa, China y Japón",
+   "importe": "No revelado",
+   "valor_musd": null,
+   "area": "Cardiología",
+   "puntos": [
+    "Medison comercializará el fármaco para la miocardiopatía en nuevos mercados",
+    "Territorios y condiciones no publicados"
+   ],
+   "keywords": [
+    "Cytokinetics",
+    "Medison",
+    "Myqorzo",
+    "Cardiología"
+   ],
+   "url": "https://www.statnews.com/2026/12/08/biotech-news-cytokinetics-expands-reach-of-heart-drug/",
+   "activos": [
+    {
+     "nombre": "Myqorzo (aficamten)",
+     "area": "Cardiología (miocardiopatía hipertrófica obstructiva)",
+     "fase": "Comercializado (EE. UU.)"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-02",
+   "tipo": "Licencia",
+   "comprador": "Gilead",
+   "objetivo": "Genesis Molecular AI",
+   "titulo": "Gilead amplía su alianza de IA con Genesis Molecular AI hasta 1.300 M$",
+   "importe": "25 M$ por adelantado + hasta 1.300 M$ en hitos para cinco dianas + royalties",
+   "valor_musd": 1325,
+   "area": "Plataforma (IA, moléculas pequeñas)",
+   "puntos": [
+    "Ampliación del pacto de septiembre de 2024 con dos nuevas dianas, hasta cinco en total",
+    "Descubrimiento de moléculas pequeñas con IA; royalties escalonados"
+   ],
+   "url": "https://www.biorichinc.com/biolink-weekly/2026-12-08",
+   "activos": [
+    {
+     "nombre": "Programas de moléculas pequeñas para cinco dianas (sin nombre público)",
+     "area": "Varias áreas - no reveladas",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-01",
+   "tipo": "Licencia",
+   "comprador": "Eli Lilly",
+   "objetivo": "Biolojic Design",
+   "titulo": "Lilly firma con Biolojic una alianza de IA de hasta 1.000 M$ en anticuerpos multiespecíficos",
+   "importe": "Pago inicial e inversión en capital no revelados + más de 1.000 M$ en hitos + royalties",
+   "valor_musd": 1000,
+   "area": "Plataforma (anticuerpos multiespecíficos)",
+   "puntos": [
+    "Descubrimiento con IA de anticuerpos multiespecíficos (multibodies) para dianas no reveladas",
+    "No incluye imneskibart, el candidato de Biolojic en fase 2 para tumores sólidos"
+   ],
+   "url": "https://www.biospace.com/business/lilly-strikes-up-to-1b-ai-partnership-with-biolojic-to-find-new-multi-specifics",
+   "activos": [
+    {
+     "nombre": "Multibodies diseñados por IA (sin nombre público)",
+     "area": "Varias áreas - dianas no reveladas",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-01",
+   "tipo": "Adquisición",
+   "comprador": "Shionogi",
+   "objetivo": "F2G",
+   "titulo": "Shionogi compra F2G y se queda con el antifúngico olorofim",
+   "importe": "800 M$ + hasta 750 M$",
+   "valor_musd": 1550,
+   "area": "Infecciosas",
+   "puntos": [
+    "800 M$ por adelantado y hasta 750 M$ condicionados",
+    "Incluye un hito de 150 M$ por la aprobación de olorofim en aspergilosis invasiva"
+   ],
+   "url": "https://www.pharmexec.com/view/shionogi-acquires-f2g-eli-lilly-multi-target-collaboration-biolojic-design-metis-ai-research-biogen",
+   "activos": [
+    {
+     "nombre": "Olorofim",
+     "area": "Infecciosas (aspergilosis invasiva)",
+     "fase": "Solicitud de autorización (fase 3 completada)"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-11-25",
+   "tipo": "Licencia",
+   "comprador": "Bayer",
+   "objetivo": "Hansoh Pharma",
+   "titulo": "Bayer licencia el ADC biespecífico EGFR/c-MET de Hansoh por hasta 3.250 M$",
+   "importe": "150 M$ por adelantado + hasta 3.100 M$ en hitos (unos 3.250 M$) + royalties",
+   "valor_musd": 3250,
+   "area": "Oncología (ADC)",
+   "puntos": [
+    "HS-20122 es un ADC biespecífico EGFR/c-MET con datos positivos de fase 1 presentados en ESMO 2026 (cáncer de pulmón no microcítico)",
+    "Derechos fuera de China continental, Hong Kong, Macao y Taiwán; pendiente de autorización antimonopolio"
+   ],
+   "url": "https://www.biorichinc.com/biolink-weekly/2026-12-01",
+   "activos": [
+    {
+     "nombre": "HS-20122",
+     "area": "Oncología - cáncer de pulmón no microcítico y tumores sólidos",
+     "fase": "Fase 1"
+    }
+   ],
+   "estado": "Pendiente"
+  },
+  {
+   "fecha": "2026-11-24",
+   "tipo": "Adquisición",
+   "comprador": "Sanofi",
+   "objetivo": "Insmed",
+   "titulo": "Sanofi compra Insmed por unos 41.000 M$, la mayor adquisición biofarmacéutica de 2026",
+   "importe": "175 $/acción en efectivo (unos 41.000 M$)",
+   "valor_musd": 41000,
+   "area": "Respiratorio",
+   "puntos": [
+    "Prima del 26% sobre el cierre del día anterior y del 46% sobre el precio sin afectar del jueves previo",
+    "Cierre previsto en el primer semestre de 2027; se espera que aumente el beneficio por acción a finales de 2028"
+   ],
+   "url": "https://www.biopharmadive.com/news/sanofi-insmed-acquisition-deal-immunology-rare-disease/875627/",
+   "activos": [
+    {
+     "nombre": "Brinsupri (brensocatib)",
+     "area": "Respiratorio - bronquiectasias no debidas a fibrosis quística",
+     "fase": "Comercializado"
+    },
+    {
+     "nombre": "Arikayce (amikacina liposomal inhalada)",
+     "area": "Infecciosas - enfermedad pulmonar por MAC",
+     "fase": "Comercializado"
+    },
+    {
+     "nombre": "TPIP (treprostinil palmitil inhalado)",
+     "area": "Respiratorio - hipertensión pulmonar",
+     "fase": "Fase 3"
+    }
+   ],
+   "estado": "Pendiente"
+  },
+  {
+   "fecha": "2026-11-23",
+   "tipo": "Adquisición",
+   "comprador": "Eli Lilly",
+   "objetivo": "LoQus23 Therapeutics",
+   "titulo": "Lilly compra LoQus23, especialista en Huntington, por hasta 725 M$",
+   "importe": "Pago inicial no revelado + hitos de desarrollo y regulatorios; hasta 725 M$ en efectivo",
+   "valor_musd": 725,
+   "area": "Neurología (enfermedad de Huntington)",
+   "puntos": [
+    "LQT-23 es un inhibidor oral de MSH3 que busca frenar la expansión de repeticiones de ADN",
+    "LoQus23 tiene sede en Cambridge (Reino Unido) y prevé solicitar su primer ensayo clínico en breve"
+   ],
+   "url": "https://www.biopharmadive.com/news/lilly-loqus-huntingtons-drug-acquisition-deal/875448/",
+   "activos": [
+    {
+     "nombre": "LQT-23",
+     "area": "Neurología - enfermedad de Huntington",
+     "fase": "Preclínico"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-11-19",
+   "tipo": "Licencia",
+   "comprador": "AbbVie",
+   "objetivo": "DISCO Pharmaceuticals",
+   "titulo": "AbbVie y DISCO: biespecíficos AND-gated para tumores sólidos",
+   "importe": "Hasta 2.500 M$",
+   "valor_musd": 2500,
+   "area": "Oncología",
+   "puntos": [
+    "Pago inicial no revelado y hasta 2.500 M$ en opciones e hitos",
+    "Royalties escalonados sobre ventas mundiales"
+   ],
+   "url": "https://www.pharmexec.com/view/disco-abbvie-sign-gated-bispecific-deal",
+   "activos": [
+    {
+     "nombre": "Biespecíficos «AND-gated»",
+     "area": "Oncología (tumores sólidos)",
+     "fase": "Preclínico / descubrimiento"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-11-18",
+   "tipo": "Licencia",
+   "comprador": "Pfizer",
+   "objetivo": "Starna Therapeutics",
+   "titulo": "Pfizer paga 330 M$ a Starna por terapias CAR-T in vivo para autoinmunidad",
+   "importe": "330 M$ por adelantado + hasta 2.300 M$ en hitos (unos 2.630 M$) + royalties",
+   "valor_musd": 2630,
+   "area": "Inmunología (CAR-T in vivo)",
+   "puntos": [
+    "Tres programas CAR-T in vivo previos al IND para enfermedades autoinmunes, más la tecnología para inflamación e inmunología y oncología",
+    "Derechos fuera de la Gran China, con opción a ampliarlos a esa región"
+   ],
+   "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-enters-exclusive-licensing-agreement-starna",
+   "activos": [
+    {
+     "nombre": "Tres programas CAR-T in vivo (sin nombre público)",
+     "area": "Inmunología - enfermedades autoinmunes",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-11-16",
+   "tipo": "Licencia",
+   "comprador": "Eli Lilly",
+   "objetivo": "Stipple Bio",
+   "titulo": "Lilly firma con Stipple Bio una colaboración en oncología de hasta 5.900 M$",
+   "importe": "Pago inicial no revelado + inversión en capital + hasta 5.900 M$ en hitos",
+   "valor_musd": 5900,
+   "area": "Oncología",
+   "puntos": [
+    "Plataforma Pointillist para encontrar epítopos de superficie específicos de tumor",
+    "El ADC principal STP-100 debería entrar en la clínica a principios de 2027"
+   ],
+   "url": "https://www.biorichinc.com/biolink-weekly/2026-11-17",
+   "activos": [
+    {
+     "nombre": "STP-100 y plataforma Pointillist",
+     "area": "Oncología - tumores sólidos",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-11-16",
+   "tipo": "Licencia",
+   "comprador": "Sanofi",
+   "objetivo": "Seawolf Therapeutics",
+   "titulo": "Sanofi se alía con Seawolf en terapias de ADN para trastornos hemorrágicos, por hasta 1.200 M$",
+   "importe": "Pago inicial no revelado + hasta 1.200 M$ en hitos de investigación, desarrollo y comerciales",
+   "valor_musd": 1200,
+   "area": "Hematología (trastornos hemorrágicos)",
+   "puntos": [
+    "Terapias de ADN administradas con nanopartículas lipídicas mediante la plataforma TRIDENT",
+    "Programas no revelados en fase de investigación"
+   ],
+   "url": "https://www.labiotech.eu/trends-news/biotech-deals-november-2026/",
+   "activos": [
+    {
+     "nombre": "Terapias de ADN con LNP (plataforma TRIDENT)",
+     "area": "Hematología - trastornos hemorrágicos",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-11-16",
+   "tipo": "Adquisición",
+   "comprador": "Eli Lilly",
+   "objetivo": "Calytrix Bio",
+   "titulo": "Lilly compra Calytrix Bio por hasta 1.500 M$ por un anticuerpo contra CALR mutada",
+   "importe": "Hasta 1.500 M$ en efectivo (pago inicial más hitos clínicos y regulatorios)",
+   "valor_musd": 1500,
+   "area": "Hematología (neoplasias mieloproliferativas)",
+   "puntos": [
+    "Anticuerpo biparatópico contra la calreticulina mutada (mCALR) para trombocitemia esencial y mielofibrosis",
+    "Nueva compra en la serie de adquisiciones de Lilly en 2026"
+   ],
+   "url": "https://www.biopharmadive.com/news/lilly-calytrix-bio-acquire-deal-myelofibrosis-essential-thrombocythemiaenial-/874719/",
+   "activos": [
+    {
+     "nombre": "Anticuerpo biparatópico anti-mCALR",
+     "area": "Hematología - trombocitemia esencial y mielofibrosis",
+     "fase": "Preclínico"
+    }
+   ],
+   "estado": "Pendiente"
+  },
+  {
+   "fecha": "2026-11-16",
+   "tipo": "Adquisición",
+   "comprador": "Johnson & Johnson",
+   "objetivo": "Ollin Biosciences",
+   "titulo": "J&J compra Ollin Biosciences por 2.200 M$ por su biespecífico para pérdida de visión",
+   "importe": "2.200 M$ por adelantado + hasta unos 1.125 M$ en hitos (hasta unos 3.300 M$)",
+   "valor_musd": 3325,
+   "area": "Oftalmología (retina)",
+   "puntos": [
+    "OLN324 (antes IBI324 de Innovent), biespecífico VEGF/Ang2 en fase 3 frente a Lucentis o Eylea en DMAE húmeda y edema macular diabético",
+    "Blackstone Life Sciences aporta 750 M$ para financiar la fase 3; cierre previsto antes de que acabe 2026"
+   ],
+   "url": "https://www.biopharmadive.com/news/Johnson-johnson-ollin-acquire-ophthalmology-vegf-ang2-drugs/874728/",
+   "activos": [
+    {
+     "nombre": "OLN324",
+     "area": "Oftalmología - DMAE húmeda y edema macular diabético",
+     "fase": "Fase 3"
+    },
+    {
+     "nombre": "OLN102",
+     "area": "Oftalmología - enfermedad ocular tiroidea",
+     "fase": "Preclínico"
+    }
+   ],
+   "estado": "Pendiente"
+  },
+  {
+   "fecha": "2026-11-13",
+   "tipo": "Licencia",
+   "comprador": "Novartis",
+   "objetivo": "OBI Pharma",
+   "titulo": "Novartis se alía con la taiwanesa OBI Pharma en plataformas de ADC por más de 2.000 M$",
+   "importe": "30 M$ por adelantado + hasta unos 2.000 M$ en hitos (más de 2.000 M$) + royalties",
+   "valor_musd": 2030,
+   "area": "Oncología (ADC)",
+   "puntos": [
+    "Acceso a la plataforma de ADC de OBI (enlazadores y conjugación) para nuevas cargas útiles de Novartis",
+    "Acuerdo de plataforma sin un candidato clínico principal"
+   ],
+   "url": "https://www.dimabio.com/blog/2026-november-global-biopharma-deals",
+   "activos": [
+    {
+     "nombre": "Plataforma de ADC de OBI Pharma",
+     "area": "Oncología - ADC",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-11-10",
+   "tipo": "Adquisición",
+   "comprador": "AstraZeneca",
+   "objetivo": "Omniose",
+   "titulo": "AstraZeneca compra Omniose, su socio en vacunas antibacterianas conjugadas",
+   "importe": "No revelado",
+   "valor_musd": null,
+   "area": "Vacunas (infecciones bacterianas)",
+   "puntos": [
+    "Omniose pasa a ser filial al 100% dentro de la unidad de enfermedades infecciosas de AstraZeneca",
+    "Culmina una colaboración iniciada en enero de 2024 sobre la plataforma de bioconjugación, aplicada por ejemplo a Klebsiella pneumoniae"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/astrazeneca-buys-omniose-bacterial-vaccine-technology",
+   "activos": [
+    {
+     "nombre": "Plataforma de vacunas conjugadas de Omniose",
+     "area": "Vacunas - infecciones bacterianas (Klebsiella pneumoniae)",
+     "fase": "Preclínico"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-11-09",
+   "tipo": "Adquisición",
+   "comprador": "argenx",
+   "objetivo": "Unnatural Products",
+   "titulo": "argenx compra la plataforma de péptidos macrocíclicos de Unnatural Products por hasta 1.145 M$",
+   "importe": "550 M$ en efectivo por adelantado + hasta 595 M$ en hitos (unos 1.145 M$)",
+   "valor_musd": 1145,
+   "area": "Inmunología",
+   "puntos": [
+    "Plataforma de péptidos macrocíclicos guiada por IA para fármacos orales y de larga duración contra enfermedades inmunomediadas",
+    "Cierre previsto antes de que acabe 2026; el equipo de Santa Cruz será el centro de péptidos de argenx"
+   ],
+   "url": "https://www.biopharmadive.com/news/argenx-unnatural-products-acquisition-deal-peptides-protein-macrocyclic-immune/874119/",
+   "activos": [
+    {
+     "nombre": "Plataforma de péptidos macrocíclicos",
+     "area": "Inmunología - enfermedades autoinmunes",
+     "fase": "Preclínico"
+    }
+   ],
+   "estado": "Pendiente"
+  },
+  {
+   "fecha": "2026-11-04",
+   "tipo": "Licencia",
+   "comprador": "Boehringer Ingelheim",
+   "objetivo": "Sino Biopharm",
+   "titulo": "Boehringer Ingelheim firma con Sino Biopharm acuerdos de hasta 7.400 M$ en ADC y engagers de células T",
+   "importe": "358 M$ entre pago inicial y pagos a corto plazo + hasta 7.000 M$ en hitos (unos 7.360 M$)",
+   "valor_musd": 7358,
+   "area": "Oncología (ADC y engagers de células T)",
+   "puntos": [
+    "Seis programas preclínicos: cinco de LaNova Medicines y uno de Beijing Tide Pharmaceutical",
+    "Estructura de opción con royalties escalonados"
+   ],
+   "url": "https://www.biorichinc.com/biolink-weekly/2026-11-10",
+   "activos": [
+    {
+     "nombre": "Seis ADC y engagers de células T (sin nombre público)",
+     "area": "Oncología - tumores sólidos",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-11-04",
+   "tipo": "Licencia",
+   "comprador": "Evommune",
+   "objetivo": "Hinova Pharmaceuticals",
+   "titulo": "Evommune licencia el degradador oral de VAV1 de Hinova por hasta 1.100 M$",
+   "importe": "20 M$ en efectivo + 10 M$ en warrants + hasta 1.070 M$ en hitos (unos 1.100 M$)",
+   "valor_musd": 1100,
+   "area": "Inmunología (artritis reumatoide)",
+   "puntos": [
+    "Derechos fuera de China continental, Hong Kong, Macao y Taiwán sobre EVO570 (HP570), un pegamento molecular degradador de VAV1",
+    "La FDA ha aprobado el IND y se espera iniciar la fase 1 en breve"
+   ],
+   "url": "https://www.biorichinc.com/biolink-weekly/2026-11-10",
+   "activos": [
+    {
+     "nombre": "EVO570 (HP570)",
+     "area": "Inmunología - artritis reumatoide y enfermedades autoinmunes",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-11-04",
+   "tipo": "Licencia",
+   "comprador": "AbbVie",
+   "objetivo": "Nxera Pharma",
+   "titulo": "AbbVie licencia el agonista EP4 de Nxera para la enfermedad inflamatoria intestinal",
+   "importe": "100 M$ + hasta 1.370 M$",
+   "valor_musd": 1470,
+   "area": "Inmunología",
+   "puntos": [
+    "100 M$ por adelantado",
+    "Hasta 1.370 M$ en hitos más royalties"
+   ],
+   "url": "https://www.pharmexec.com/view/boehringer-ingelheim-licenses-six-oncology-programs-sino-nxera-licenses-ep4-agonist-abbvie",
+   "activos": [
+    {
+     "nombre": "NXE0033744 (agonista EP4 oral)",
+     "area": "Inmunología (enfermedad inflamatoria intestinal)",
+     "fase": "Fase 1 completada"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-11",
+   "tipo": "Licencia",
+   "comprador": "Arcera",
+   "objetivo": "Innogen Pharmaceuticals",
+   "titulo": "Arcera licencia la efsubaglutida alfa de Innogen",
+   "importe": "15 M$ + >1.000 M$ total",
+   "valor_musd": null,
+   "area": "Obesidad y diabetes",
+   "puntos": [
+    "15 M$ por adelantado y 38 M$ entre pago inicial e hitos cercanos",
+    "Valor potencial total superior a 1.000 M$"
+   ],
+   "url": "https://www.rttnews.com/3716299/innogen-pharmaceuticals-signs-licensing-deal-with-arcera-for-efsubaglutide-alfa.aspx",
+   "activos": [
+    {
+     "nombre": "Efsubaglutida alfa (GLP-1 semanal)",
+     "area": "Diabetes tipo 2; obesidad",
+     "fase": "Comercializado en China (diabetes); fase 2 en obesidad"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-10-28",
+   "tipo": "Licencia",
+   "comprador": "Astellas",
+   "objetivo": "Audax Biosciences",
+   "titulo": "Astellas apuesta hasta 1.340 M$ por la citocina de fusión DAX-044 de Audax",
+   "importe": "285 M$ entre pago inicial y opción + hasta 1.050 M$ en hitos (unos 1.335 M$)",
+   "valor_musd": 1335,
+   "area": "Oncología (inmuno-oncología)",
+   "puntos": [
+    "DAX-044 es una proteína de fusión anticuerpo-IL-12 para tumores sólidos, en fase de estudios previos a la solicitud de ensayo clínico",
+    "Fase 1 prevista para 2027; royalties escalonados de dos dígitos"
+   ],
+   "url": "https://www.biorichinc.com/biolink-weekly/2026-11-03",
+   "activos": [
+    {
+     "nombre": "DAX-044",
+     "area": "Oncología - tumores sólidos",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-10-27",
+   "tipo": "Adquisición",
+   "comprador": "Ferring",
+   "objetivo": "Gameto",
+   "titulo": "Ferring compra Gameto, especialista en FIV de nueva generación, por hasta 1.400 M$",
+   "importe": "Pago inicial no revelado + hitos; hasta unos 1.380 M$",
+   "valor_musd": 1380,
+   "area": "Salud reproductiva (fertilidad)",
+   "puntos": [
+    "Fertilo madura óvulos fuera del cuerpo con células de soporte ovárico derivadas de células madre",
+    "Fertilo ya está autorizado en Australia y parte de Latinoamérica y está en fase 3 en EE. UU.; ambas empresas operan por separado hasta el cierre"
+   ],
+   "url": "https://www.biopharmadive.com/news/ferring-gameto-acquire-ivf-fertilo-womens-health/872904/",
+   "activos": [
+    {
+     "nombre": "Fertilo",
+     "area": "Salud reproductiva - fecundación in vitro",
+     "fase": "Fase 3"
+    }
+   ],
+   "estado": "Pendiente"
+  },
+  {
+   "fecha": "2026-10-22",
+   "tipo": "Adquisición",
+   "comprador": "Gilead",
+   "objetivo": "PepStar Therapeutics",
+   "titulo": "Gilead paga 1.275 M$ por el inhibidor oral de IL-23R de PepStar",
+   "importe": "1.275 M$ en efectivo al cierre (sin hitos revelados)",
+   "valor_musd": 1275,
+   "area": "Inmunología (enfermedad inflamatoria intestinal)",
+   "puntos": [
+    "Derechos mundiales sobre HCXT-2001, péptido macrocíclico oral contra IL-23R, para EII y psoriasis",
+    "Cierre previsto en el cuarto trimestre de 2026"
+   ],
+   "url": "https://www.biorichinc.com/biolink-weekly/2026-10-27",
+   "activos": [
+    {
+     "nombre": "HCXT-2001",
+     "area": "Inmunología - enfermedad inflamatoria intestinal",
+     "fase": "Fase 1"
+    }
+   ],
+   "estado": "Pendiente"
+  },
+  {
+   "fecha": "2026-10-22",
+   "tipo": "Licencia",
+   "comprador": "Menarini (Stemline)",
+   "objetivo": "Georgiamune",
+   "titulo": "Menarini licencia la inmunoterapia oral GIM-621 de Georgiamune por hasta 1.100 M$",
+   "importe": "45 M$ entre pago inicial y pagos a corto plazo; hasta 1.100 M$ en total + royalties",
+   "valor_musd": 1100,
+   "area": "Oncología (inmuno-oncología)",
+   "puntos": [
+    "Derechos mundiales exclusivos sobre GIM-621, molécula pequeña oral para tumores sólidos",
+    "Activo preclínico; licencia y colaboración a través de Stemline"
+   ],
+   "url": "https://www.labiotech.eu/trends-news/top-biotech-deals-in-october-2026/",
+   "activos": [
+    {
+     "nombre": "GIM-621",
+     "area": "Oncología - tumores sólidos",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-10-20",
+   "tipo": "Adquisición",
+   "comprador": "Alcon",
+   "objetivo": "Neurotech Pharmaceuticals",
+   "titulo": "Alcon compra Neurotech y su terapia celular encapsulada Encelto por 550 M$ más hitos",
+   "importe": "550 M$ por adelantado + hitos comerciales no revelados",
+   "valor_musd": 550,
+   "area": "Oftalmología (retina)",
+   "puntos": [
+    "Encelto, implante de células encapsuladas que liberan CNTF, aprobado por la FDA en marzo de 2025 para la telangiectasia macular tipo 2",
+    "Refuerza la cartera de retina de Alcon"
+   ],
+   "url": "https://www.dimabio.com/blog/2026-october-global-biopharma-deals",
+   "activos": [
+    {
+     "nombre": "Encelto (revakinagene taroretcel)",
+     "area": "Oftalmología - telangiectasia macular tipo 2",
+     "fase": "Comercializado"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-10-19",
+   "tipo": "Licencia",
+   "comprador": "Roche",
+   "objetivo": "Hansoh Pharma",
+   "titulo": "Roche firma con Hansoh una alianza en ADC de más de 15.000 M$",
+   "importe": "400 M$ por adelantado + 110 M$ en el primer aniversario + más de 15.000 M$ en hitos (más de 15.510 M$)",
+   "valor_musd": 15510,
+   "area": "Oncología (ADC)",
+   "puntos": [
+    "Dos ADC preclínicos de Hansoh y varios programas contra dianas propuestas por Roche; Hansoh conserva China",
+    "Hansoh lleva los programas hasta la fase 1a mundial y después Roche asume el desarrollo"
+   ],
+   "url": "https://www.biopharmadive.com/news/roche-hansoh-veradermics-rasonque-europe-orbimed-china-ultragenyx/833248/",
+   "activos": [
+    {
+     "nombre": "Dos ADC preclínicos de Hansoh + ADC contra dianas de Roche",
+     "area": "Oncología - tumores sólidos",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-10-19",
+   "tipo": "Adquisición",
+   "comprador": "Merck KGaA",
+   "objetivo": "Silence Therapeutics",
+   "titulo": "Merck KGaA compra Silence Therapeutics por unos 1.300 M$ para entrar en ARNi",
+   "importe": "20 $/ADS en efectivo (unos 1.300 M$ de valor patrimonial; 1.100 M$ de valor empresa)",
+   "valor_musd": 1300,
+   "area": "Hematología (policitemia vera)",
+   "puntos": [
+    "Prima del 130% sobre el cierre previo; el cierre se espera en el primer trimestre de 2027",
+    "El activo principal es divesiran, un siRNA contra TMPRSS6 con datos positivos de fase 2 en policitemia vera"
+   ],
+   "url": "https://www.biopharmadive.com/news/merck-kgaa-rnai-13b-silence-buyout-blood-disorder-polycythemia-vera/833336/",
+   "activos": [
+    {
+     "nombre": "Divesiran",
+     "area": "Hematología - policitemia vera",
+     "fase": "Fase 2"
+    }
+   ],
+   "estado": "Pendiente"
+  },
+  {
+   "fecha": "2026-10-19",
+   "tipo": "Licencia",
+   "comprador": "Eli Lilly",
+   "objetivo": "METiS TechBio",
+   "titulo": "Lilly firma con METiS una colaboración de hasta 1.100 M$ en nanopartículas lipídicas diseñadas por IA",
+   "importe": "Pago inicial de pocas decenas de millones + hasta unos 1.100 M$ en hitos + royalties de un dígito",
+   "valor_musd": 1100,
+   "area": "Plataforma (administración con LNP)",
+   "puntos": [
+    "Acceso a la plataforma AiLNP de lípidos ionizables diseñados por IA para llevar fármacos a tejidos concretos",
+    "Lilly asume el desarrollo y la comercialización"
+   ],
+   "url": "https://www.biorichinc.com/biolink-weekly/2026-10-27",
+   "activos": [
+    {
+     "nombre": "Plataforma AiLNP",
+     "area": "Plataforma de administración de fármacos",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-10-15",
+   "tipo": "Licencia",
+   "comprador": "AstraZeneca",
+   "objetivo": "insitro",
+   "titulo": "AstraZeneca se alía con insitro para usar IA en MASH y miocardiopatías, por hasta 1.500 M$",
+   "importe": "40 M$ por adelantado + hasta 1.460 M$ en hitos (hasta 1.500 M$) + royalties de un dígito",
+   "valor_musd": 1500,
+   "area": "Cardiometabólico (MASH y miocardiopatías)",
+   "puntos": [
+    "insitro aplicará su plataforma Virtual Human a dianas elegidas por AstraZeneca hasta obtener candidatos a desarrollo",
+    "AstraZeneca tiene derechos mundiales exclusivos y lidera el desarrollo clínico y la comercialización"
+   ],
+   "url": "https://www.pharmexec.com/view/astrazeneca-insitro-ai-mash-billion",
+   "activos": [
+    {
+     "nombre": "Programas de descubrimiento con IA (sin nombre público)",
+     "area": "Cardiometabólico - MASH y miocardiopatías",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-10-14",
+   "tipo": "Licencia",
+   "comprador": "Gilead",
+   "objetivo": "Vir Biotechnology",
+   "titulo": "Gilead firma con Vir un acuerdo de hasta 1.900 M$ por engagers de células T con doble enmascaramiento",
+   "importe": "65 M$ en efectivo + 25 M$ en acciones + 45 M$ en hitos preclínicos + hasta 1.740 M$ en hitos (hasta 1.900 M$)",
+   "valor_musd": 1875,
+   "area": "Oncología (tumores sólidos)",
+   "puntos": [
+    "Tres engagers de células T con la plataforma PRO-XTEN de doble enmascaramiento, dirigidos a antígenos de tumores sólidos",
+    "Gilead compra acciones con una prima del 30% y asume desarrollo, fabricación y comercialización"
+   ],
+   "url": "https://fiercebiotech.com/biotech/gilead-strikes-19b-oncology-deal-vir-dual-masked-t-cell-engager-technology",
+   "activos": [
+    {
+     "nombre": "Tres TCE PRO-XTEN de doble enmascaramiento (sin nombre público)",
+     "area": "Oncología - tumores sólidos",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-10-13",
+   "tipo": "Licencia",
+   "comprador": "Roche",
+   "objetivo": "Rona Therapeutics",
+   "titulo": "Roche licencia un ARNi contra ALK7 para obesidad de la china Rona por hasta 1.160 M$",
+   "importe": "Hasta 100 M$ entre pago inicial y pagos a corto plazo + hasta 1.060 M$ en hitos (unos 1.160 M$)",
+   "valor_musd": 1160,
+   "area": "Obesidad (ARNi)",
+   "puntos": [
+    "Licencia mundial exclusiva de un ARNi contra ALK7, receptor que regula el metabolismo lipídico",
+    "Otra más de la serie de acuerdos de Roche con biotecnológicas chinas; incluye royalties escalonados"
+   ],
+   "url": "https://www.biopharmadive.com/news/roche-rona-china-deal-rnai-obesity-drug-alk7/832845/",
+   "activos": [
+    {
+     "nombre": "ARNi anti-ALK7 (sin nombre público)",
+     "area": "Obesidad y enfermedades metabólicas",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-10-13",
+   "tipo": "Licencia",
+   "comprador": "Zealand Pharma",
+   "objetivo": "Generate Biomedicines",
+   "titulo": "Zealand se alía con Generate Biomedicines en proteínas diseñadas por IA para obesidad, por hasta 1.200 M$",
+   "importe": "30 M$ por adelantado + hasta 35 M$ en hitos preclínicos tempranos; casi 1.200 M$ en total",
+   "valor_musd": 1200,
+   "area": "Obesidad",
+   "puntos": [
+    "Dos programas de proteínas multiespecíficas diseñadas por IA, con opción sobre un tercero",
+    "Colaboración de descubrimiento en fase preclínica, para enfermedades metabólicas"
+   ],
+   "url": "https://www.labiotech.eu/trends-news/top-biotech-deals-in-october-2026/",
+   "activos": [
+    {
+     "nombre": "Programas de proteínas multiespecíficas (sin nombre público)",
+     "area": "Obesidad y enfermedades metabólicas",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-10-08",
+   "tipo": "Adquisición",
+   "comprador": "Viatris",
+   "objetivo": "Pacira BioSciences",
+   "titulo": "Viatris compra Pacira BioSciences por 1.650 M$ para crecer en dolor no opioide",
+   "importe": "36,50 $/acción en efectivo (unos 1.650 M$)",
+   "valor_musd": 1650,
+   "area": "Dolor",
+   "puntos": [
+    "Prima del 45% sobre el cierre previo; Exparel y Zilretta facturaron 692 M$ en 2025",
+    "Operación completada el 17 de noviembre"
+   ],
+   "url": "https://www.biopharmadive.com/news/viatris-pacira-acquire-pain-drug-zilretto-exparel/832481/",
+   "activos": [
+    {
+     "nombre": "Exparel",
+     "area": "Dolor - analgesia posquirúrgica",
+     "fase": "Comercializado"
+    },
+    {
+     "nombre": "Zilretta",
+     "area": "Dolor - artrosis de rodilla",
+     "fase": "Comercializado"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-10-05",
+   "tipo": "Licencia",
+   "comprador": "Roche",
+   "objetivo": "Alector",
+   "titulo": "Genentech (Roche) licencia la terapia de reemplazo enzimático cerebral AL050 de Alector por hasta 1.270 M$",
+   "importe": "100 M$ por adelantado + hasta 1.170 M$ en hitos (unos 1.270 M$) + royalties",
+   "valor_musd": 1270,
+   "area": "Neurología (Parkinson)",
+   "puntos": [
+    "AL050 es una terapia de reemplazo de la enzima GCase que atraviesa la barrera hematoencefálica, para pacientes con mutaciones en GBA1",
+    "Licencia mundial exclusiva para un activo preclínico, con royalties escalonados"
+   ],
+   "url": "https://www.biopharmadive.com/news/nobel-optogenetics-roche-alector-csl-alentis-jaypirca-bayer/832083/",
+   "activos": [
+    {
+     "nombre": "AL050",
+     "area": "Neurología - Parkinson asociado a GBA1 y otras enfermedades neurodegenerativas",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-10-05",
+   "tipo": "Adquisición",
+   "comprador": "Shionogi",
+   "objetivo": "IntraBio",
+   "titulo": "Shionogi compra IntraBio por 2.000 M$ en efectivo",
+   "importe": "2.000 M$ en efectivo",
+   "valor_musd": 2000,
+   "area": "Enfermedades raras (neurodegenerativas)",
+   "puntos": [
+    "Se queda con Aqneursa, aprobado para Niemann-Pick tipo C (EE. UU., 2024) y ataxia-telangiectasia; IntraBio vendió 68 M$ en 2025",
+    "IntraBio pasa a ser filial de Shionogi en EE. UU.; la operación se cerró en noviembre"
+   ],
+   "url": "https://www.biopharmadive.com/news/shionogi-pays-2b-to-acquire-a-rare-disease-startup/832103/",
+   "activos": [
+    {
+     "nombre": "Aqneursa (levacetilleucina)",
+     "area": "Enfermedades raras - Niemann-Pick tipo C, ataxia-telangiectasia",
+     "fase": "Comercializado"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-10-04",
+   "tipo": "Licencia",
+   "comprador": "CSL",
+   "objetivo": "Alentis Therapeutics",
+   "titulo": "CSL paga 355 M$ por compartir con Alentis el anticuerpo anti-claudina-1 lixudebart",
+   "importe": "355 M$ por adelantado + hasta 1.200 M$ en hitos comerciales (unos 1.555 M$)",
+   "valor_musd": 1555,
+   "area": "Nefrología (enfermedades raras renales y hepáticas)",
+   "puntos": [
+    "Codesarrollo y cocomercialización mundial; CSL se queda el 55% de los beneficios y Alentis el 45%",
+    "Lixudebart está en fase 2 para vasculitis ANCA con glomerulonefritis rápidamente progresiva, GEFS y colangitis esclerosante primaria"
+   ],
+   "url": "https://www.biopharmadive.com/news/nobel-optogenetics-roche-alector-csl-alentis-jaypirca-bayer/832083/",
+   "activos": [
+    {
+     "nombre": "Lixudebart (ALE.F02)",
+     "area": "Nefrología - vasculitis asociada a ANCA, GEFS, CEP",
+     "fase": "Fase 2"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-10-02",
+   "tipo": "Licencia",
+   "comprador": "Novartis",
+   "objetivo": "Abogen Biosciences",
+   "titulo": "Novartis paga 575 M$ a la china Abogen por un engager de células T codificado por ARNm, en un acuerdo de hasta 7.800 M$",
+   "importe": "575 M$ por adelantado + hasta 7.200 M$ en hitos y opciones (unos 7.775 M$)",
+   "valor_musd": 7775,
+   "area": "Inmunología (autoinmunidad)",
+   "puntos": [
+    "Derechos mundiales exclusivos sobre ABO2203, un engager de células T CD19xCD3 codificado por ARNm para enfermedades autoinmunes mediadas por células B",
+    "Incluye opciones sobre otros programas de ARN de Abogen; requiere las autorizaciones habituales"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/novartis-pays-abogen-575m-vivo-autoimmune-t-cell-engager",
+   "activos": [
+    {
+     "nombre": "ABO2203",
+     "area": "Inmunología - enfermedades autoinmunes (lupus, artritis reumatoide)",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-10-01",
+   "tipo": "Licencia",
+   "comprador": "Sanofi",
+   "objetivo": "Regeneron",
+   "titulo": "Sanofi amplía su alianza con Regeneron con 1.000 M$ por adelantado para buscar el sucesor de Dupixent",
+   "importe": "1.000 M$ por adelantado + hasta 7.000 M$ en hitos (hasta 8.000 M$)",
+   "valor_musd": 8000,
+   "area": "Inmunología (inflamación tipo 2)",
+   "puntos": [
+    "Cuatro anticuerpos de acción prolongada contra IL-13, IL-4 o IL-4Rα; costes y beneficios a partes iguales (50:50)",
+    "Regeneron dirige la I+D y Sanofi la comercialización; el reparto de Dupixent no cambia y Regeneron tiene una opción sobre lunsekimig"
+   ],
+   "url": "https://www.biopharmadive.com/news/sanofi-regeneron-alliance-expanded-dupixent-immunology-drugs-development/831894/",
+   "activos": [
+    {
+     "nombre": "REGN20423 (anti-IL-13 de acción prolongada)",
+     "area": "Inmunología - dermatitis atópica",
+     "fase": "Fase 1"
+    },
+    {
+     "nombre": "Biespecífico IL-4xIL-13, anti-IL-4 y anti-IL-4Rα",
+     "area": "Inmunología - inflamación tipo 2",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-10-01",
+   "tipo": "Adquisición",
+   "comprador": "Fresenius Kabi",
+   "objetivo": "mAbxience (45% restante)",
+   "titulo": "Fresenius Kabi se hace con el 100% de mAbxience por hasta 850 M$",
+   "importe": "795 M$ por adelantado; hasta 850 M$ en total por el 45% restante",
+   "valor_musd": 850,
+   "area": "Biosimilares",
+   "puntos": [
+    "Fresenius Kabi compra el 45% de mAbxience que aún no tenía y se queda con toda su plataforma de biosimilares",
+    "Refuerza su negocio de biofármacos y biosimilares"
+   ],
+   "url": "https://www.biobucks.co/biotech-ma-tracker-2026",
+   "activos": [
+    {
+     "nombre": "Cartera de biosimilares de mAbxience",
+     "area": "Biosimilares - varias áreas",
+     "fase": "Comercializado"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-09-29",
+   "tipo": "Licencia",
+   "comprador": "Novo Nordisk",
+   "objetivo": "Hengrui",
+   "titulo": "Novo Nordisk paga hasta 2.600 M$ por la píldora semanal GLP-1/GIP de Hengrui",
+   "importe": "300 M$ por adelantado; hasta 2.600 M$ en total + royalties",
+   "valor_musd": 2600,
+   "area": "Obesidad",
+   "puntos": [
+    "HRS-1596 es un agonista dual oral de GLP-1/GIP de toma semanal para obesidad, diabetes tipo 2 y otras enfermedades metabólicas",
+    "Novo obtiene los derechos fuera de la Gran China; Hengrui ya tiene autorización en China para iniciar la Fase 1"
+   ],
+   "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=917052",
+   "activos": [
+    {
+     "nombre": "HRS-1596",
+     "area": "Obesidad - obesidad y diabetes tipo 2",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-09-28",
+   "tipo": "Licencia",
+   "comprador": "Merck & Co.",
+   "objetivo": "SciBrunch Therapeutics",
+   "titulo": "Merck licencia el inhibidor oral de KRAS G12D de SciBrunch por hasta 2.130 M$",
+   "importe": "400 M$ por adelantado; hasta 2.130 M$ en total",
+   "valor_musd": 2130,
+   "area": "Oncología (KRAS)",
+   "puntos": [
+    "SPR2015 es un inhibidor oral de KRAS G12D en su estado activo (ON) que funciona como pegamento molecular; Merck obtiene la licencia global exclusiva",
+    "Es preclínico; la mutación G12D es frecuente en los cánceres de páncreas, colorrectal y de pulmón"
+   ],
+   "url": "https://pharmaphorum.com/news/msd-takes-400m-bite-scibrunchs-kras-drug",
+   "activos": [
+    {
+     "nombre": "SPR2015",
+     "area": "Oncología - tumores con mutación KRAS G12D",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-09-24",
+   "tipo": "Licencia",
+   "comprador": "Eli Lilly",
+   "objetivo": "InnoCare Pharma",
+   "titulo": "Lilly firma con InnoCare una colaboración de investigación de hasta 3.350 M$",
+   "importe": "Hasta 100 M$ por adelantado y a corto plazo + hasta unos 3.250 M$ en hitos + royalties de un dígito",
+   "valor_musd": 3350,
+   "area": "Varias áreas (no reveladas)",
+   "puntos": [
+    "InnoCare descubrirá compuestos contra hasta cinco dianas no reveladas y Lilly dirigirá el desarrollo posterior y la comercialización",
+    "Es el mayor acuerdo de colaboración del trimestre por valor total"
+   ],
+   "url": "https://www.biopharminternational.com/view/innocare-research-deal-lilly-3-35-billion",
+   "activos": [
+    {
+     "nombre": "Moléculas contra hasta 5 dianas no reveladas",
+     "area": "No revelada",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-09-24",
+   "tipo": "Licencia",
+   "comprador": "Roche",
+   "objetivo": "Atavistik Bio",
+   "titulo": "Roche firma con Atavistik un acuerdo de hasta 1.970 M$ en moléculas alostéricas cardiometabólicas",
+   "importe": "70 M$ por adelantado + hasta 1.900 M$ en hitos",
+   "valor_musd": 1970,
+   "area": "Cardiometabólico (cardiovascular, renal y metabólico)",
+   "puntos": [
+    "Colaboración de descubrimiento de moléculas pequeñas alostéricas con la plataforma AMPS de Atavistik para enfermedades cardiovasculares, renales y metabólicas",
+    "Acuerdo muy cargado en hitos: Roche asume el desarrollo preclínico avanzado y lo que viene después"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/roche-pens-backloaded-2b-deal-atavistik-discover-new-cvrm-drugs",
+   "activos": [
+    {
+     "nombre": "Moléculas pequeñas alostéricas (plataforma AMPS)",
+     "area": "Cardiometabólico - enfermedades cardiovasculares, renales y metabólicas",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-09-24",
+   "tipo": "Licencia",
+   "comprador": "Roche",
+   "objetivo": "Earendil Labs",
+   "titulo": "Genentech firma con Earendil un pacto en biespecíficos oncológicos de más de 1.500 M$",
+   "importe": "55 M$ por adelantado + hitos (más de 1.500 M$ en total) + royalties",
+   "valor_musd": 1500,
+   "area": "Oncología (anticuerpos biespecíficos)",
+   "puntos": [
+    "Cubre varios anticuerpos biespecíficos oncológicos contra dianas no reveladas",
+    "Earendil dirige el descubrimiento y el desarrollo clínico temprano, y Genentech asume los ensayos globales y la comercialización"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/genentech-inks-15b-bispecific-pact-fast-rising-earendil",
+   "activos": [
+    {
+     "nombre": "Anticuerpos biespecíficos oncológicos (dianas no reveladas)",
+     "area": "Oncología - tumores sólidos",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-09-24",
+   "tipo": "Licencia",
+   "comprador": "Novo Nordisk",
+   "objetivo": "Nanexa",
+   "titulo": "Novo Nordisk licencia la tecnología inyectable de larga duración de Nanexa por hasta 1.165 M€",
+   "importe": "615 M€ entre pago inicial e hitos de desarrollo y regulatorios + hitos comerciales (hasta 1.165 M€, unos 1.330 M$) + royalties",
+   "valor_musd": 1330,
+   "area": "Obesidad (formulación de liberación prolongada)",
+   "puntos": [
+    "PharmaShell recubre las partículas del fármaco con una capa inorgánica ultrafina (técnica ALD) para lograr dosis mensuales o trimestrales",
+    "Cubre hasta cinco programas en obesidad, diabetes tipo 2 y otras enfermedades cardiometabólicas, con Novo al frente del desarrollo"
+   ],
+   "url": "https://www.inderes.dk/releases/nanexa-and-novo-enter-into-eur-1165-billion-global-license-and-collaboration-agreement-for-long-acting-injectables",
+   "activos": [
+    {
+     "nombre": "Plataforma PharmaShell (hasta 5 programas)",
+     "area": "Obesidad - obesidad y diabetes tipo 2 (inyectables de larga duración)",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-09-22",
+   "tipo": "Licencia",
+   "comprador": "Boehringer Ingelheim",
+   "objetivo": "Envisagenics",
+   "titulo": "Boehringer firma con Envisagenics una alianza oncológica de hasta 1.000 M$",
+   "importe": "Pago inicial e hitos no desglosados, hasta unos 1.000 M$",
+   "valor_musd": 1000,
+   "area": "Oncología",
+   "puntos": [
+    "La plataforma de IA SpliceCore buscará dianas tumorales específicas derivadas del splicing de ARN para ADC, activadores de células T y multiespecíficos",
+    "Es una colaboración plurianual sobre varias dianas; los fondos servirán para llevar a la clínica un candidato interno de Envisagenics para el sistema nervioso central"
+   ],
+   "url": "https://fiercebiotech.com/biotech/boehringer-envisagenics-sign-1b-multi-target-oncology-collaboration",
+   "activos": [
+    {
+     "nombre": "Dianas tumorales derivadas de splicing de ARN (SpliceCore)",
+     "area": "Oncología - tumores sólidos",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-09-21",
+   "tipo": "Adquisición",
+   "comprador": "Telix Pharmaceuticals",
+   "objetivo": "ITM Isotope Technologies Munich",
+   "titulo": "Telix compra la alemana ITM por hasta 2.350 M$ y crea una potencia en radiofármacos",
+   "importe": "1.650 M$ por adelantado (unos 1.250 M$ en acciones de Telix más deuda asumida) + hasta 700 M$ contingentes",
+   "valor_musd": 2350,
+   "area": "Oncología (radioligandos)",
+   "puntos": [
+    "ITM-11 (177Lu-edotreotida) cumplió el objetivo principal de la Fase 3 COMPETE en tumores neuroendocrinos gastroenteropancreáticos; hasta 250 M$ dependen de aprobaciones de la FDA",
+    "Incluye la producción de isótopos (Lu-177, Ac-225, Tb-161); el cierre se esperaba antes de terminar el ejercicio 2026"
+   ],
+   "url": "https://www.biopharminternational.com/view/telix-acquire-itm-radiopharmaceutical-merger",
+   "activos": [
+    {
+     "nombre": "ITM-11 (177Lu-edotreotida)",
+     "area": "Oncología - tumores neuroendocrinos gastroenteropancreáticos",
+     "fase": "Registro"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-09-18",
+   "tipo": "Adquisición",
+   "comprador": "Novo Nordisk",
+   "objetivo": "Kallyope",
+   "titulo": "Novo Nordisk compra a Kallyope tres programas de obesidad no incretínicos",
+   "importe": "Importe no revelado",
+   "valor_musd": null,
+   "area": "Obesidad",
+   "puntos": [
+    "Novo compra los activos, no los licencia: el principal es K-554, un péptido no incretínico listo para pedir el inicio de ensayos en humanos (IND)",
+    "Incluye además dos moléculas pequeñas; Novo ya había licenciado programas de Kallyope en 2024"
+   ],
+   "url": "https://fiercebiotech.com/biotech/refreshed-novo-corrals-three-new-early-stage-obesity-drugs-kallyope",
+   "activos": [
+    {
+     "nombre": "K-554",
+     "area": "Obesidad - mecanismo no incretínico (eje intestino-cerebro)",
+     "fase": "Preclínico"
+    },
+    {
+     "nombre": "Molécula pequeña de seguimiento (diana nueva)",
+     "area": "Obesidad",
+     "fase": "Preclínico"
+    },
+    {
+     "nombre": "Agonista de receptor (molécula pequeña)",
+     "area": "Obesidad",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-09-17",
+   "tipo": "Licencia",
+   "comprador": "Novo Nordisk",
+   "objetivo": "Orbis Medicines",
+   "titulo": "Novo Nordisk se alía con Orbis en macrociclos orales por hasta 1.400 M$",
+   "importe": "Pago inicial e hitos de hasta 1.400 M$ (desglose no revelado)",
+   "valor_musd": 1400,
+   "area": "Cardiometabólico",
+   "puntos": [
+    "Colaboración de descubrimiento sobre varias dianas cardiometabólicas con la plataforma nGen de Orbis (macrociclos orales nCycles)",
+    "Refuerza la apuesta de Novo por los péptidos y los fármacos orales"
+   ],
+   "url": "https://fiercebiotech.com/biotech/novo-explores-macrocycles-potential-14b-cardiometabolic-pact-danish-biotech",
+   "activos": [
+    {
+     "nombre": "Macrociclos orales nCycles (dianas no reveladas)",
+     "area": "Cardiometabólico - obesidad y enfermedades metabólicas",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-09-17",
+   "tipo": "Licencia",
+   "comprador": "Roche",
+   "objetivo": "Dualitas Therapeutics",
+   "titulo": "Roche firma con Dualitas una colaboración en biespecíficos de hasta 1.000 M$",
+   "importe": "36,5 M$ por adelantado + hitos (hasta 1.000 M$) + royalties",
+   "valor_musd": 1000,
+   "area": "Inmunología",
+   "puntos": [
+    "Dualitas cribará más de 300.000 combinaciones de biespecíficos con su plataforma DualScreen para enfermedades autoinmunes y alérgicas",
+    "Una vez identificados los candidatos, Roche se encarga del desarrollo preclínico, regulatorio y comercial"
+   ],
+   "url": "https://www.pharmaceutical-technology.com/news/roche-dualitas-1bn-bispecific-antibody-research/",
+   "activos": [
+    {
+     "nombre": "Anticuerpos biespecíficos (plataforma DualScreen)",
+     "area": "Inmunología - enfermedades autoinmunes y alérgicas",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-09-15",
+   "tipo": "Adquisición",
+   "comprador": "GSK",
+   "objetivo": "Chimagen Biosciences",
+   "titulo": "GSK compra a Chimagen un activador de células T triespecífico para mieloma por hasta 750 M$",
+   "importe": "Pago inicial + hitos de desarrollo y comerciales (hasta 750 M$)",
+   "valor_musd": 750,
+   "area": "Oncología (mieloma múltiple)",
+   "puntos": [
+    "Es una compra del activo: GSK adquiere los derechos mundiales de un activador de células T triespecífico dirigido a dos antígenos tumorales",
+    "El programa es preclínico y se espera que entre en Fase 1 en 2027; es el segundo acuerdo de GSK con Chimagen"
+   ],
+   "url": "https://www.gsk.com/en-gb/media/press-releases/gsk-to-acquire-potential-best-in-class-t-cell-engager-tce-for-multiple-myeloma-from-chimagen-biosciences/",
+   "activos": [
+    {
+     "nombre": "Activador de células T triespecífico (nombre no revelado)",
+     "area": "Oncología - mieloma múltiple",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-09-03",
+   "tipo": "Licencia",
+   "comprador": "GSK",
+   "objetivo": "HUTCHMED",
+   "titulo": "GSK licencia el conjugado KRAS-EGFR HMPL-A830 de HUTCHMED por hasta 1.295 M$",
+   "importe": "110 M$ por adelantado; hasta 1.295 M$ en pagos totales + royalties",
+   "valor_musd": 1295,
+   "area": "Oncología (conjugado anticuerpo-fármaco)",
+   "puntos": [
+    "HMPL-A830 une un inhibidor de KRAS a un anticuerpo anti-EGFR, inicialmente para los cánceres colorrectal, de páncreas y de pulmón",
+    "GSK obtiene los derechos fuera de la Gran China; HUTCHMED dirige la Fase 1, que debía empezar en el segundo semestre de 2026"
+   ],
+   "url": "https://www.biopharminternational.com/view/hutchmed-hmpl-a830-gsk-kras-egfr-deal",
+   "activos": [
+    {
+     "nombre": "HMPL-A830",
+     "area": "Oncología - cáncer colorrectal, de páncreas y de pulmón",
+     "fase": "Preclínico"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-09-03",
+   "tipo": "Licencia",
+   "comprador": "Medicus Pharma",
+   "objetivo": "Pfizer",
+   "titulo": "Pfizer cede a Medicus Pharma el ADC anti-CD228 de Seagen en un acuerdo de más de 1.000 M$",
+   "importe": "12 M$ por adelantado + 15 M$ en septiembre de 2027 + más de 1.000 M$ en hitos + royalties",
+   "valor_musd": 1000,
+   "area": "Oncología (ADC)",
+   "puntos": [
+    "PF-08046031 (CD228V) es un ADC contra la melanotransferrina, procedente de la compra de Seagen, que Pfizer había abandonado en Fase 1",
+    "Medicus lo desarrollará sobre todo en melanoma avanzado, y explorará también tumores de pulmón, cabeza y cuello y esófago"
+   ],
+   "url": "https://fiercebiotech.com/biotech/pfizer-offloads-scrapped-seagen-adc-medicus-pharma-1b-deal",
+   "activos": [
+    {
+     "nombre": "PF-08046031 (CD228V)",
+     "area": "Oncología - melanoma avanzado",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-09-02",
+   "tipo": "Licencia",
+   "comprador": "Novartis",
+   "objetivo": "Alteogen",
+   "titulo": "Novartis firma con Alteogen un acuerdo de opción y licencia de hasta 3.223 M$ para formulaciones subcutáneas",
+   "importe": "Pagos por opciones + hitos de desarrollo y comerciales + royalties (hasta 3.223 M$)",
+   "valor_musd": 3223,
+   "area": "Plataforma tecnológica (formulación subcutánea)",
+   "puntos": [
+    "Novartis obtiene varias opciones para desarrollar versiones subcutáneas de sus productos con ALT-B4 (berahialuronidasa alfa, plataforma Hybrozyme)",
+    "El importe máximo exige que se ejerzan todas las opciones y se cumplan todos los hitos"
+   ],
+   "url": "https://www.pharmexec.com/view/roundup-alteogen-enters-license-agreement-novartis-newbiologix-synastra-partnership-redhill-acquires-rebyota-clenpiq",
+   "activos": [
+    {
+     "nombre": "ALT-B4 (berahialuronidasa alfa) aplicada a productos de Novartis",
+     "area": "Plataforma - conversión de fármacos intravenosos a subcutáneos",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-09-01",
+   "tipo": "Licencia",
+   "comprador": "Roche",
+   "objetivo": "Simcere",
+   "titulo": "Roche licencia el triespecífico SIM0660 de Simcere por hasta 1.530 M$",
+   "importe": "75 M$ por adelantado; hasta 1.530 M$ en total + royalties de hasta dos dígitos",
+   "valor_musd": 1530,
+   "area": "Inmunología / Hematología (células B)",
+   "puntos": [
+    "SIM0660 es un anticuerpo triespecífico (CD79a/CD19/CD3) para enfermedades mediadas por células B, incluidos pacientes ya tratados con anti-CD20 o anti-CD19",
+    "Roche obtiene los derechos mundiales en exclusiva de este activo preclínico, que también podría servir en autoinmunidad"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/roche-inks-153-billion-biobucks-deal-simceres-b-cell-targeting-antibody",
+   "activos": [
+    {
+     "nombre": "SIM0660",
+     "area": "Inmunología - enfermedades mediadas por células B",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-08-31",
+   "tipo": "Adquisición",
+   "comprador": "Eli Lilly",
+   "objetivo": "Merida Biosciences",
+   "titulo": "Lilly compra Merida Biosciences por hasta 2.875 M$",
+   "importe": "Pago inicial más hitos (importes no desglosados), hasta 2.875 M$ en efectivo",
+   "valor_musd": 2875,
+   "area": "Inmunología (enfermedades autoinmunes y alérgicas)",
+   "puntos": [
+    "MER511 elimina los autoanticuerpos estimulantes del tiroides y está en Fase 1 para la enfermedad de Graves y la oftalmopatía tiroidea",
+    "MER769 (preclínico) elimina la IgE en alergia alimentaria, asma y urticaria; el cierre se esperaba en el cuarto trimestre de 2026"
+   ],
+   "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-acquire-merida-biosciences-advance-treatments-serious",
+   "activos": [
+    {
+     "nombre": "MER511",
+     "area": "Inmunología - enfermedad de Graves y oftalmopatía tiroidea",
+     "fase": "Fase 1"
+    },
+    {
+     "nombre": "MER769",
+     "area": "Inmunología - alergia alimentaria, asma y urticaria crónica",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-08-28",
+   "tipo": "Licencia",
+   "comprador": "Roche",
+   "objetivo": "DualityBio",
+   "titulo": "Genentech se alía con DualityBio en ADC de nueva generación por más de 1.000 M$",
+   "importe": "45 M$ por adelantado + más de 1.000 M$ en hitos + royalties",
+   "valor_musd": 1045,
+   "area": "Oncología (ADC)",
+   "puntos": [
+    "Los ADC se construirán con la plataforma de cargas útiles DUPAC de DualityBio, cuya carga clave, DUP5, inhibe la traducción del ARNm, contra dianas elegidas por Genentech",
+    "DualityBio dirige el desarrollo hasta la Fase 1a y después Genentech asume el desarrollo global"
+   ],
+   "url": "https://www.biopharminternational.com/view/dualitybio-dupac-adc-payload-platform-genentech-license",
+   "activos": [
+    {
+     "nombre": "ADC de la plataforma DUPAC (dianas no reveladas)",
+     "area": "Oncología - tumores sólidos",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-08-25",
+   "tipo": "Licencia",
+   "comprador": "Sentivera",
+   "objetivo": "Haisco Pharmaceutical",
+   "titulo": "Sentivera, la nueva biotech de ARCH y Population Health Partners, licencia un activo inmunológico de Haisco por más de 1.500 M$",
+   "importe": "Unos 76 M$ por adelantado (efectivo y acciones) + hitos (más de 1.500 M$ en total)",
+   "valor_musd": 1500,
+   "area": "Inmunología (inflamación tipo 2)",
+   "puntos": [
+    "Sentivera obtiene los derechos fuera de la Gran China de una molécula pequeña para enfermedades inflamatorias de tipo 2",
+    "Es un activo preclínico que acaba de recibir de la NMPA china la autorización para entrar en ensayos clínicos"
+   ],
+   "url": "https://www.pharmaceutical-technology.com/news/metsera-backers-establish-new-biotech-armed-with-china-licensed-immunology-asset/",
+   "activos": [
+    {
+     "nombre": "Inhibidor de inflamación tipo 2 (nombre no revelado)",
+     "area": "Inmunología - asma y dermatitis atópica",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-08-24",
+   "tipo": "Licencia",
+   "comprador": "Roche",
+   "objetivo": "Hanmi Pharmaceutical",
+   "titulo": "Genentech licencia el péptido antiobesidad HM17321 de Hanmi por hasta 2.300 M$",
+   "importe": "190 M$ por adelantado + hitos (hasta unos 2.300 M$) + royalties",
+   "valor_musd": 2300,
+   "area": "Obesidad",
+   "puntos": [
+    "HM17321 es un análogo de urocortina-2 que no actúa como incretina y busca reducir la grasa conservando la masa muscular",
+    "Hanmi completa la Fase 1 y Genentech toma el relevo desde la Fase 2; los derechos son mundiales salvo Corea del Sur"
+   ],
+   "url": "https://www.pharmexec.com/view/hanmi-pharm-2-billion-licensing-genentech-hm17321",
+   "activos": [
+    {
+     "nombre": "HM17321",
+     "area": "Obesidad - obesidad, diabetes tipo 2 y enfermedad cardiovascular",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-08-10",
+   "tipo": "Adquisición",
+   "comprador": "Jazz Pharmaceuticals",
+   "objetivo": "Actio Biosciences",
+   "titulo": "Jazz compra Actio Biosciences por hasta 1.320 M$ para reforzarse en epilepsia rara",
+   "importe": "820 M$ por adelantado + hasta 500 M$ en hitos (unos 1.320 M$)",
+   "valor_musd": 1320,
+   "area": "Neurología (epilepsia rara)",
+   "puntos": [
+    "ABS-1230 es una terapia de precisión, potencialmente la primera de su clase, para la epilepsia KCNT1, que no tiene tratamientos aprobados",
+    "Un ensayo de prueba de concepto mostró reducciones significativas de las crisis; el estudio actual, de unos 55 pacientes, podría servir para pedir la aprobación"
+   ],
+   "url": "https://www.biopharmadive.com/news/jazz-actio-acquisition-deal-rare-neurological-epilepsy/827409/",
+   "activos": [
+    {
+     "nombre": "ABS-1230",
+     "area": "Neurología - epilepsia asociada a KCNT1",
+     "fase": "Fase 1/2"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-08-06",
+   "tipo": "Adquisición",
+   "comprador": "Tarsus Pharmaceuticals",
+   "objetivo": "Alkeus Pharmaceuticals",
+   "titulo": "Tarsus compra Alkeus por hasta 800 M$ para tratar la enfermedad de Stargardt",
+   "importe": "450 M$ por adelantado (270 M$ en efectivo + 180 M$ en acciones) + hasta 350 M$ en hitos",
+   "valor_musd": 800,
+   "area": "Oftalmología (enfermedades raras)",
+   "puntos": [
+    "Gildeuretinol (ALK-001) es un tratamiento oral diario para la enfermedad de Stargardt, en Fase 3 (Northstar, unos 230 pacientes)",
+    "Incluye royalties escalonados de un dígito bajo; el cierre se esperaba en 2026, a falta de la autorización antimonopolio HSR"
+   ],
+   "url": "https://www.pharmexec.com/view/tarsus-pharmaceuticals-acquire-alkeus-",
+   "activos": [
+    {
+     "nombre": "Gildeuretinol (ALK-001)",
+     "area": "Oftalmología - enfermedad de Stargardt",
+     "fase": "Fase 3"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-08-03",
+   "tipo": "Adquisición",
+   "comprador": "Curium",
+   "objetivo": "Lantheus",
+   "titulo": "Curium compra Lantheus por hasta 8.000 M$ y crea un gigante de los radiofármacos",
+   "importe": "102,50 $/acción en efectivo + CVR de hasta 12 $/acción (hasta 114,50 $/acción; unos 8.000 M$)",
+   "valor_musd": 8000,
+   "area": "Radiofármacos (diagnóstico por imagen)",
+   "puntos": [
+    "Prima del 21% sobre el cierre no afectado; los CVR van ligados a las ventas de Pylarify, del negocio de neurología y de Definity hasta 2030",
+    "Lantheus se dedica sobre todo al radiodiagnóstico y estudiará alternativas para sus activos radioterapéuticos; el cierre se espera en el primer semestre de 2027"
+   ],
+   "url": "https://www.biospace.com/press-releases/curium-announces-definitive-agreement-to-merge-with-lantheus",
+   "activos": [
+    {
+     "nombre": "Pylarify (piflufolastat F 18)",
+     "area": "Oncología - diagnóstico PET del cáncer de próstata",
+     "fase": "Comercializado"
+    },
+    {
+     "nombre": "Definity",
+     "area": "Cardiología - contraste ecográfico",
+     "fase": "Comercializado"
+    },
+    {
+     "nombre": "MK-6240",
+     "area": "Neurología - diagnóstico PET de tau en Alzheimer",
+     "fase": "Registro"
+    }
+   ],
+   "estado": "Pendiente"
+  },
+  {
+   "fecha": "2026-08-03",
+   "tipo": "Fusión",
+   "comprador": "Indivior",
+   "objetivo": "Supernus Pharmaceuticals",
+   "titulo": "Supernus e Indivior se fusionan y crean un líder en sistema nervioso central",
+   "importe": "Fusión entre iguales en acciones: 1,5401 acciones de Indivior por cada acción de Supernus + dividendo extraordinario de 1.000 M$ a los accionistas de Indivior (valor de la operación no revelado)",
+   "valor_musd": null,
+   "area": "Neurología y psiquiatría (SNC)",
+   "puntos": [
+    "Los accionistas de Indivior tendrán alrededor del 56,5% y los de Supernus el 43,5%; la compañía se llamará Supernus y prevé unos ingresos pro forma de 2.200 M$",
+    "Espera 125 M$ en sinergias de costes; el cierre se esperaba en el cuarto trimestre de 2026"
+   ],
+   "url": "https://ir.supernus.com/node/16211",
+   "activos": [
+    {
+     "nombre": "Sublocade (buprenorfina de liberación prolongada)",
+     "area": "Psiquiatría - trastorno por consumo de opioides",
+     "fase": "Comercializado"
+    },
+    {
+     "nombre": "Zurzuvae (zuranolona)",
+     "area": "Psiquiatría - depresión posparto",
+     "fase": "Comercializado"
+    },
+    {
+     "nombre": "Onapgo",
+     "area": "Neurología - Parkinson",
+     "fase": "Comercializado"
+    }
+   ],
+   "estado": "Pendiente"
+  },
+  {
+   "fecha": "2026-08-03",
+   "tipo": "Licencia",
+   "comprador": "Pathos AI",
+   "objetivo": "Alphamab Oncology",
+   "titulo": "Pathos AI licencia el ADC biespecífico JSKN016 de Alphamab por hasta 2.218 M$",
+   "importe": "125 M$ por adelantado + hasta 2.093 M$ en hitos",
+   "valor_musd": 2218,
+   "area": "Oncología (ADC)",
+   "puntos": [
+    "JSKN016 es un ADC biespecífico TROP2/HER3, el primero de su clase; Pathos obtiene los derechos fuera de la Gran China",
+    "Está en Fase 3 en cáncer de mama triple negativo y también se estudia en cáncer de pulmón y de mama"
+   ],
+   "url": "https://www.biospace.com/press-releases/pathos-ai-enters-global-licensing-agreement-with-alphamab-oncology-on-jskn016-a-first-in-class-trop2-her3-bispecific-adc",
+   "activos": [
+    {
+     "nombre": "JSKN016",
+     "area": "Oncología - cáncer de mama triple negativo y tumores sólidos",
+     "fase": "Fase 3"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-07-28",
+   "tipo": "Licencia",
+   "comprador": "Johnson & Johnson",
+   "objetivo": "Sail Biomedicines",
+   "titulo": "J&J paga 785 M$ a Sail y se reserva una opción de compra de 2.580 M$ por su CAR-T in vivo",
+   "importe": "785 M$ iniciales (incluyen 465 M$ en acciones) + hasta 140 M$ en hitos + opción de compra por 2.580 M$ (unos 3.500 M$)",
+   "valor_musd": 3505,
+   "area": "Inmunología (CAR-T in vivo)",
+   "puntos": [
+    "Colaboración centrada en el programa CAR-T in vivo de Sail, encabezado por SAIL-0839 (dirigido a CD4 y CD8), para enfermedades autoinmunes como el lupus y la artritis reumatoide",
+    "Incluye una opción exclusiva para comprar Sail; la plataforma combina ARN (eRNA) y nanopartículas"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/jj-pays-sail-785m-charting-course-possible-vivo-car-t-buyout",
+   "activos": [
+    {
+     "nombre": "SAIL-0839 (CAR-T in vivo)",
+     "area": "Inmunología - lupus y artritis reumatoide",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-07-27",
+   "tipo": "Adquisición",
+   "comprador": "argenx",
+   "objetivo": "Forte Biosciences",
+   "titulo": "argenx compra Forte Biosciences por 2.200 M$",
+   "importe": "77 $/acción en efectivo (unos 2.200 M$)",
+   "valor_musd": 2200,
+   "area": "Inmunología",
+   "puntos": [
+    "Prima de alrededor del 41% sobre el cierre previo; se esperaba cerrar en el tercer trimestre de 2026",
+    "FB102 es un anticuerpo anti-CD122, el primero de su clase, con datos en celiaquía y vitíligo y potencial en alopecia areata"
+   ],
+   "url": "https://biopharmadive.com/news/argenx-acquire-forte-biosciences-immune-drug-CD122/826221",
+   "activos": [
+    {
+     "nombre": "FB102",
+     "area": "Inmunología - celiaquía, vitíligo y alopecia areata",
+     "fase": "Fase 2"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-07-16",
+   "tipo": "Adquisición",
+   "comprador": "Eli Lilly",
+   "objetivo": "AtaiBeckley",
+   "titulo": "Lilly compra AtaiBeckley por hasta 3.800 M$ y apuesta por los psicodélicos",
+   "importe": "6,75 $/acción en efectivo (unos 2.800 M$) + CVR de hasta 2,50 $/acción (unos 1.000 M$)",
+   "valor_musd": 3800,
+   "area": "Psiquiatría (depresión resistente)",
+   "puntos": [
+    "Prima de alrededor del 40% sobre el precio medio de 30 días; el CVR depende de hitos de VLS-01 y BPL-003",
+    "BPL-003, un 5-MeO-DMT intranasal con designación de terapia innovadora, ya ha iniciado actividades de Fase 3 en depresión resistente"
+   ],
+   "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-acquire-ataibeckley-advance-therapies-treatment-resistant",
+   "activos": [
+    {
+     "nombre": "BPL-003 (benzoato de mebufotenina)",
+     "area": "Psiquiatría - depresión resistente al tratamiento",
+     "fase": "Fase 3"
+    },
+    {
+     "nombre": "VLS-01 (DMT bucal)",
+     "area": "Psiquiatría - depresión resistente al tratamiento",
+     "fase": "Fase 2"
+    },
+    {
+     "nombre": "EMP-01 ((R)-MDMA)",
+     "area": "Psiquiatría - trastorno de ansiedad social",
+     "fase": "Fase 2"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-07-14",
+   "tipo": "Licencia",
+   "comprador": "AstraZeneca",
+   "objetivo": "Dizal Pharmaceutical",
+   "titulo": "AstraZeneca paga hasta 1.500 M$ por los derechos globales de Zegfrovy, de Dizal",
+   "importe": "600 M$ por adelantado + 400 M$ en hitos de desarrollo + 500 M$ en hitos comerciales (hasta 1.500 M$)",
+   "valor_musd": 1500,
+   "area": "Oncología (cáncer de pulmón)",
+   "puntos": [
+    "Zegfrovy (sunvozertinib), un inhibidor oral de EGFR, está aprobado para el CPNM con inserciones en el exón 20 ya tratado",
+    "La ampliación a primera línea, basada en la Fase 3 Wu-Kong28, está en revisión por la FDA y la CDE china"
+   ],
+   "url": "https://fiercepharma.com/pharma/astrazeneca-pays-15b-egfr-lung-cancer-drug-zegfrovy-its-spinoff-dizal",
+   "activos": [
+    {
+     "nombre": "Zegfrovy (sunvozertinib)",
+     "area": "Oncología - CPNM con inserción en exón 20 de EGFR",
+     "fase": "Comercializado"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-07-14",
+   "tipo": "Licencia",
+   "comprador": "Avere Therapeutics",
+   "objetivo": "Hansoh Pharma",
+   "titulo": "Avere licencia de Hansoh un antagonista oral de IL-23R por hasta 2.300 M$",
+   "importe": "120 M$ por adelantado + hasta 2.180 M$ en hitos (unos 2.300 M$)",
+   "valor_musd": 2300,
+   "area": "Inmunología (psoriasis)",
+   "puntos": [
+    "HS-20118 (AVR-001) es un péptido cíclico oral de toma semanal que bloquea el receptor de IL-23; empezará por la psoriasis y podría ampliarse a la EII y la artritis psoriásica",
+    "A la vez, Avere anunció una fusión inversa con NextCure; Hansoh tendrá entre el 30% y el 40% de la compañía resultante"
+   ],
+   "url": "https://www.outsourcedpharma.com/doc/hansoh-pharma-announces-license-collaboration-and-strategic-investment-with-avere-for-oral-il-asset-hs-0001",
+   "activos": [
+    {
+     "nombre": "HS-20118 (AVR-001)",
+     "area": "Inmunología - psoriasis en placas",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-07-14",
+   "tipo": "Licencia",
+   "comprador": "Spero Therapeutics",
+   "objetivo": "Innovent Biologics",
+   "titulo": "Spero licencia el anti-CD40L IBI355 de Innovent por unos 1.100 M$",
+   "importe": "Pago inicial no revelado + hitos (unos 1.100 M$ en total) + royalties",
+   "valor_musd": 1100,
+   "area": "Inmunología",
+   "puntos": [
+    "Spero obtiene los derechos mundiales salvo la Gran China de un anticuerpo anti-CD40L de tercera generación con Fc silenciado",
+    "Spero prevé iniciar la Fase 2 en enfermedad relacionada con IgG4 en el segundo trimestre de 2027; Innovent la hará en Sjögren en China"
+   ],
+   "url": "https://www.biospace.com/press-releases/innovent-biologics-and-spero-therapeutics-announce-exclusive-license-for-ibi355-sp001-a-phase-2-ready-third-generation-anti-cd40l-antibody",
+   "activos": [
+    {
+     "nombre": "IBI355 (SP001)",
+     "area": "Inmunología - enfermedad relacionada con IgG4 y Sjögren",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-07-08",
+   "tipo": "Licencia",
+   "comprador": "AstraZeneca",
+   "objetivo": "Sino Biopharm",
+   "titulo": "AstraZeneca licencia el inhibidor inhalado PDE3/4 de Sino Biopharm por hasta 1.900 M$",
+   "importe": "200 M$ por adelantado; hasta 1.900 M$ en total incluyendo hitos",
+   "valor_musd": 1900,
+   "area": "Respiratorio (EPOC)",
+   "puntos": [
+    "AstraZeneca obtiene los derechos fuera de China de TQC3721, de Chia Tai Tianqing, para la EPOC y otras enfermedades respiratorias crónicas",
+    "La formulación nebulizada está en Fase 3 en China y la de inhalador de polvo seco, en Fase 2"
+   ],
+   "url": "https://www.pharmaceutical-technology.com/news/sino-astrazeneca-agreement-tqc3721/",
+   "activos": [
+    {
+     "nombre": "TQC3721",
+     "area": "Respiratorio - EPOC",
+     "fase": "Fase 3"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-07-08",
+   "tipo": "Adquisición",
+   "comprador": "Tarsus Pharmaceuticals",
+   "objetivo": "iRenix Medical",
+   "titulo": "Tarsus compra iRenix Medical y su antiséptico ocular IRX-101 por hasta 565 M$",
+   "importe": "75 M$ por adelantado (37,5 M$ en efectivo + 37,5 M$ en acciones) + hasta 490 M$ en hitos",
+   "valor_musd": 565,
+   "area": "Oftalmología",
+   "puntos": [
+    "IRX-101 es una solución de dióxido de cloro que busca reducir el dolor y la toxicidad corneal tras las inyecciones intravítreas",
+    "Ya completó la Fase 2b/3 RELIEF; la Fase 3 empezará a reclutar en el primer semestre de 2027"
+   ],
+   "url": "https://www.biospace.com/press-releases/tarsus-advances-eye-care-leadership-strategy-with-acquisition-of-irenix-medical-and-late-stage-asset-irx-101",
+   "activos": [
+    {
+     "nombre": "IRX-101",
+     "area": "Oftalmología - dolor y toxicidad corneal tras inyección intravítrea",
+     "fase": "Fase 2/3"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-07-06",
+   "tipo": "Adquisición",
+   "comprador": "Vertex",
+   "objetivo": "Crinetics Pharmaceuticals",
+   "titulo": "Vertex compra Crinetics por 10.000 M$ y entra en endocrinología",
+   "importe": "85 $/acción en efectivo (unos 10.000 M$; 8.800 M$ descontando la caja)",
+   "valor_musd": 10000,
+   "area": "Enfermedades raras (endocrinología)",
+   "puntos": [
+    "Incorpora Palsonify (paltusotina), aprobado por la FDA y la EMA para la acromegalia, y atumelnant, en Fase 3 para la hiperplasia suprarrenal congénita",
+    "Prima cercana al 100%; Vertex confirmó el cierre en sus resultados del tercer trimestre de 2026"
+   ],
+   "url": "https://www.businesswire.com/news/home/20260706876183/en/Vertex-to-Acquire-Crinetics-Pharmaceuticals",
+   "activos": [
+    {
+     "nombre": "Palsonify (paltusotina)",
+     "area": "Endocrinología - acromegalia",
+     "fase": "Comercializado"
+    },
+    {
+     "nombre": "Atumelnant",
+     "area": "Endocrinología - hiperplasia suprarrenal congénita",
+     "fase": "Fase 3"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-07-06",
+   "tipo": "Adquisición",
+   "comprador": "Novartis",
+   "objetivo": "Myricx Bio",
+   "titulo": "Novartis compra Myricx Bio y sus ADC con carga NMTi por hasta 1.500 M$",
+   "importe": "1.100 M$ por adelantado + hasta 400 M$ en hitos (hasta 1.500 M$)",
+   "valor_musd": 1500,
+   "area": "Oncología (ADC)",
+   "puntos": [
+    "Myricx es una spin-out del Imperial College y del Crick; su carga útil es un inhibidor de la N-miristoiltransferasa (NMTi), un mecanismo nuevo en ADC",
+    "Tiene dos ADC principales, contra B7-H3 y HER2, para tumores sólidos; el cierre se esperaba en el segundo semestre de 2026"
+   ],
+   "url": "https://novartis.com/news/media-releases/novartis-agrees-acquire-myricx-bio-advancing-next-generation-antibody-drug-conjugate-innovation-novel-nmti-payload-expanding-options-cancer-patients",
+   "activos": [
+    {
+     "nombre": "ADC anti-B7-H3 (carga NMTi)",
+     "area": "Oncología - tumores sólidos",
+     "fase": "Preclínico"
+    },
+    {
+     "nombre": "ADC anti-HER2 (carga NMTi)",
+     "area": "Oncología - tumores sólidos",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-07-02",
+   "tipo": "Licencia",
+   "comprador": "AstraZeneca",
+   "objetivo": "CSPC",
+   "titulo": "AstraZeneca firma con CSPC un acuerdo de siRNA renal de hasta 1.770 M$",
+   "importe": "30 M$ por adelantado + 540 M$ en hitos de desarrollo + 1.200 M$ en hitos comerciales (hasta 1.770 M$)",
+   "valor_musd": 1770,
+   "area": "Nefrología (siRNA)",
+   "puntos": [
+    "Colaboración de descubrimiento sobre dos dianas renales no reveladas con la plataforma de ácidos nucleicos pequeños de CSPC",
+    "Es otro acuerdo más de AstraZeneca con CSPC, uno de sus socios chinos habituales"
+   ],
+   "url": "https://fiercebiotech.com/biotech/astrazeneca-pays-go-chinese-partner-cspc-30m-form-kidney-drug-discovery-pact",
+   "activos": [
+    {
+     "nombre": "Dos candidatos siRNA (dianas renales no reveladas)",
+     "area": "Nefrología - enfermedades renales",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-07-01",
+   "tipo": "Licencia",
+   "comprador": "QuantumCell",
+   "objetivo": "AlzeCure Pharma",
+   "titulo": "QuantumCell licencia la plataforma NeuroRestore de AlzeCure en un acuerdo de más de 2.200 M$",
+   "importe": "12 M$ por adelantado (incluye 5 M$ en acciones) + más de 2.200 M$ en hitos y royalties",
+   "valor_musd": 2200,
+   "area": "Neurología (Alzheimer)",
+   "puntos": [
+    "QuantumCell es una biotech poco conocida que cuenta con el respaldo de grandes fondos de capital riesgo; invierte 5 M$ en AlzeCure con una prima del 30%",
+    "El activo principal, ACD856, ha completado la Fase 1b y está a punto de empezar la Fase 2 en Alzheimer; también se estudia en depresión"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/backed-top-tier-vcs-stealthy-biotech-bags-alzecure-alzheimers-asset-12m-upfront",
+   "activos": [
+    {
+     "nombre": "ACD856 (NeuroRestore)",
+     "area": "Neurología - enfermedad de Alzheimer",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-07-01",
+   "tipo": "Adquisición",
+   "comprador": "Ipsen",
+   "objetivo": "Memo Therapeutics",
+   "titulo": "Ipsen compra la suiza Memo Therapeutics por hasta unos 800 M$",
+   "importe": "200 M€ por adelantado (unos 227 M$) + más de 500 M€ en hitos (más de 700 M€, unos 800 M$)",
+   "valor_musd": 800,
+   "area": "Enfermedades raras (nefropatía por virus BK en trasplante renal)",
+   "puntos": [
+    "Potravitug es un anticuerpo monoclonal, el primero de su clase, contra el poliomavirus BK; no hay ningún tratamiento dirigido aprobado",
+    "La Fase 2 ya ha terminado y está previsto un ensayo pivotal de Fase 2/3; el cierre se esperaba en el tercer trimestre de 2026"
+   ],
+   "url": "https://biopharmadive.com/news/ipsen-memo-acquisition-rare-disease-virus-deal/824207",
+   "activos": [
+    {
+     "nombre": "Potravitug",
+     "area": "Enfermedades raras - nefropatía asociada a virus BK",
+     "fase": "Fase 2"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-06-29",
+   "tipo": "Adquisición",
+   "comprador": "Zymeworks",
+   "objetivo": "Theravance Biopharma",
+   "titulo": "Zymeworks compra Theravance Biopharma por 929 M$",
+   "importe": "17 $/acción en efectivo (unos 929 M$)",
+   "valor_musd": 929,
+   "area": "Respiratorio (EPOC)",
+   "puntos": [
+    "Se financia con un pagaré de 350 M$ de OMERS y unos 219 M$ de caja propia; cierre previsto en el segundo semestre de 2026",
+    "Incluye la participación en Yupelri, un hito esperado de 100 M$ por Trelegy y unos 2.500 M$ en créditos fiscales irlandeses"
+   ],
+   "url": "https://ir.zymeworks.com/news-releases/news-release-details/zymeworks-acquire-theravance-biopharma-inc",
+   "activos": [
+    {
+     "nombre": "Yupelri (revefenacina)",
+     "area": "Respiratorio – EPOC",
+     "fase": "Comercializado"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-06-29",
+   "tipo": "Adquisición",
+   "comprador": "Ipsen",
+   "objetivo": "Kartos Therapeutics",
+   "titulo": "Ipsen compra Kartos Therapeutics por hasta 1.750 M$",
+   "importe": "450 M$ por adelantado + hasta 1.300 M$ en hitos (hasta 1.750 M$)",
+   "valor_musd": 1750,
+   "area": "Hematología (mielofibrosis)",
+   "puntos": [
+    "Cierre previsto en el tercer trimestre de 2026",
+    "El navtemadlin, inhibidor oral de MDM2, está en fase 3 (POIESIS) como complemento al ruxolitinib en mielofibrosis de alto riesgo"
+   ],
+   "url": "https://www.biospace.com/deals/ipsen-makes-up-to-1-75b-blood-cancer-bet-with-kartos-buyout",
+   "activos": [
+    {
+     "nombre": "Navtemadlin",
+     "area": "Hematología – mielofibrosis",
+     "fase": "Fase 3"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-06-24",
+   "tipo": "Licencia",
+   "comprador": "Eli Lilly",
+   "objetivo": "Abbisko Therapeutics",
+   "titulo": "Lilly amplía su alianza con Abbisko por hasta 1.900 M$",
+   "importe": "Pago inicial no revelado + hitos (hasta 1.900 M$) + royalties escalonados",
+   "valor_musd": 1900,
+   "area": "Oncología",
+   "puntos": [
+    "Colaboración sobre varias dianas elegidas por Lilly",
+    "Abbisko aporta su motor de descubrimiento de moléculas pequeñas de precisión y de inmuno-oncología"
+   ],
+   "url": "https://www.biospace.com/deals/lilly-deepens-relationship-with-chinas-abbisko-for-1-9b-biobucks",
+   "activos": [
+    {
+     "nombre": "Programas sobre dianas no reveladas",
+     "area": "Oncología",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-06-24",
+   "tipo": "Licencia",
+   "comprador": "Novartis",
+   "objetivo": "Antares Therapeutics",
+   "titulo": "Novartis paga 105 M$ por adelantado a Antares en una alianza oncológica de hasta 1.905 M$",
+   "importe": "105 M$ por adelantado + hasta 1.800 M$ en hitos + royalties de dos dígitos bajos",
+   "valor_musd": 1905,
+   "area": "Oncología de precisión",
+   "puntos": [
+    "Colaboración sobre varias dianas para descubrir terapias oncológicas primeras de su clase",
+    "El primer programa de Antares entrará en la clínica en 2026"
+   ],
+   "url": "https://www.biopharmadive.com/news/novartis-antares-deal-cancer-drugs/823761/",
+   "activos": [
+    {
+     "nombre": "Programas oncológicos de precisión (no revelados)",
+     "area": "Oncología",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-06-22",
+   "tipo": "Adquisición",
+   "comprador": "AbbVie",
+   "objetivo": "Apogee Therapeutics",
+   "titulo": "AbbVie compra Apogee Therapeutics por 10.900 M$",
+   "importe": "135,11 $/acción en efectivo (unos 10.900 M$)",
+   "valor_musd": 10900,
+   "area": "Inmunología (dermatitis atópica, asma)",
+   "puntos": [
+    "AbbVie refuerza su cartera de inmunología con anticuerpos de acción prolongada; la compra se completó el 3 de septiembre de 2026",
+    "Zumilokibart (anti-IL-13) tiene resultados de fase 2 en dermatitis atópica y se estudia también en asma y esofagitis eosinofílica"
+   ],
+   "url": "https://news.abbvie.com/2026-06-22-AbbVie-to-Acquire-Apogee-Therapeutics,-Deepening-Immunology-Portfolio",
+   "activos": [
+    {
+     "nombre": "Zumilokibart (APG777)",
+     "area": "Inmunología – dermatitis atópica, asma y EoE",
+     "fase": "Fase 2"
+    },
+    {
+     "nombre": "APG273 (zumilokibart + APG333 anti-TSLP)",
+     "area": "Respiratorio – asma",
+     "fase": "Fase 1"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-06-22",
+   "tipo": "Licencia",
+   "comprador": "SK Biopharmaceuticals",
+   "objetivo": "Insilico Medicine",
+   "titulo": "SK Biopharmaceuticals se alía con Insilico en fármacos para el SNC diseñados con IA por más de 2.500 M$",
+   "importe": "Hasta 18 M$ entre pago inicial e hitos a corto plazo + más de 2.500 M$ en total + royalties",
+   "valor_musd": 2500,
+   "area": "Neurología (neuroinmunología)",
+   "puntos": [
+    "Es el mayor acuerdo de Insilico con un socio de Asia-Pacífico; se anunció en BIO 2026",
+    "La plataforma Pharma.AI de Insilico se aplicará a trastornos neuroinflamatorios, neurodegenerativos y neurológicos raros"
+   ],
+   "url": "https://www.biospectrumasia.com/news/123/27849/koreas-sk-biopharma-collaborates-with-insilico-medicine-for-2-5-b-ai-drug-discovery-deal.html",
+   "activos": [
+    {
+     "nombre": "Candidatos diseñados con IA (no revelados)",
+     "area": "Neurología – trastornos neuroinmunes del SNC",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-06-22",
+   "tipo": "Licencia",
+   "comprador": "Nuvectis Pharma",
+   "objetivo": "Haisco Pharmaceutical",
+   "titulo": "Nuvectis licencia dos activos tardíos de Haisco por unos 1.460 M$",
+   "importe": "40 M$ entre pago inicial y pagos a corto plazo + hasta 1.420 M$ en hitos + royalties",
+   "valor_musd": 1460,
+   "area": "Nefrología/Hematología y Oncología",
+   "puntos": [
+    "Derechos mundiales fuera de China; el cierre depende de que Nuvectis consiga financiación",
+    "NXP100 (inhibidor oral del factor B) está en revisión en China para la HPN y en fase 3 en nefropatía IgA; NXP200 es un inhibidor de BRAF de nueva generación"
+   ],
+   "url": "https://www.biospace.com/deals/nuvectis-haisco-ink-up-to-1-4b-deal-for-two-late-stage-programs",
+   "activos": [
+    {
+     "nombre": "NXP100 (HSK39297)",
+     "area": "Nefrología/Hematología – nefropatía IgA y HPN",
+     "fase": "Fase 3"
+    },
+    {
+     "nombre": "NXP200 (HSK42360)",
+     "area": "Oncología – tumores sólidos con mutación BRAF",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-06-18",
+   "tipo": "Adquisición",
+   "comprador": "Biogen",
+   "objetivo": "RayThera",
+   "titulo": "Biogen compra RayThera por hasta 1.000 M$",
+   "importe": "Pago inicial + hitos clínicos y regulatorios (hasta 1.000 M$)",
+   "valor_musd": 1000,
+   "area": "Inmunología",
+   "puntos": [
+    "Biogen amplía su cartera de inmunología con activos tempranos tras la compra de Apellis",
+    "El candidato principal es una molécula pequeña antiinflamatoria que entrará en ensayos en humanos en el tercer trimestre; incluye moduladores de TNF-alfa y antagonistas de CCR4"
+   ],
+   "url": "https://pharmaphorum.com/news/biogen-pens-1bn-deal-buy-immunology-biotech-raythera",
+   "activos": [
+    {
+     "nombre": "Molécula pequeña antiinflamatoria (nombre no revelado)",
+     "area": "Inmunología – enfermedades inmunomediadas",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-06-16",
+   "tipo": "Adquisición",
+   "comprador": "Eli Lilly",
+   "objetivo": "4E Therapeutics",
+   "titulo": "Lilly compra 4E Therapeutics, especializada en dolor sin opioides",
+   "importe": "Condiciones financieras no reveladas",
+   "valor_musd": null,
+   "area": "Neurología (dolor crónico)",
+   "puntos": [
+    "Lilly suma un inhibidor de MNK para el dolor neuropático sin opioides",
+    "4ET1103 ya completó un primer ensayo en humanos de seguridad; 4E también tiene programas en migraña y dolor agudo"
+   ],
+   "url": "https://www.biopharmadive.com/news/lilly-4e-acquisition-non-opioid-pain-drugs/823016/",
+   "activos": [
+    {
+     "nombre": "4ET1103 (inhibidor de MNK)",
+     "area": "Neurología – dolor neuropático",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-06-09",
+   "tipo": "Adquisición",
+   "comprador": "GSK",
+   "objetivo": "Nuvalent",
+   "titulo": "GSK compra Nuvalent por 10.600 M$",
+   "importe": "124 $/acción en efectivo (unos 10.600 M$; 9.400 M$ netos de caja)",
+   "valor_musd": 10600,
+   "area": "Oncología (cáncer de pulmón)",
+   "puntos": [
+    "Prima del 40% sobre el último cierre; cierre previsto en el tercer trimestre de 2026 mediante OPA",
+    "Zidesamtinib (ROS1) y neladalkib (ALK) estaban en revisión en la FDA, con fechas de decisión en septiembre y noviembre de 2026"
+   ],
+   "url": "https://us.gsk.com/en-us/media/press-releases/gsk-enters-agreement-to-acquire-nuvalent-inc/",
+   "activos": [
+    {
+     "nombre": "Zidesamtinib (NVL-520)",
+     "area": "Oncología – CPNM ROS1+",
+     "fase": "Registro"
+    },
+    {
+     "nombre": "Neladalkib (NVL-655)",
+     "area": "Oncología – CPNM ALK+",
+     "fase": "Registro"
+    },
+    {
+     "nombre": "NVL-330",
+     "area": "Oncología – CPNM con alteración de HER2",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-06-09",
+   "tipo": "Licencia",
+   "comprador": "Eli Lilly",
+   "objetivo": "AlzeCure Pharma",
+   "titulo": "Lilly licencia el modulador de gamma-secretasa ACD680 de AlzeCure por más de 1.000 M$",
+   "importe": "10 M$ por adelantado + hitos (más de 1.000 M$ en total) + royalties de un dígito medio",
+   "valor_musd": 1000,
+   "area": "Neurología (Alzheimer)",
+   "puntos": [
+    "ACD680, de la plataforma Alzstatin, es un modulador oral de la gamma-secretasa que reduce el Aβ42",
+    "Se plantea para el Alzheimer temprano, la prevención y la modificación de la enfermedad"
+   ],
+   "url": "https://www.pharmexec.com/view/alzecure-enters-1-billion-collaboration-out-licensing-agreement-eli-lilly",
+   "activos": [
+    {
+     "nombre": "ACD680 (Alzstatin)",
+     "area": "Neurología – enfermedad de Alzheimer",
+     "fase": "Preclínico"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-06-08",
+   "tipo": "Adquisición",
+   "comprador": "Johnson & Johnson",
+   "objetivo": "Firefly Bio",
+   "titulo": "J&J compra Firefly Bio por 1.000 M$",
+   "importe": "1.000 M$ en efectivo",
+   "valor_musd": 1000,
+   "area": "Oncología (conjugados anticuerpo-degradador)",
+   "puntos": [
+    "J&J obtiene la plataforma Firelink de conjugados anticuerpo-degradador para tumores con mutación de KRAS y otros tumores sólidos difíciles de tratar",
+    "Incorpora candidatos preclínicos para varios tipos de tumores sólidos"
+   ],
+   "url": "https://www.jnj.com/media-center/press-releases/johnson-johnson-to-acquire-firefly-bio-inc-to-expand-oncology-pipeline-with-novel-degrader-antibody-conjugate-platform",
+   "activos": [
+    {
+     "nombre": "Plataforma Firelink (DAC)",
+     "area": "Oncología – tumores sólidos con mutación de KRAS",
+     "fase": "Preclínico"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-06-08",
+   "tipo": "Adquisición",
+   "comprador": "Incyte",
+   "objetivo": "Vega Therapeutics (Star Therapeutics)",
+   "titulo": "Incyte compra Vega Therapeutics por hasta 2.000 M$",
+   "importe": "1.250 M$ por adelantado + hasta 750 M$ en hitos de ventas",
+   "valor_musd": 2000,
+   "area": "Hematología (enfermedad de von Willebrand)",
+   "puntos": [
+    "Vega es filial de Star Therapeutics; cierre previsto entre julio y finales de septiembre de 2026",
+    "VGA039 es un anticuerpo en fase 3 para la enfermedad de von Willebrand, el trastorno hemorrágico hereditario más frecuente"
+   ],
+   "url": "https://www.biopharmadive.com/news/incyte-vega-acquisition-star-biotech-deal-blood-disorder-vwd/822238/",
+   "activos": [
+    {
+     "nombre": "VGA039",
+     "area": "Hematología – enfermedad de von Willebrand",
+     "fase": "Fase 3"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-06-08",
+   "tipo": "Licencia",
+   "comprador": "Roche",
+   "objetivo": "Nurix Therapeutics",
+   "titulo": "Roche paga 700 M$ por adelantado por el degradador de BTK de Nurix (hasta 2.300 M$)",
+   "importe": "700 M$ por adelantado + hasta 1.600 M$ en hitos (hasta 2.300 M$)",
+   "valor_musd": 2300,
+   "area": "Hematología (leucemia linfocítica crónica)",
+   "puntos": [
+    "Codesarrollo (Nurix 40% / Roche 60%) y reparto al 50% de beneficios en EE. UU.; fuera de EE. UU., royalties para Nurix",
+    "La fase 3 de bexobrutideg en LLC de segunda línea arrancará en verano de 2026; también se explorará en urticaria crónica y esclerosis múltiple"
+   ],
+   "url": "https://www.roche.com/media/releases/med-cor-2026-06-08",
+   "activos": [
+    {
+     "nombre": "Bexobrutideg (NX-5948)",
+     "area": "Hematología – LLC y neoplasias B; inmunología y neurología",
+     "fase": "Fase 3"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-06-03",
+   "tipo": "Licencia",
+   "comprador": "Eli Lilly",
+   "objetivo": "Ascidian Therapeutics",
+   "titulo": "Lilly se alía con Ascidian en edición de exones de ARN para enfermedades renales por hasta 1.900 M$",
+   "importe": "Pago inicial no revelado + hitos (hasta 1.900 M$) + royalties escalonados",
+   "valor_musd": 1900,
+   "area": "Nefrología (enfermedades renales hereditarias)",
+   "puntos": [
+    "Lilly accede a la plataforma de edición de exones de ARN de Ascidian para indicaciones renales no reveladas",
+    "Ascidian se encarga del descubrimiento y Lilly del desarrollo preclínico, clínico y comercial"
+   ],
+   "url": "https://www.biospace.com/deals/lilly-targets-kidney-disease-with-ascidians-rna-exon-editors-for-up-to-1-9b",
+   "activos": [
+    {
+     "nombre": "Editores de exones de ARN (dianas renales no reveladas)",
+     "area": "Nefrología – enfermedades renales hereditarias",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-06-03",
+   "tipo": "Licencia",
+   "comprador": "Alnylam",
+   "objetivo": "Inceptive",
+   "titulo": "Alnylam se alía con Inceptive en el diseño de siRNA con IA por hasta 2.000 M$",
+   "importe": "30 M$ por adelantado (efectivo y acciones) + hitos (hasta 2.000 M$)",
+   "valor_musd": 2000,
+   "area": "Terapias de ARNi (descubrimiento con IA)",
+   "puntos": [
+    "Combina los modelos de IA generativa de Inceptive con la I+D de ARNi de Alnylam",
+    "Forma parte de la estrategia Alnylam 2030 para acelerar el descubrimiento de siRNA"
+   ],
+   "url": "https://www.biospace.com/press-releases/alnylam-and-inceptive-form-strategic-ai-collaboration-to-accelerate-the-discovery-of-rnai-therapeutics",
+   "activos": [
+    {
+     "nombre": "Candidatos siRNA diseñados con IA",
+     "area": "Terapias de ARNi – indicaciones no reveladas",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-06-02",
+   "tipo": "Licencia",
+   "comprador": "Travere Therapeutics",
+   "objetivo": "Everest Medicines",
+   "titulo": "Travere licencia el inhibidor de BTK civorebrutinib de Everest por unos 1.140 M$",
+   "importe": "112,5 M$ por adelantado + hasta 1.030 M$ en hitos + royalties escalonados",
+   "valor_musd": 1143,
+   "area": "Nefrología (enfermedades renales raras)",
+   "puntos": [
+    "Derechos fuera de China y de algunos países de Asia oriental y del sudeste asiático, para hasta cinco indicaciones",
+    "Hay prueba de concepto de fase 1/2 en nefropatía membranosa primaria; se prevé desarrollo en GEFS y enfermedad de cambios mínimos"
+   ],
+   "url": "https://www.biospace.com/press-releases/travere-therapeutics-enters-into-exclusive-licensing-agreement-with-everest-medicines-for-civorebrutinib-a-potential-best-in-class-btk-inhibitor-for-rare-kidney-diseases",
+   "activos": [
+    {
+     "nombre": "Civorebrutinib",
+     "area": "Nefrología – nefropatía membranosa primaria, GEFS y enfermedad de cambios mínimos",
+     "fase": "Fase 1/2"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-06-01",
+   "tipo": "Adquisición",
+   "comprador": "Servier",
+   "objetivo": "Edgewise Therapeutics (negocio de distrofias musculares)",
+   "titulo": "Servier compra el negocio de distrofias musculares de Edgewise por hasta 2.650 M$",
+   "importe": "1.550 M$ en efectivo por adelantado + hasta 1.100 M$ en hitos",
+   "valor_musd": 2650,
+   "area": "Enfermedades raras (distrofias musculares)",
+   "puntos": [
+    "Servier adquiere el sevasemten; Edgewise conserva su cartera cardiovascular",
+    "El sevasemten, un protector muscular oral, está en ensayo pivotal en distrofia muscular de Becker y en fase intermedia en Duchenne"
+   ],
+   "url": "https://www.biopharmadive.com/news/servier-edgewise-muscular-dystrophy-deal-acquisition-neuroscience-neurology/821605/",
+   "activos": [
+    {
+     "nombre": "Sevasemten",
+     "area": "Enfermedades raras – distrofias musculares de Becker y Duchenne",
+     "fase": "Fase 3"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-06-01",
+   "tipo": "Licencia",
+   "comprador": "Eli Lilly",
+   "objetivo": "Haisco Pharmaceutical",
+   "titulo": "Lilly firma con Haisco una alianza de hasta 3.054 M$ sobre cinco programas",
+   "importe": "87 M$ entre pago inicial y pagos a corto plazo + hasta 2.967 M$ en hitos + royalties de un dígito",
+   "valor_musd": 3054,
+   "area": "Varias áreas terapéuticas",
+   "puntos": [
+    "Licencia y colaboración de investigación sobre hasta cinco programas, con dianas no reveladas",
+    "Lilly dirige los estudios previos a la solicitud IND y las fases posteriores"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/lilly-locks-vague-5-program-rd-pact-chinas-haisco-worth-3b",
+   "activos": [
+    {
+     "nombre": "Hasta 5 programas (dianas no reveladas)",
+     "area": "Varias áreas terapéuticas",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-05-31",
+   "tipo": "Licencia",
+   "comprador": "Eli Lilly",
+   "objetivo": "Hanmi Pharmaceutical",
+   "titulo": "Lilly licencia el GLP-2 sonefpeglutida de Hanmi por unos 1.260 M$",
+   "importe": "75 M$ por adelantado + hasta 1.185 M$ en hitos + royalties",
+   "valor_musd": 1260,
+   "area": "Enfermedades raras (síndrome de intestino corto)",
+   "puntos": [
+    "Derechos mundiales salvo Corea, donde Hanmi conserva los derechos",
+    "Hanmi terminará el estudio de fase 2 en síndrome de intestino corto y Lilly iniciará nuevos ensayos"
+   ],
+   "url": "https://fiercebiotech.com/biotech/lilly-pens-12b-deal-hanmis-glp-2-drug-being-aimed-short-bowel-syndrome",
+   "activos": [
+    {
+     "nombre": "Sonefpeglutida (análogo GLP-2 LAPS)",
+     "area": "Enfermedades raras – síndrome de intestino corto",
+     "fase": "Fase 2"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-05-28",
+   "tipo": "Licencia",
+   "comprador": "Pfizer",
+   "objetivo": "Innovent Biologics",
+   "titulo": "Pfizer licencia 12 programas oncológicos de Innovent por hasta 10.500 M$",
+   "importe": "650 M$ por adelantado + hasta 9.850 M$ en hitos + royalties de hasta dos dígitos",
+   "valor_musd": 10500,
+   "area": "Oncología (ADC y multiespecíficos)",
+   "puntos": [
+    "Abarca 12 programas: 8 de Innovent en fase temprana y 4 de descubrimiento propuestos por Pfizer; 4 se codesarrollarán y cocomercializarán en EE. UU. y Europa",
+    "Incluye ADC con cargas novedosas y anticuerpos multiespecíficos que activan el sistema inmune; Innovent dirige el desarrollo hasta la fase 1"
+   ],
+   "url": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-innovent-biologics-enter-global-strategic",
+   "activos": [
+    {
+     "nombre": "8 programas de ADC y multiespecíficos de Innovent",
+     "area": "Oncología – tumores sólidos",
+     "fase": "Preclínico"
+    },
+    {
+     "nombre": "4 programas de descubrimiento propuestos por Pfizer",
+     "area": "Oncología",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-05-26",
+   "tipo": "Adquisición",
+   "comprador": "Eli Lilly",
+   "objetivo": "Curevo",
+   "titulo": "Lilly compra Curevo y su vacuna contra el herpes zóster por hasta 1.500 M$",
+   "importe": "Pago inicial + hito (hasta 1.500 M$)",
+   "valor_musd": 1500,
+   "area": "Vacunas (herpes zóster)",
+   "puntos": [
+    "Forma parte de un paquete de tres compras de vacunas por unos 3.800 M$ anunciado el mismo día",
+    "Amezosvatein es una vacuna adyuvada de nueva generación contra el herpes zóster en fase 2"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/eli-lilly-inks-deals-buy-3-vaccine-developers-38b",
+   "activos": [
+    {
+     "nombre": "Amezosvatein",
+     "area": "Vacunas – herpes zóster",
+     "fase": "Fase 2"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-05-26",
+   "tipo": "Adquisición",
+   "comprador": "Eli Lilly",
+   "objetivo": "Vaccine Company",
+   "titulo": "Lilly compra Vaccine Company y su vacuna contra el VEB por hasta 1.550 M$",
+   "importe": "Pago inicial + hitos clínicos y comerciales (hasta 1.550 M$)",
+   "valor_musd": 1550,
+   "area": "Vacunas (virus de Epstein-Barr)",
+   "puntos": [
+    "Es la mayor de las tres compras de vacunas de Lilly anunciadas el 26 de mayo",
+    "Su candidata es una vacuna de cinco antígenos frente al VEB, virus vinculado a la esclerosis múltiple y a varios tumores, lista para entrar en fase 1"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/eli-lilly-inks-deals-buy-3-vaccine-developers-38b",
+   "activos": [
+    {
+     "nombre": "Vacuna pentavalente frente al VEB",
+     "area": "Vacunas – virus de Epstein-Barr",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-05-26",
+   "tipo": "Adquisición",
+   "comprador": "Eli Lilly",
+   "objetivo": "LimmaTech Biologics",
+   "titulo": "Lilly compra LimmaTech por hasta 780 M$",
+   "importe": "Pago inicial + hitos clínicos y regulatorios (hasta 780 M$)",
+   "valor_musd": 780,
+   "area": "Vacunas (infecciones bacterianas)",
+   "puntos": [
+    "Tercera pieza del paquete de vacunas de Lilly (unos 3.800 M$ en total)",
+    "Su programa principal es una vacuna contra Staphylococcus aureus en fase 1"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/eli-lilly-inks-deals-buy-3-vaccine-developers-38b",
+   "activos": [
+    {
+     "nombre": "LTB-SA7 (vacuna frente a S. aureus)",
+     "area": "Vacunas – infección por Staphylococcus aureus",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-05-22",
+   "tipo": "Adquisición",
+   "comprador": "CVC y GBL (consorcio)",
+   "objetivo": "Recordati",
+   "titulo": "CVC y GBL lanzan una OPA de 10.700 M€ para excluir de bolsa a Recordati",
+   "importe": "51,29 €/acción en efectivo (unos 10.730 M€, ~12.400 M$)",
+   "valor_musd": 12400,
+   "area": "Enfermedades raras y atención especializada",
+   "puntos": [
+    "CVC ya controla el 46,8%; el consorcio incluye a ADIA, CPP Investments y al presidente Andrea Recordati, y se prevé la exclusión de Euronext Milán",
+    "Prima del 12,9% sobre la cotización del 25 de marzo; cierre esperado antes de final de año"
+   ],
+   "url": "https://pharmaphorum.com/news/gbl-joins-cvc-eu107bn-takeover-bid-recordati",
+   "activos": [
+    {
+     "nombre": "Cartera de Recordati (enfermedades raras y atención especializada)",
+     "area": "Enfermedades raras y atención especializada",
+     "fase": "Comercializado"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-05-18",
+   "tipo": "Licencia",
+   "comprador": "Regeneron",
+   "objetivo": "Parabilis Medicines",
+   "titulo": "Regeneron se alía con Parabilis por hasta 2.250 M$ en conjugados anticuerpo-Helicon",
+   "importe": "50 M$ por adelantado + 75 M$ de inversión en acciones + hasta 2.200 M$ en hitos",
+   "valor_musd": 2250,
+   "area": "Oncología (conjugados anticuerpo-péptido)",
+   "puntos": [
+    "Abarca cinco dianas iniciales, con opción de añadir más, combinando los péptidos Helicon con anticuerpos de Regeneron",
+    "Busca atacar proteínas consideradas no farmacológicas, sobre todo en cáncer"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/regeneron-pens-23b-pact-parabilis-develop-new-type-adc-therapy",
+   "activos": [
+    {
+     "nombre": "Conjugados anticuerpo-Helicon (5 dianas)",
+     "area": "Oncología y otras áreas",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-05-12",
+   "tipo": "Licencia",
+   "comprador": "Bristol Myers Squibb",
+   "objetivo": "Hengrui",
+   "titulo": "BMS y Hengrui sellan una alianza de hasta 15.200 M$ sobre 13 programas",
+   "importe": "600 M$ por adelantado + 175 M$ al año + 175 M$ contingentes en 2028 + opciones e hitos (hasta 15.200 M$)",
+   "valor_musd": 15200,
+   "area": "Oncología, Hematología e Inmunología",
+   "puntos": [
+    "Incluye cuatro fármacos oncológicos y hematológicos de Hengrui (derechos fuera de China), cuatro programas de inmunología de BMS (derechos en China para Hengrui) y cinco activos de descubrimiento conjunto",
+    "Hengrui dirigirá el desarrollo clínico temprano para acelerar la prueba de concepto"
+   ],
+   "url": "https://www.biopharmadive.com/news/bristol-myers-hengrui-china-biotech-drugs-deal/819937/",
+   "activos": [
+    {
+     "nombre": "4 programas de oncología y hematología de Hengrui (no revelados)",
+     "area": "Oncología y hematología",
+     "fase": "Fase 1"
+    },
+    {
+     "nombre": "5 activos de descubrimiento conjunto",
+     "area": "Oncología, hematología e inmunología",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-05-07",
+   "tipo": "Adquisición",
+   "comprador": "Angelini Pharma",
+   "objetivo": "Catalyst Pharmaceuticals",
+   "titulo": "Angelini compra Catalyst Pharmaceuticals por 4.100 M$",
+   "importe": "31,50 $/acción en efectivo (unos 4.100 M$)",
+   "valor_musd": 4100,
+   "area": "Neurología (enfermedades raras)",
+   "puntos": [
+    "Prima del 21% sobre el cierre previo; cierre previsto en el tercer trimestre de 2026",
+    "Suma tres fármacos comercializados: Firdapse, Fycompa (derechos en EE. UU.) y Agamree"
+   ],
+   "url": "https://biopharmadive.com/news/angelini-catalyst-acquisition-cns-drugs/819591",
+   "activos": [
+    {
+     "nombre": "Firdapse (amifampridina)",
+     "area": "Neurología – síndrome miasténico de Lambert-Eaton",
+     "fase": "Comercializado"
+    },
+    {
+     "nombre": "Fycompa (perampanel)",
+     "area": "Neurología – epilepsia",
+     "fase": "Comercializado"
+    },
+    {
+     "nombre": "Agamree (vamorolona)",
+     "area": "Enfermedades raras – distrofia muscular de Duchenne",
+     "fase": "Comercializado"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-05-06",
+   "tipo": "Licencia",
+   "comprador": "GSK",
+   "objetivo": "SiranBio",
+   "titulo": "GSK licencia el oligonucleótido SA030 de SiranBio por más de 1.000 M$",
+   "importe": "55 M$ por adelantado + hasta 1.000 M$ en hitos + royalties",
+   "valor_musd": 1055,
+   "area": "Obesidad (cardiometabólico)",
+   "puntos": [
+    "Derechos fuera de China, Hong Kong, Macao y Taiwán sobre un siRNA dirigido a ALK7",
+    "SiranBio completará la fase 1 en personas con sobrepeso u obesidad antes de transferir el fármaco a GSK"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/gsk-pens-1b-deal-chinas-siranbio-oligonucleotide-could-reduce-adominal-fat",
+   "activos": [
+    {
+     "nombre": "SA030 (siRNA anti-ALK7)",
+     "area": "Obesidad – reducción de grasa abdominal y enfermedad vascular",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-05-05",
+   "tipo": "Adquisición",
+   "comprador": "Bayer",
+   "objetivo": "Perfuse Therapeutics",
+   "titulo": "Bayer compra Perfuse Therapeutics por hasta 2.450 M$",
+   "importe": "300 M$ por adelantado + hitos de desarrollo, regulatorios y comerciales (hasta 2.450 M$)",
+   "valor_musd": 2450,
+   "area": "Oftalmología",
+   "puntos": [
+    "Complementa la cartera oftalmológica de Bayer, centrada en Eylea",
+    "PER-001 es un antagonista oral del receptor de endotelina en fase 2 para glaucoma y retinopatía diabética"
+   ],
+   "url": "https://www.businesswire.com/news/home/20260505596100/en/Bayer-to-Acquire-Perfuse-Therapeutics-to-Complement-Ophthalmology-Pipeline",
+   "activos": [
+    {
+     "nombre": "PER-001",
+     "area": "Oftalmología – glaucoma y retinopatía diabética",
+     "fase": "Fase 2"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-05-03",
+   "tipo": "Adquisición",
+   "comprador": "UCB",
+   "objetivo": "Candid Therapeutics",
+   "titulo": "UCB compra Candid Therapeutics por hasta 2.200 M$",
+   "importe": "2.000 M$ en efectivo por adelantado + hasta 200 M$ en hitos",
+   "valor_musd": 2200,
+   "area": "Inmunología (T-cell engagers)",
+   "puntos": [
+    "UCB redobla su apuesta por los activadores de células T (TCE) en enfermedades autoinmunes; cierre previsto a finales del segundo trimestre o poco después",
+    "El activo principal es cizutamig (TCE anti-BCMA), probado en más de 100 pacientes y en estudio en más de 10 indicaciones autoinmunes"
+   ],
+   "url": "https://www.biopharmadive.com/news/ucb-candid-deal-bispecifics-t-cell-engagers-autoimmune-china/819155/",
+   "activos": [
+    {
+     "nombre": "Cizutamig",
+     "area": "Inmunología – enfermedades autoinmunes mediadas por células B",
+     "fase": "Fase 1"
+    },
+    {
+     "nombre": "CND261",
+     "area": "Inmunología – enfermedades autoinmunes",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-05-01",
+   "tipo": "Adquisición",
+   "comprador": "ArchiMed",
+   "objetivo": "Esperion Therapeutics",
+   "titulo": "ArchiMed excluirá de bolsa a Esperion en una operación de hasta 1.100 M$",
+   "importe": "3,16 $/acción en efectivo + CVR de hasta 100 M$ (hasta 1.100 M$)",
+   "valor_musd": 1100,
+   "area": "Cardiometabólico",
+   "puntos": [
+    "Prima del 58% sobre el cierre del 30 de abril; cierre previsto en el tercer trimestre",
+    "Los CVR dependen de las ventas de Nexletol/Nexlizet en 2027 y de Enbumyst hasta 2030"
+   ],
+   "url": "https://www.fiercepharma.com/pharma/healthcare-investor-archimed-pay-11b-take-esperion-and-its-roster-cardio-drugs-private",
+   "activos": [
+    {
+     "nombre": "Nexletol / Nexlizet (ácido bempedoico)",
+     "area": "Cardiometabólico – hipercolesterolemia",
+     "fase": "Comercializado"
+    },
+    {
+     "nombre": "Enbumyst",
+     "area": "Cardiometabólico – edema",
+     "fase": "Comercializado"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-04-29",
+   "tipo": "Adquisición",
+   "comprador": "Chiesi",
+   "objetivo": "KalVista Pharmaceuticals",
+   "titulo": "Chiesi compra KalVista por 1.900 M$",
+   "importe": "27 $/acción en efectivo (unos 1.900 M$)",
+   "valor_musd": 1900,
+   "area": "Enfermedades raras (angioedema hereditario)",
+   "puntos": [
+    "Prima del 36% sobre la cotización del 28 de abril; cierre previsto en el tercer trimestre",
+    "Ekterly (sebetralstat) es el primer tratamiento oral a demanda para las crisis de angioedema hereditario, aprobado en EE. UU., la UE, Reino Unido y Japón"
+   ],
+   "url": "https://www.fiercepharma.com/pharma/chiesi-lays-out-19b-bolster-rare-disease-offerings-kalvista-and-its-hae-med-ekterly",
+   "activos": [
+    {
+     "nombre": "Ekterly (sebetralstat)",
+     "area": "Enfermedades raras – angioedema hereditario",
+     "fase": "Comercializado"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-04-29",
+   "tipo": "Adquisición",
+   "comprador": "Teva",
+   "objetivo": "Emalex Biosciences",
+   "titulo": "Teva compra Emalex Biosciences por hasta 900 M$",
+   "importe": "700 M$ en efectivo por adelantado + hasta 200 M$ en hitos comerciales + royalties",
+   "valor_musd": 900,
+   "area": "Neurología (síndrome de Tourette)",
+   "puntos": [
+    "Es la primera compra relevante de Teva en años; cierre previsto como tarde en el tercer trimestre de 2026",
+    "El ecopipam, antagonista D1, cumplió su objetivo en fase 3 en Tourette pediátrico; la solicitud de registro (NDA) está prevista para el segundo semestre de 2026"
+   ],
+   "url": "https://www.pharmexec.com/view/teva-enters-900-million-agreement-acquire-emalex",
+   "activos": [
+    {
+     "nombre": "Ecopipam",
+     "area": "Neurología – síndrome de Tourette pediátrico",
+     "fase": "Fase 3"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-04-28",
+   "tipo": "Licencia",
+   "comprador": "Eli Lilly",
+   "objetivo": "Profluent",
+   "titulo": "Lilly firma con Profluent una alianza de hasta 2.250 M$ en recombinasas diseñadas por IA",
+   "importe": "Pago inicial no revelado + hasta 2.250 M$ en hitos + royalties escalonados",
+   "valor_musd": 2250,
+   "area": "Terapia génica (edición genómica)",
+   "puntos": [
+    "Profluent diseñará con IA recombinasas específicas de sitio para varias dianas genómicas",
+    "Lilly obtiene la licencia para llevarlas al desarrollo preclínico y clínico; es el primer socio big pharma de Profluent"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/lilly-pens-22b-pact-bezos-backed-profluent-work-recombinase-based-gene-editing",
+   "activos": [
+    {
+     "nombre": "Recombinasas específicas de sitio diseñadas por IA",
+     "area": "Terapia génica – enfermedades genéticas no reveladas",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-04-27",
+   "tipo": "Adquisición",
+   "comprador": "Eli Lilly",
+   "objetivo": "Ajax Therapeutics",
+   "titulo": "Lilly compra Ajax Therapeutics por hasta 2.300 M$",
+   "importe": "Pago inicial no revelado + hitos clínicos y regulatorios (hasta 2.300 M$ en efectivo)",
+   "valor_musd": 2300,
+   "area": "Hematología (mielofibrosis)",
+   "puntos": [
+    "Lilly adquiere un inhibidor de JAK2 de tipo II, primero de su clase, para pacientes ya tratados con inhibidores de JAK de tipo I",
+    "Los datos de prueba de concepto se esperan en 2026; la operación está sujeta a la autorización antimonopolio HSR"
+   ],
+   "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-acquire-ajax-therapeutics-advance-outcomes-patients",
+   "activos": [
+    {
+     "nombre": "AJ1-11095",
+     "area": "Hematología – mielofibrosis y policitemia vera",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-04-27",
+   "tipo": "Licencia",
+   "comprador": "BeOne Medicines",
+   "objetivo": "Huahui Health",
+   "titulo": "BeOne paga 20 M$ por una opción sobre un triespecífico PD-1xCTLA-4xVEGF-A de Huahui",
+   "importe": "20 M$ por la opción + 100 M$ si la ejerce + hasta 1.900 M$ en hitos",
+   "valor_musd": 2020,
+   "area": "Oncología (anticuerpo triespecífico)",
+   "puntos": [
+    "Opción sobre el anticuerpo triespecífico preclínico PD-1xCTLA-4xVEGF-A (HH160); anunciado en la semana del 27 de abril al 1 de mayo, sin día exacto confirmado",
+    "Es la apuesta de BeOne por la nueva generación de fármacos dirigidos a PD-(L)1 y VEGF"
+   ],
+   "url": "https://www.fiercepharma.com/pharma/sun-1175b-organon-buy-astellas-xtandi-peak-beone-pd-1vegf-bet",
+   "activos": [
+    {
+     "nombre": "HH160 (PD-1xCTLA-4xVEGF-A)",
+     "area": "Oncología – tumores sólidos",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-04-26",
+   "tipo": "Adquisición",
+   "comprador": "Sun Pharmaceutical",
+   "objetivo": "Organon",
+   "titulo": "Sun Pharma compra Organon por 11.750 M$",
+   "importe": "14 $/acción en efectivo (valor empresa de 11.750 M$)",
+   "valor_musd": 11750,
+   "area": "Salud de la mujer y medicina general",
+   "puntos": [
+    "Es la mayor compra de la historia de una farmacéutica india; el cierre está previsto a principios de 2027",
+    "Organon tiene más de 70 productos de salud de la mujer, medicina general y biosimilares"
+   ],
+   "url": "https://www.businesswire.com/news/home/20260426881370/en/Sun-Pharma-signs-Definitive-Agreement-to-Acquire-Organon",
+   "activos": [
+    {
+     "nombre": "Cartera de Organon (más de 70 productos, incl. biosimilares)",
+     "area": "Salud de la mujer y medicina general",
+     "fase": "Comercializado"
+    }
+   ],
+   "estado": "Pendiente"
+  },
+  {
+   "fecha": "2026-04-22",
+   "tipo": "Adquisición",
+   "comprador": "Amneal",
+   "objetivo": "Kashiv Biosciences",
+   "titulo": "Amneal compra Kashiv Biosciences por 1.100 M$",
+   "importe": "750 M$ por adelantado (efectivo y acciones) + hasta 350 M$ en hitos",
+   "valor_musd": 1100,
+   "area": "Biosimilares",
+   "puntos": [
+    "Amneal refuerza su negocio de biosimilares; cierre previsto en el segundo semestre de 2026",
+    "Kashiv fabrica biosimilares de Neupogen y Neulasta; Amneal prevé lanzar biosimilares de Avastin, Xgeva y Prolia en 2027 y de Keytruda y Opdivo hacia 2029"
+   ],
+   "url": "https://www.fiercepharma.com/pharma/amneal-scores-11b-buyout-biosimilars-specialist-kashiv-biosciences",
+   "activos": [
+    {
+     "nombre": "Biosimilares de filgrastim y pegfilgrastim",
+     "area": "Hematología – neutropenia",
+     "fase": "Comercializado"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-04-20",
+   "tipo": "Adquisición",
+   "comprador": "Eli Lilly",
+   "objetivo": "Kelonia Therapeutics",
+   "titulo": "Lilly compra Kelonia Therapeutics por hasta 7.000 M$",
+   "importe": "3.250 M$ por adelantado + hitos (hasta 7.000 M$ en efectivo)",
+   "valor_musd": 7000,
+   "area": "Oncología (CAR-T in vivo)",
+   "puntos": [
+    "Otra apuesta de Lilly por la terapia CAR-T in vivo; cierre previsto en el segundo semestre de 2026",
+    "KLN-1010 es una terapia génica intravenosa de dosis única que genera células CAR-T anti-BCMA en el mieloma múltiple"
+   ],
+   "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-acquire-kelonia-therapeutics-advance-vivo-car-t-cell",
+   "activos": [
+    {
+     "nombre": "KLN-1010",
+     "area": "Oncología – mieloma múltiple en recaída/refractario",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-04-17",
+   "tipo": "Adquisición",
+   "comprador": "UCB",
+   "objetivo": "Neurona Therapeutics",
+   "titulo": "UCB compra Neurona Therapeutics por hasta 1.150 M$",
+   "importe": "650 M$ por adelantado + hasta 500 M$ en hitos (hasta 1.150 M$)",
+   "valor_musd": 1150,
+   "area": "Neurología (epilepsia)",
+   "puntos": [
+    "Supone la entrada de UCB en la medicina regenerativa, como refuerzo de su franquicia de epilepsia; cierre previsto a finales del segundo trimestre de 2026",
+    "NRTX-1001 es una terapia celular en fase 1/2 para la epilepsia mesial temporal farmacorresistente"
+   ],
+   "url": "https://www.biospace.com/deals/ucb-elevates-epilepsy-expertise-with-up-to-1-15b-neurona-takeover",
+   "activos": [
+    {
+     "nombre": "NRTX-1001",
+     "area": "Neurología – epilepsia mesial temporal farmacorresistente",
+     "fase": "Fase 1/2"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-04-09",
+   "tipo": "Licencia",
+   "comprador": "Roche",
+   "objetivo": "C4 Therapeutics",
+   "titulo": "Roche se alía con C4 Therapeutics en conjugados anticuerpo-degradador por más de 1.000 M$",
+   "importe": "20 M$ por adelantado + más de 1.000 M$ en hitos + royalties escalonados",
+   "valor_musd": 1020,
+   "area": "Oncología (conjugados anticuerpo-degradador)",
+   "puntos": [
+    "Abarca dos programas de conjugados anticuerpo-degradador (DAC) frente a dianas oncológicas no reveladas, con opción a un tercero",
+    "C4T diseña la carga degradadora y Roche aporta el anticuerpo y asume el desarrollo"
+   ],
+   "url": "https://www.biospace.com/deals/roche-sticks-with-c4t-adding-up-to-1b-for-molecular-glue-partnership",
+   "activos": [
+    {
+     "nombre": "Dos programas DAC (dianas no reveladas)",
+     "area": "Oncología – tumores sólidos",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-04-07",
+   "tipo": "Adquisición",
+   "comprador": "Gilead",
+   "objetivo": "Tubulis",
+   "titulo": "Gilead compra la alemana Tubulis por hasta 5.000 M$",
+   "importe": "3.150 M$ en efectivo por adelantado + hasta 1.850 M$ en pagos contingentes (hasta 5.000 M$)",
+   "valor_musd": 5000,
+   "area": "Oncología (ADC)",
+   "puntos": [
+    "Tercera compra de Gilead en pocas semanas; cierre previsto en el segundo trimestre de 2026",
+    "El activo principal es TUB-040, un ADC dirigido a NaPi2b con carga inhibidora de la topoisomerasa I, en cáncer de ovario resistente a platino y CPNM"
+   ],
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-to-acquire-tubulis-adding-potentially-best-in-class-antibody-drug-conjugate-and-next-generation-platform-to-further-strengthen-oncology-pipeline",
+   "activos": [
+    {
+     "nombre": "TUB-040",
+     "area": "Oncología – cáncer de ovario resistente a platino y CPNM",
+     "fase": "Fase 1/2"
+    },
+    {
+     "nombre": "TUB-030",
+     "area": "Oncología – tumores sólidos (5T4)",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-04-06",
+   "tipo": "Adquisición",
+   "comprador": "Neurocrine Biosciences",
+   "objetivo": "Soleno Therapeutics",
+   "titulo": "Neurocrine compra Soleno Therapeutics por 2.900 M$",
+   "importe": "53 $/acción en efectivo (unos 2.900 M$)",
+   "valor_musd": 2900,
+   "area": "Enfermedades raras (endocrinología)",
+   "puntos": [
+    "Prima de ~34% sobre el cierre del 2 de abril y del 51% sobre la media ponderada de 30 días; cierre previsto en un plazo de 90 días",
+    "Suma VYKAT XR, primer fármaco aprobado para la hiperfagia del síndrome de Prader-Willi (190 M$ de ventas en 2025)"
+   ],
+   "url": "https://www.biospace.com/press-releases/neurocrine-to-acquire-soleno-therapeutics-expanding-its-endocrinology-and-rare-disease-portfolio",
+   "activos": [
+    {
+     "nombre": "VYKAT XR (diazóxido colina)",
+     "area": "Enfermedades raras – hiperfagia en síndrome de Prader-Willi",
+     "fase": "Comercializado"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-03-31",
+   "tipo": "Adquisición",
+   "comprador": "Biogen",
+   "objetivo": "Apellis Pharmaceuticals",
+   "titulo": "Biogen compra Apellis por 5.600 M$ más un CVR",
+   "importe": "41 $/acción en efectivo (unos 5.600 M$) + CVR de hasta 4 $/acción (unos 6.150 M$ en total)",
+   "valor_musd": 6146,
+   "area": "Oftalmología y Nefrología (complemento C3)",
+   "puntos": [
+    "Prima del 86% sobre la media ponderada de 90 días. El CVR depende de que Syfovre alcance 1.500 y 2.000 M$ de ventas anuales",
+    "Empaveli y Syfovre vendieron 689 M$ en 2025. Cierre previsto en el 2T de 2026"
+   ],
+   "url": "https://investors.biogen.com/news-releases/news-release-details/biogen-acquire-apellis-enhancing-companys-growth-portfolio",
+   "activos": [
+    {
+     "nombre": "Syfovre (pegcetacoplán intravítreo)",
+     "area": "Oftalmología – atrofia geográfica",
+     "fase": "Comercializado"
+    },
+    {
+     "nombre": "Empaveli (pegcetacoplán)",
+     "area": "Nefrología/Hematología – C3G, IC-MPGN y HPN",
+     "fase": "Comercializado"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-03-31",
+   "tipo": "Adquisición",
+   "comprador": "Eli Lilly",
+   "objetivo": "Centessa Pharmaceuticals",
+   "titulo": "Lilly compra Centessa por hasta 7.800 M$",
+   "importe": "38 $/acción en efectivo (unos 6.300 M$) + CVR de hasta 9 $/acción (unos 1.500 M$)",
+   "valor_musd": 7800,
+   "area": "Neurología (trastornos del sueño)",
+   "puntos": [
+    "Prima de aproximadamente el 40,5% sobre la media ponderada de 30 días. El CVR está ligado a aprobaciones de la FDA en narcolepsia tipo 2 e hipersomnia idiopática",
+    "Cleminorexton es un agonista de OX2R en Fase 2a para narcolepsia tipo 1 y tipo 2 e hipersomnia idiopática. Cierre previsto en el 3T"
+   ],
+   "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-acquire-centessa-pharmaceuticals-advance-treatments-sleep",
+   "activos": [
+    {
+     "nombre": "Cleminorexton (ORX750)",
+     "area": "Neurología – narcolepsia e hipersomnia idiopática",
+     "fase": "Fase 2"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-03-29",
+   "tipo": "Licencia",
+   "comprador": "Eli Lilly",
+   "objetivo": "Insilico Medicine",
+   "titulo": "Lilly licencia candidatos orales de Insilico diseñados con IA por unos 2.750 M$",
+   "importe": "115 M$ por adelantado + hitos (unos 2.750 M$ en total) + royalties",
+   "valor_musd": 2750,
+   "area": "Varias áreas (IA)",
+   "puntos": [
+    "Candidatos orales preclínicos de la plataforma de IA de Insilico en varias áreas terapéuticas",
+    "Es la mayor apuesta de Lilly en descubrimiento de fármacos con IA hasta la fecha"
+   ],
+   "url": "https://www.biopharmadive.com/news/eli-lilly-insilico-ai-medicine-drug-discovery/816088/",
+   "activos": [
+    {
+     "nombre": "Candidatos orales preclínicos de Insilico",
+     "area": "Varias (oncología, metabolismo, inmunología)",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-03-27",
+   "tipo": "Adquisición",
+   "comprador": "Novartis",
+   "objetivo": "Excellergy",
+   "titulo": "Novartis compra Excellergy por hasta 2.000 M$",
+   "importe": "Pago inicial no revelado + hitos (hasta 2.000 M$ en total)",
+   "valor_musd": 2000,
+   "area": "Inmunología (alergia, anti-IgE)",
+   "puntos": [
+    "Exl-111 es un anti-IgE de alta afinidad y vida media prolongada, en Fase 1. Se plantea como posible sucesor de Xolair",
+    "Cierre previsto en el 2S de 2026"
+   ],
+   "url": "https://www.biopharmadive.com/news/novartis-excellergy-allergy-drugs-deal-xolair/815956/",
+   "activos": [
+    {
+     "nombre": "Exl-111",
+     "area": "Inmunología – alergias mediadas por IgE",
+     "fase": "Fase 1"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-03-27",
+   "tipo": "Adquisición",
+   "comprador": "Otsuka",
+   "objetivo": "Transcend Therapeutics",
+   "titulo": "Otsuka compra Transcend Therapeutics por hasta 1.225 M$",
+   "importe": "700 M$ por adelantado + hasta 525 M$ en hitos de ventas",
+   "valor_musd": 1225,
+   "area": "Psiquiatría (TEPT)",
+   "puntos": [
+    "TSND-201 (metilona) es un neuroplastógeno de acción rápida. Cumplió el objetivo principal en Fase 2 y ya recluta pacientes para la Fase 3 en EE. UU.",
+    "Cierre previsto en el 2T de 2026"
+   ],
+   "url": "https://www.biopharmadive.com/news/otsuka-transcend-deal-acquisition-neurology-psychiatry-neuroscience/815985/",
+   "activos": [
+    {
+     "nombre": "TSND-201 (metilona)",
+     "area": "Psiquiatría – trastorno de estrés postraumático",
+     "fase": "Fase 3"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-03-25",
+   "tipo": "Adquisición",
+   "comprador": "Merck & Co.",
+   "objetivo": "Terns Pharmaceuticals",
+   "titulo": "Merck compra Terns Pharmaceuticals por 6.700 M$",
+   "importe": "53 $/acción en efectivo (unos 6.700 M$; 5.700 M$ netos de caja)",
+   "valor_musd": 6700,
+   "area": "Oncología (leucemia mieloide crónica)",
+   "puntos": [
+    "Prima del 31% sobre la media ponderada de 60 días y del 42% sobre la de 90 días",
+    "TERN-701 es un inhibidor alostérico oral de BCR::ABL1 para la LMC, en fase clínica temprana. Cierre previsto en el 2T de 2026"
+   ],
+   "url": "https://www.pharmexec.com/view/roundup-merck-acquire-terns-pharmaceuticals-shionogi-50-apnimed--ownership-shionogi-apnimed-sleep-science",
+   "activos": [
+    {
+     "nombre": "TERN-701",
+     "area": "Oncología – leucemia mieloide crónica",
+     "fase": "Fase 1"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-03-23",
+   "tipo": "Adquisición",
+   "comprador": "Gilead",
+   "objetivo": "Ouro Medicines",
+   "titulo": "Gilead compra Ouro Medicines por hasta 2.175 M$",
+   "importe": "1.675 M$ por adelantado + hasta 500 M$ en hitos",
+   "valor_musd": 2175,
+   "area": "Inmunología (T-cell engager, citopenias autoinmunes)",
+   "puntos": [
+    "Gamgertamig (OM336) es un T-cell engager BCMAxCD3 en Fase 1/2 para la anemia hemolítica autoinmune y la PTI. Los estudios de registro están previstos para 2027",
+    "Galapagos pagaría el 50% del pago inicial y de los hitos a cambio de royalties del 20-23%"
+   ],
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-to-acquire-ouro-medicines-to-advance-first-in-class-t-cell-engager-program-for-autoimmune-diseases",
+   "activos": [
+    {
+     "nombre": "Gamgertamig (OM336)",
+     "area": "Inmunología/Hematología – AHAI y trombocitopenia inmune",
+     "fase": "Fase 1/2"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-03-23",
+   "tipo": "Licencia",
+   "comprador": "Sanofi",
+   "objetivo": "Kali Therapeutics",
+   "titulo": "Sanofi licencia el triespecífico KT501 de Kali por hasta 1.230 M$",
+   "importe": "180 M$ entre pago inicial e hitos a corto plazo + hasta 1.050 M$ en hitos + royalties",
+   "valor_musd": 1230,
+   "area": "Inmunología (artritis reumatoide)",
+   "puntos": [
+    "KT501 es un T-cell engager triespecífico en su primer estudio en humanos, en artritis reumatoide",
+    "Sanofi obtiene los derechos mundiales"
+   ],
+   "url": "https://newsletter.biobucks.co/p/biotech-bdl-deal-tracker-march-2026",
+   "activos": [
+    {
+     "nombre": "KT501",
+     "area": "Inmunología – artritis reumatoide",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-03-20",
+   "tipo": "Adquisición",
+   "comprador": "Novartis",
+   "objetivo": "Synnovation Therapeutics (Pikavation)",
+   "titulo": "Novartis compra el inhibidor de PI3Kα de Synnovation por hasta 3.000 M$",
+   "importe": "2.000 M$ por adelantado + más de 1.000 M$ en hitos",
+   "valor_musd": 3000,
+   "area": "Oncología (cáncer de mama)",
+   "puntos": [
+    "Compra de Pikavation, la filial de Synnovation dueña de SNV4818, un inhibidor de PI3Kα selectivo para todas las mutaciones",
+    "Está en Fase 1/2 en cáncer de mama HR+/HER2- y otros tumores sólidos. Cierre previsto en el 1S de 2026"
+   ],
+   "url": "https://www.pharmexec.com/view/roundup-novartis-acquire-pan-mutant-selective-pi3k-inhibitor-synnovation-therapeutics-collegium-azstarys-corium-therapeutics",
+   "activos": [
+    {
+     "nombre": "SNV4818",
+     "area": "Oncología – cáncer de mama HR+/HER2-",
+     "fase": "Fase 1/2"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-03-19",
+   "tipo": "Adquisición",
+   "comprador": "Collegium Pharmaceutical",
+   "objetivo": "Corium Therapeutics (Azstarys)",
+   "titulo": "Collegium compra Azstarys a Corium por hasta 785 M$",
+   "importe": "650 M$ en efectivo + hasta 135 M$ en hitos",
+   "valor_musd": 785,
+   "area": "Psiquiatría (TDAH)",
+   "puntos": [
+    "Compra de un activo comercial: Azstarys, aprobado para el TDAH a partir de los 6 años",
+    "Cierre previsto en el 2T de 2026"
+   ],
+   "url": "https://www.pharmexec.com/view/roundup-novartis-acquire-pan-mutant-selective-pi3k-inhibitor-synnovation-therapeutics-collegium-azstarys-corium-therapeutics",
+   "activos": [
+    {
+     "nombre": "Azstarys (serdexmetilfenidato/dexmetilfenidato)",
+     "area": "Psiquiatría – TDAH",
+     "fase": "Comercializado"
+    }
+   ],
+   "estado": "Pendiente"
+  },
+  {
+   "fecha": "2026-03-06",
+   "tipo": "Adquisición",
+   "comprador": "Servier",
+   "objetivo": "Day One Biopharmaceuticals",
+   "titulo": "Servier compra Day One Biopharmaceuticals por unos 2.500 M$",
+   "importe": "21,50 $/acción en efectivo (unos 2.500 M$)",
+   "valor_musd": 2500,
+   "area": "Oncología (glioma pediátrico)",
+   "puntos": [
+    "Prima de aproximadamente el 68% sobre el cierre del 5 de marzo",
+    "Ojemda (tovorafenib) está aprobado en EE. UU. para el glioma pediátrico de bajo grado y tiene opinión positiva en la UE. Complementa Voranigo"
+   ],
+   "url": "https://www.fiercepharma.com/pharma/servier-adopt-sibling-voranigo-25b-purchase-day-one-and-its-childhood-brain-tumor-med",
+   "activos": [
+    {
+     "nombre": "Ojemda (tovorafenib)",
+     "area": "Oncología – glioma pediátrico de bajo grado",
+     "fase": "Comercializado"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-03-04",
+   "tipo": "Licencia",
+   "comprador": "Sanofi",
+   "objetivo": "Sino Biopharm (Chia Tai Tianqing)",
+   "titulo": "Sanofi licencia el rovadicitinib de Chia Tai Tianqing por hasta 1.530 M$",
+   "importe": "135 M$ por adelantado + hasta 1.395 M$ en hitos + royalties",
+   "valor_musd": 1530,
+   "area": "Hematología (mielofibrosis, EICH crónica)",
+   "puntos": [
+    "Rovadicitinib es un inhibidor oral dual JAK/ROCK, aprobado en China en primera línea de mielofibrosis",
+    "Sanofi lo desarrollará sobre todo en la enfermedad crónica de injerto contra huésped"
+   ],
+   "url": "https://newsletter.biobucks.co/p/biotech-bdl-deal-tracker-march-2026",
+   "activos": [
+    {
+     "nombre": "Rovadicitinib",
+     "area": "Hematología – mielofibrosis / EICH crónica",
+     "fase": "Comercializado"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-03-03",
+   "tipo": "Licencia",
+   "comprador": "UCB",
+   "objetivo": "Antengene",
+   "titulo": "UCB licencia el T-cell engager CD19xCD3 de Antengene por más de 1.180 M$",
+   "importe": "80 M$ entre pago inicial e hitos a corto plazo + más de 1.100 M$ en hitos + royalties",
+   "valor_musd": 1180,
+   "area": "Inmunología (enfermedades autoinmunes por células B)",
+   "puntos": [
+    "ATG-201 es un biespecífico CD19/CD3 que elimina células B, en Fase 1",
+    "UCB obtiene los derechos mundiales de desarrollo, fabricación y comercialización"
+   ],
+   "url": "https://newsletter.biobucks.co/p/biotech-bdl-deal-tracker-march-2026",
+   "activos": [
+    {
+     "nombre": "ATG-201",
+     "area": "Inmunología – enfermedades autoinmunes por células B",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-02-26",
+   "tipo": "Adquisición",
+   "comprador": "Asahi Kasei",
+   "objetivo": "AiCuris",
+   "titulo": "Asahi Kasei compra la alemana AiCuris por 780 M€",
+   "importe": "Unos 780 M€ (unos 919 M$)",
+   "valor_musd": 919,
+   "area": "Infecciosas (antivirales en trasplante)",
+   "puntos": [
+    "Incluye los royalties de Prevymis (letermovir, comercializado por Merck) y pritelivir para el VHS, con la Fase 3 completada",
+    "La compra se hace a través de su filial estadounidense Veloxis"
+   ],
+   "url": "https://www.businesswire.com/news/home/20260226813309/en/asahi-kasei-strengthens-global-pharmaceutical-platform-with-the-acquisition-of-aicuris/",
+   "activos": [
+    {
+     "nombre": "Prevymis (letermovir)",
+     "area": "Infecciosas – profilaxis de CMV en trasplante",
+     "fase": "Comercializado"
+    },
+    {
+     "nombre": "Pritelivir",
+     "area": "Infecciosas – VHS en inmunodeprimidos",
+     "fase": "Fase 3"
+    },
+    {
+     "nombre": "AIC468",
+     "area": "Infecciosas – virus BK en trasplante renal",
+     "fase": "Fase 1"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-02-25",
+   "tipo": "Adquisición",
+   "comprador": "GSK",
+   "objetivo": "35Pharma",
+   "titulo": "GSK compra 35Pharma por 950 M$",
+   "importe": "950 M$ en efectivo",
+   "valor_musd": 950,
+   "area": "Respiratorio (hipertensión arterial pulmonar)",
+   "puntos": [
+    "HS235 inhibe la señalización de la activina y compite con la clase de Winrevair en hipertensión pulmonar",
+    "Compra de una biotech canadiense privada. El activo está a punto de entrar en ensayos clínicos"
+   ],
+   "url": "https://www.statnews.com/2026/02/25/gsk-acquires-35pharma-pulmonary-hypertension/",
+   "activos": [
+    {
+     "nombre": "HS235",
+     "area": "Respiratorio – hipertensión arterial pulmonar",
+     "fase": "Preclínico"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-02-25",
+   "tipo": "Licencia",
+   "comprador": "Novo Nordisk",
+   "objetivo": "Vivtex",
+   "titulo": "Novo Nordisk se alía con Vivtex en fármacos orales para obesidad por hasta 2.100 M$",
+   "importe": "Hasta 2.100 M$ entre pago inicial, financiación de investigación e hitos + royalties",
+   "valor_musd": 2100,
+   "area": "Obesidad (administración oral)",
+   "puntos": [
+    "Licencia de tecnologías de administración oral de Vivtex para biológicos contra la obesidad y la diabetes",
+    "Novo Nordisk asume el desarrollo global, la fabricación y la comercialización"
+   ],
+   "url": "https://www.novonordisk.com/news-and-media/news-and-ir-materials/news-details.html?id=916506",
+   "activos": [
+    {
+     "nombre": "Plataforma de administración oral de Vivtex",
+     "area": "Obesidad – obesidad y diabetes",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-02-24",
+   "tipo": "Licencia",
+   "comprador": "GSK",
+   "objetivo": "Frontier Biotechnologies",
+   "titulo": "GSK licencia dos siRNA de Frontier Biotech por hasta 1.000 M$",
+   "importe": "40 M$ por adelantado + hasta 963 M$ en hitos + royalties",
+   "valor_musd": 1003,
+   "area": "Nefrología (siRNA)",
+   "puntos": [
+    "Dos terapias siRNA: una en Fase 1 en China y otra preclínica, en fase de estudios para la IND",
+    "GSK las orienta a varias enfermedades renales; los candidatos se habían estudiado en nefropatía IgA"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/gsk-explores-frontiers-sirna-1b-deal-2-drugs-chinese-biotechs",
+   "activos": [
+    {
+     "nombre": "siRNA de Frontier (candidato clínico)",
+     "area": "Nefrología – enfermedades renales",
+     "fase": "Fase 1"
+    },
+    {
+     "nombre": "siRNA de Frontier (candidato preclínico)",
+     "area": "Nefrología – enfermedades renales",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-02-24",
+   "tipo": "Licencia",
+   "comprador": "Solstice Oncology",
+   "objetivo": "Harbour BioMed",
+   "titulo": "Harbour BioMed licencia su anti-CTLA-4 a la nueva Solstice Oncology por hasta unos 1.200 M$",
+   "importe": "105 M$ por adelantado (50 M$ en efectivo + 5 M$ a corto plazo + más de 50 M$ en acciones) + hasta 1.100 M$ en hitos",
+   "valor_musd": 1205,
+   "area": "Oncología (anti-CTLA-4)",
+   "puntos": [
+    "Porustobart (HBM4003) es un anticuerpo anti-CTLA-4 de cadena pesada en fase clínica",
+    "Derechos exclusivos fuera de la Gran China, con estructura NewCo cofundada por Harbour"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/harbour-helps-form-new-biotech-licensing-anti-ctla-4-asset-11b-biobucks-deal",
+   "activos": [
+    {
+     "nombre": "Porustobart (HBM4003)",
+     "area": "Oncología – tumores sólidos",
+     "fase": "Fase 1/2"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-02-23",
+   "tipo": "Adquisición",
+   "comprador": "Gilead",
+   "objetivo": "Arcellx",
+   "titulo": "Gilead compra Arcellx por 7.800 M$ más un CVR",
+   "importe": "115 $/acción en efectivo (unos 7.800 M$) + CVR de 5 $/acción (unos 8.140 M$ en total)",
+   "valor_musd": 8139,
+   "area": "Hematología (CAR-T, mieloma múltiple)",
+   "puntos": [
+    "Prima del 68% sobre el precio medio ponderado de 30 días. El CVR se paga si anito-cel suma 6.000 M$ en ventas hasta 2029",
+    "La FDA ha aceptado la BLA de anito-cel en cuarta línea, con fecha PDUFA el 23 de diciembre de 2026"
+   ],
+   "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-to-acquire-arcellx-to-maximize-long-term-potential-of-anito-cel",
+   "activos": [
+    {
+     "nombre": "Anitocabtagén autoleucel (anito-cel)",
+     "area": "Hematología – mieloma múltiple en recaída/refractario",
+     "fase": "Registro"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-02-23",
+   "tipo": "Licencia",
+   "comprador": "Astellas",
+   "objetivo": "Vir Biotechnology",
+   "titulo": "Astellas se alía con Vir en el T-cell engager enmascarado VIR-5500 por hasta 1.700 M$",
+   "importe": "335 M$ por adelantado (240 M$ en efectivo + 75 M$ en acciones + 20 M$ en hito) + hasta 1.370 M$ en hitos",
+   "valor_musd": 1705,
+   "area": "Oncología (cáncer de próstata)",
+   "puntos": [
+    "VIR-5500 es un T-cell engager PSMAxCD3 con doble enmascaramiento PRO-XTEN, en Fase 1. La Fase 3 está prevista para 2027",
+    "Costes compartidos 60/40 y beneficios repartidos al 50% en EE. UU., donde Vir tiene opción de copromoción"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/astellas-vir-engage-17b-deal-masked-prostate-cancer-bispecific",
+   "activos": [
+    {
+     "nombre": "VIR-5500",
+     "area": "Oncología – cáncer de próstata metastásico",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-02-18",
+   "tipo": "Licencia",
+   "comprador": "Novartis",
+   "objetivo": "Unnatural Products",
+   "titulo": "Novartis firma con Unnatural Products en macrociclos cardiovasculares por hasta 1.800 M$",
+   "importe": "100 M$ entre pago inicial e hitos preclínicos + hasta 1.700 M$ en hitos + royalties",
+   "valor_musd": 1800,
+   "area": "Cardiometabólico (macrociclos)",
+   "puntos": [
+    "Plataforma de diseño de macrociclos guiada por IA, de administración oral o inyectable, contra dianas consideradas no abordables",
+    "Novartis asume los estudios para la IND, el desarrollo y la comercialización"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/novartis-finds-natural-partner-macrocycle-biotech-inking-17b-cardio-deal",
+   "activos": [
+    {
+     "nombre": "Péptidos macrocíclicos (dianas no reveladas)",
+     "area": "Cardiometabólico – enfermedad cardiovascular",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-02-13",
+   "tipo": "Licencia",
+   "comprador": "Gilead",
+   "objetivo": "Genhouse Bio",
+   "titulo": "Gilead licencia el inhibidor de MAT2A de Genhouse por hasta 1.530 M$",
+   "importe": "80 M$ por adelantado + hasta 1.450 M$ en hitos + royalties de dos dígitos",
+   "valor_musd": 1530,
+   "area": "Oncología (letalidad sintética)",
+   "puntos": [
+    "GH31 es un inhibidor de MAT2A con IND autorizada en China y en EE. UU.",
+    "Derechos globales. Refuerza la apuesta de Gilead por la letalidad sintética"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/gileads-latest-synthetic-lethal-therapy-comes-15b-deal-chinas-genhouse",
+   "activos": [
+    {
+     "nombre": "GH31",
+     "area": "Oncología – tumores con deleción de MTAP",
+     "fase": "Fase 1"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-02-11",
+   "tipo": "Licencia",
+   "comprador": "Madrigal",
+   "objetivo": "Ribo Life Science",
+   "titulo": "Madrigal licencia seis siRNA de Ribo para la MASH por hasta 4.400 M$",
+   "importe": "60 M$ por adelantado + hasta 4.400 M$ en hitos + royalties",
+   "valor_musd": 4460,
+   "area": "Cardiometabólico (MASH)",
+   "puntos": [
+    "Seis programas preclínicos de siRNA de Ribo y su filial sueca Ribocure, contra genes implicados en la MASH",
+    "Completa la franquicia de Rezdiffra con posibles combinaciones"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/madrigal-pens-44b-deal-ribos-sirna-programs-latest-rezdiffra-mash-play",
+   "activos": [
+    {
+     "nombre": "Seis programas de siRNA",
+     "area": "Cardiometabólico – MASH",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-02-09",
+   "tipo": "Adquisición",
+   "comprador": "Eli Lilly",
+   "objetivo": "Orna Therapeutics",
+   "titulo": "Lilly compra Orna Therapeutics por hasta 2.400 M$",
+   "importe": "Hasta 2.400 M$ en efectivo (pago inicial + hitos clínicos)",
+   "valor_musd": 2400,
+   "area": "Inmunología (CAR-T in vivo)",
+   "puntos": [
+    "ORN-252 es una terapia CAR-T in vivo anti-CD19 basada en ARN circular, para enfermedades autoinmunes mediadas por células B",
+    "El activo está listo para entrar en ensayos clínicos. Es otra compra de Lilly en medicina genética"
+   ],
+   "url": "https://investor.lilly.com/news-releases/news-release-details/lilly-acquire-orna-therapeutics-advance-cell-therapies",
+   "activos": [
+    {
+     "nombre": "ORN-252",
+     "area": "Inmunología – enfermedades autoinmunes por células B",
+     "fase": "Preclínico"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-02-09",
+   "tipo": "Licencia",
+   "comprador": "Takeda",
+   "objetivo": "Iambic Therapeutics",
+   "titulo": "Takeda se alía con Iambic en descubrimiento con IA por más de 1.700 M$",
+   "importe": "Pago inicial no revelado + costes de investigación + hitos de más de 1.700 M$ + royalties",
+   "valor_musd": 1700,
+   "area": "Oncología e Inmunología (IA)",
+   "puntos": [
+    "Diseño de moléculas pequeñas con los modelos Enchant y NeuralPLexer y el laboratorio automatizado de Iambic",
+    "Los primeros programas se centran en oncología y en enfermedades gastrointestinales e inflamatorias"
+   ],
+   "url": "https://www.genengnews.com/topics/artificial-intelligence/takeda-iambic-launch-up-to-1-7b-ai-collaboration/",
+   "activos": [
+    {
+     "nombre": "Programas de moléculas pequeñas diseñados con IA",
+     "area": "Oncología / Gastroenterología-inflamación",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-02-08",
+   "tipo": "Licencia",
+   "comprador": "Eli Lilly",
+   "objetivo": "Innovent Biologics",
+   "titulo": "Lilly e Innovent firman una alianza en oncología e inmunología por hasta 8.850 M$",
+   "importe": "350 M$ por adelantado + hasta 8.500 M$ en hitos + royalties",
+   "valor_musd": 8850,
+   "area": "Oncología e Inmunología",
+   "puntos": [
+    "Innovent desarrolla los programas de anticuerpos hasta completar la Fase 2 y Lilly los lleva adelante",
+    "Lilly se queda con los derechos fuera de la Gran China"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/lilly-innovent-pen-88b-collab-moves-beyond-traditional-licensing",
+   "activos": [
+    {
+     "nombre": "Programas de anticuerpos no revelados",
+     "area": "Oncología e Inmunología",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-02-02",
+   "tipo": "Licencia",
+   "comprador": "Roche",
+   "objetivo": "SanegeneBio",
+   "titulo": "Genentech licencia un programa de ARNi de SanegeneBio por hasta 1.700 M$",
+   "importe": "200 M$ por adelantado + hasta 1.500 M$ en hitos + royalties",
+   "valor_musd": 1700,
+   "area": "Cardiometabólico (ARNi)",
+   "puntos": [
+    "Derechos mundiales exclusivos sobre un programa de ARNi cuya diana no se ha revelado",
+    "SanegeneBio lleva el desarrollo temprano y Genentech, el clínico"
+   ],
+   "url": "https://www.genengnews.com/topics/drug-discovery/genentech-sanegenebio-launch-up-to-1-7b-rnai-collaboration/",
+   "activos": [
+    {
+     "nombre": "Programa de ARNi no revelado",
+     "area": "Cardiometabólico",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-01-30",
+   "tipo": "Licencia",
+   "comprador": "AstraZeneca",
+   "objetivo": "CSPC",
+   "titulo": "AstraZeneca licencia ocho programas de obesidad de CSPC por hasta 18.500 M$",
+   "importe": "1.200 M$ por adelantado + hasta 3.500 M$ en hitos de desarrollo/regulatorios + hitos comerciales y royalties (hasta 18.500 M$ en total)",
+   "valor_musd": 18500,
+   "area": "Obesidad (y diabetes tipo 2)",
+   "puntos": [
+    "Ocho programas, entre ellos SYH2082, un agonista GLP-1R/GIPR de acción prolongada en Fase 1, y plataformas de péptidos con IA y dosificación mensual LiquidGel",
+    "Derechos globales fuera de la Gran China. Cierre previsto en el 2T de 2026"
+   ],
+   "url": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-agrees-obesity-and-t2d-deal-with-cspc.html",
+   "activos": [
+    {
+     "nombre": "SYH2082",
+     "area": "Obesidad – obesidad y diabetes tipo 2",
+     "fase": "Fase 1"
+    },
+    {
+     "nombre": "Siete programas peptídicos adicionales",
+     "area": "Obesidad",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-01-29",
+   "tipo": "Licencia",
+   "comprador": "Eli Lilly",
+   "objetivo": "Repertoire Immune Medicines",
+   "titulo": "Lilly firma con Repertoire un acuerdo en terapias tolerogénicas por hasta 1.925 M$",
+   "importe": "85 M$ por adelantado + hasta 1.840 M$ en hitos + royalties",
+   "valor_musd": 1925,
+   "area": "Inmunología (enfermedades autoinmunes)",
+   "puntos": [
+    "Terapias tolerogénicas frente a varias dianas autoinmunes, basadas en la plataforma Decode",
+    "Repertoire lidera hasta la elección de candidatos y luego Lilly asume el desarrollo"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/repertoire-adds-eli-lilly-its-range-big-pharma-partners-85m-upfront-autoimmune-pact",
+   "activos": [
+    {
+     "nombre": "Terapias tolerogénicas (dianas no reveladas)",
+     "area": "Inmunología – enfermedades autoinmunes",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-01-28",
+   "tipo": "Licencia",
+   "comprador": "Eli Lilly",
+   "objetivo": "Seamless Therapeutics",
+   "titulo": "Lilly apuesta por las recombinasas de Seamless contra la sordera por hasta 1.120 M$",
+   "importe": "Pago inicial y financiación de I+D no revelados + hasta 1.120 M$ en total",
+   "valor_musd": 1120,
+   "area": "Enfermedades raras (hipoacusia hereditaria)",
+   "puntos": [
+    "Seamless diseñará recombinasas programables para corregir mutaciones en genes de hipoacusia",
+    "Lilly obtiene licencia exclusiva y asume el desarrollo preclínico, clínico y comercial"
+   ],
+   "url": "https://www.pharmexec.com/view/seamless-therapeutics-billion-global-research-collaboration-eli-lilly-develop-therapeutics-hearing-loss",
+   "activos": [
+    {
+     "nombre": "Recombinasas programables (edición genética)",
+     "area": "Enfermedades raras – hipoacusia hereditaria",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-01-27",
+   "tipo": "Licencia",
+   "comprador": "Boehringer Ingelheim",
+   "objetivo": "Simcere",
+   "titulo": "Boehringer licencia el biespecífico TL1A/IL-23 de Simcere por hasta 1.050 M€",
+   "importe": "Pago inicial + hitos hasta 1.058 M€ (unos 1.260 M$)",
+   "valor_musd": 1260,
+   "area": "Inmunología (enfermedad inflamatoria intestinal)",
+   "puntos": [
+    "SIM0709 es un anticuerpo biespecífico preclínico frente a TL1A e IL-23p19",
+    "Derechos globales fuera de China. Las partes no detallaron cómo se reparte entre pago inicial e hitos"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/boehringer-pens-eu105b-deal-simceres-preclinical-ibd-bispecific",
+   "activos": [
+    {
+     "nombre": "SIM0709",
+     "area": "Inmunología – enfermedad inflamatoria intestinal",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-01-20",
+   "tipo": "Adquisición",
+   "comprador": "GSK",
+   "objetivo": "RAPT Therapeutics",
+   "titulo": "GSK compra RAPT Therapeutics por 2.200 M$",
+   "importe": "58 $/acción en efectivo (unos 2.200 M$)",
+   "valor_musd": 2200,
+   "area": "Inmunología (alergia alimentaria)",
+   "puntos": [
+    "Prima de aproximadamente el 65% sobre el cierre anterior",
+    "Ozureprubart es un anti-IgE de acción prolongada para la profilaxis de la alergia alimentaria. Datos de Fase 2 previstos en 2027"
+   ],
+   "url": "https://www.statnews.com/2026/01/20/gsk-rapt-therapeutics-acquisition-food-allergy-prophylaxis-ozureprubart/",
+   "activos": [
+    {
+     "nombre": "Ozureprubart",
+     "area": "Inmunología – alergia alimentaria",
+     "fase": "Fase 2"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-01-13",
+   "tipo": "Adquisición",
+   "comprador": "AstraZeneca",
+   "objetivo": "Modella AI",
+   "titulo": "AstraZeneca compra Modella AI para impulsar la I+D oncológica con IA",
+   "importe": "Importe no revelado",
+   "valor_musd": null,
+   "area": "Oncología (IA para I+D)",
+   "puntos": [
+    "Modella desarrolla modelos fundacionales multimodales y agentes de IA basados en patología",
+    "Amplía la colaboración plurianual firmada en julio de 2025 e integra la plataforma en la I+D oncológica de AstraZeneca"
+   ],
+   "url": "https://www.biospace.com/press-releases/modella-ai-announces-acquisition-by-astrazeneca-to-advance-ai-driven-oncology-r-d-at-global-scale",
+   "activos": []
+  },
+  {
+   "fecha": "2026-01-12",
+   "tipo": "Licencia",
+   "comprador": "AbbVie",
+   "objetivo": "RemeGen",
+   "titulo": "AbbVie licencia el biespecífico PD-1/VEGF RC148 de RemeGen por hasta 5.600 M$",
+   "importe": "650 M$ por adelantado + hasta 4.950 M$ en hitos + royalties",
+   "valor_musd": 5600,
+   "area": "Oncología (biespecífico PD-1/VEGF)",
+   "puntos": [
+    "Derechos exclusivos fuera de la Gran China para RC148 en tumores sólidos avanzados",
+    "AbbVie lo combinará con sus ADC (p. ej., Temab-A) en cáncer de pulmón no microcítico y colorrectal"
+   ],
+   "url": "https://news.abbvie.com/2026-01-12-AbbVie-and-RemeGen-Announce-Exclusive-Licensing-Agreement-to-Develop-A-Novel-Bispecific-Antibody-for-Advanced-Solid-Tumors",
+   "activos": [
+    {
+     "nombre": "RC148",
+     "area": "Oncología – tumores sólidos avanzados",
+     "fase": "Fase 1/2"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-01-12",
+   "tipo": "Licencia",
+   "comprador": "Novartis",
+   "objetivo": "SciNeuro",
+   "titulo": "Novartis licencia el anticuerpo anti-amiloide con lanzadera cerebral de SciNeuro por hasta 1.700 M$",
+   "importe": "165 M$ por adelantado + hasta 1.500 M$ en hitos + royalties",
+   "valor_musd": 1665,
+   "area": "Neurología (Alzheimer)",
+   "puntos": [
+    "Anticuerpo anti-β-amiloide con lanzadera para cruzar la barrera hematoencefálica",
+    "Desarrollo temprano conjunto. Después, Novartis asume el desarrollo y la comercialización globales"
+   ],
+   "url": "https://www.fiercebiotech.com/clinical-data/novartis-pays-scineuro-165m-ticket-another-shuttle-brain",
+   "activos": [
+    {
+     "nombre": "Anticuerpo anti-Aβ con lanzadera BHE",
+     "area": "Neurología – enfermedad de Alzheimer",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-01-09",
+   "tipo": "Licencia",
+   "comprador": "AirNexis",
+   "objetivo": "Haisco",
+   "titulo": "AirNexis licencia el inhalador HSK39004 de Haisco para EPOC por hasta 1.063 M$",
+   "importe": "108 M$ por adelantado (40 M$ en efectivo + 68 M$ en acciones) + hasta 955 M$ en hitos",
+   "valor_musd": 1063,
+   "area": "Respiratorio (EPOC)",
+   "puntos": [
+    "HSK39004 es un inhibidor dual de PDE3/4 inhalado, en Fase 2 en China como tratamiento de mantenimiento añadido en EPOC",
+    "Derechos globales fuera de la Gran China, con estructura NewCo y royalties de hasta un porcentaje medio de 10-20"
+   ],
+   "url": "https://www.biospace.com/press-releases/haisco-grants-global-rights-of-innovative-drug-hsk39004-to-airnexis-in-deal-exceeding-usd-1-billion",
+   "activos": [
+    {
+     "nombre": "HSK39004",
+     "area": "Respiratorio – EPOC",
+     "fase": "Fase 2"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-01-07",
+   "tipo": "Adquisición",
+   "comprador": "Eli Lilly",
+   "objetivo": "Ventyx Biosciences",
+   "titulo": "Lilly compra Ventyx Biosciences por unos 1.200 M$",
+   "importe": "14 $/acción en efectivo (unos 1.200 M$)",
+   "valor_musd": 1200,
+   "area": "Inmunología (NLRP3)",
+   "puntos": [
+    "Prima de aproximadamente el 62% sobre el precio medio ponderado de 30 días",
+    "Incorpora inhibidores orales de NLRP3 en Fase 2 (pericarditis, riesgo cardiovascular, Parkinson) y activos para EII"
+   ],
+   "url": "https://www.placera.se/pressmeddelanden/eli-lilly-lilly-to-acquire-ventyx-biosciences-to-advance-oral-therapies-targeting-inflammatory-mediated-diseases-20260107",
+   "activos": [
+    {
+     "nombre": "VTX2735",
+     "area": "Inmunología – pericarditis recurrente",
+     "fase": "Fase 2"
+    },
+    {
+     "nombre": "VTX3232",
+     "area": "Neurología/Cardiometabólico – Parkinson y riesgo CV",
+     "fase": "Fase 2"
+    },
+    {
+     "nombre": "Tamuzimod (VTX002)",
+     "area": "Inmunología – enfermedad inflamatoria intestinal",
+     "fase": "Fase 2"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-01-06",
+   "tipo": "Adquisición",
+   "comprador": "Amgen",
+   "objetivo": "Dark Blue Therapeutics",
+   "titulo": "Amgen compra Dark Blue Therapeutics por hasta 840 M$",
+   "importe": "Hasta 840 M$",
+   "valor_musd": 840,
+   "area": "Oncología (leucemia mieloide aguda)",
+   "puntos": [
+    "Se queda con un degradador de proteínas de molécula pequeña que actúa sobre MLLT1 y MLLT3 en leucemia mieloide aguda",
+    "Activo preclínico. Refuerza la cartera de oncología hematológica de Amgen"
+   ],
+   "url": "https://amgen.com/newsroom/press-releases/2026/01/amgen-acquires-dark-blue-therapeutics-bolstering-oncology-pipeline",
+   "activos": [
+    {
+     "nombre": "Degradador dual de MLLT1/MLLT3",
+     "area": "Oncología – leucemia mieloide aguda",
+     "fase": "Preclínico"
+    }
+   ],
+   "estado": "Completada"
+  },
+  {
+   "fecha": "2026-01-06",
+   "tipo": "Licencia",
+   "comprador": "Eli Lilly",
+   "objetivo": "Nimbus Therapeutics",
+   "titulo": "Lilly se alía con Nimbus en un fármaco oral contra la obesidad por hasta 1.300 M$",
+   "importe": "55 M$ entre pago inicial e hitos a corto plazo; hasta 1.300 M$ en pagos totales + royalties",
+   "valor_musd": 1300,
+   "area": "Obesidad",
+   "puntos": [
+    "Programa de descubrimiento de una molécula pequeña oral para obesidad y otras enfermedades metabólicas",
+    "Nimbus usa su plataforma computacional y Lilly asume el desarrollo"
+   ],
+   "url": "https://www.pharmexec.com/view/nimbus-therapeutics-eli-lilly-enter-billion-license-agreement-research-collaboration-oral-obesity-treatments",
+   "activos": [
+    {
+     "nombre": "Programa oral de obesidad (sin nombre)",
+     "area": "Obesidad",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-01-05",
+   "tipo": "Licencia",
+   "comprador": "Sanofi",
+   "objetivo": "Earendil Labs",
+   "titulo": "Sanofi amplía su alianza en biespecíficos con Earendil Labs por hasta 2.560 M$",
+   "importe": "160 M$ entre pago inicial e hitos a corto plazo + hitos hasta un total de 2.560 M$",
+   "valor_musd": 2560,
+   "area": "Inmunología (anticuerpos biespecíficos)",
+   "puntos": [
+    "Descubrimiento con IA de anticuerpos biespecíficos para enfermedades autoinmunes e inflamatorias",
+    "Es el segundo acuerdo entre las dos compañías, tras el de abril de 2025. Incluye royalties de hasta un porcentaje bajo de dos dígitos"
+   ],
+   "url": "https://www.fiercebiotech.com/biotech/sanofis-latest-autoimmune-bispecific-pact-ai-biotech-could-reach-25b",
+   "activos": [
+    {
+     "nombre": "Biespecíficos de la plataforma de IA de Earendil",
+     "area": "Inmunología – enfermedades autoinmunes",
+     "fase": "Preclínico"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-01-02",
+   "tipo": "Licencia",
+   "comprador": "AbbVie",
+   "objetivo": "Zelgen",
+   "titulo": "AbbVie se asegura una opción sobre el triespecífico DLL3 de Zelgen por hasta unos 1.200 M$",
+   "importe": "100 M$ por adelantado + hasta 60 M$ en hitos a corto plazo + 1.075 M$ en hitos (unos 1.200 M$)",
+   "valor_musd": 1235,
+   "area": "Oncología (cáncer de pulmón microcítico)",
+   "puntos": [
+    "Opción de licencia sobre alveltamig (ZG006), un activador de células T que se une a dos epítopos de DLL3 y a CD3",
+    "Derechos fuera de China. El fármaco acaba de entrar en Fase 3 en cáncer de pulmón microcítico"
+   ],
+   "url": "https://www.biospace.com/deals/abbvie-challenges-amgen-with-100m-upfront-for-trispecific-lung-cancer-drug",
+   "activos": [
+    {
+     "nombre": "Alveltamig (ZG006)",
+     "area": "Oncología – cáncer de pulmón microcítico",
+     "fase": "Fase 3"
     }
    ]
   }

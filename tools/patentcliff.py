@@ -115,7 +115,7 @@ def main():
     # ---- Drugs@FDA: primera aprobación, patrocinador y nuevas indicaciones ----
     apps = {r["ApplNo"].lstrip("0"): r for r in df.get("applications.txt", [])}
     cls = {r["SubmissionClassCodeID"]: r.get("SubmissionClassCode", "") for r in df.get("submissionclass_lookup.txt", [])}
-    first, efic = {}, {}
+    first, efic, efd = {}, {}, {}
     for s in df.get("submissions.txt", []):
         a = s["ApplNo"].lstrip("0")
         if s.get("SubmissionStatus") != "AP":
@@ -125,6 +125,8 @@ def main():
             first[a] = f
         if s.get("SubmissionType") == "SUPPL" and cls.get(s.get("SubmissionClassCodeID"), "").upper().startswith("EFFICACY"):
             efic[a] = efic.get(a, 0) + 1
+            if f:
+                efd.setdefault(a, []).append(f[:7])
     prods = {}
     for p in df.get("products.txt", []):
         prods.setdefault(p["ApplNo"].lstrip("0"), []).append(p)
@@ -179,7 +181,7 @@ def main():
             continue
         sponsor = (obp[0].get("Applicant_Full_Name") if obp else "") or ap.get("SponsorName", "")
         sponsor = sponsor.title().replace(" Llc", " LLC").replace(" Inc", " Inc") if sponsor.isupper() else sponsor
-        us.append({"gen": gen_first.get(inn_key(obp[0].get("Ingredient") if obp else ia)) if tipo == "NDA" else None, "appl": a, "tipo": tipo, "marca": marca, "ia": ia, "co": sponsor.strip(), "ap": first[a], "ind": efic.get(a, 0),
+        us.append({"gen": gen_first.get(inn_key(obp[0].get("Ingredient") if obp else ia)) if tipo == "NDA" else None, "appl": a, "tipo": tipo, "marca": marca, "ia": ia, "co": sponsor.strip(), "ap": first[a], "ind": efic.get(a, 0), "indl": sorted(set(efd.get(a, [])))[-4:],
                    "pat": (pat.get(a) or {}).get("max"), "pat_ds": (pat.get(a) or {}).get("ds"), "exc": exc.get(a)})
     # biosimilares: BLA cuyo principio activo base ya tenía una BLA anterior
     base_first, bios_first = {}, {}
@@ -277,7 +279,7 @@ def main():
         if r.get("us") and r["us"]["ap"] <= u["ap"][:7]:
             continue  # misma marca con varias solicitudes: se queda la primera aprobación
         r.update({"a": r.get("a") or u["ia"].lower(), "co": r.get("co") or u["co"],
-                  "us": {"ap": u["ap"][:7], "ref": f"{u['tipo']} {u['appl']}", "ind": u["ind"], "pat": u["pat"], "exc": u["exc"], "loe": loe, "base": base, "gen": u.get("gen"),
+                  "us": {"ap": u["ap"][:7], "ref": f"{u['tipo']} {u['appl']}", "ind": u["ind"], "indl": u.get("indl") or None, "pat": u["pat"], "exc": u["exc"], "loe": loe, "base": base, "gen": u.get("gen"),
                          "url": f"https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo={u['appl'].zfill(6)}"}})
     for e in eu:
         r = rec(e["marca"])
@@ -286,7 +288,7 @@ def main():
             y, m, dd = e["ap"].split("-")
             prot = f"{int(y) + 10}-{m}"
         r.update({"a": r.get("a") or e["ia"].lower(), "co": r.get("co") or e["co"],
-                  "eu": {"ap": (e["ap"] or "")[:7] or None, "prot": prot, "orph": e["orph"] or None, "url": e["url"]}})
+                  "eu": {"ap": (e["ap"] or "")[:7] or None, "prot": prot, "orph": e["orph"] or None, "url": e["url"], "ta": e["ta"].strip()[:200] or None}})
         if e["orph"] and e["ap"]:
             y, m, dd = e["ap"].split("-")
             r["eu"]["orph_fin"] = f"{int(y) + 10}-{m}"
