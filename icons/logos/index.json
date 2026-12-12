@@ -4300,5 +4300,14 @@
   "via": "wikidata",
   "r": 2.89,
   "dark": "bostonscientificltdcork-d.png"
+ },
+ "chaidiscovery": {
+  "tipo": "compania",
+  "nombre": "Chai Discovery",
+  "file": "chaidiscovery.png",
+  "fuente": "https://chai.com/cdn/shop/files/Untitled_design_-_2021-10-13T112229.064.png?v=1634138669&width=1500",
+  "via": "img (dominio deducido)",
+  "r": 0.33,
+  "dark": "chaidiscovery-d.png"
  }
 }

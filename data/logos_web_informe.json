@@ -1,15 +1,12 @@
 {
-"nuevos": [],
+"nuevos": [
+"chaidiscovery"
+],
 "sin_logo": [
 {
 "clave": "arcellx",
 "nombre": "Arcellx",
-"error": "The read operation timed out"
-},
-{
-"clave": "chaidiscovery",
-"nombre": "Chai Discovery",
-"error": "The read operation timed out"
+"error": "sin logo"
 }
 ]
 }
