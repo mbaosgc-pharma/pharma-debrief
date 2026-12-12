@@ -319,12 +319,12 @@ def main():
                     im = None
                 if im is not None:
                     got = (im, e["logo_url"], "directo")
-            fn, web = (None, None) if got else wikidata(q)
+            fn, web = (None, None) if got or e.get("solo_web") else wikidata(q)
             if fn and any(r in fn for r in reject):
                 fn = None
-            if not got and not fn and not web:
+            if not got and not fn and not web and not e.get("solo_web"):
                 fn, web = wikipedia(q)
-            if not got and not fn:
+            if not got and not fn and not e.get("solo_web"):
                 fn = commons_search(q)
             if fn:
                 data, page = commons_png(fn)
@@ -333,7 +333,8 @@ def main():
             if not got or got[0] is None:
                 got = None
                 doms = [(d, False) for d in (e.get("dominios") or []) + ([web] if web else [])]
-                doms += [(d, True) for d in guesses(q) if not any(d in x for x, _ in doms)]
+                if not e.get("solo_web"):
+                    doms += [(d, True) for d in guesses(q) if not any(d in x for x, _ in doms)]
                 for d, guessed in doms:
                     base = d if d.startswith("http") else f"https://{d}/"
                     for b in (base,) if guessed or "www." in base else (base, base.replace("https://", "https://www.", 1)):

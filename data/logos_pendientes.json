@@ -40,7 +40,8 @@
 "peso": 100,
 "dominios": [
 "arcellx.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "ollin",
@@ -1106,7 +1107,8 @@
 "peso": 100,
 "dominios": [
 "esperion.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "nordicgroup",
@@ -1765,7 +1767,8 @@
 ],
 "dominios": [
 "kalvista.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "lukaremedical",
@@ -3378,11 +3381,14 @@
 "peso": 100,
 "rechazar": [
 "File:Tarsus_%C4%B0dman_Yurdu_Spor_Kul%C3",
+"commons.wikimedia.org",
+"File:Tarsus_%C4%B0dman_Yurdu_Spor_Kul%C3",
 "commons.wikimedia.org"
 ],
 "dominios": [
 "tarsusrx.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "hongkongkingfriendindust",
@@ -3436,11 +3442,15 @@
 "https://www.antares.com/wp-content/uploads/2026/01/Antares_Logo_Primary_Navy.svg",
 "www.antares.com",
 "File:Logo_Antares_Band_Mty.png",
+"commons.wikimedia.org",
+"File:Logo_Antares_Band_Mty.png",
 "commons.wikimedia.org"
 ],
 "dominios": [
-"antarestx.com"
-]
+"antarestx.com",
+"antarestherapeutics.com"
+],
+"solo_web": true
 },
 {
 "clave": "omeros",
@@ -3483,7 +3493,8 @@
 "peso": 100,
 "dominios": [
 "dizalpharma.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "lnhc",
@@ -3564,7 +3575,8 @@
 "peso": 100,
 "dominios": [
 "4etherapeutics.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "abbisko",
@@ -3572,7 +3584,8 @@
 "peso": 100,
 "dominios": [
 "abbisko.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "abogen",
@@ -3604,7 +3617,12 @@
 "peso": 100,
 "dominios": [
 "ajaxtherapeutics.com"
-]
+],
+"rechazar": [
+"File:AJAX_logo_by_gengns.svg",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "alector",
@@ -3636,7 +3654,8 @@
 "peso": 100,
 "dominios": [
 "alphamabonc.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "alteogen",
@@ -3644,7 +3663,8 @@
 "peso": 100,
 "dominios": [
 "alteogen.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "alzecure",
@@ -3668,7 +3688,12 @@
 "peso": 100,
 "dominios": [
 "apogeetherapeutics.com"
-]
+],
+"rechazar": [
+"File:APOGEE_PREPRESS-logo.svg",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "archimed",
@@ -3692,7 +3717,8 @@
 "peso": 100,
 "dominios": [
 "ascidian-tx.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "ataibeckley",
@@ -3715,8 +3741,14 @@
 "nombre": "Audax Biosciences",
 "peso": 100,
 "dominios": [
-"audaxbio.com"
-]
+"audaxbio.com",
+"audax.bio"
+],
+"rechazar": [
+"File:Logo_Audax_Energia_(sin_acento)_gri",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "avere",
@@ -3764,15 +3796,26 @@
 "peso": 100,
 "dominios": [
 "calytrixbio.com"
-]
+],
+"rechazar": [
+"bg-1.png",
+"bg-1"
+],
+"solo_web": true
 },
 {
 "clave": "candid",
 "nombre": "Candid Therapeutics",
 "peso": 100,
 "dominios": [
-"candidrx.com"
-]
+"candidrx.com",
+"candidtherapeutics.com"
+],
+"rechazar": [
+"File:Candid_logo_black.svg",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "centessa",
@@ -3788,7 +3831,8 @@
 "peso": 100,
 "dominios": [
 "chimagen.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "corium",
@@ -3804,15 +3848,22 @@
 "peso": 100,
 "dominios": [
 "curevovaccine.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "darkblue",
 "nombre": "Dark Blue Therapeutics",
 "peso": 100,
 "dominios": [
-"darkbluetx.com"
-]
+"darkbluetx.com",
+"darkbluetherapeutics.com"
+],
+"rechazar": [
+"File:ISSAI_logo_dark_blue.png",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "dualitas",
@@ -3820,7 +3871,8 @@
 "peso": 100,
 "dominios": [
 "dualitas.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "duality",
@@ -3835,8 +3887,15 @@
 "nombre": "Earendil Labs",
 "peso": 100,
 "dominios": [
-"earendillabs.com"
-]
+"earendillabs.ai",
+"earendil-labs.com"
+],
+"rechazar": [
+"spaceship-logo.svg",
+"forsale.spaceship-cdn.com",
+"spaceship"
+],
+"solo_web": true
 },
 {
 "clave": "edgewise",
@@ -3852,7 +3911,8 @@
 "peso": 100,
 "dominios": [
 "emalexbiosciences.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "envisagenics",
@@ -3892,7 +3952,8 @@
 "peso": 100,
 "dominios": [
 "fireflybio.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "forte",
@@ -3900,7 +3961,12 @@
 "peso": 100,
 "dominios": [
 "fortebiorx.com"
-]
+],
+"rechazar": [
+"File:Forte_logo_x_em.png",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "frontierbiotechnologies",
@@ -3908,7 +3974,12 @@
 "peso": 100,
 "dominios": [
 "frontierbiotech.com"
-]
+],
+"rechazar": [
+"37662502181039107575.png",
+"frontierbiotech.ilongmei.com"
+],
+"solo_web": true
 },
 {
 "clave": "gameto",
@@ -3948,7 +4019,13 @@
 "peso": 100,
 "dominios": [
 "georgiamune.com"
-]
+],
+"rechazar": [
+"62c5f8c6596e9e98649fa0b5_Bristol-Myers_S",
+"cdn.prod.website-files.com",
+"Bristol"
+],
+"solo_web": true
 },
 {
 "clave": "hutchmed",
@@ -3956,7 +4033,8 @@
 "peso": 100,
 "dominios": [
 "hutch-med.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "haisco",
@@ -3964,7 +4042,8 @@
 "peso": 100,
 "dominios": [
 "haisco.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "hansoh",
@@ -3980,7 +4059,8 @@
 "peso": 100,
 "dominios": [
 "harbourbiomed.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "hengrui",
@@ -3996,7 +4076,8 @@
 "peso": 100,
 "dominios": [
 "hinovapharma.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "huahuihealth",
@@ -4020,7 +4101,12 @@
 "peso": 100,
 "dominios": [
 "iambic.ai"
-]
+],
+"rechazar": [
+"File:Iambic_Software_logo.svg",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "inceptive",
@@ -4052,15 +4138,22 @@
 "peso": 100,
 "dominios": [
 "intrabio.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "kali",
 "nombre": "Kali Therapeutics",
 "peso": 100,
 "dominios": [
+"kalitherapeutics.com",
 "kalitx.com"
-]
+],
+"rechazar": [
+"File:Kali_Linux_Logo.png",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "kallyope",
@@ -4068,7 +4161,13 @@
 "peso": 100,
 "dominios": [
 "kallyope.com"
-]
+],
+"rechazar": [
+"cropped-trigemx-logo-inline-no-inc.png",
+"trigemxbio.com",
+"trigemx"
+],
+"solo_web": true
 },
 {
 "clave": "kartos",
@@ -4092,7 +4191,8 @@
 "peso": 100,
 "dominios": [
 "kelonia.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "limmatech",
@@ -4115,8 +4215,14 @@
 "nombre": "METiS TechBio",
 "peso": 100,
 "dominios": [
+"metisbio.com",
 "metistx.com"
-]
+],
+"rechazar": [
+"Metis_Logo_b81e9c2a96.png",
+"cmsmetis.madde22.xyz"
+],
+"solo_web": true
 },
 {
 "clave": "medicus",
@@ -4132,7 +4238,12 @@
 "peso": 100,
 "dominios": [
 "memo-therapeutics.com"
-]
+],
+"rechazar": [
+"File:Talking_Points_Memo_logo.svg",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "merida",
@@ -4140,7 +4251,12 @@
 "peso": 100,
 "dominios": [
 "meridabio.com"
-]
+],
+"rechazar": [
+"File:Merida_(Unternehmen)_logo.svg",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "modellaai",
@@ -4148,7 +4264,8 @@
 "peso": 100,
 "dominios": [
 "modella.ai"
-]
+],
+"solo_web": true
 },
 {
 "clave": "myricx",
@@ -4236,7 +4353,12 @@
 "peso": 100,
 "dominios": [
 "ornatx.com"
-]
+],
+"rechazar": [
+"File:Ornalogo.png",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "ouro",
@@ -4268,7 +4390,8 @@
 "peso": 100,
 "dominios": [
 "pepstartx.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "perfuse",
@@ -4276,7 +4399,8 @@
 "peso": 100,
 "dominios": [
 "perfusetherapeutics.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "profluent",
@@ -4284,7 +4408,13 @@
 "peso": 100,
 "dominios": [
 "profluent.bio"
-]
+],
+"rechazar": [
+"69373f41d5359d4c8508eb7f_BusinessWire_Lo",
+"cdn.prod.website-files.com",
+"BusinessWire"
+],
+"solo_web": true
 },
 {
 "clave": "quantumcell",
@@ -4292,7 +4422,8 @@
 "peso": 100,
 "dominios": [
 "quantumcell.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "rapt",
@@ -4300,7 +4431,12 @@
 "peso": 100,
 "dominios": [
 "rapt.com"
-]
+],
+"rechazar": [
+"File:RAPt_Logo_lge.png",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "raythera",
@@ -4308,15 +4444,22 @@
 "peso": 100,
 "dominios": [
 "raythera.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "remegen",
 "nombre": "RemeGen",
 "peso": 100,
 "dominios": [
-"remegen.com"
-]
+"remegen.com",
+"remegen.cn"
+],
+"rechazar": [
+"20231031102610I0Ccgx.jpg",
+"20231031102610"
+],
+"solo_web": true
 },
 {
 "clave": "repertoireimmune",
@@ -4324,7 +4467,13 @@
 "peso": 100,
 "dominios": [
 "repertoire.com"
-]
+],
+"rechazar": [
+"hero-graphic.png",
+"s3.us-east-1.amazonaws.com",
+"hero-graphic"
+],
+"solo_web": true
 },
 {
 "clave": "ribolifescience",
@@ -4332,15 +4481,22 @@
 "peso": 100,
 "dominios": [
 "ribolia.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "rona",
 "nombre": "Rona Therapeutics",
 "peso": 100,
 "dominios": [
-"ronatherapeutics.com"
-]
+"ronatherapeutics.com",
+"ronatx.com"
+],
+"rechazar": [
+"File:Rona_logo.svg",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "sailbio",
@@ -4348,7 +4504,8 @@
 "peso": 100,
 "dominios": [
 "sailbiomedicines.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "sanegene",
@@ -4396,7 +4553,8 @@
 "peso": 100,
 "dominios": [
 "sentivera.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "silence",
@@ -4428,7 +4586,8 @@
 "peso": 100,
 "dominios": [
 "siranbio.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "soleno",
@@ -4459,8 +4618,15 @@
 "nombre": "Starna Therapeutics",
 "peso": 100,
 "dominios": [
-"starnatx.com"
-]
+"starnatx.com",
+"starnatherapeutics.com"
+],
+"rechazar": [
+"logo.png",
+"starna.com",
+"starna.com/templates"
+],
+"solo_web": true
 },
 {
 "clave": "stipple",
@@ -4468,7 +4634,8 @@
 "peso": 100,
 "dominios": [
 "stipplebio.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "synnovation",
@@ -4484,7 +4651,12 @@
 "peso": 100,
 "dominios": [
 "ternspharma.com"
-]
+],
+"rechazar": [
+"File:Logo_tern.svg",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "theravancebio",
@@ -4492,7 +4664,13 @@
 "peso": 100,
 "dominios": [
 "theravance.com"
-]
+],
+"rechazar": [
+"zymeworks-logo.svg",
+"www.zymeworks.com",
+"zymeworks"
+],
+"solo_web": true
 },
 {
 "clave": "transcend",
@@ -4500,7 +4678,12 @@
 "peso": 100,
 "dominios": [
 "transcendtherapeutics.com"
-]
+],
+"rechazar": [
+"File:Transcend_Logo.svg",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "tubulis",
@@ -4523,16 +4706,28 @@
 "nombre": "Vaccine Company",
 "peso": 100,
 "dominios": [
+"thevaccinecompany.com",
 "vaccine.co"
-]
+],
+"rechazar": [
+"File:Vaccine_Enterprise_Logo.png",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "vega",
 "nombre": "Vega Therapeutics",
 "peso": 100,
 "dominios": [
-"vegatx.com"
-]
+"vegatx.com",
+"vegatherapeutics.com"
+],
+"rechazar": [
+"File:Logo_VEGA_Carburanti.png",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "ventyx",
@@ -4540,7 +4735,8 @@
 "peso": 100,
 "dominios": [
 "ventyxbio.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "virbiotechnology",
@@ -4580,7 +4776,8 @@
 "peso": 100,
 "dominios": [
 "irenixmedical.com"
-]
+],
+"solo_web": true
 },
 {
 "clave": "insitro",
@@ -4603,11 +4800,15 @@
 "nombre": "DISCO Pharmaceuticals",
 "peso": 100,
 "dominios": [
-"discopharma.de"
+"discopharma.de",
+"disco-pharma.com"
 ],
 "rechazar": [
-"DISCO_LOGO_OFICIAL"
-]
+"DISCO_LOGO_OFICIAL",
+"File:DISCO_LOGO_OFICIAL.svg",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "rani",
@@ -4617,8 +4818,11 @@
 "ranitherapeutics.com"
 ],
 "rechazar": [
-"Rani_logo-ar"
-]
+"Rani_logo-ar",
+"File:Rani_logo-ar.png",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "star",
@@ -4626,7 +4830,12 @@
 "peso": 100,
 "dominios": [
 "startherapeutics.com"
-]
+],
+"rechazar": [
+"File:Star_wars_logo_alternate.svg",
+"commons.wikimedia.org"
+],
+"solo_web": true
 },
 {
 "clave": "stemline",
