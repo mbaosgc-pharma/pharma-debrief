@@ -79,7 +79,10 @@
 "dominios": [
 "chaidiscovery.com"
 ],
-"logo_url": "https://mms.businesswire.com/media/20260713849009/en/2850151/4/Chai_Discovery_Full_Logo_OnLight%402x.jpg"
+"logo_url": "https://mms.businesswire.com/media/20260713849009/en/2850151/4/Chai_Discovery_Full_Logo_OnLight%402x.jpg",
+"rechazar": [
+"chai.com"
+]
 },
 {
 "clave": "progentos",
