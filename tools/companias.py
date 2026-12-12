@@ -103,15 +103,40 @@ def yahoo_quotes(tickers, crumb):
     return out
 
 
+UA2 = {"User-Agent": "Mozilla/5.0 (pharma-debrief; +https://mbaosgc-pharma.github.io/pharma-debrief/)"}
+
+
+def get_plain(url, timeout=20):
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA2), timeout=timeout) as r:
+        return r.read()
+
+
+def cmc_caps():
+    """Capitalización en dólares de companiesmarketcap.com (CSV público), por ticker y por nombre."""
+    for u in ("https://companiesmarketcap.com/?download=csv", "https://companiesmarketcap.com/healthcare/largest-healthcare-companies-by-market-cap/?download=csv"):
+        for hdr in (UA2, {"User-Agent": UA}):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(u, headers=hdr), timeout=40) as r:
+                    txt = r.read().decode("utf-8", "replace")
+                import csv, io
+                rows = list(csv.DictReader(io.StringIO(txt)))
+                if rows:
+                    print("companiesmarketcap:", len(rows), "filas;", list(rows[0].keys()))
+                    return rows
+            except Exception as e:
+                print("companiesmarketcap", u[:60], e)
+    return []
+
+
 def yahoo_chart(t):
-    for host in ("query1", "query2"):
+    for host in ("query1", "query2", "query1"):
         try:
-            j = json.loads(get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(t)}?range=1mo&interval=1d"))
+            j = json.loads(get_plain(f"https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(t)}?range=1mo&interval=1d"))
             r = j["chart"]["result"][0]
             c = [x for x in r["indicators"]["quote"][0]["close"] if x is not None]
             return r["meta"], c
         except Exception:
-            time.sleep(0.5)
+            time.sleep(1.5)
     return None, []
 
 
@@ -133,7 +158,9 @@ STOP = re.compile(r"placebo|vehicle|saline|standard of care|soc\b|best supportiv
                   r"etoposide|dexamethasone|prednis|methotrexate|metformin|rituximab|leucovorin|bendamustine|fludarabine|cytarabine|azacitidine|"
                   r"lenalidomide|pomalidomide|bortezomib|letrozole|anastrozole|fulvestrant|tamoxifen|exemestane|insulin glargine|aspirin|"
                   r"radiation|radiotherapy|surgery|vaccine adjuvant|midazolam|itraconazole|rifampin|caffeine|omeprazole|warfarin|digoxin|"
-                  r"rosuvastatin|atorvastatin|ethinyl|levonorgestrel|moxifloxacin|probe|cocktail", re.I)
+                  r"rosuvastatin|atorvastatin|ethinyl|levonorgestrel|moxifloxacin|probe|cocktail|rescue|hormone therapy|androgen deprivation|\badt\b|\bardt\b|"
+                  r"contrast|cryoprecipitate|\bffp\b|plasma\b|albumin|acetazolamide|nicotine|lhrh agonist|gnrh agonist|^vaccine$|antiemetic|premedication|"
+                  r"antihistamine|paracetamol|acetaminophen|ondansetron|^ert$|enzyme replacement", re.I)
 PH = {"EARLY_PHASE1": 1, "PHASE1": 1, "PHASE2": 2, "PHASE3": 3}
 MOL = lambda s: re.sub(r"\s+", " ", re.sub(r"\b(injection|tablets?|capsules?|oral|subcutaneous|intravenous|iv|sc|solution|infusion|\d+(\.\d+)?\s?(mg|mcg|µg|ml|g)(/kg)?)\b", "", s, flags=re.I)).strip(" -,;")
 
@@ -219,6 +246,23 @@ def main():
     curs = ["EUR", "CHF", "DKK", "GBP", "JPY", "SEK", "CNY", "HKD", "KRW", "INR", "AUD", "TWD", "CAD"]
     Q = yahoo_quotes(tickers + [f"{c}USD=X" for c in curs], crumb)
     print("cotizaciones:", len(Q))
+    CMC = {} if len(Q) > 20 else {}
+    if len(Q) <= 20:
+        for r in cmc_caps():
+            sym = (r.get("Symbol") or r.get("symbol") or "").strip().upper()
+            try:
+                cap = float(r.get("marketcap") or r.get("Marketcap") or r.get("Market Cap") or 0)
+            except ValueError:
+                cap = 0
+            if sym and cap:
+                CMC[sym] = (cap, r.get("Name") or r.get("name") or "")
+    FX = {}
+    if not Q:
+        for c in curs:
+            m, _ = yahoo_chart(f"{c}USD=X")
+            if m and m.get("regularMarketPrice"):
+                FX[f"{c}USD=X"] = {"regularMarketPrice": m["regularMarketPrice"]}
+        Q.update(FX)
 
     out = {}
     only = set(sys.argv[1:])
@@ -234,12 +278,14 @@ def main():
             px = q.get("regularMarketPrice") or meta.get("regularMarketPrice")
             prev_close = q.get("regularMarketPreviousClose") or meta.get("chartPreviousClose")
             cap = q.get("marketCap")
+            cmc = CMC.get(t.upper()) if not cap else None
             fx = fx_usd(q.get("financialCurrency") if False else cur, Q)
             rec.update({"ticker": t, "bolsa": q.get("fullExchangeName") or meta.get("exchangeName"), "moneda": cur, "precio": px,
                         "var": round((px / prev_close - 1) * 100, 2) if px and prev_close else None,
                         "serie": [round(x, 2) for x in serie[-22:]], "max52": q.get("fiftyTwoWeekHigh"), "min52": q.get("fiftyTwoWeekLow"),
                         "per": q.get("trailingPE"), "nombre_bolsa": q.get("longName") or q.get("shortName") or meta.get("longName"),
-                        "cap": cap, "cap_usd": round(cap * fx / (100 if cur in ("GBp", "GBX") else 1) / 1e6) if cap and fx else None,
+                        "cap": cap, "cap_usd": round(cap * fx / (100 if cur in ("GBp", "GBX") else 1) / 1e6) if cap and fx else (round(cmc[0] / 1e6) if cmc else None),
+                        "cap_fuente": "Yahoo Finance" if cap else ("companiesmarketcap.com" if cmc else None),
                         "fecha": datetime.datetime.fromtimestamp(q.get("regularMarketTime") or meta.get("regularMarketTime") or time.time(), datetime.timezone.utc).strftime("%Y-%m-%d")})
             if not rec["cap_usd"] and (prev.get(s) or {}).get("cap_usd"):
                 rec["cap_usd"], rec["cap_fecha"] = prev[s]["cap_usd"], prev[s].get("cap_fecha") or prev[s].get("fecha")
