@@ -4975,5 +4975,167 @@
   "via": "jsonld",
   "r": 2.38,
   "dark": "gbl-d.png"
+ },
+ "tarsus": {
+  "tipo": "compania",
+  "nombre": "Tarsus Pharmaceuticals",
+  "file": "tarsus.png",
+  "fuente": "https://tarsusrx.com/wp-content/uploads/2024/07/Tarsus-Logo-color-hrz.svg",
+  "via": "jsonld",
+  "r": 3.59,
+  "dark": "tarsus-d.png"
+ },
+ "audax": {
+  "tipo": "compania",
+  "nombre": "Audax Biosciences",
+  "file": "audax.png",
+  "fuente": "https://cdn.sanity.io/images/wsk38yub/production/9b9c4478fac2f9843217356c2b222906192d23f8-512x512.svg?w=512&q=100&fit=max&auto=format",
+  "via": "icono",
+  "r": 2.83,
+  "dark": "audax-d.png"
+ },
+ "calytrix": {
+  "tipo": "compania",
+  "nombre": "Calytrix Bio",
+  "file": "calytrix.png",
+  "fuente": "https://www.calytrixbio.com/wp-content/uploads/2026/05/bg-2.png",
+  "via": "img",
+  "r": 0.59,
+  "dark": "calytrix-d.png"
+ },
+ "forte": {
+  "tipo": "compania",
+  "nombre": "Forte Biosciences",
+  "file": "forte.png",
+  "fuente": "https://s2.q4cdn.com/743472299/files/design/fortebiologo2x.jpg",
+  "via": "img",
+  "r": 7.92,
+  "dark": "forte-d.png"
+ },
+ "georgiamune": {
+  "tipo": "compania",
+  "nombre": "Georgiamune",
+  "file": "georgiamune.png",
+  "fuente": "https://www.georgiamune.com/#svg-en-linea",
+  "via": "svg",
+  "r": 6.25,
+  "dark": "georgiamune-d.png"
+ },
+ "iambic": {
+  "tipo": "compania",
+  "nombre": "Iambic Therapeutics",
+  "file": "iambic.png",
+  "fuente": "https://cdn.prod.website-files.com/64c03f218d60985b40eeeae5/6a90064f0ec37c4f7d48024c_iambic-logo-full-color-rgb%201.svg",
+  "via": "img",
+  "r": 3.57,
+  "dark": "iambic-d.png"
+ },
+ "kali": {
+  "tipo": "compania",
+  "nombre": "Kali Therapeutics",
+  "file": "kali.png",
+  "fuente": "https://static.wixstatic.com/media/24cea6_65e145d3286846a09bd89e8bc7c568ce~mv2.png/v1/fill/w_119,h_57,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Kali%20Logo_edited_edited_edited.png",
+  "via": "img",
+  "r": 2.32,
+  "dark": "kali-d.png"
+ },
+ "memo": {
+  "tipo": "compania",
+  "nombre": "Memo Therapeutics",
+  "file": "memo.png",
+  "fuente": "https://memo-therapeutics.com/wp-content/uploads/2024/07/memo-therapeutics-ipsen-logo.webp",
+  "via": "img",
+  "r": 2.14,
+  "dark": "memo-d.png"
+ },
+ "merida": {
+  "tipo": "compania",
+  "nombre": "Merida Biosciences",
+  "file": "merida.png",
+  "fuente": "https://meridabio.com/wp-content/uploads/logo.svg",
+  "via": "img",
+  "r": 3.9,
+  "dark": "merida-d.png"
+ },
+ "profluent": {
+  "tipo": "compania",
+  "nombre": "Profluent",
+  "file": "profluent.png",
+  "fuente": "https://www.profluent.bio/#svg-en-linea",
+  "via": "svg",
+  "r": 4.72,
+  "dark": "profluent-d.png"
+ },
+ "remegen": {
+  "tipo": "compania",
+  "nombre": "RemeGen",
+  "file": "remegen.png",
+  "fuente": "https://www.remegen.cn/uploadfile/2024/06/04/20240604234458krJiRH.jpg",
+  "via": "img",
+  "r": 1.9,
+  "dark": "remegen-d.png"
+ },
+ "repertoireimmune": {
+  "tipo": "compania",
+  "nombre": "Repertoire Immune Medicines",
+  "file": "repertoireimmune.png",
+  "fuente": "https://www.repertoire.com/#svg-en-linea",
+  "via": "svg",
+  "r": 7.32,
+  "dark": "repertoireimmune-d.png"
+ },
+ "rona": {
+  "tipo": "compania",
+  "nombre": "Rona Therapeutics",
+  "file": "rona.png",
+  "fuente": "https://ronatherapeutics.com/templates/dist/images/logo.png",
+  "via": "img",
+  "r": 4.1,
+  "dark": "rona-d.png"
+ },
+ "theravancebio": {
+  "tipo": "compania",
+  "nombre": "Theravance Biopharma",
+  "file": "theravancebio.png",
+  "fuente": "https://www.zymeworks.com/#svg-en-linea",
+  "via": "svg",
+  "r": 2.8,
+  "dark": "theravancebio-d.png"
+ },
+ "transcend": {
+  "tipo": "compania",
+  "nombre": "Transcend Therapeutics",
+  "file": "transcend.png",
+  "fuente": "https://transcendtherapeutics.com/#svg-en-linea",
+  "via": "svg",
+  "r": 5.94,
+  "dark": "transcend-d.png"
+ },
+ "disco": {
+  "tipo": "compania",
+  "nombre": "DISCO Pharmaceuticals",
+  "file": "disco.png",
+  "fuente": "https://discopharma.de/WP/wp-content/uploads/2023/12/DiscoPharma-Logo.png",
+  "via": "img",
+  "r": 2.85,
+  "dark": "disco-d.png"
+ },
+ "rani": {
+  "tipo": "compania",
+  "nombre": "Rani Therapeutics",
+  "file": "rani.png",
+  "fuente": "https://res.cloudinary.com/vwp/image/upload/v1775691296/Rani-Logo-White-RGB_qscgbp.png",
+  "via": "img",
+  "r": 2.0,
+  "dark": "rani-d.png"
+ },
+ "star": {
+  "tipo": "compania",
+  "nombre": "Star Therapeutics",
+  "file": "star.png",
+  "fuente": "https://startherapeutics.com/wp-content/uploads/2020/05/STAR_LOGO3.1-01.png",
+  "via": "jsonld",
+  "r": 3.6,
+  "dark": "star-d.png"
  }
 }

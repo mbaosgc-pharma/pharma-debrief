@@ -1,126 +1,28 @@
 {
 "nuevos": [
-"curium",
 "tarsus",
-"antares",
-"35",
-"abogen",
-"actio",
-"airnexis",
-"ajax",
-"alector",
-"alentis",
-"alkeus",
-"alzecure",
-"antengene",
-"apogee",
-"archimed",
-"asahikasei",
-"ataibeckley",
-"atavistik",
 "audax",
-"avere",
-"biolojicdesign",
-"c4",
-"cspc",
-"cvccapitalpartners",
 "calytrix",
-"candid",
-"centessa",
-"corium",
-"darkblue",
-"duality",
-"earendillabs",
-"edgewise",
-"envisagenics",
-"everest",
-"evommune",
-"excellergy",
 "forte",
-"frontierbiotechnologies",
-"gameto",
-"generatebio",
-"genesismolecularai",
-"genhouse",
 "georgiamune",
-"hansoh",
-"hengrui",
-"huahuihealth",
-"itmisotopetechnologiesmu",
 "iambic",
-"inceptive",
-"innocare",
-"insilicomedicine",
 "kali",
-"kallyope",
-"kartos",
-"kashiv",
-"limmatech",
-"loqus23",
-"metistech",
-"medicus",
 "memo",
 "merida",
-"myricx",
-"nanexa",
-"neurona",
-"neurotech",
-"nimbus",
-"nurix",
-"nuvectis",
-"obi",
-"omniose",
-"orbis",
-"orna",
-"ouro",
-"parabilis",
-"pathosai",
 "profluent",
-"rapt",
 "remegen",
 "repertoireimmune",
 "rona",
-"sanegene",
-"scibrunch",
-"scineuro",
-"seamless",
-"seawolf",
-"silence",
-"simcere",
-"sinobiopharm",
-"soleno",
-"solsticeoncology",
-"spero",
-"starna",
-"synnovation",
-"terns",
 "theravancebio",
 "transcend",
-"tubulis",
-"unnaturalproducts",
-"vaccinecompany",
-"vega",
-"virbiotechnology",
-"vivtex",
-"zelgen",
-"zymeworks",
-"insitro",
-"mabxience",
 "disco",
 "rani",
-"star",
-"stemline",
-"gbl"
+"star"
 ],
 "sin_logo": [
 {
 "clave": "arcellx",
 "nombre": "Arcellx",
-"error": "sin logo"
-},
-{
-"clave": "chaidiscovery",
-"nombre": "Chai Discovery",
 "error": "sin logo"
 },
 {
@@ -131,6 +33,11 @@
 {
 "clave": "kalvista",
 "nombre": "KalVista Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "antares",
+"nombre": "Antares Therapeutics",
 "error": "sin logo"
 },
 {
@@ -149,6 +56,11 @@
 "error": "sin logo"
 },
 {
+"clave": "ajax",
+"nombre": "Ajax Therapeutics",
+"error": "sin logo"
+},
+{
 "clave": "alphamaboncology",
 "nombre": "Alphamab Oncology",
 "error": "sin logo"
@@ -159,8 +71,18 @@
 "error": "sin logo"
 },
 {
+"clave": "apogee",
+"nombre": "Apogee Therapeutics",
+"error": "sin logo"
+},
+{
 "clave": "ascidian",
 "nombre": "Ascidian Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "candid",
+"nombre": "Candid Therapeutics",
 "error": "sin logo"
 },
 {
@@ -174,8 +96,18 @@
 "error": "sin logo"
 },
 {
+"clave": "darkblue",
+"nombre": "Dark Blue Therapeutics",
+"error": "sin logo"
+},
+{
 "clave": "dualitas",
 "nombre": "Dualitas Therapeutics",
+"error": "sin logo"
+},
+{
+"clave": "earendillabs",
+"nombre": "Earendil Labs",
 "error": "sin logo"
 },
 {
@@ -186,6 +118,11 @@
 {
 "clave": "firefly",
 "nombre": "Firefly Bio",
+"error": "sin logo"
+},
+{
+"clave": "frontierbiotechnologies",
+"nombre": "Frontier Biotechnologies",
 "error": "sin logo"
 },
 {
@@ -214,13 +151,28 @@
 "error": "sin logo"
 },
 {
+"clave": "kallyope",
+"nombre": "Kallyope",
+"error": "sin logo"
+},
+{
 "clave": "kelonia",
 "nombre": "Kelonia Therapeutics",
 "error": "sin logo"
 },
 {
+"clave": "metistech",
+"nombre": "METiS TechBio",
+"error": "sin logo"
+},
+{
 "clave": "modellaai",
 "nombre": "Modella AI",
+"error": "sin logo"
+},
+{
+"clave": "orna",
+"nombre": "Orna Therapeutics",
 "error": "sin logo"
 },
 {
@@ -236,6 +188,11 @@
 {
 "clave": "quantumcell",
 "nombre": "QuantumCell",
+"error": "sin logo"
+},
+{
+"clave": "rapt",
+"nombre": "RAPT Therapeutics",
 "error": "sin logo"
 },
 {
@@ -264,8 +221,28 @@
 "error": "sin logo"
 },
 {
+"clave": "starna",
+"nombre": "Starna Therapeutics",
+"error": "sin logo"
+},
+{
 "clave": "stipple",
 "nombre": "Stipple Bio",
+"error": "sin logo"
+},
+{
+"clave": "terns",
+"nombre": "Terns Pharmaceuticals",
+"error": "sin logo"
+},
+{
+"clave": "vaccinecompany",
+"nombre": "Vaccine Company",
+"error": "sin logo"
+},
+{
+"clave": "vega",
+"nombre": "Vega Therapeutics",
 "error": "sin logo"
 },
 {
