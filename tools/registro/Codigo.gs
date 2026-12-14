@@ -14,7 +14,7 @@
 const HOJA = 'Registros';
 const COLS = ['Fecha de alta', 'Última actualización', 'Nombre', 'Apellidos', 'Compañía', 'Áreas de interés',
   'Otros intereses', 'Enfermedades de interés', 'Qué consulta', 'Avisos activados', 'Dispositivo', 'ID',
-  'Datos cifrados (técnico)'];
+  'Datos cifrados (técnico)', 'País', 'Ámbito', 'Territorios'];
 
 function hoja_() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
@@ -84,7 +84,8 @@ function doPost(e) {
     const fila = [
       prev ? prev[0] : ahora, ahora, txt_(d.nombre, 80), txt_(d.apellidos, 120), txt_(d.compania, 120),
       lista_(d.areas), lista_(d.otros), lista_(d.enf), txt_(d.consulta, 60), d.avisos ? 'Sí' : 'No',
-      txt_(d.dispositivo, 160), txt_(d.id, 60), txt_(d.cifrado, 6000)
+      txt_(d.dispositivo, 160), txt_(d.id, 60), txt_(d.cifrado, 6000),
+      txt_(d.pais, 60), txt_(d.ambito, 20), lista_(d.territorios)
     ];
     if (i >= 0) h.getRange(i + 2, 1, 1, COLS.length).setValues([fila]);
     else h.appendRow(fila);

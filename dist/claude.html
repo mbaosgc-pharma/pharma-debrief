@@ -1201,6 +1201,23 @@ details.udt>summary,.lnk,a{color:var(--ac)}
 .impl>span{gap:10px!important}.chips .imp{margin-right:8px}
 .gib .imp{margin-right:6px}
 .pcsh{margin:0;padding:9px 12px 7px;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);background:var(--chip)}
+/* territorios */
+.tcc{display:inline-grid;place-items:center;min-width:24px;height:18px;padding:0 4px;border-radius:5px;background:var(--chip);color:var(--ink);font:700 10.5px Inter,sans-serif;letter-spacing:.03em;margin-right:6px}
+.chips button[aria-pressed=true] .tcc{background:rgba(255,255,255,.18);color:inherit}
+.tsel{margin:4px 0 6px}
+.fsel{font:16px Inter,sans-serif;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--sf);color:var(--ink);width:100%}
+.fseg{display:flex!important;width:100%}.fseg button{flex:1}
+.ftg{padding:0 0 4px!important}.ftg .tgp{font-size:12.5px!important;min-height:32px!important;padding:5px 11px!important;background:var(--chip)!important;border-color:transparent!important}
+.fter{padding:2px 0 0!important}
+.trg{display:grid;gap:10px}
+.trc{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:var(--sh)}
+.trh{display:flex;align-items:center;gap:4px;margin-bottom:6px}.trh b{font-size:16px;flex:1}
+.trs{font-size:11.5px;font-weight:700;border-radius:999px;padding:3px 9px;background:var(--chip);color:var(--mut);white-space:nowrap}.trs.ok{background:color-mix(in srgb,var(--up) 14%,transparent);color:var(--up)}
+.trr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:12px;align-items:baseline;padding:6px 0;border-top:1px solid var(--line);font-size:13.5px}
+.trr span{color:var(--mut)}.trr b{text-align:right;font-weight:650}.trr b small{display:block;font-weight:500;color:var(--mut);font-size:11.5px}.trr b.nd{color:var(--mut);font-weight:500}
+.trn{margin:6px 0 0;font-size:12.5px;color:var(--mut);line-height:1.4}
+.trl{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:6px}.trl a{font-size:12.5px;font-weight:600}
+@media(min-width:700px){.trg{grid-template-columns:1fr 1fr}}
 </style>
 <script>
 {
@@ -1339,6 +1356,25 @@ function tabbar(){const c=document.querySelector('.tabbar .col');if(!c)return;c.
 let YO=null;try{YO=JSON.parse(localStorage.getItem('pd-yo')||'null')}catch(_){}
 let YRE=null;
 const setYo=o=>{YO=o;YRE=null;CIW=null;try{localStorage.setItem('pd-yo',JSON.stringify(o))}catch(_){}};
+
+/* ---------- territorios: país, ámbito y mercados que lleva cada persona ---------- */
+const TERR={ES:{n:'España',eu:1},DE:{n:'Alemania',eu:1},FR:{n:'Francia',eu:1},IT:{n:'Italia',eu:1},UK:{n:'Reino Unido'},US:{n:'EE. UU.'},JP:{n:'Japón'},CN:{n:'China'}};
+const TGRP=[['EU5','5 grandes de Europa',['ES','DE','FR','IT','UK']],['UE','UE (España, Alemania, Francia, Italia)',['ES','DE','FR','IT']],['ALL','Todos',Object.keys(TERR)]];
+const TAMB={local:'Local',regional:'Regional',global:'Global'};
+const TRX={ES:/espan|madrid|barcelona|aemps|cipm|ministerio de sanidad|consejeria|comunidad de madrid|comunidad valenciana|junta de|generalitat|xunta|osakidetza|bifimed|interterritorial|farmaindustria|nomenclator|\bboe\b|\bsns\b/,
+  DE:/alemani|\bgerman|berlin|g-ba|iqwig|amnog|gkv/,FR:/franci|\bfrench|paris|\bhas\b|ansm|\bceps\b/,IT:/itali|\baifa\b/,UK:/reino unido|britanic|\buk\b|londres|\bnice\b|mhra|\bnhs\b|inglaterra/,
+  US:/ee\. ?uu|estados unidos|eeuu|\bfda\b|trump|medicare|medicaid|casa blanca|\bcms\b|wall street|nasdaq|\bpbm|congreso de ee|senado de ee|camara de ee/,JP:/japon|\bpmda\b|tokio/,CN:/china|chino|chinas|pekin|\bnmpa\b|shanghai|biosecure/};
+const myTerr=()=>{const y=YO||{};return Array.isArray(y.terr)?y.terr.filter(k=>TERR[k]):[]};
+let TSEL='all';try{TSEL=localStorage.getItem('pd-tsel')||'all'}catch(_){}
+const tselOk=()=>TSEL==='all'||myTerr().includes(TSEL);
+function nTerr(n){if(n._tr)return n._tr;const s=new Set();if(n.ambito==='ccaa'||n.ambito==='estatal')s.add('ES');if(n.ambito==='europeo')['ES','DE','FR','IT'].forEach(x=>s.add(x));
+  const t=norm([n.titulo,(n.keywords||[]).join(' '),n.medio,n.region,(n.puntos||[]).join(' ')].filter(Boolean).join(' · '));Object.entries(TRX).forEach(([k,r])=>{if(r.test(t))s.add(k)});
+  return n._tr=[...s]}
+/* +2 si toca a mis territorios, −3 si solo habla de territorios que no llevo, 0 si es general */
+function terrRel(n){const M=myTerr();if(!M.length||!n)return 0;const T=nTerr(n);if(!T.length)return 0;if(TSEL!=='all'&&tselOk())return T.includes(TSEL)?2:-3;return T.some(k=>M.includes(k))?2:-3}
+const terrOk=n=>{if(TSEL==='all'||!tselOk())return true;const T=nTerr(n);return !T.length||T.includes(TSEL)};
+function terrBar(){const M=myTerr();if(M.length<2)return '';const cur=tselOk()?TSEL:'all';
+  return `<div class="chips tsel" role="group" aria-label="Territorio"><button type="button" data-tsel="all" aria-pressed="${cur==='all'}">Todos mis territorios</button>${M.map(k=>`<button type="button" data-tsel="${k}" aria-pressed="${cur===k}"><span class="tcc">${k}</span>${esc(TERR[k].n)}</button>`).join('')}</div>`}
 const yoOn=()=>!!YO&&(!!(YO.areas||[]).length||!!(YO.enf||[]).length||!!(YO.otros||[]).length||!!YO.compania);
 function yoRx(){if(YRE)return YRE;const y=YO||{};
   const A=(AREAS||[]).filter(a=>(y.areas||[]).includes(a.id)).map(a=>{try{return [a,new RegExp(a.rx)]}catch(_){return null}}).filter(Boolean);
@@ -1388,7 +1424,7 @@ const yoSynced=()=>{try{return localStorage.getItem('pd-yo-code')===yoCode()}cat
 
 /* ---------- registro: formulario, avisos y envío a la hoja de registros ---------- */
 let FD=null,msOpen=false;
-const fdInit=()=>{FD=JSON.parse(JSON.stringify(YO||{}));['areas','enf','otros'].forEach(k=>{if(!Array.isArray(FD[k]))FD[k]=[]});FD.av=FD.av||{};if(FD.push===undefined)FD.push=true};
+const fdInit=()=>{FD=JSON.parse(JSON.stringify(YO||{}));['areas','enf','otros','terr'].forEach(k=>{if(!Array.isArray(FD[k]))FD[k]=[]});FD.av=FD.av||{};if(FD.push===undefined)FD.push=true};
 const CHD='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
 function regForm(ctx){const A=AREAS||[],sel=A.filter(a=>FD.areas.includes(a.id)).map(a=>a.n).concat(FD.otros);
   const {ph,bt,M}=mk(),cos=[...new Set(ph.concat(bt,M.radar||[]).map(r=>r.nombre).concat(Object.values(LABS||{}).map(x=>x[0])))].sort((a,b)=>a.localeCompare(b,'es'));
@@ -1399,11 +1435,16 @@ function regForm(ctx){const A=AREAS||[],sel=A.filter(a=>FD.areas.includes(a.id))
   <div class="yrow"><label>Nombre *<input id="f-nombre" value="${esc(FD.nombre||'')}" autocomplete="given-name" enterkeyhint="next"></label><label>Apellidos *<input id="f-apellidos" value="${esc(FD.apellidos||'')}" autocomplete="family-name" enterkeyhint="next"></label></div>
   <label class="ytg noi"><input type="checkbox" id="f-noind"${FD.noind?' checked':''}><span>No trabajo en la industria farmacéutica<span>Sin compañía: tus áreas y enfermedades de interés se mantienen.</span></span></label>
   ${FD.noind?'':`<label>Compañía <small>(opcional)</small><input id="f-compania" value="${esc(FD.compania||'')}" list="fcos" autocomplete="organization" enterkeyhint="next"></label><datalist id="fcos">${cos.map(c=>`<option value="${esc(c)}">`).join('')}</datalist>`}
+  <div><span class="flb">País principal</span><select id="f-pais" class="fsel"><option value="">Selecciona tu país</option>${Object.entries(TERR).map(([k,t])=>`<option value="${k}"${FD.pais===k?' selected':''}>${esc(t.n)}</option>`).join('')}<option value="OT"${FD.pais==='OT'?' selected':''}>Otro país</option></select></div>
+  <div><span class="flb">Ámbito de tu puesto</span><div class="seg fseg" role="group" aria-label="Ámbito">${Object.entries(TAMB).map(([k,t])=>`<button type="button" data-famb="${k}" aria-pressed="${FD.ambito===k}">${t}</button>`).join('')}</div></div>
+  <div><span class="flb">Territorios que llevas <small>(ajustan las noticias y la línea de tiempo de cada fármaco)</small></span><div class="chips wrap ftg">${TGRP.map(([k,t])=>`<button type="button" class="tgp" data-ftg="${k}">${esc(t)}</button>`).join('')}</div><div class="chips wrap fter">${Object.entries(TERR).map(([k,t])=>`<button type="button" data-fter="${k}" aria-pressed="${FD.terr.includes(k)}"><span class="tcc">${k}</span>${esc(t.n)}</button>`).join('')}</div></div>
   <div><span class="flb">Áreas de interés</span><button type="button" class="msb" data-msopen aria-expanded="${msOpen}"><span class="${sel.length?'':'ph'}">${esc(lbl)}</span>${CHD}</button>${msOpen?`<div class="msp"><input id="f-asq" class="msq" type="search" placeholder="Buscar área: cardio, oncología, raras…" autocomplete="off" enterkeyhint="search" aria-label="Buscar área terapéutica"><p class="msn" id="f-asn" hidden>Ninguna área coincide. Puedes añadirla en «Otros».</p>${grp('esp','Especialidades médicas')}${grp('trans','Áreas transversales')}<p class="msg">Otros</p><input id="f-otros" placeholder="Otros temas, separados por comas" value="${esc(FD.otros.join(', '))}"><button type="button" class="ybtn" data-msopen style="margin-top:10px;width:100%;justify-content:center">Listo</button></div>`:''}</div>
   <div><span class="flb">Enfermedades de interés</span>${FD.enf.length?`<div class="cch2">${FD.enf.map((e,i)=>`<span>${esc(e)}<button type="button" data-fedel="${i}" aria-label="Quitar ${esc(e)}">×</button></span>`).join('')}</div>`:''}<input id="f-enf" placeholder="Busca: talasemia, cáncer de mama, Fabry…" autocomplete="off" enterkeyhint="done"><div class="ens" id="f-ensug"></div></div>
   ${ctx==='wel'&&pushOk()?`<label class="ytg"><input type="checkbox" id="f-push"${FD.push!==false?' checked':''}><span>Recibir avisos en este móvil<span>Cada edición nueva y lo que toca a tu perfil.</span></span></label>`:''}
   <p class="ferr" id="f-err" hidden></p>
   <button type="button" class="ybtn big" data-fsave>${ctx==='wel'?'Continuar':'Guardar cambios'}</button></div>`}
+function fAmb(k){fRead();FD.ambito=k;const pa=TERR[FD.pais]?FD.pais:'';
+  if(k==='local')FD.terr=pa?[pa]:FD.terr;else if(k==='regional')FD.terr=['ES','DE','FR','IT','UK'].includes(pa)||!pa?['ES','DE','FR','IT','UK']:[pa];else FD.terr=Object.keys(TERR);fDraw()}
 const enfAreas=e=>[e.a].concat(e.x||[],e.r?['raras']:[]).filter(Boolean);
 function enfSug(q){const k=norm(q).trim(),L=(ENFL||[]),seen=new Set(FD.enf.map(norm)),my=new Set(FD.areas||[]);
   const an=Object.fromEntries((AREAS||[]).map(a=>[a.id,a.n])),inMy=e=>enfAreas(e).some(a=>my.has(a));
@@ -1421,6 +1462,7 @@ function fRead(){const g=id=>{const el=document.getElementById(id);return el?el.
   ['nombre','apellidos','compania'].forEach(k=>{const v=g('f-'+k);if(v!==null)FD[k]=v});
   const o=g('f-otros');if(o!==null)FD.otros=o.split(',').map(x=>x.trim()).filter(Boolean);
   const ni=document.getElementById('f-noind');if(ni){FD.noind=ni.checked;if(FD.noind)FD.compania=''}
+  const ps=document.getElementById('f-pais');if(ps)FD.pais=ps.value;
   const p=document.getElementById('f-push');if(p)FD.push=p.checked}
 function fDraw(){const f=document.getElementById('regf');if(!f)return;fRead();const y=scrollY,ctx=f.dataset.rctx;const t=document.createElement('div');t.innerHTML=regForm(ctx);f.replaceWith(t.firstElementChild);if(ctx!=='wel')scrollTo(0,y)}
 function fAddEnf(v){v=String(v||'').trim();if(!v)return;fRead();if(!FD.enf.some(x=>norm(x)===norm(v)))FD.enf=FD.enf.concat(v);fDraw();const i=document.getElementById('f-enf');if(i)i.focus()}
@@ -1451,7 +1493,7 @@ async function seal(obj){const enc=new TextEncoder(),rp=await crypto.subtle.impo
 const lastSub=()=>{try{return JSON.parse(localStorage.getItem('pd-sub')||'null')}catch(_){return null}};
 function regPayload(){const y=YO||{},A=AREAS||[],x=y.av||{},sub=lastSub();
   return {id:devId(),nombre:y.nombre||'',apellidos:y.apellidos||'',compania:y.noind?'No es de la industria farmacéutica':(y.compania||''),areas:A.filter(a=>(y.areas||[]).includes(a.id)).map(a=>a.n),otros:y.otros||[],enf:y.enf||[],
-    consulta:PERF[PERFIL||'general'].n,avisos:!!sub,dispositivo:(navigator.userAgent||'').slice(0,150),
+    consulta:PERF[PERFIL||'general'].n,avisos:!!sub,pais:(TERR[y.pais]||{}).n||(y.pais==='OT'?'Otro':''),ambito:TAMB[y.ambito]||'',territorios:(y.terr||[]).filter(k=>TERR[k]).map(k=>TERR[k].n),dispositivo:(navigator.userAgent||'').slice(0,150),
     _priv:{sub,perfil:{t:cartNames(),a:y.areas||[],e:y.enf||[],o:y.otros||[],c:y.compania||'',x:{cartera:x.cartera!==false,plazos:x.plazos!==false,acceso:x.acceso!==false}}}}}
 function regSend(sub){if(!yoReg())return;if(sub){try{localStorage.setItem('pd-sub',JSON.stringify(sub))}catch(_){}}regFlush(true)}
 /* el envío es opaco (no-cors): se repite si cambia el registro o cada 24 h, para que llegue aunque falle una vez */
@@ -1475,7 +1517,7 @@ function rel(n,sec){const k=PERFIL||'general',t=norm([n.titulo,(n.keywords||[]).
   return n.alerta?3:0}
 const forMe=(n,sec)=>yoScore(n)>=3||(!GEN()&&rel(n,sec)>=3);
 const ptag=(n,sec)=>forMe(n,sec)?'<span class="tag pti">Para ti</span>':'';
-const sortRel=(a,sec)=>a.map((n,i)=>[n,i,(inCart(n)?100:0)+yoScore(n)*4+(GEN()?0:rel(n,sec))]).sort((x,y)=>y[2]-x[2]||x[1]-y[1]).map(x=>x[0]);
+const sortRel=(a,sec)=>a.map((n,i)=>[n,i,(inCart(n)?100:0)+yoScore(n)*4+(GEN()?0:rel(n,sec))+terrRel(n)*3]).sort((x,y)=>y[2]-x[2]||x[1]-y[1]).map(x=>x[0]);
 /* perfil General: términos explicados */
 const GLOS=[['PDUFA','fecha límite de la FDA para decidir si aprueba un fármaco'],['FDA','agencia del medicamento de EE. UU.'],['EMA','Agencia Europea de Medicamentos'],['CHMP','comité de la EMA que recomienda aprobar o no un fármaco'],['AEMPS','Agencia Española de Medicamentos y Productos Sanitarios'],['CIPM','comisión del Gobierno que fija el precio y la financiación de los fármacos en España'],['IPT','informe que evalúa el valor de un fármaco frente a las alternativas'],['ETS','evaluación de tecnologías sanitarias: si un tratamiento aporta valor y a qué coste'],['HTA','evaluación de tecnologías sanitarias'],['MFN','política de EE. UU. que liga sus precios a los más bajos de otros países ricos'],['ADC','anticuerpo que lleva un fármaco directamente al tumor'],['GLP-1','hormonas que se usan como fármacos para la obesidad y la diabetes'],['CAR-T','terapia con células inmunitarias del paciente modificadas'],['PRAC','comité de seguridad de los medicamentos de la EMA'],['REMS','programa de la FDA para controlar los riesgos de un fármaco'],['CRL','carta con la que la FDA rechaza, de momento, una solicitud'],['EPSCO','Consejo de ministros de Sanidad y Empleo de la UE'],['CCAA','comunidades autónomas'],['SNS','Sistema Nacional de Salud'],['HR','reducción relativa del riesgo: por debajo de 1 es mejor que el comparador'],['fase 3','último tipo de ensayo antes de pedir la aprobación'],['biosimilar','versión equivalente de un fármaco biológico cuando caduca su patente'],['pb','puntos básicos: 25 pb son 0,25 puntos']];
 function glos(n,max){if(!GEN())return '';const t=[n.titulo,(n.puntos||[]).join(' '),n.porque||'',n.efecto||''].join(' ');
@@ -1677,7 +1719,7 @@ function pulso(){const {ph,bt}=mk(),ok=a=>a.filter(r=>nb(r.var)!=null),avg=a=>{c
   <div class="hstrip" role="group" aria-label="Variación del día por compañía">${ph.concat(bt).map(r=>{const v=nb(r.var);return `<button type="button" data-tk="${esc(r.ticker)}" style="${v==null?'background:var(--line);color:var(--mut)':heatc(v)}" title="${esc(r.nombre)} ${v==null?'':sg(v)+' %'}">${esc(r.ticker)}</button>`}).join('')}</div>
   <div class="hcap"><span>Pharma arriba · biotech abajo · toca un valor para ver su ficha</span><a href="#mercados" data-go="mercados">Mercados</a></div></div>`}
 function focoItems(){const out=[],E=data.ensayos||{};
-  [['actualidad',data.actualidad],['aprobaciones',data.aprobaciones],['resultados',E.resultados],['nuevos',E.nuevos],['global',data.global],['acuerdos',data.acuerdos]].forEach(([k,a])=>(a||[]).forEach((n,i)=>{const y=yoScore(n),r=rel(n,k)+y*2;if((GEN()?n.alerta:rel(n,k)>=3)||y>=3)out.push([n,k,r,i])}));
+  [['actualidad',data.actualidad],['aprobaciones',data.aprobaciones],['resultados',E.resultados],['nuevos',E.nuevos],['global',data.global],['acuerdos',data.acuerdos]].forEach(([k,a])=>(a||[]).forEach((n,i)=>{const y=yoScore(n),tr=terrRel(n),r=rel(n,k)+y*2+tr*2;if(terrOk(n)&&tr>=0&&((GEN()?n.alerta:rel(n,k)>=3)||y>=3||(tr>0&&n.alerta)))out.push([n,k,r,i])}));
   return out.sort((a,b)=>b[2]-a[2]||(b[0].alerta?1:0)-(a[0].alerta?1:0))}
 let FOLD=new Set();
 const fold=(id,t,prev,body)=>body?`<details class="fold" data-fold="${id}"${FOLD.has(id)?' open':''}><summary><span><b>${t}</b><span>${prev}</span></span>${CHEV}</summary><div class="fb2">${body}</div></details>`:'';
@@ -1712,6 +1754,7 @@ V.hoy=()=>{
   const nF=yoOn()?IT.filter(n=>yoHit(n)).length:0,nA=IT.filter(n=>n.alerta).length,nV=NEWV.size+NEW.size;
   let s=`<section class="hero"><p>${yoName()?`<span class="hola">Hola, ${esc(yoName())}</span> · `:''}${esc(data.etiqueta||'')}${cie&&data.actualizado?' · actualizado al cierre, '+esc(data.actualizado):''}</p><h1>Hoy</h1>${K?`<a class="hk" ${url(K.url)?`href="${url(K.url)}" target="_blank" rel="noopener"`:''}><small>La clave del día</small><b>${esc(K.t)}</b></a>`:''}<div class="hn"><span><b>${IT.length}</b> noticias</span>${nV?`<span><b>${nV}</b> nuevas</span>`:''}${nF?`<span><b>${nF}</b> en tu foco</span>`:''}<span><b>${nA}</b> alerta${nA===1?'':'s'}</span></div></section>`;
   s+=`<p class="aiw0"><svg class="i" viewBox="0 0 24 24"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.6L12 15l-1.8-4.4L5.5 9l4.7-1.4z"/><path d="M18 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></svg><span>Elaborado con IA a partir de fuentes enlazadas · <a href="#como" data-go="como">Cómo trabajamos</a></span></p>`;
+  s+=terrBar();
   if(nV)s+=`<div class="nvb"><i></i><div><b>${nV} novedad${nV>1?'es':''} desde tu última visita</b><span>Marcadas con un punto azul y la etiqueta «Nuevo».</span></div></div>`;
   if(AH.length)s+=`<h2>Tus alertas</h2><div class="card">${AH.slice(0,4).map(alertRow).join('')}<a class="go" href="#alertas" data-go="alertas" style="margin-top:8px"><span>Ver todas</span>${CHEV}</a></div>`;
   const CI=CART.length?IT.filter(inCart):[];
@@ -1732,14 +1775,14 @@ let ntema='todos',nq='';
 const TEMAS=[['todos','Todos'],['acceso','Market Access'],['regulacion','Regulación'],['seguridad','Seguridad'],['corporativo','Corporativo']];
 const AMBS=[['todo','Todos'],['ccaa','Autonómico'],['estatal','Nacional'],['europeo','Europeo'],['internacional','Internacional']];
 function nlist(){const A=data.actualidad||[],terms=norm(nq).trim().split(/\s+/).filter(Boolean);
-  const f=sortRel(A.filter(n=>(amb==='todo'||n.ambito===amb)&&(ntema==='todos'||n.tema===ntema)&&(!terms.length||terms.every(t=>hay(n).includes(t)))),'actualidad');
+  const f=sortRel(A.filter(n=>terrOk(n)&&(amb==='todo'||n.ambito===amb)&&(ntema==='todos'||n.tema===ntema)&&(!terms.length||terms.every(t=>hay(n).includes(t)))),'actualidad');
   return `<p class="note" style="margin:2px 0 6px">${f.length} de ${A.length} noticias${GEN()?'':', primero las de tu perfil'}.</p>`+(f.length?f.map(item).join(''):'<p class="empty">Ninguna noticia con estos filtros.</p>')}
 V.noticias=()=>{const A=data.actualidad||[],cA=k=>A.filter(n=>k==='todo'||n.ambito===k).length,cT=k=>A.filter(n=>(amb==='todo'||n.ambito===amb)&&(k==='todos'||n.tema===k)).length,nA=(amb!=='todo')+(ntema!=='todos')+!!nq.trim();
   let s=head('noticias')+`<div class="fb"><button type="button" class="fbtn" data-fopen="news" aria-expanded="${fopen==='news'}">${SLD}<span>Filtrar</span>${nA?`<em>${nA}</em>`:''}</button>${nA&&fopen!=='news'?`<button type="button" class="lnk" data-nclr>Quitar filtros</button>`:''}</div>`;
   if(fopen==='news')s+=`<div class="fpanel"><b>Buscar por palabras:</b><input id="nq" class="gq" type="search" placeholder="Ej.: AEMPS, biosimilares, Madrid" value="${esc(nq)}" autocomplete="off" enterkeyhint="search">
     <b>Ámbito:</b><div class="chips wrap" style="padding-bottom:8px">${AMBS.map(([k,t])=>`<button type="button" data-amb="${k}" aria-pressed="${amb===k}">${t}<em>${cA(k)}</em></button>`).join('')}</div>
     <b>Tema:</b><div class="chips wrap" style="padding-bottom:8px">${TEMAS.filter(([k])=>k==='todos'||cT(k)).map(([k,t])=>`<button type="button" data-ntema="${k}" aria-pressed="${ntema===k}">${t}<em>${cT(k)}</em></button>`).join('')}</div>${nA?`<p style="margin:0 0 10px"><button type="button" class="lnk" data-nclr>Quitar filtros</button></p>`:''}</div>`;
-  return s+`<div id="nlist">${nlist()}</div>`};
+  return s+terrBar()+`<div id="nlist">${nlist()}</div>`};
 let cmo=0,CALEV={},POPK=null,popT=null;
 const CTY={CIPM:['CIPM (España)','ty-c'],PDUFA:['Decisión FDA','ty-p'],CHMP:['CHMP (EMA)','ty-c'],Congreso:['Congreso','ty-g'],Lectura:['Lectura de datos','ty-l'],Resultados:['Resultados','ty-r']};
 const cty=t=>CTY[t]||[t||'Evento','ty-x'];
@@ -2001,6 +2044,35 @@ function fxEvents(p,nm){const E=[],t0=iso(today()),add=(f,t,s,k)=>{if(f)E.push({
 function fxComp(p){if(!p||!PC)return [];const ta=norm(((p.eu&&p.eu.ta)||'').split(/;/)[0]),ar=pcArea(p);
   const w=pcFw(p),seen=new Set([w]);
   return PC.productos.filter(q=>q!==p&&pcFw(q)!==w&&(ta?norm(((q.eu&&q.eu.ta)||'').split(/;/)[0])===ta:pcArea(q)===ar&&pcSales(q)>0)).sort((a,b)=>pcSales(b)-pcSales(a)||String((b.eu&&b.eu.ap)||'').localeCompare(String((a.eu&&a.eu.ap)||''))).filter(q=>{const k=pcFw(q);if(seen.has(k))return false;seen.add(k);return true}).slice(0,6)}
+
+/* línea de tiempo por territorio: datos de la app (FDA, EMA, CIPM/IPT) y fuente oficial de cada país */
+const TSRC={
+  US:[['Drugs@FDA',null],['Negociación de precios de Medicare (CMS)','https://www.cms.gov/initiatives/medicare-prescription-drug-affordability/overview/medicare-drug-price-negotiation-program/selected-drugs-negotiated-prices']],
+  ES:[['BIFIMED · financiación (Ministerio de Sanidad)','BIF']],
+  DE:[['G-BA · resultados de la evaluación del beneficio (AMNOG)','https://www.g-ba.de/themen/arzneimittel/arzneimittel-richtlinie-anlagen/nutzenbewertung-35a/zusatznutzen/']],
+  FR:[['HAS · Comisión de Transparencia (SMR/ASMR)','HAS'],['Base de datos pública de medicamentos','BDPM']],
+  IT:[['AIFA · precios y reembolso','https://www.aifa.gov.it/prezzi-e-rimborso'],['AIFA · listas de fármacos clase A y H','https://www.aifa.gov.it/liste-farmaci-a-h']],
+  UK:[['MHRA · autorizaciones','MHRA'],['NICE · evaluaciones de tecnologías','NICE']],
+  JP:[['PMDA · productos aprobados','https://www.pmda.go.jp/english/review-services/reviews/approved-information/drugs/0002.html'],['MHLW · lista de precios del seguro (NHI)','https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html']],
+  CN:[['NMPA · consulta de medicamentos','https://www.nmpa.gov.cn/datasearch/home-index.html'],['NHSA · lista nacional de reembolso 2026','https://www.nhsa.gov.cn/art/2026/11/14/art_104_23384.html']]};
+const TNOTE={US:'Sin precio regulado: la cobertura depende de cada aseguradora y de Medicare.',DE:'Se comercializa desde la autorización de la UE; el precio se negocia tras la evaluación del G-BA.',FR:'Reembolso según la valoración de la HAS; precio fijado por el CEPS.',IT:'Precio y clase de reembolso negociados con la AIFA.',UK:'Autorización de la MHRA; la financiación en el NHS depende de la evaluación del NICE.',JP:'Autorización del MHLW tras la revisión de la PMDA; reembolso al entrar en la lista de precios NHI.',CN:'Autorización de la NMPA; reembolso público si entra en la lista nacional (NRDL).',ES:'Precio y financiación: CIPM y resolución del Ministerio de Sanidad.'};
+function tSrcUrl(u,nm,p){const q=encodeURIComponent(String(nm||'').replace(/\s*\(.*$/,''));
+  if(u===null)return p&&p.us&&p.us.url?p.us.url:'';if(u==='BIF')return bifUrl(nm,'nombre');
+  if(u==='HAS')return 'https://www.has-sante.fr/jcms/fc_2875171/fr/resultat-de-recherche?text='+q;
+  if(u==='BDPM')return 'https://base-donnees-publique.medicaments.gouv.fr/index.php?choixRecherche=medicament&page=1&txtCaracteres='+q;
+  if(u==='MHRA')return 'https://products.mhra.gov.uk/?page=1&search='+q;if(u==='NICE')return 'https://www.nice.org.uk/search?q='+q;return u}
+function terrTL(p,nm,E){const M=myTerr(),K=M.length?M:Object.keys(TERR),U=p?pcLoeUS(p):null,Eu=p?pcLoeEU(p):null,es=E.filter(e=>e.k==='es'||/AEMPS|CIPM|Nomenclátor/.test(e.t));
+  const row=(k,v,ok)=>`<div class="trr"><span>${k}</span><b class="${ok?'':'nd'}">${v}</b></div>`;
+  const card=k=>{const t=TERR[k],L=[];let st='Sin datos en la app',sc='';
+    if(k==='US'){if(p&&p.us&&p.us.ap){st='Autorizado';sc='ok';L.push(row('Autorización (FDA)',pcD(p.us.ap),1))}else L.push(row('Autorización (FDA)','Sin datos'));L.push(row('Fin de la exclusividad',U?pcD(U.f)+` <small>${esc(U.src)}</small>`:'Sin datos',!!U))}
+    else if(t.eu){if(p&&p.eu&&p.eu.ap){st='Autorizado (UE)';sc='ok';L.push(row('Autorización (Comisión Europea)',pcD(p.eu.ap)+' <small>válida en los 27</small>',1))}else L.push(row('Autorización (Comisión Europea)','Sin datos'));
+      L.push(row('Protección regulatoria UE',Eu?(Eu.est?'~ ':'')+pcD(Eu.f)+` <small>${esc(Eu.est?'estimación 8 + 2 años':Eu.src)}</small>`:'Sin datos',!!Eu));
+      if(k==='ES'){es.forEach(e=>L.push(row(esc(e.t),pcD(e.f)+(e.s?` <small>${esc(e.s.length>90?e.s.slice(0,88)+'…':e.s)}</small>`:''),1)));if(es.some(e=>/CIPM/.test(e.t))){st='Financiación propuesta (CIPM)';sc='ok'}if(!es.length)L.push(row('Precio y financiación','Consulta BIFIMED'))}
+      else L.push(row('Precio y reembolso','Sin datos en la app · consulta la fuente oficial'))}
+    else L.push(row('Autorización nacional','Sin datos en la app · consulta la fuente oficial'));
+    const src=(TSRC[k]||[]).map(([n,u])=>{const h=tSrcUrl(u,nm,p);return h?`<a href="${esc(h)}" target="_blank" rel="noopener">${esc(n)}</a>`:''}).filter(Boolean).join('');
+    return `<div class="trc"><div class="trh"><span class="tcc">${k}</span><b>${esc(t.n)}</b><span class="trs ${sc}">${st}</span></div>${L.join('')}${TNOTE[k]?`<p class="trn">${esc(TNOTE[k])}</p>`:''}${src?`<div class="trl">${src}</div>`:''}</div>`};
+  return `<h2>Por territorio</h2><p class="sub">${M.length?'Tus territorios':'Principales mercados'}: autorización, protección y acceso en cada uno. Con datos de la app en EE. UU., la UE y España; en el resto, enlace a la fuente oficial. ${M.length?'':'<a href="#yo" data-go="yo">Elige tus territorios</a>'}</p><div class="trg">${K.map(card).join('')}</div>`}
 V.farmaco=()=>{pcLoad();const p=fxProd(),nm=(p&&pcNm(p))||(fxSel&&fxSel.n)||'';
   if(!nm)return head('farmaco')+`<p class="empty">Busca un medicamento con la lupa o en BIFIMED (Acceso al mercado) para ver su línea de tiempo.</p>`;
   if(!p&&!PC)return backBtn()+'<p class="empty">Cargando la base de datos de FDA y EMA…</p>';
@@ -2008,6 +2080,7 @@ V.farmaco=()=>{pcLoad();const p=fxProd(),nm=(p&&pcNm(p))||(fxSel&&fxSel.n)||'';
   let s=backBtn()+`<div class="coh">${co?coLogo(co.split(/\s*[;/]\s*/)[0],'m'):''}<div><h1>${esc(nm)}</h1><span>${esc([(p&&p.a)||(fxSel&&fxSel.a)||'',co].filter(Boolean).join(' · '))}</span></div></div>`;
   if(p)s+=`<div class="chips wrap">${pcInd(p)?`<span class="chip0">${esc(pcInd(p))}</span>`:''}${est?`<span class="pcb ${ec}">${est}</span>`:''}${pcSales(p)?`<span class="chip0">${pcSales(p).toLocaleString('es-ES',{useGrouping:'always'})} M$ en 2025</span>`:''}${co?`<button type="button" class="chip0 lnk" data-co="${esc(co.split(/\s*[;/]\s*/)[0])}">Ficha de ${esc(coShort(coBase(co.split(/\s*[;/]\s*/)[0])))}</button>`:''}</div>`;
   s+=`<h2>Línea de tiempo</h2><div class="ftl">${E.map(e=>`<div class="fti ${e.k}"><b>${pcD(e.f)}</b><i></i><div><span>${esc(e.t)}</span><small>${esc(e.s)}</small></div></div>`).join('')}<div class="fti seg"><b>Seguim.</b><i></i><div><span>BIFIMED, precio y condiciones</span><small><a href="${esc(bifUrl(nm,'nombre'))}" target="_blank" rel="noopener">Consultar la financiación en BIFIMED</a></small></div></div></div>`;
+  s+=terrTL(p,nm,E);
   if(p&&p.us&&p.us.ind)s+=`<p class="pcnote"><b>Nuevas indicaciones.</b> La FDA ha aprobado ${p.us.ind} ${p.us.ind===1?'ampliación':'ampliaciones'} de eficacia desde la primera autorización${(p.us.indl||[]).length?'; arriba, las más recientes':''}.</p>`;
   const C=fxComp(p);if(C.length)s+=`<h2>Competidores</h2><div class="mrk">${C.map(q=>`<button type="button" class="cpr" data-fx="${q._i}"><span><b>${esc(pcNm(q))}</b><small>${esc([q.a,pcCo(q)].filter(Boolean).join(' · '))}</small></span><em><small>${q.eu&&q.eu.ap?'UE '+pcD(q.eu.ap):q.us&&q.us.ap?'EE. UU. '+pcD(q.us.ap):''}</small></em></button>`).join('')}</div>`;
   s+=`<p class="note">${[p&&p.us&&p.us.url?link('Drugs@FDA',p.us.url):'',p&&p.eu&&p.eu.url?link('EPAR de la EMA',p.eu.url):'',link('Ensayos en ClinicalTrials.gov','https://clinicaltrials.gov/search?intr='+encodeURIComponent((p&&p.a)||nm)),'Notas de la CIPM e IPT de la AEMPS'].filter(Boolean).join(' · ')}. Las fechas futuras son previsiones.</p>`;
@@ -2208,6 +2281,7 @@ V.patentes=async()=>{pcLoad();const tot=PC?PC.productos.length:0;
   if(PC&&PC.nota)s+=`<p class="note">${esc(PC.nota)} Ventas: informes de las compañías (2025). Actualizado ${esc(String(PC.actualizado||'').slice(0,10))}.</p>`;
   return s};
 document.addEventListener('input',e=>{if(e.target&&e.target.id==='pcq'){pcQ=e.target.value;pcSel='';pcPick='';pcDrawSug()}});
+document.addEventListener('change',e=>{if(e.target&&e.target.id==='f-pais'){fRead();if(TERR[FD.pais]&&(!FD.terr.length||(FD.ambito||'local')==='local'))FD.terr=[FD.pais];fDraw()}});
 document.addEventListener('focusin',e=>{if(e.target&&e.target.id==='pcq'){pcFoc=true;pcDrawSug()}});
 document.addEventListener('focusout',e=>{if(e.target&&e.target.id==='pcq')setTimeout(()=>{if(document.activeElement&&document.activeElement.id==='pcq')return;pcFoc=false;const b=document.getElementById('pcs');if(b&&!norm(pcQ).trim())b.hidden=true},220)});
 V.archivo=async()=>{let s=head('archivo','Todas las ediciones publicadas.');
@@ -2539,6 +2613,10 @@ document.addEventListener('click',e=>{
   const fe=e.target.closest('[data-fenadd]');if(fe){fAddEnf(fe.dataset.fenadd);return}
   const fd=e.target.closest('[data-fedel]');if(fd){fRead();FD.enf=FD.enf.filter((_,i)=>i!==+fd.dataset.fedel);fDraw();return}
   if(e.target.closest('[data-fsave]')){fSave();return}
+  {const b=e.target.closest('[data-famb]');if(b){fAmb(b.dataset.famb);return}}
+  {const b=e.target.closest('[data-fter]');if(b){fRead();const k=b.dataset.fter;FD.terr=FD.terr.includes(k)?FD.terr.filter(x=>x!==k):FD.terr.concat(k);fDraw();return}}
+  {const b=e.target.closest('[data-ftg]');if(b){fRead();const g=TGRP.find(x=>x[0]===b.dataset.ftg);if(g)FD.terr=g[2].slice();fDraw();return}}
+  {const b=e.target.closest('[data-tsel]');if(b){TSEL=b.dataset.tsel;try{localStorage.setItem('pd-tsel',TSEL)}catch(_){}render();return}}
   if(e.target.closest('[data-pushon]')){pdSubscribe().then(sub=>{if(sub)regSend(sub);render()});return}
   const nv=e.target.closest('[data-nav]');if(nv){const y=Object.assign({},YO||{});y.av=Object.assign({},y.av||{},{[nv.dataset.nav]:nv.checked});setYo(y);regSend();toast('Guardado');return}
   const mpb=e.target.closest('[data-mpop]');if(mpb){if(POPK==='mp'+mpb.dataset.mpop)popClose();else mpOpen(mpb);return}
