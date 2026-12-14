@@ -1080,6 +1080,20 @@ details.ipt h4{margin:10px 0 2px;font-size:12px;text-transform:uppercase;letter-
 .mt b{font-size:13.5px;line-height:1.2}.mt small{font-size:11px;color:var(--mut);line-height:1.2}
 .mt i{position:absolute;top:6px;right:8px}
 .mt .yf{position:absolute;top:8px;left:8px;width:7px;height:7px;border-radius:50%;background:var(--ac)}
+.cgl{padding:2px 14px!important}
+.cgr{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line);align-items:start}
+.cgr:first-child{border-top:0}
+.cgr .leaf{--lc:var(--nav2)}.cgr .leaf b{text-transform:uppercase;letter-spacing:.04em}.cgr .leaf span{font-size:19px;line-height:1.4}
+.cgn{display:block;font-size:16px;font-weight:650;line-height:1.25;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+a.cgn:hover{color:var(--ac);text-decoration:underline}
+.cgd{display:block;font-size:13px;color:var(--mut);line-height:1.35;margin-top:2px}
+.cgt{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px}
+.cgt .tag{white-space:nowrap}
+.cgt .tag.on{background:color-mix(in srgb,var(--up) 14%,transparent);color:var(--up)}
+.cga{display:flex;flex-wrap:wrap;align-items:center;gap:2px 14px;margin-top:4px}
+.cga a{font:600 12.5px Figtree,sans-serif;display:inline-flex;align-items:center;gap:4px;padding-top:4px;text-decoration:none}
+.cga a svg,.cga .icsb svg{width:14px;height:14px}
+.cga a.src{color:var(--mut);font-weight:500}
 .acr{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 0;border-top:1px solid var(--line);font-size:13.5px}
 .acr:first-child{border-top:0}
 .acr span{color:var(--mut);font-size:12px;margin-left:6px}
@@ -1094,7 +1108,7 @@ details.ipt h4{margin:10px 0 2px;font-size:12px;text-transform:uppercase;letter-
 
 .dzg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:0 0 12px}
 .dz{background:var(--bg);border-radius:12px;padding:10px 12px;display:grid;gap:3px}
-.dz b{font-size:14px;line-height:1.25}.dz span{font-size:12px;color:var(--mut);line-height:1.3}.dz em{font-style:normal;font-weight:800;color:var(--nav2);font-size:15px}
+.dz b{font-size:14px;line-height:1.25}.dz span{font-size:12px;color:var(--mut);line-height:1.3}.dz span b{font-size:inherit;color:var(--ink)}.dz span a{font-weight:600}.dz em{font-style:normal;font-weight:800;color:var(--nav2);font-size:15px}
 </style>
 <script>
 {
@@ -1251,6 +1265,16 @@ const enfArea=e=>{const m=(ENFL||[]).find(x=>norm(x.n)===norm(e));return m?[].co
 function myAreas(){const y=YO||{},s=new Set(y.areas||[]);(y.enf||[]).forEach(e=>enfArea(e).forEach(a=>s.add(a)));return s}
 const congMine=c=>{const a=CONG_AREA[c.especialidad];return !!a&&myAreas().has(a)};
 const myCongs=()=>((CONG&&CONG.congresos)||[]).filter(c=>String(c.fin||c.fecha)>=iso(today())&&congMine(c)).sort((a,b)=>String(a.fecha).localeCompare(String(b.fecha)));
+const congRange=c=>{const a=String(c.fecha||''),b=String(c.fin||'');if(!b||b===a)return fmtd(a);return a.slice(0,7)===b.slice(0,7)?(+a.slice(8,10))+'–'+fmtd(b):fmtd(a)+'–'+fmtd(b)};
+const congShort=n=>String(n||'').replace(/^Congreso\s+(?=\S)/,'');
+function congRow(c){const f=/^(\d{4})-(\d{2})-(\d{2})/.exec(c.fecha||'')||[],T=iso(today()),fin=c.fin||c.fecha,dd=s=>Math.round((new Date(s+'T12:00:00')-new Date(T+'T12:00:00'))/864e5);
+  const en=c.fecha<=T&&String(fin)>=T,d=dd(c.fecha),df=dd(fin);
+  const st=en?(df===0?'En curso · último día':'En curso · hasta el '+fmtd(fin)):d===1?'Mañana':d<=60?'Faltan '+d+' días':'';
+  const web=url(c.web),ext=P('<path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/>');
+  const nm=web?`<a class="cgn" href="${web}" target="_blank" rel="noopener">${esc(congShort(c.nombre))}</a>`:`<span class="cgn">${esc(congShort(c.nombre))}</span>`;
+  return `<div class="cgr"><div class="leaf"><b>${f[2]?MES[+f[2]-1]:''}</b><span>${f[3]?+f[3]:''}</span></div><div>${nm}<span class="cgd">${congRange(c)}${c.lugar?' · '+esc(c.lugar):''}</span>`+
+    `<div class="cgt"><span class="tag">${esc(c.especialidad||'')}</span>${st?`<span class="tag${en?' on':d<=14?' a':''}">${st}</span>`:''}</div>`+
+    `<div class="cga">${web?`<a href="${web}" target="_blank" rel="noopener">${ext}Web oficial</a>`:''}${en?'':icsBtn({fecha:c.fecha,fin:c.fin,t:c.nombre,url:c.web||c.url,tipo:'Congreso · '+(c.especialidad||''),compania:c.lugar}).replace('Añadir al calendario','Al calendario')}${c.url&&c.url!==c.web?`<a class="src" href="${url(c.url)}" target="_blank" rel="noopener" title="Fuente de las fechas">Fuente</a>`:''}</div></div></div>`}
 /* inteligencia competitiva: si hay enfermedades, compañía u otros intereses, manda eso; las áreas solo cuando no hay nada más concreto */
 const ciEsp=()=>{const y=YO||{};return !!((y.enf||[]).length||(y.otros||[]).length||y.compania)};
 let CIW=null;
@@ -1261,7 +1285,7 @@ function ciHit(n){const h=yoHit(n);if(h&&(!ciEsp()||h.e.length||h.c))return h;
   return null}
 function enfPanel(pool){const y=YO||{},R=yoRx(),E=R.E.filter(([x])=>(y.enf||[]).includes(x));if(!E.length)return '';const fut=allCats(),C=myCongs();
   return `<p class="msg" style="margin-top:0">Por enfermedad</p><div class="dzg">${E.map(([d,r])=>{const n=pool.filter(x=>r.test(ytxt(x))).length,ev=fut.find(x=>r.test(ytxt(x))),ar=enfArea(d),cg=C.find(c=>ar.includes(CONG_AREA[c.especialidad]));
-    return `<div class="dz"><b>${esc(d)}</b><span><em>${n}</em> noticia${n===1?'':'s'} en 30 días</span>${ev?`<span>Próxima fecha: ${fmtd(String(ev.fecha).slice(0,10))}</span>`:''}${cg?`<span>Congreso: ${esc(cg.nombre)} · ${fmtd(cg.fecha)}</span>`:''}</div>`}).join('')}</div>`}
+    return `<div class="dz"><b>${esc(d)}</b><span><em>${n}</em> noticia${n===1?'':'s'} en 30 días</span>${ev?`<span>Próxima fecha: <b>${fmtd(String(ev.fecha).slice(0,10))}</b> · ${esc(ev.t||ev.tipo||'')}</span>`:''}${cg?`<span>Congreso: ${url(cg.web)?`<a href="${url(cg.web)}" target="_blank" rel="noopener">${esc(congShort(cg.nombre))}</a>`:esc(congShort(cg.nombre))} · ${fmtd(cg.fecha)}</span>`:''}</div>`}).join('')}</div>`}
 const yoScore=n=>{const h=yoHit(n);return h?(h.c?5:0)+(h.e.length?4:0)+(h.a.length?3:0):0};
 const yoWhy=n=>{const h=yoHit(n);if(!h)return '';return (h.c?[YO.compania]:[]).concat(h.e,h.a)[0]||''};
 const yoName=()=>YO&&YO.nombre?String(YO.nombre).trim().split(/\s+/)[0]:'';
@@ -1539,7 +1563,7 @@ function bigCal(all,off,nav){const pad=n=>String(n).padStart(2,'0'),t=today(),y0
   if(loose.length)h+=`<div class="bls"><span>Sin día fijo este mes:</span>${loose.map((e,i)=>{const k='m'+i;CALEV[k]=[e];return `<button type="button" class="tkc" data-cday="${k}">${esc(String(e.t).slice(0,34))}</button>`}).join('')}</div>`;
   return {h:h+`</div>`,off,n:inM.length,nM}}
 function hoyCal(){const A=calItems().map(c=>({tipo:AMB[c.ambito]?'Agenda · '+AMB[c.ambito]:'Agenda',t:c.t,url:c.url,fecha:c.fecha,fin:c.fin,aprox:c.aprox,_g:'agenda'}));
-  const C=((CONG&&CONG.congresos)||[]).filter(c=>String(c.fin||c.fecha)>=iso(today())).map(c=>({tipo:'Congreso · '+c.especialidad,t:c.nombre,url:c.url,fecha:c.fecha,fin:c.fin,compania:c.lugar,_g:'congreso',_e:c.especialidad}));
+  const C=((CONG&&CONG.congresos)||[]).filter(c=>String(c.fin||c.fecha)>=iso(today())).map(c=>({tipo:'Congreso · '+c.especialidad,t:c.nombre,url:c.web||c.url,fecha:c.fecha,fin:c.fin,compania:c.lugar,_g:'congreso',_e:c.especialidad}));
   const all=A.concat(C),esp=[...new Set(C.map(c=>c._e))].sort((a,b)=>a.localeCompare(b,'es'));
   const nMis=C.filter(c=>CONG_AREA[c._e]&&myAreas().has(CONG_AREA[c._e])).length,he=hesp==='auto'?(yoOn()&&nMis?'mis':'todo'):hesp;
   const ok=e=>he==='todo'||(he==='mis'&&(e._g==='agenda'||(CONG_AREA[e._e]&&myAreas().has(CONG_AREA[e._e]))))||(he==='agenda'&&e._g==='agenda')||(he==='congresos'&&e._g==='congreso')||e._e===he;
@@ -1608,7 +1632,7 @@ V.hoy=()=>{
   const W=data.semana||[];
   if(W.length)s+=`<h2>Balance de la semana</h2><ul class="ess">${W.map(r=>`<li>${r.alerta?WARN:''}${r.url?link(r.t,r.url):esc(r.t)}</li>`).join('')}</ul>`;
   s+=`<h2>Calendario y congresos</h2>`+hoyCal()+mananaNote();
-  {const C=yoOn()?myCongs().slice(0,3):[];if(C.length)s+=`<div class="mnote" style="border-left-color:var(--nav2)"><b>Próximos congresos de tus áreas</b><ul>${C.map(c=>`<li><small>${fmtd(c.fecha)}</small>${c.url?link(c.nombre,c.url):esc(c.nombre)} · ${esc(c.lugar||'')}</li>`).join('')}</ul></div>`}
+  {const C=yoOn()?myCongs().slice(0,3):[];if(C.length)s+=`<div class="mnote" style="border-left-color:var(--nav2)"><b>Próximos congresos de tus áreas</b><ul>${C.map(c=>`<li><small>${fmtd(c.fecha)}</small>${(c.web||c.url)?link(congShort(c.nombre),c.web||c.url):esc(congShort(c.nombre))} · ${esc(c.lugar||'')}</li>`).join('')}</ul></div>`}
   if(data.pildora)s+=`<h2>Píldora jurídica</h2>`+pilBlock();
   return s;
 };
@@ -1675,15 +1699,42 @@ function shareText(n){const t=n.titulo+(shareBody(n)?'\n\n'+shareBody(n):'')+'\n
   else if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>toast('Texto copiado: pégalo donde quieras')).catch(()=>toast('No se pudo copiar'));
   else toast('Tu navegador no permite compartir')}
 function wrapTxt(c,txt,maxW){const w=String(txt||'').split(/\s+/),out=[];let l='';w.forEach(x=>{const t=l?l+' '+x:x;if(c.measureText(t).width>maxW&&l){out.push(l);l=x}else l=t});if(l)out.push(l);return out}
-function shareImg(n){const W=1080,H=1350,c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');
-  const gr=g.createLinearGradient(0,0,W,H);gr.addColorStop(0,'#1c3557');gr.addColorStop(1,'#2a5285');g.fillStyle=gr;g.fillRect(0,0,W,H);
-  const F='Figtree, Helvetica, Arial, sans-serif';g.fillStyle='rgba(255,255,255,.75)';g.font='700 34px '+F;g.fillText('PHARMA DEBRIEF',80,120);
-  const lab=[n._s==='global'||n.categoria?gcatOf(n):(n.ambito?AMB[n.ambito]:SEC[n._s||'actualidad']||''),n.medio,n.fecha?fmtd(n.fecha):''].filter(Boolean).join('  ·  ');
-  g.font='600 32px '+F;g.fillText(lab,80,180);
-  g.fillStyle='#fff';g.font='700 66px '+F;let y=300;wrapTxt(g,n.titulo,W-160).slice(0,7).forEach(l=>{g.fillText(l,80,y);y+=82});
-  const L=n.impacto||n.nivel?lvl(n):0;if(L){y+=20;g.fillStyle=L===3?'#f5a524':'rgba(255,255,255,.85)';g.font='700 36px '+F;g.fillText('Impacto en el sector farma: '+['','bajo','medio','alto'][L],80,y);y+=30}
-  const b=shareBody(n);if(b){y+=50;g.fillStyle='rgba(255,255,255,.9)';g.font='400 40px '+F;wrapTxt(g,b,W-160).slice(0,6).forEach(l=>{g.fillText(l,80,y);y+=56})}
-  g.fillStyle='rgba(255,255,255,.65)';g.font='500 30px '+F;g.fillText('mbaosgc-pharma.github.io/pharma-debrief',80,H-90);
+function shareImg(n){const go=()=>{try{drawShare(n)}catch(_){toast('No se pudo crear la imagen')}};
+  if(document.fonts&&document.fonts.load)Promise.all(['700 60px Figtree','600 28px Figtree','400 32px Figtree'].map(f=>document.fonts.load(f))).then(go,go);else go()}
+function clampTxt(g,txt,maxW,maxL){const L=wrapTxt(g,txt,maxW);if(L.length<=maxL)return L;const o=L.slice(0,maxL);let l=o[maxL-1];while(l&&g.measureText(l+'…').width>maxW)l=l.replace(/\s*\S+$/,'');o[maxL-1]=(l||o[maxL-1])+'…';return o}
+function rrect(g,x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()}
+function drawShare(n){const W=1600,H=900,c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d'),F='Figtree, Helvetica, Arial, sans-serif';
+  const sec=n._s==='global'||n.categoria?'global':(n._s||'actualidad');
+  const AC={actualidad:'#4fc3c9',aprobaciones:'#4ade80',resultados:'#b9a4ff',nuevos:'#b9a4ff',global:'#7fb0ef',acuerdos:'#f5c451'}[sec]||'#4fc3c9',ac=n.alerta?'#f5a524':AC;
+  const gr=g.createLinearGradient(0,0,W,H);gr.addColorStop(0,'#0f2238');gr.addColorStop(.55,'#173a5e');gr.addColorStop(1,'#0e5b67');g.fillStyle=gr;g.fillRect(0,0,W,H);
+  /* decoración: anillos y retícula suave */
+  g.save();g.globalAlpha=.10;g.strokeStyle='#fff';g.lineWidth=2;[[W-120,120,260],[W-120,120,380],[W-120,120,500]].forEach(([x,y,r])=>{g.beginPath();g.arc(x,y,r,0,Math.PI*2);g.stroke()});g.restore();
+  g.save();g.globalAlpha=.05;g.fillStyle='#fff';for(let x=60;x<W;x+=40)for(let y=60;y<H;y+=40){g.beginPath();g.arc(x,y,1.6,0,Math.PI*2);g.fill()}g.restore();
+  g.fillStyle=ac;g.fillRect(0,0,14,H);
+  const X=96,MW=W-X*2;
+  /* marca */
+  g.save();g.translate(X+20,104);g.rotate(-40*Math.PI/180);rrect(g,-26,-11,52,22,11);g.fillStyle='#fff';g.fill();g.beginPath();g.rect(0,-11,26,22);g.clip();rrect(g,-26,-11,52,22,11);g.fillStyle=ac;g.fill();g.restore();
+  g.fillStyle='#fff';g.font='700 30px '+F;g.textBaseline='middle';g.fillText('PHARMA',X+58,104);const pw=g.measureText('PHARMA ').width;g.fillStyle=ac;g.fillText('DEBRIEF',X+58+pw,104);
+  /* etiqueta de sección */
+  const lab=(n._s==='global'||n.categoria?gcatOf(n):(n.ambito?AMB[n.ambito]:SEC[n._s||'actualidad']||'')).toUpperCase();
+  if(lab){g.font='700 24px '+F;const tw=g.measureText(lab).width,bw=tw+48,bx=W-X-bw;rrect(g,bx,80,bw,48,24);g.fillStyle=ac;g.fill();g.fillStyle='#0f2238';g.fillText(lab,bx+24,105)}
+  g.textBaseline='alphabetic';
+  /* titular: ajusta el tamaño para que quepa en 3 líneas */
+  let fs=68,TL;for(;fs>=48;fs-=4){g.font='700 '+fs+'px '+F;TL=wrapTxt(g,n.titulo,MW);if(TL.length<=3)break}
+  g.font='700 '+fs+'px '+F;TL=clampTxt(g,n.titulo,MW,3);const lh=Math.round(fs*1.18);let y=230+fs;
+  g.fillStyle='#fff';TL.forEach(l=>{g.fillText(l,X,y);y+=lh});
+  /* frase clave */
+  const b=shareBody(n);if(b){y+=18;g.fillStyle=ac;g.fillRect(X,y-30,5,(Math.min(2,wrapTxt(g,b,MW-30).length)*46)+4);g.fillStyle='rgba(255,255,255,.88)';g.font='400 34px '+F;clampTxt(g,b,MW-30,2).forEach(l=>{g.fillText(l,X+28,y);y+=46})}
+  /* palabras clave */
+  const kw=(n.keywords||[]).slice(0,4);if(kw.length&&y<H-200){let kx=X;const ky=Math.max(y+20,H-210);g.font='600 24px '+F;kw.forEach(k=>{const w=g.measureText(k).width+36;if(kx+w>W-X)return;rrect(g,kx,ky,w,44,22);g.fillStyle='rgba(255,255,255,.12)';g.fill();g.fillStyle='#fff';g.textBaseline='middle';g.fillText(k,kx+18,ky+23);g.textBaseline='alphabetic';kx+=w+12})}
+  /* pie */
+  g.fillStyle='rgba(255,255,255,.18)';g.fillRect(X,H-120,MW,2);
+  const U='mbaosgc-pharma.github.io/pharma-debrief  →';g.font='600 26px '+F;const uw=g.measureText(U).width;g.fillStyle='rgba(255,255,255,.7)';g.textAlign='right';g.fillText(U,W-X,H-62);g.textAlign='left';
+  const L=n.impacto||n.nivel?lvl(n):0,pt=L?'Impacto '+['','bajo','medio','alto'][L]:n.alerta?'Clave del día':'',hot=L===3||(!L&&n.alerta);
+  g.font='700 24px '+F;const pwd=pt?g.measureText(pt).width+40:0;
+  g.font='600 28px '+F;const meta=[n.fecha?fmtd(n.fecha):'',n.medio].filter(Boolean).join('  ·  '),avail=MW-uw-(pwd?pwd+28:0)-40,mt=clampTxt(g,meta,avail,1)[0]||'';
+  g.fillStyle='rgba(255,255,255,.85)';g.fillText(mt,X,H-62);
+  if(pt){const fx=X+g.measureText(mt).width+28;g.font='700 24px '+F;rrect(g,fx,H-92,pwd,44,22);g.fillStyle=hot?'#f5a524':'rgba(255,255,255,.18)';g.fill();g.fillStyle=hot?'#0f2238':'#fff';g.textBaseline='middle';g.fillText(pt,fx+20,H-69);g.textBaseline='alphabetic'}
   c.toBlob(bl=>{if(!bl){toast('No se pudo crear la imagen');return}const f=new File([bl],'pharma-debrief.png',{type:'image/png'});
     if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],title:n.titulo,text:n.url||''}).catch(()=>{});
     else{const a=document.createElement('a');a.href=URL.createObjectURL(bl);a.download='pharma-debrief.png';document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},500);toast('Imagen descargada')}},'image/png')}
@@ -2194,7 +2245,7 @@ V.compet=async()=>{MP=[];
   const F=yoFoco(),A=(await loadArch()).filter(n=>ciHit(n)),T0=iso(today()),d30=new Date(today());d30.setDate(d30.getDate()-30);const D30=iso(d30);
   let s=head('compet')+`<div class="yfoco">${F.map(f=>`<span>${esc(f)}</span>`).join('')}</div><p class="sub" style="margin-top:4px">Todo lo que se mueve en tu foco. <a href="#yo" data-go="yo">Editar mi foco</a></p>`;
   {const pool30=A.filter(n=>String(n._f||T0)>=D30);s+=`<div class="ci">${enfPanel(pool30)||'<p class="note" style="margin:0">Añade enfermedades en Mi perfil para ver su seguimiento una a una.</p>'}</div>`}
-  {const C=myCongs().slice(0,5);if(C.length)s+=`<h2>Congresos de tus áreas</h2><div class="card">${C.map(c=>`<div class="acr"><div>${c.url?link(c.nombre,c.url):esc(c.nombre)}<span>${fmtd(c.fecha)}${c.fin&&c.fin!==c.fecha?'–'+fmtd(c.fin):''} · ${esc(c.lugar||'')}</span></div><small style="color:var(--mut);font-size:12px">${esc(c.especialidad)}</small></div>`).join('')}</div>`}
+  {const C=myCongs().slice(0,5);if(C.length)s+=`<h2>Congresos de tus áreas</h2><div class="card cgl">${C.map(congRow).join('')}</div>`}
   const H=itemsOf(data).filter(n=>ciHit(n));
   s+=`<h2>Hoy en tu foco</h2>`+(H.length?sortRel(H).slice(0,6).map(n=>ucard(n,{sec:n._s,label:yoWhy(n)})).join(''):'<p class="empty">Hoy no hay noticias en tu foco.</p>');
   const KC=KNOWNCO(),own=YO.compania?norm(YO.compania):'',cnt=[];
