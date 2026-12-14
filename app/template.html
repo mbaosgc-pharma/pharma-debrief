@@ -1193,11 +1193,12 @@ details.udt>summary,.lnk,a{color:var(--ac)}
 .pf[aria-pressed=true]{outline-color:var(--ink)!important;border-color:var(--ink)!important}
 .nvb{background:var(--acs)!important}.nvb i{background:var(--ac)!important}
 .toast{background:var(--ink)!important;color:var(--sf)!important}
-/* importancia: barra de cobertura (1/3, 2/3, completa) */
-.imp{display:inline-block!important;position:relative;width:30px!important;min-width:30px!important;height:6px;border-radius:3px;background:var(--line);overflow:hidden;vertical-align:middle;flex:none;font-size:0!important;gap:0!important}
-.imp i{position:absolute!important;left:0;top:0;bottom:0;width:33.4%;border-radius:3px;background:var(--mut);opacity:1!important}
-.imp.i2 i{width:66.7%;background:var(--ac)}
-.imp.i3 i{width:100%;background:var(--al)}
+/* importancia: escalera de cobertura (1, 2 o 3 peldaños llenos) */
+.imp{display:inline-flex!important;align-items:flex-end;gap:2px!important;width:auto!important;min-width:0!important;height:14px;vertical-align:-2px;flex:none;font-size:0!important;background:none!important}
+.imp i{display:block;width:4px;border-radius:1.5px;background:currentColor;opacity:.22!important;position:static!important}
+.imp i:nth-child(1){height:6px}.imp i:nth-child(2){height:10px}.imp i:nth-child(3){height:14px}
+.imp.i1 i:nth-child(1),.imp.i2 i:nth-child(-n+2),.imp.i3 i{opacity:1!important}
+.imp.i1{color:var(--mut)!important}.imp.i2{color:var(--ac)!important}.imp.i3{color:var(--al)!important}
 .uim{align-items:center;margin-right:2px}
 .impl>span{gap:10px!important}.chips .imp{margin-right:8px}
 .gib .imp{margin-right:6px}
@@ -2283,7 +2284,7 @@ function drawSheet(){const el=$('#sheet');if(!SHEET){el.innerHTML='';return}cons
   ${r.cat?`<div class="qc">${IC.catalizadores}<span>${esc(r.cat)}</span></div>`:''}
   <a class="go" href="${yu}" target="_blank" rel="noopener"><span>Ver gráfico y precio actual en Yahoo Finanzas</span>${CHEV}</a></div>`}
 const lvl=n=>n.nivel||({alto:3,medio:2,bajo:1}[n.impacto])||1;
-const bars=n=>`<span class="imp i${n}" role="img" aria-label="Importancia ${['','baja','media','alta'][n]}" title="Importancia ${['','baja','media','alta'][n]}"><i></i></span>`;
+const bars=n=>`<span class="imp i${n}" role="img" aria-label="Importancia ${['','baja','media','alta'][n]}" title="Importancia ${['','baja','media','alta'][n]}"><i></i><i></i><i></i></span>`;
 let gimp='todas',fopen='';
 const SLD='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6h17M3.5 12h17M3.5 18h17"/><circle cx="15.5" cy="6" r="2.4" fill="var(--sf)"/><circle cx="7" cy="12" r="2.4" fill="var(--sf)"/><circle cx="12" cy="18" r="2.4" fill="var(--sf)"/></svg>';
 function fbar(kind,label,opts,cur,extra){const sel=opts.find(o=>o[0]===cur),on=cur!==opts[0][0];
