@@ -1843,10 +1843,7 @@ V.pipeline=()=>{const Pt=PAT||{},BB=Pt.blockbusters||[],OT=Pt.otros||[];
   const fl=b=>pcg==='todas'||(pcg==='biotech'?isB(b):isP(b));
   let s=head('pipeline','Los grandes fármacos de las top 10 pharma y las top 5 biotech, y cuándo pierden la exclusividad en EE. UU.');
   s+=`<div class="chips">${[['todas','Todas'],['pharma','Pharma'],['biotech','Biotech']].map(([k,t])=>`<button type="button" data-pcg="${k}" aria-pressed="${pcg===k}">${t}</button>`).join('')}</div>`;
-  if((Pt.cifras||[]).length)s+=`<div class="figs">${Pt.cifras.map(c=>`<div><b>${esc(c.v)}</b><span>${esc(c.t)} · ${link(c.fuente,c.url)}</span></div>`).join('')}</div>`;
   const ev=BB.concat(OT).filter(fl).filter(b=>/^\d{4}/.test(b.loe||'')),yrs=[...new Set(ev.map(b=>b.loe.slice(0,4)))].sort();
-  {const T=yrs.map(y=>{const a=ev.filter(b=>b.loe.slice(0,4)===y);return [y,a.reduce((t,b)=>t+(b.ventas_num||0),0),a.length]}),mxT=Math.max(1,...T.map(x=>x[1]));
-   if(T.length)s+=`<div class="ych"><h3>Ventas que pierden la exclusividad, por año</h3>${T.map(([y,v,n])=>`<div class="ybar"><b>${y}</b><div class="t"><i style="width:${Math.max(2,v/mxT*100)}%"></i></div><em>${v?v.toLocaleString('es-ES')+' M$':'s/d'}<small>${n} prod.</small></em></div>`).join('')}<p class="note" style="margin-top:6px">Ventas mundiales de 2025 de los productos de la lista; solo cuentan las ventas publicadas.</p></div>`}
   s+=`<h2>Calendario del Patent Cliff</h2><p class="sub">Cuándo pierde cada producto la exclusividad en EE. UU. y cuánto vendió en 2025. Toca un producto para ver la fuente.</p>`;
   const qn=b=>/-Q(\d)$/.exec(b.loe)?+/-Q(\d)$/.exec(b.loe)[1]:5,M$=n=>n.toLocaleString('es-ES')+' M$';
   s+=yrs.map(y=>{const inY=ev.filter(b=>b.loe.slice(0,4)===y).sort((a,b)=>qn(a)-qn(b)||(b.ventas_num||0)-(a.ventas_num||0)),tot=inY.reduce((t,b)=>t+(b.ventas_num||0),0);
