@@ -1,7 +1,7 @@
 name: Aviso de fechas y plazos
 on:
   schedule:
-    - cron: "40 6 * * 1-5"   # 07:40 en Madrid en invierno (08:40 en verano), tras la edición de la mañana
+    - cron: "45 7 * * 1-5"   # 08:45 en Madrid en invierno (09:45 en verano), tras la edición de apertura
   workflow_dispatch:
 jobs:
   plazos:

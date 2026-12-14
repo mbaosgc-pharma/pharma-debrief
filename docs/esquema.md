@@ -106,7 +106,7 @@ Calendario de fármacos (`data/pipeline.json`)
 - `ema_est`: aplica el método de `metodo_ema`. Si la compañía anuncia la solicitud en la EMA, cambia `ema_estado` y recalcula.
 
 Avisos de problemas (notificación push de la app)
-- GitHub Actions avisa al iPhone si falla la descarga de cotizaciones (como mucho un aviso al día) o de ensayos clínicos, y la Vigilancia (08:05 y 23:45, hora de Madrid en invierno) si falta la edición de hoy, la actualización de cierre o hay datos desactualizados.
+- GitHub Actions avisa al iPhone si falla la descarga de cotizaciones (como mucho un aviso al día) o de ensayos clínicos, y la Vigilancia (09:05 y 23:45, hora de Madrid en invierno) si falta la edición de hoy, la actualización de cierre o hay datos desactualizados.
 - Las tareas programadas de Claude avisan de cualquier problema al cargar o publicar información con un único aviso por ejecución:
   `python3 tools/aviso.py --registrar "<tarea>" "<qué ha fallado, en una frase>"`, y después
   `git add avisos/problema.json && git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit -m "Aviso: <tarea>" -- avisos/problema.json && git -c push.negotiate=true push origin HEAD:main`.
@@ -164,3 +164,8 @@ Campos y ficheros añadidos (diciembre de 2026)
 - Contenido: cada pieza se asigna a territorios por su `ambito` (ccaa y estatal = España; europeo = países de la UE) y por menciones en titular, keywords, medio y puntos. Las de los territorios de la persona suben; las que solo tocan otros territorios bajan y no entran en «Destacado para ti». Con más de un territorio, Hoy y Noticias muestran un selector («Todos mis territorios» o uno concreto).
 - Línea de tiempo del fármaco: bloque «Por territorio» con autorización y protección (FDA y EMA, comunes a la UE), CIPM e IPT en España y, para cada país, el enlace a su fuente oficial de precio y reembolso (G-BA, HAS y BDPM, AIFA, MHRA y NICE, PMDA y MHLW, NMPA y NHSA, CMS). Los enlaces anuales (MHLW, NHSA) hay que actualizarlos cada año en `TSRC` de `app/template.html`.
 - Para que las noticias de cada país tengan peso, conviene escribir en titulares o keywords el país o el organismo (G-BA, HAS, AIFA, NICE, PMDA, NMPA).
+
+## Horarios y avisos (diciembre de 2026)
+- Tareas programadas (hora de Madrid): edición de apertura de lunes a viernes a las 08:00 (publicada antes de las 09:00), actualizaciones cada hora de 09:00 a 21:00, cierre a las 22:00, resumen semanal el sábado a las 08:00 y resumen del fin de semana el domingo a las 22:00 (solo si hay algo relevante).
+- Avisos al iPhone: solo con los commits que empiezan por "Edición" (apertura, cierre y resúmenes del fin de semana). Los commits "Actualización HH:MM" no avisan. Siguen aparte los avisos de problemas, los de fechas y plazos (08:45) y los de CIPM e IPT.
+- `tipo` de las ediciones nuevas: "Resumen semanal" (sábado; usa `semana` con 6–8 hechos y `global` vacío) y "Resumen del fin de semana" (domingo).

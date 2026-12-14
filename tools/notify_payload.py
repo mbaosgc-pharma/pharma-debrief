@@ -3,7 +3,8 @@
 
 - Commit "Edición del …" (mañana o cierre): aviso de nueva edición con el titular clave y, si hay un perfil personal
   (secreto PUSH_PERFIL), otro aviso con lo que toca a la cartera, la compañía o las enfermedades de interés.
-- Commit "Actualización …" (cada 2 horas): solo avisa si las piezas nuevas tocan el perfil o son una alerta.
+- Commit "Actualización …" (cada hora): no envía avisos. Solo avisan la edición de apertura (08:00-09:00), la de cierre (22:00-23:00)
+  y los resúmenes semanal (sábado) y del fin de semana (domingo), cuyos commits empiezan por "Edición".
 - Cualquier otro commit que cambie index.html: aviso de app actualizada con el mensaje del commit.
 - Lanzado a mano con título y texto: ese aviso (solo al propietario, salvo A_TODOS=si).
 Escribe envios.json con los avisos de cada destinatario (ver tools/perfil.py).
@@ -60,12 +61,16 @@ elif msg.startswith("Edición") or (not msg and ed):
     top = next((r for r in res if r.get("alerta")), res[0] if res else {})
     dia = str(ed.get("etiqueta", "")).split(" de ")[0]
     body = ((dia + ": ") if dia and top.get("t") else "") + str(top.get("t", ""))
-    general.append({"title": "Pharma Debrief · " + ("actualización de cierre" if cierre else "nueva edición"),
+    tp = str(ed.get("tipo", "")).lower()
+    tit = "resumen semanal" if "semanal" in tp and "diaria" not in tp else "resumen del fin de semana" if "fin de semana" in tp else "actualización de cierre" if cierre else "nueva edición"
+    general.append({"title": "Pharma Debrief · " + tit,
                     "body": body[:180] or "Nueva edición disponible", "url": url})
     nuevas = list(items(ed))
     if cierre:
         nuevas = [(k, n) for k, n in nuevas if n.get("cierre")]
 elif msg.startswith("Actualización"):
+    pass  # las actualizaciones de cada hora no avisan: las novedades llegan con la edición de cierre
+elif False:
     nuevas = list(items(ed))
     try:
         rel = eds[-1].relative_to(root).as_posix()

@@ -1,7 +1,7 @@
 name: Fuentes oficiales (BOE y AEMPS)
 on:
   schedule:
-    - cron: "50 5,10,15 * * 1-5"   # antes de la edición de las 06:13 (hora de Madrid en invierno) y dos veces más
+    - cron: "50 5,10,15 * * 1-5"   # antes de la edición de apertura de las 08:00 (hora de Madrid en invierno) y dos veces más
   push:
     branches: [main]
     paths: [tools/oficiales.py, .github/workflows/oficiales.yml]
