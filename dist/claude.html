@@ -1369,8 +1369,8 @@ const pushHint=()=>CFG.archivo&&IOS&&!STANDALONE?`<p class="ihint">Para recibir 
 function showWelcome(){const w=document.getElementById('wel');if(!w)return;closeMenu();
   if(!yoReg()){WSTEP=1;if(!FD)fdInit()}else WSTEP=2;
   const st=WSTEP===2&&PERFIL?'':`<div class="wsteps" aria-hidden="true"><i class="on"></i><i class="${WSTEP>=2?'on':''}"></i><i></i></div><p class="welk">Paso ${WSTEP} de 3</p>`;
-  if(WSTEP===1)w.innerHTML=`<div class="col">${st}<h1>Regístrate</h1><p class="sub">Solo la primera vez. Así adaptamos las noticias, la competencia y los avisos a tu trabajo.</p>${regForm('wel')}${pushHint()}</div>`;
-  else w.innerHTML=`<div class="col">${st}<h1>${yoName()?'Hola, '+esc(yoName())+'. ':''}¿Qué quieres consultar?</h1><p class="sub">Te mostramos primero lo que más te interesa. Se guarda en este móvil y puedes cambiarlo en Mi perfil.</p><div class="pfs">${Object.entries(PERF).map(([k,p])=>`<button type="button" class="pf" data-perfil="${k}" aria-pressed="${PERFIL===k}"><span class="pi">${IC[p.ic]||IC.hoy}</span><span class="pt"><b>${esc(p.n)}</b><span>${esc(p.d)}</span></span>${PERFIL===k?'<span class="pfl">Actual</span>':CHEV}</button>`).join('')}</div><button type="button" class="wlink" data-yo-open>Editar mi registro</button></div>`;
+  if(WSTEP===1)w.innerHTML=`<div class="col">${st}<h1>Crea tu perfil</h1><p class="sub">Solo se pide una vez. Con estos datos adaptamos las noticias, el análisis de la competencia y las notificaciones a tu actividad profesional.</p>${regForm('wel')}${pushHint()}</div>`;
+  else w.innerHTML=`<div class="col">${st}<h1>${yoName()?'Hola, '+esc(yoName())+'. ':''}¿Con qué enfoque quieres empezar?</h1><p class="sub">Elige la vista con la que se abrirá la aplicación. Podrás cambiarla en cualquier momento desde Mi perfil.</p><div class="pfs">${Object.entries(PERF).map(([k,p])=>`<button type="button" class="pf" data-perfil="${k}" aria-pressed="${PERFIL===k}"><span class="pi">${IC[p.ic]||IC.hoy}</span><span class="pt"><b>${esc(p.n)}</b><span>${esc(p.d)}</span></span>${PERFIL===k?'<span class="pfl">Actual</span>':CHEV}</button>`).join('')}</div><button type="button" class="wlink" data-yo-open>Editar mi registro</button></div>`;
   w.hidden=false;document.body.style.overflow='hidden';w.scrollTop=0}
 function tabbar(){const c=document.querySelector('.tabbar .col');if(!c)return;c.innerHTML=TABS.map(k=>`<button type="button" data-go="${k}">${IC[k]}${TABL[k]}</button>`).join('');const tb=c.querySelector(`[data-go="${route}"]`);if(tb)tb.setAttribute('aria-current','page')}
 
@@ -1459,14 +1459,14 @@ function regForm(ctx){const A=AREAS||[],sel=A.filter(a=>FD.areas.includes(a.id))
   ${FD.noind?'':`<label>Compañía <small>(opcional)</small><input id="f-compania" value="${esc(FD.compania||'')}" list="fcos" autocomplete="organization" enterkeyhint="next"></label><datalist id="fcos">${cos.map(c=>`<option value="${esc(c)}">`).join('')}</datalist>`}
   <div><span class="flb">País principal</span><select id="f-pais" class="fsel"><option value="">Selecciona tu país</option>${Object.entries(TERR).map(([k,t])=>`<option value="${k}"${FD.pais===k?' selected':''}>${esc(t.n)}</option>`).join('')}<option value="OT"${FD.pais==='OT'?' selected':''}>Otro país</option></select></div>
   <div><span class="flb">Ámbito de tu puesto</span><div class="seg fseg" role="group" aria-label="Ámbito">${Object.entries(TAMB).map(([k,t])=>`<button type="button" data-famb="${k}" aria-pressed="${FD.ambito===k}">${t}</button>`).join('')}</div></div>
-  <div><span class="flb">Territorios que llevas <small>(ajustan las noticias y la línea de tiempo de cada fármaco)</small></span><div class="chips wrap fter">${Object.entries(TERR).map(([k,t])=>`<button type="button" data-fter="${k}" aria-pressed="${FD.terr.includes(k)}"><span class="tcc">${k}</span>${esc(t.n)}</button>`).join('')}</div></div>
   <div><span class="flb">Áreas de interés</span><button type="button" class="msb" data-msopen aria-expanded="${msOpen}"><span class="${sel.length?'':'ph'}">${esc(lbl)}</span>${CHD}</button>${msOpen?`<div class="msp"><input id="f-asq" class="msq" type="search" placeholder="Buscar área: cardio, oncología, raras…" autocomplete="off" enterkeyhint="search" aria-label="Buscar área terapéutica"><p class="msn" id="f-asn" hidden>Ninguna área coincide. Puedes añadirla en «Otros».</p>${grp('esp','Especialidades médicas')}${grp('trans','Áreas transversales')}<p class="msg">Otros</p><input id="f-otros" placeholder="Otros temas, separados por comas" value="${esc(FD.otros.join(', '))}"><button type="button" class="ybtn" data-msopen style="margin-top:10px;width:100%;justify-content:center">Listo</button></div>`:''}</div>
   <div><span class="flb">Enfermedades de interés</span>${FD.enf.length?`<div class="cch2">${FD.enf.map((e,i)=>`<span>${esc(e)}<button type="button" data-fedel="${i}" aria-label="Quitar ${esc(e)}">×</button></span>`).join('')}</div>`:''}<input id="f-enf" placeholder="Busca: talasemia, cáncer de mama, Fabry…" autocomplete="off" enterkeyhint="done"><div class="ens" id="f-ensug"></div></div>
   ${ctx==='wel'&&pushOk()?`<label class="ytg"><input type="checkbox" id="f-push"${FD.push!==false?' checked':''}><span>Recibir avisos en este móvil<span>Cada edición nueva y lo que toca a tu perfil.</span></span></label>`:''}
   <p class="ferr" id="f-err" hidden></p>
   <button type="button" class="ybtn big" data-fsave>${ctx==='wel'?'Continuar':'Guardar cambios'}</button></div>`}
-function fAmb(k){fRead();FD.ambito=k;const pa=TERR[FD.pais]?FD.pais:'';
-  if(k==='local')FD.terr=pa?[pa]:FD.terr;else if(k==='regional')FD.terr=['ES','DE','FR','IT','UK'].includes(pa)||!pa?['ES','DE','FR','IT','UK']:[pa];else FD.terr=Object.keys(TERR);fDraw()}
+/* los territorios salen del país y del ámbito: local = el país; regional = los cinco grandes de Europa (o el país si es de fuera); global = todos */
+function terrFrom(pa,k){pa=TERR[pa]?pa:'';if(k==='global')return Object.keys(TERR);if(k==='regional')return !pa||['ES','DE','FR','IT','UK'].includes(pa)?['ES','DE','FR','IT','UK']:[pa];return pa?[pa]:[]}
+function fAmb(k){fRead();FD.ambito=k;FD.terr=terrFrom(FD.pais,k);fDraw()}
 const enfAreas=e=>[e.a].concat(e.x||[],e.r?['raras']:[]).filter(Boolean);
 function enfSug(q){const k=norm(q).trim(),L=(ENFL||[]),seen=new Set(FD.enf.map(norm)),my=new Set(FD.areas||[]);
   const an=Object.fromEntries((AREAS||[]).map(a=>[a.id,a.n])),inMy=e=>enfAreas(e).some(a=>my.has(a));
@@ -1491,6 +1491,7 @@ function fAddEnf(v){v=String(v||'').trim();if(!v)return;fRead();if(!FD.enf.some(
 async function fSave(){fRead();const f=document.getElementById('regf'),ctx=f?f.dataset.rctx:'page',er=document.getElementById('f-err');
   if(!FD.nombre||!FD.apellidos){if(er){er.textContent='Escribe tu nombre y tus apellidos para continuar.';er.hidden=false}(document.getElementById(FD.nombre?'f-apellidos':'f-nombre')||{focus(){}}).focus();return}
   const wantPush=ctx==='wel'&&FD.push!==false&&pushOk();const subP=wantPush?pdSubscribe():null;
+  if(!(FD.terr||[]).length&&TERR[FD.pais])FD.terr=terrFrom(FD.pais,FD.ambito||'local');
   const prevCo=YO&&YO.compania,y=Object.assign({},FD);delete y.push;setYo(y);
   if(y.compania&&y.compania!==prevCo&&!CART.some(c=>c.toLowerCase()===y.compania.toLowerCase()))setCart(CART.concat(y.compania));
   const sub=subP?await subP:null;regSend(sub);msOpen=false;
@@ -2311,7 +2312,7 @@ V.patentes=async()=>{pcLoad();const tot=PC?PC.productos.length:0;
   if(PC&&PC.nota)s+=`<p class="note">${esc(PC.nota)} Ventas: informes de las compañías (2025). Actualizado ${esc(String(PC.actualizado||'').slice(0,10))}.</p>`;
   return s};
 document.addEventListener('input',e=>{if(e.target&&e.target.id==='pcq'){pcQ=e.target.value;pcSel='';pcPick='';pcDrawSug()}});
-document.addEventListener('change',e=>{if(e.target&&e.target.id==='f-pais'){fRead();if(TERR[FD.pais]&&(!FD.terr.length||(FD.ambito||'local')==='local'))FD.terr=[FD.pais];fDraw()}});
+document.addEventListener('change',e=>{if(e.target&&e.target.id==='f-pais'){fRead();FD.terr=terrFrom(FD.pais,FD.ambito||'local');fDraw()}});
 document.addEventListener('focusin',e=>{if(e.target&&e.target.id==='pcq'){pcFoc=true;pcDrawSug()}});
 document.addEventListener('focusout',e=>{if(e.target&&e.target.id==='pcq')setTimeout(()=>{if(document.activeElement&&document.activeElement.id==='pcq')return;pcFoc=false;const b=document.getElementById('pcs');if(b&&!norm(pcQ).trim())b.hidden=true},220)});
 V.archivo=async()=>{let s=head('archivo','Todas las ediciones publicadas.');
@@ -2442,7 +2443,7 @@ V.avisos=()=>{const y=(YO&&YO.av)||{},perm=window.Notification?Notification.perm
 
 
 /* ---------- Mi perfil ---------- */
-V.yo=()=>{if(!FD)fdInit();return head('yo')+`<p class="sub">Tus datos y tus intereses. Adaptan Hoy, la inteligencia competitiva y los avisos.</p>`+`<h2>Qué consultas</h2><p class="sub">La app abre siempre con esta vista. Cámbiala cuando quieras.</p><div class="pfs">${Object.entries(PERF).map(([k,q])=>`<button type="button" class="pf" data-perfil="${k}" aria-pressed="${(PERFIL||'general')===k}"><span class="pi">${IC[q.ic]||IC.hoy}</span><span class="pt"><b>${esc(q.n)}</b><span>${esc(q.d)}</span></span>${(PERFIL||'general')===k?'<span class="pfl">Actual</span>':''}</button>`).join('')}</div><h2>Tus datos</h2>`+regForm('page')+(YO?`<p style="margin:24px 0 0"><button type="button" class="lnk" data-yoreset>Borrar mi registro de este móvil</button></p>`:'')};
+V.yo=()=>{if(!FD)fdInit();return head('yo')+`<p class="sub">Configura tu perfil para personalizar la portada, la inteligencia competitiva y las notificaciones.</p>`+`<h2>Vista de inicio</h2><p class="sub">Elige el enfoque con el que se abre la aplicación. Puedes cambiarlo en cualquier momento.</p><div class="pfs">${Object.entries(PERF).map(([k,q])=>`<button type="button" class="pf" data-perfil="${k}" aria-pressed="${(PERFIL||'general')===k}"><span class="pi">${IC[q.ic]||IC.hoy}</span><span class="pt"><b>${esc(q.n)}</b><span>${esc(q.d)}</span></span>${(PERFIL||'general')===k?'<span class="pfl">Actual</span>':''}</button>`).join('')}</div><h2>Tus datos</h2>`+regForm('page')+(YO?`<p style="margin:24px 0 0"><button type="button" class="lnk" data-yoreset>Borrar mi registro de este móvil</button></p>`:'')};
 const KNOWNCO=()=>{const {ph,bt,M}=mk();const m=new Map();ph.concat(bt,M.radar||[]).forEach(r=>{const al=[r.nombre].concat(TKA[r.ticker]||[]);m.set(r.nombre,{tk:r.ticker,re:new RegExp('(^|[^\\p{L}])('+al.filter(Boolean).map(rxq).join('|')+')(?![\\p{L}])','iu')})});return m};
 V.compet=async()=>{MP=[];
   if(!yoOn())return head('compet')+`<p class="sub">La inteligencia competitiva se adapta a tu trabajo: si tu compañía no está en oncología, no verás oncología.</p><div class="card"><p style="margin:0 0 10px">Para empezar, crea tu ficha con tu compañía, tus áreas terapéuticas y tus enfermedades de interés.</p><button type="button" class="ybtn" data-go="yo">${IC.yo}Crear mi perfil</button></div>`;
