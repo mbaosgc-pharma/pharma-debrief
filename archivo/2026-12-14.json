@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-14",
  "etiqueta": "Lunes 14 de diciembre de 2026",
- "tipo": "Edición diaria · actualizada a las 11:53",
- "actualizado": "11:53",
+ "tipo": "Edición diaria · actualizada a las 13:51",
+ "actualizado": "13:51",
  "resumen": [
   {
    "t": "AstraZeneca ultima la compra de Rhythm Pharmaceuticals por más de 10.500 millones de dólares (unos 130 $ por acción), según el WSJ: sería su mayor operación desde Alexion",
@@ -15,8 +15,8 @@
    "alerta": true
   },
   {
-   "t": "La FDA rechaza el imsidolimab de Vanda por problemas en un fabricante externo y aprueba Kindosys, primer tratamiento para el déficit de piruvato deshidrogenasa",
-   "url": "https://healthcarequant.com/news/vanda-quimilza-imsidolimab-fda-complete-response-letter-manufacturing-2026/",
+   "t": "Sanidad recorta 79 días la espera para financiar fármacos nuevos (mediana de 465 días), aunque uno de cada tres innovadores sigue sin financiación",
+   "url": "https://diariofarma.com/2026/12/14/sanidad-recorta-plazos-de-financiacion-y-logra-el-mayor-registro-en-la-cuarta-cohorte",
    "alerta": false
   },
   {
@@ -53,6 +53,94 @@
   }
  ],
  "actualidad": [
+  {
+   "id": "n16",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "areas": [],
+   "titulo": "Sanidad recorta 79 días la espera para financiar fármacos nuevos: la mediana baja a 465 días",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-14",
+   "url": "https://diariofarma.com/2026/12/14/sanidad-recorta-plazos-de-financiacion-y-logra-el-mayor-registro-en-la-cuarta-cohorte",
+   "puntos": [
+    "Cuarto informe de Sanidad: 214 fármacos autorizados en la UE entre julio de 2021 y junio de 2025 (corte a 30 de octubre)",
+    "Mediana de autorización europea a financiación: 465 días, frente a 544 en el primer informe y 474 en junio",
+    "Del registro a la financiación, 358,5 días: por primera vez menos de un año; 140 financiados (65,4 % de los autorizados)",
+    "Récord de registro en España (184 de 214, 86 %), pero el paso de la autorización europea al registro sube a 48,5 días"
+   ],
+   "porque": "Mejora el plazo de precio y reembolso, pero uno de cada tres innovadores sigue sin financiación pública.",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "enlaces": [
+    {
+     "t": "Redacción Médica",
+     "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261214/espana-recorta-dias-la-espera-para-financiar-nuevos-farmacos-pero-pierde-velocidad-en-el-acceso/368256_0.html"
+    },
+    {
+     "t": "EFE (Infobae)",
+     "url": "https://infobae.com/espana/agencias/2026/12/14/el-plazo-de-financiacion-de-medicamentos-nuevos-en-la-sanidad-publica-se-reduce-79-dias"
+    }
+   ],
+   "keywords": [
+    "Ministerio de Sanidad",
+    "Financiación de medicamentos",
+    "Market Access",
+    "Innovación",
+    "Plazos de acceso"
+   ]
+  },
+  {
+   "id": "n17",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [],
+   "titulo": "La industria farmacéutica aporta 10.100 millones en impuestos y cotizaciones en España",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-14",
+   "url": "https://diariofarma.com/2026/12/14/la-industria-farmaceutica-aporta-10-100-millones-en-impuestos-y-cotizaciones-en-espana",
+   "puntos": [
+    "Informe de Afi para Farmaindustria con datos de 2025: huella fiscal de 10.100 M€, cerca del 40 % del gasto farmacéutico público",
+    "Recaudación directa de 4.140 M€: 1.300 M€ en cotizaciones, 1.200 M€ en Sociedades y 1.000 M€ en IRPF",
+    "353 empresas y 59.300 empleos directos; por cada euro directo se generan 1,5 euros indirectos e inducidos"
+   ],
+   "porque": "Argumento de Farmaindustria para que el gasto en medicamentos se trate como inversión en la nueva legislatura.",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Farmaindustria",
+    "Afi",
+    "Contribución fiscal",
+    "Industria farmacéutica",
+    "Empleo"
+   ]
+  },
+  {
+   "id": "n18",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [],
+   "titulo": "La UE abre la presentación voluntaria del prospecto electrónico (ePI) en las vacunas de autorización centralizada",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-14",
+   "url": "https://diariofarma.com/2026/12/14/la-ue-lanza-la-presentacion-voluntaria-de-epi-en-vacunas-con-autorizacion-centralizada",
+   "puntos": [
+    "Anuncio conjunto de la EMA, la red HMA y la Comisión Europea: arranca el despliegue de la ePI en la UE",
+    "Calendario: vacunas ahora, oncológicos de autorización centralizada en 2027 y después otras áreas",
+    "Los primeros Estados aceptarán ePI nacionales en el segundo semestre de 2027; primeras publicaciones en 2027 y el prospecto en papel se mantiene"
+   ],
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "EMA",
+    "ePI",
+    "Prospecto electrónico",
+    "Vacunas",
+    "Comisión Europea"
+   ]
+  },
   {
    "id": "n15",
    "ambito": "internacional",
@@ -920,7 +1008,7 @@
     "bolsa": "SIX Swiss",
     "fecha": "2026-12-14",
     "apertura": 391.6,
-    "cierre": 389.2,
+    "cierre": 390.0,
     "prev": 393.0,
     "moneda": "CHF",
     "estado": "en sesión",
@@ -932,9 +1020,9 @@
      406.4,
      394.5,
      393.0,
-     389.2
+     390.0
     ],
-    "var": -0.97
+    "var": -0.76
    },
    {
     "nombre": "Merck & Co.",
@@ -1893,5 +1981,5 @@
   }
  ],
  "acuerdos": [],
- "fuentes": "Fuentes revisadas: Diariofarma (artículos del 12 y 13 de diciembre), Redacción Médica (sección Medicamentos y artículos), Crónica Sanitaria, Infosalus (artículo), Gaceta Médica (artículo), Libertad Digital, notas informativas de la AEMPS, Faus Moliner (cápsulas), Healthcare Quant, Stocktwits, GlobeNewswire, BioSpace, AP, Reuters, Saxo Bank, ABC News, STL.News, EFE (Infobae), data/boe.json y data/suministro.json (sin novedades relevantes del 12 al 14 de diciembre). No accesibles: portadas de Redacción Médica, Diariofarma, Gaceta Médica, ConSalud, Infosalus, El Global, Médicos y Pacientes, Farmaindustria, AEMPS, FDA, EMA, Fierce Pharma, Fierce Biotech, BioPharma Dive y Endpoints (permiso de lectura no concedido); se cubrieron por búsqueda con sus artículos. Actualización de las 09:51: Moncloa.com, Redacción Médica, Seeking Alpha (WSJ), AstraZeneca, Reuters y Newsquawk (apertura europea)."
+ "fuentes": "Fuentes revisadas: Diariofarma (artículos del 12 y 13 de diciembre), Redacción Médica (sección Medicamentos y artículos), Crónica Sanitaria, Infosalus (artículo), Gaceta Médica (artículo), Libertad Digital, notas informativas de la AEMPS, Faus Moliner (cápsulas), Healthcare Quant, Stocktwits, GlobeNewswire, BioSpace, AP, Reuters, Saxo Bank, ABC News, STL.News, EFE (Infobae), data/boe.json y data/suministro.json (sin novedades relevantes del 12 al 14 de diciembre). No accesibles: portadas de Redacción Médica, Diariofarma, Gaceta Médica, ConSalud, Infosalus, El Global, Médicos y Pacientes, Farmaindustria, AEMPS, FDA, EMA, Fierce Pharma, Fierce Biotech, BioPharma Dive y Endpoints (permiso de lectura no concedido); se cubrieron por búsqueda con sus artículos. Actualización de las 09:51: Moncloa.com, Redacción Médica, Seeking Alpha (WSJ), AstraZeneca, Reuters y Newsquawk (apertura europea). Actualización de las 13:51: Diariofarma, Redacción Médica, EFE (Infobae), Euronews, GlobeNewswire, data/boe.json y data/suministro.json (sin novedades relevantes); Bloomberg, The Pharma Letter y elEconomista no accesibles."
 }
