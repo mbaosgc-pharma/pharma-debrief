@@ -166,6 +166,6 @@ Campos y ficheros añadidos (diciembre de 2026)
 - Para que las noticias de cada país tengan peso, conviene escribir en titulares o keywords el país o el organismo (G-BA, HAS, AIFA, NICE, PMDA, NMPA).
 
 ## Horarios y avisos (diciembre de 2026)
-- Tareas programadas (hora de Madrid): edición de apertura de lunes a viernes a las 08:00 (publicada antes de las 09:00), actualizaciones cada hora de 09:00 a 21:00, cierre a las 22:00, resumen semanal el sábado a las 08:00 y resumen del fin de semana el domingo a las 22:00 (solo si hay algo relevante).
+- Tareas programadas (hora de Madrid): edición de apertura de lunes a viernes a las 08:00 (publicada antes de las 09:00), actualizaciones cada 4 horas (09:00, 13:00, 17:00 y 21:00), cierre a las 22:00, resumen semanal el sábado a las 08:00 y resumen del fin de semana el domingo a las 22:00 (solo si hay algo relevante).
 - Avisos al iPhone: solo con los commits que empiezan por "Edición" (apertura, cierre y resúmenes del fin de semana). Los commits "Actualización HH:MM" no avisan. Siguen aparte los avisos de problemas, los de fechas y plazos (08:45) y los de CIPM e IPT.
 - `tipo` de las ediciones nuevas: "Resumen semanal" (sábado; usa `semana` con 6–8 hechos y `global` vacío) y "Resumen del fin de semana" (domingo).

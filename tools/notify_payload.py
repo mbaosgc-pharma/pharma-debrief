@@ -3,7 +3,7 @@
 
 - Commit "Edición del …" (mañana o cierre): aviso de nueva edición con el titular clave y, si hay un perfil personal
   (secreto PUSH_PERFIL), otro aviso con lo que toca a la cartera, la compañía o las enfermedades de interés.
-- Commit "Actualización …" (cada hora): no envía avisos. Solo avisan la edición de apertura (08:00-09:00), la de cierre (22:00-23:00)
+- Commit "Actualización …" (09:00, 13:00, 17:00 y 21:00): no envía avisos. Solo avisan la edición de apertura (08:00-09:00), la de cierre (22:00-23:00)
   y los resúmenes semanal (sábado) y del fin de semana (domingo), cuyos commits empiezan por "Edición".
 - Cualquier otro commit que cambie index.html: aviso de app actualizada con el mensaje del commit.
 - Lanzado a mano con título y texto: ese aviso (solo al propietario, salvo A_TODOS=si).
