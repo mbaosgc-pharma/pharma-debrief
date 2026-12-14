@@ -1,12 +1,17 @@
 {
  "fecha": "2026-12-14",
  "etiqueta": "Lunes 14 de diciembre de 2026",
- "tipo": "Edición diaria · actualizada a las 13:51",
- "actualizado": "13:51",
+ "tipo": "Edición diaria · actualizada al cierre",
+ "actualizado": "22:19",
  "resumen": [
   {
    "t": "AstraZeneca ultima la compra de Rhythm Pharmaceuticals por más de 10.500 millones de dólares (unos 130 $ por acción), según el WSJ: sería su mayor operación desde Alexion",
    "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-reportedly-nears-10b-deal-074555793.html",
+   "alerta": true
+  },
+  {
+   "t": "Milvexian, el anticoagulante de BMS y J&J, fracasa en la fase 3 LIBREXIA Stroke: BMS se hunde en torno a un 8 % y Bayer sube cerca de un 5 %",
+   "url": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/default.aspx",
    "alerta": true
   },
   {
@@ -22,11 +27,6 @@
   {
    "t": "El Senado de EE. UU. aprueba por unanimidad que todos los biosimilares sean intercambiables; falta la votación de la Cámara antes del 3 de enero",
    "url": "https://healthcarequant.com/news/senate-passes-biosimilar-interchangeability-bill-mike-lee-2026/",
-   "alerta": false
-  },
-  {
-   "t": "Sánchez y Feijóo se reúnen hoy en Moncloa para el traspaso de poderes, mientras Madrid pide rehacer la Ley del Medicamento, que decayó con la legislatura",
-   "url": "https://diariofarma.com/2026/12/13/matute-defiende-el-rol-de-la-farmacia-comunitaria-y-readaptar-la-ley-del-medicamento",
    "alerta": false
   }
  ],
@@ -47,12 +47,187 @@
    "t": "Medicamentos cuyo lanzamiento en Canadá se ha cancelado por la política MFN de EE. UU. (otros 28, retrasados)"
   },
   {
-   "v": "261",
-   "u": "M€",
-   "t": "Ahorro de la Comunidad de Madrid en 2026 con la centralización de compras sanitarias"
+   "v": "89",
+   "u": "%",
+   "t": "Pacientes de EVERLAST-A que mantienen PASI 100 a un año sin nueva dosis de ORKA-001 (Oruka)"
   }
  ],
  "actualidad": [
+  {
+   "id": "c1",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [],
+   "titulo": "La UE adopta el Reglamento de Medicamentos Críticos para frenar la escasez de fármacos",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-14",
+   "url": "https://diariofarma.com/2026/12/14/la-ue-adopta-el-reglamento-de-medicamentos-criticos-para-frenar-la-escasez-de-farmacos",
+   "puntos": [
+    "El Consejo de la UE da luz verde final a la norma, que cubre antibióticos, insulina y analgésicos, entre otros",
+    "Basta con cinco Estados miembros para pedir a la Comisión una compra conjunta, que será voluntaria",
+    "Ejes: diversificar proveedores, compras comunes y más fabricación de medicamentos críticos y principios activos en la UE",
+    "Falta su publicación en el DOUE para la entrada en vigor"
+   ],
+   "porque": "Los criterios de compra pública (más allá del precio) y las obligaciones de suministro afectarán a genéricos y fabricantes de principios activos.",
+   "alerta": false,
+   "cierre": true,
+   "confirmacion": "confirmado",
+   "enlaces": [
+    {
+     "t": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/11/lue-adopte-le-critical-medicines-act-pour-eviter-les-penuries-de-medicaments-essentiels"
+    }
+   ],
+   "keywords": [
+    "Ley de Medicamentos Críticos",
+    "Consejo de la UE",
+    "Desabastecimientos",
+    "Compra pública",
+    "Genéricos"
+   ]
+  },
+  {
+   "id": "c2",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "areas": [],
+   "titulo": "La UE empieza a definir cómo exigir a los laboratorios que comercialicen sus medicamentos en cada país",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-14",
+   "url": "https://diariofarma.com/2026/12/14/la-ue-empieza-a-definir-como-exigir-a-la-industria-que-comercialice-sus-medicamentos",
+   "puntos": [
+    "El Comité Farmacéutico trabaja en el artículo 59 de la nueva directiva: los Estados podrán pedir solicitud de precio, concurrir a compras o un plan de suministro",
+    "Si tras tres años el titular no cumple, pierde en ese Estado la protección regulatoria; genéricos y biosimilares podrán evaluarse desde el sexto año",
+    "Uso potestativo; aplicación general el 24 de diciembre de 2028, anticipable a 2027"
+   ],
+   "porque": "Liga la protección de datos al lanzamiento efectivo en cada mercado: obliga a revisar la secuencia de lanzamientos en Europa.",
+   "alerta": false,
+   "cierre": true,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Reforma farmacéutica europea",
+    "Protección regulatoria",
+    "Lanzamientos",
+    "Market Access",
+    "Comisión Europea"
+   ]
+  },
+  {
+   "id": "c3",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "areas": [],
+   "titulo": "España perfila con la Comisión el modelo europeo de suscripción para financiar antimicrobianos",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-14",
+   "url": "https://diariofarma.com/2026/12/14/espana-perfila-el-modelo-de-suscripcion-para-la-financiacion-de-antimicrobianos-europeo",
+   "puntos": [
+    "Un grupo del Comité Farmacéutico copresidido por España plantea tres fórmulas, inspiradas en Reino Unido, Suecia y DRIVE-AB",
+    "Contratos de al menos tres años, ampliables hasta diez",
+    "Consulta escrita a principios de 2027 y directrices orientativas hacia marzo; la consulta del bono de exclusividad cierra el 31 de enero"
+   ],
+   "porque": "Pagos desligados del volumen de venta: el incentivo que reclama la industria para volver a invertir en antibióticos.",
+   "alerta": false,
+   "cierre": true,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Antimicrobianos",
+    "Modelo de suscripción",
+    "Bono de exclusividad",
+    "Resistencias antimicrobianas",
+    "Market Access"
+   ]
+  },
+  {
+   "id": "c4",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "seguridad",
+   "areas": [
+    "inmunologia"
+   ],
+   "titulo": "Alerta de seguridad: Cabaletta Bio suspende sus ensayos de CAR-T en autoinmunidad tras la muerte de un paciente",
+   "medio": "Cabaletta Bio (SEC)",
+   "fecha": "2026-12-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001759138/000119312526495254/d179503d8k.htm",
+   "puntos": [
+    "Pausa voluntaria de todo el programa RESET de rese-cel tras un evento adverso de grado 5 en RESET-Myositis",
+    "El paciente, con síndrome antisintetasa, murió por neurotoxicidad (ICANS) nueve días después de la infusión",
+    "No se infundirá a más pacientes; ha informado a las agencias y retira sus previsiones"
+   ],
+   "porque": "Tercer golpe de seguridad al CAR-T en autoinmunidad tras las pausas de Novartis y BMS en septiembre.",
+   "alerta": false,
+   "cierre": true,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Cabaletta Bio",
+    "CAR-T",
+    "Enfermedades autoinmunes",
+    "Alerta de seguridad",
+    "Miositis"
+   ]
+  },
+  {
+   "id": "c5",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [],
+   "titulo": "Capricor cambia de consejero delegado y recorta un 45 % la plantilla tras el rechazo de la FDA a deramiocel",
+   "medio": "STAT",
+   "fecha": "2026-12-14",
+   "url": "https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/",
+   "puntos": [
+    "Linda Marbán deja el cargo; Kristi Elliott, directora de operaciones y científica, es consejera delegada interina",
+    "La FDA rechazó el mes pasado la terapia celular para la distrofia muscular de Duchenne por problemas de integridad de datos",
+    "Pedirá una reunión con la FDA para seguir buscando la aprobación"
+   ],
+   "alerta": false,
+   "cierre": true,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Capricor",
+    "Deramiocel",
+    "Duchenne",
+    "FDA",
+    "Terapia celular"
+   ]
+  },
+  {
+   "id": "c6",
+   "ambito": "ccaa",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [],
+   "titulo": "Galicia aprueba el nuevo concierto del Sergas con las farmacias y abre paso al identificador único",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-14",
+   "url": "https://diariofarma.com/2026/12/14/galicia-aprueba-el-concierto-del-sergas-con-farmacias-y-abre-paso-al-identificador-unico",
+   "puntos": [
+    "Vigencia de dos años, prorrogable hasta cuatro más",
+    "Avanza hacia el identificador único de los envases en sustitución del cupón precinto",
+    "Los servicios profesionales pasan a tener financiación estable y se amplía el acceso al SPD"
+   ],
+   "alerta": false,
+   "cierre": true,
+   "confirmacion": "confirmado",
+   "enlaces": [
+    {
+     "t": "Galiciapress",
+     "url": "https://galiciapress.es/articulo/sanidad/2026-12-14/6131689-sergas-farmacias-sustituiran-precinto-medicamentos"
+    }
+   ],
+   "keywords": [
+    "Galicia",
+    "Sergas",
+    "Oficinas de farmacia",
+    "Cupón precinto",
+    "Identificador único"
+   ]
+  },
   {
    "id": "n16",
    "ambito": "estatal",
@@ -796,6 +971,13 @@
    "aprox": true
   },
   {
+   "fecha": "2027-03",
+   "aprox": true,
+   "t": "Directrices orientativas de la Comisión sobre el modelo de suscripción para antimicrobianos (tras consulta escrita a principios de 2027)",
+   "ambito": "europeo",
+   "url": "https://diariofarma.com/2026/12/14/espana-perfila-el-modelo-de-suscripcion-para-la-financiacion-de-antimicrobianos-europeo"
+  },
+  {
    "fecha": "2027-03-03",
    "t": "Nuevo plazo para la especialidad de Infecciosas",
    "ambito": "estatal"
@@ -926,79 +1108,79 @@
   }
  ],
  "mercados": {
-  "resumen": "Sin sesión desde el viernes 11: el panel cerró con calma tras el desplome del jueves y movimientos inferiores al 2 %. Mejor: BeOne (+1,4 %), seguida de Sanofi (+1,2 %). Peor: Gilead (−1,9 %), seguida de Moderna (−1,5 %) y Alnylam (−1,5 %). Ningún movimiento supera el ±5 %. Hoy, atención a AstraZeneca por la posible compra de Rhythm y a J&J, BMS, AbbVie y Genmab por sus datos en la ASH.",
-  "sesion_us": "2026-12-11",
-  "sesion_eu": "2026-12-11",
-  "nota": "Cotizaciones de cierre del viernes 11 de diciembre (Yahoo Finance). La app las actualiza durante la sesión.",
+  "resumen": "Sesión en rojo para el panel, con las bolsas lastradas por las dudas sobre la financiación de la IA y salud entre los sectores rezagados en Europa. Mejor: Incyte (+5,9 %), por los datos de fase 3 de povorcitinib y de mielofibrosis en la ASH; le siguen Vertex (+1,6 %) y J&J (+0,4 %). Peor: Genmab (−5,1 %), seguida de Gilead (−4,0 %), Moderna (−3,4 %), Novo Nordisk (−2,9 %) y AstraZeneca (−2,3 %), esta por el precio de la compra de Rhythm que negocia. Fuera del panel, BMS se hunde en torno a un 8 % por el fracaso de milvexian en ictus y Oruka se dispara con sus datos en psoriasis.",
+  "sesion_us": "2026-12-14",
+  "sesion_eu": "2026-12-14",
+  "nota": "Cotizaciones de cierre del lunes 14 de diciembre (Yahoo Finance). La app las actualiza durante la sesión.",
   "pharma": [
    {
     "nombre": "Eli Lilly",
     "ticker": "LLY",
     "logo": "lilly",
     "producto": "Obesidad y diabetes",
-    "fecha": "2026-12-11",
-    "apertura": 1368.0,
-    "cierre": 1374.86,
-    "prev": 1369.98,
+    "fecha": "2026-12-14",
+    "apertura": 1368.95,
+    "cierre": 1363.35,
+    "prev": 1374.86,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 1389.33,
-    "min": 1361.0,
+    "max": 1377.65,
+    "min": 1356.54,
     "serie": [
-     1428.54,
      1424.1,
      1407.69,
      1369.98,
-     1374.86
+     1374.86,
+     1363.35
     ],
-    "var": 0.36
+    "var": -0.84
    },
    {
     "nombre": "Johnson & Johnson",
     "ticker": "JNJ",
     "logo": "jnj",
     "producto": "Oncología e inmunología",
-    "fecha": "2026-12-11",
-    "apertura": 257.58,
-    "cierre": 258.48,
-    "prev": 257.19,
+    "fecha": "2026-12-14",
+    "apertura": 256.06,
+    "cierre": 259.54,
+    "prev": 258.48,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 261.89,
-    "min": 257.04,
+    "max": 262.1,
+    "min": 253.53,
     "serie": [
-     267.91,
      267.84,
      266.58,
      257.19,
-     258.48
+     258.48,
+     259.54
     ],
-    "var": 0.5
+    "var": 0.41
    },
    {
     "nombre": "AbbVie",
     "ticker": "ABBV",
     "logo": "abbvie",
     "producto": "Skyrizi, Rinvoq",
-    "fecha": "2026-12-11",
-    "apertura": 292.98,
-    "cierre": 290.78,
-    "prev": 293.04,
+    "fecha": "2026-12-14",
+    "apertura": 290.88,
+    "cierre": 286.58,
+    "prev": 290.78,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 295.2,
-    "min": 290.46,
+    "max": 291.8,
+    "min": 286.26,
     "serie": [
-     289.37,
      290.91,
      291.54,
      293.04,
-     290.78
+     290.78,
+     286.58
     ],
-    "var": -0.77
+    "var": -1.44
    },
    {
     "nombre": "Roche",
@@ -1008,159 +1190,159 @@
     "bolsa": "SIX Swiss",
     "fecha": "2026-12-14",
     "apertura": 391.6,
-    "cierre": 390.0,
+    "cierre": 387.7,
     "prev": 393.0,
     "moneda": "CHF",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 392.7,
-    "min": 388.3,
+    "min": 386.4,
     "serie": [
      407.3,
      406.4,
      394.5,
      393.0,
-     390.0
+     387.7
     ],
-    "var": -0.76
+    "var": -1.35
    },
    {
     "nombre": "Merck & Co.",
     "ticker": "MRK",
     "logo": "merck",
     "producto": "Keytruda",
-    "fecha": "2026-12-11",
-    "apertura": 140.0,
-    "cierre": 139.17,
-    "prev": 139.48,
+    "fecha": "2026-12-14",
+    "apertura": 138.5,
+    "cierre": 138.99,
+    "prev": 139.17,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 140.77,
-    "min": 139.02,
+    "max": 139.41,
+    "min": 136.83,
     "serie": [
-     143.05,
      143.85,
      141.91,
      139.48,
-     139.17
+     139.17,
+     138.99
     ],
-    "var": -0.22
+    "var": -0.13
    },
    {
     "nombre": "AstraZeneca",
     "ticker": "AZN",
     "logo": "astrazeneca",
     "producto": "Oncología, ADC",
-    "fecha": "2026-12-11",
-    "apertura": 184.34,
-    "cierre": 184.69,
-    "prev": 183.92,
+    "fecha": "2026-12-14",
+    "apertura": 183.17,
+    "cierre": 180.5,
+    "prev": 184.69,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 186.34,
-    "min": 183.84,
+    "max": 184.76,
+    "min": 180.47,
     "serie": [
-     189.3,
      188.16,
      188.46,
      183.92,
-     184.69
+     184.69,
+     180.5
     ],
-    "var": 0.42
+    "var": -2.27
    },
    {
     "nombre": "Novartis",
     "ticker": "NVS",
     "logo": "novartis",
     "producto": "Radioligandos",
-    "fecha": "2026-12-11",
-    "apertura": 152.67,
-    "cierre": 151.71,
-    "prev": 152.09,
+    "fecha": "2026-12-14",
+    "apertura": 150.99,
+    "cierre": 149.52,
+    "prev": 151.71,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 152.85,
-    "min": 151.58,
+    "max": 151.77,
+    "min": 148.78,
     "serie": [
-     157.03,
      156.25,
      156.54,
      152.09,
-     151.71
+     151.71,
+     149.52
     ],
-    "var": -0.25
+    "var": -1.44
    },
    {
     "nombre": "Novo Nordisk",
     "ticker": "NVO",
     "logo": "novo",
     "producto": "Semaglutida, CagriSema",
-    "fecha": "2026-12-11",
-    "apertura": 41.21,
-    "cierre": 40.67,
-    "prev": 40.57,
+    "fecha": "2026-12-14",
+    "apertura": 40.71,
+    "cierre": 39.51,
+    "prev": 40.67,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 41.48,
-    "min": 40.67,
+    "max": 40.8,
+    "min": 39.5,
     "serie": [
-     40.91,
      40.74,
      41.51,
      40.57,
-     40.67
+     40.67,
+     39.51
     ],
-    "var": 0.25
+    "var": -2.85
    },
    {
     "nombre": "Pfizer",
     "ticker": "PFE",
     "logo": "pfizer",
     "producto": "Oncología, vacunas",
-    "fecha": "2026-12-11",
-    "apertura": 28.04,
-    "cierre": 27.82,
-    "prev": 28.05,
+    "fecha": "2026-12-14",
+    "apertura": 27.69,
+    "cierre": 27.96,
+    "prev": 27.82,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 28.22,
-    "min": 27.81,
+    "max": 28.04,
+    "min": 27.47,
     "serie": [
-     28.92,
      28.73,
      28.37,
      28.05,
-     27.82
+     27.82,
+     27.96
     ],
-    "var": -0.82
+    "var": 0.5
    },
    {
     "nombre": "Sanofi",
     "ticker": "SNY",
     "logo": "sanofi",
     "producto": "Dupixent",
-    "fecha": "2026-12-11",
-    "apertura": 52.56,
-    "cierre": 52.83,
-    "prev": 52.22,
+    "fecha": "2026-12-14",
+    "apertura": 52.93,
+    "cierre": 52.92,
+    "prev": 52.83,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 53.1,
-    "min": 52.39,
+    "max": 52.99,
+    "min": 52.48,
     "serie": [
-     53.92,
      53.72,
      53.97,
      52.22,
-     52.83
+     52.83,
+     52.92
     ],
-    "var": 1.17
+    "var": 0.17
    }
   ],
   "biotech": [
@@ -1169,250 +1351,376 @@
     "ticker": "AMGN",
     "logo": "amgen",
     "producto": "MariTide (obesidad)",
-    "fecha": "2026-12-11",
-    "apertura": 471.63,
-    "cierre": 472.32,
-    "prev": 471.67,
+    "fecha": "2026-12-14",
+    "apertura": 474.15,
+    "cierre": 474.83,
+    "prev": 472.32,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 478.9,
-    "min": 470.89,
+    "max": 477.37,
+    "min": 468.0,
     "serie": [
-     481.26,
      481.12,
      481.92,
      471.67,
-     472.32
+     472.32,
+     474.83
     ],
-    "var": 0.14
+    "var": 0.53
    },
    {
     "nombre": "Gilead",
     "ticker": "GILD",
     "logo": "gilead",
     "producto": "Lenacapavir, anito-cel",
-    "fecha": "2026-12-11",
-    "apertura": 169.14,
-    "cierre": 166.23,
-    "prev": 169.39,
+    "fecha": "2026-12-14",
+    "apertura": 163.81,
+    "cierre": 159.62,
+    "prev": 166.23,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 170.3,
-    "min": 166.09,
+    "max": 166.3,
+    "min": 158.54,
     "serie": [
-     173.35,
      171.72,
      171.57,
      169.39,
-     166.23
+     166.23,
+     159.62
     ],
-    "var": -1.87
+    "var": -3.98
    },
    {
     "nombre": "Vertex",
     "ticker": "VRTX",
     "logo": "vertex",
     "producto": "Dolor no opioide, renal",
-    "fecha": "2026-12-11",
-    "apertura": 525.73,
-    "cierre": 521.38,
-    "prev": 524.58,
+    "fecha": "2026-12-14",
+    "apertura": 526.42,
+    "cierre": 529.5,
+    "prev": 521.38,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 532.72,
-    "min": 521.24,
+    "max": 535.94,
+    "min": 521.17,
     "serie": [
-     546.05,
      540.0,
      541.07,
      524.58,
-     521.38
+     521.38,
+     529.5
     ],
-    "var": -0.61
+    "var": 1.56
    },
    {
     "nombre": "Regeneron",
     "ticker": "REGN",
     "logo": "regeneron",
     "producto": "Dupixent, oncología",
-    "fecha": "2026-12-11",
-    "apertura": 1031.74,
-    "cierre": 1041.1,
-    "prev": 1035.6,
+    "fecha": "2026-12-14",
+    "apertura": 1048.42,
+    "cierre": 1034.47,
+    "prev": 1041.1,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 1056.22,
-    "min": 1031.74,
+    "max": 1048.42,
+    "min": 1024.24,
     "serie": [
-     1035.23,
      1060.48,
      1052.01,
      1035.6,
-     1041.1
+     1041.1,
+     1034.47
     ],
-    "var": 0.53
+    "var": -0.64
    },
    {
     "nombre": "argenx",
     "ticker": "ARGX",
     "logo": "argenx",
     "producto": "Vyvgart (FcRn)",
-    "fecha": "2026-12-11",
-    "apertura": 1148.24,
-    "cierre": 1143.43,
-    "prev": 1145.47,
+    "fecha": "2026-12-14",
+    "apertura": 1139.61,
+    "cierre": 1125.22,
+    "prev": 1143.43,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 1171.12,
-    "min": 1140.73,
+    "max": 1147.49,
+    "min": 1124.79,
     "serie": [
-     1194.96,
      1186.07,
      1191.43,
      1145.47,
-     1143.43
+     1143.43,
+     1125.22
     ],
-    "var": -0.18
+    "var": -1.59
    },
    {
     "nombre": "Moderna",
     "ticker": "MRNA",
     "logo": "moderna",
     "producto": "Vacunas de ARNm",
-    "fecha": "2026-12-11",
-    "apertura": 240.0,
-    "cierre": 235.11,
-    "prev": 238.7,
+    "fecha": "2026-12-14",
+    "apertura": 231.28,
+    "cierre": 227.18,
+    "prev": 235.11,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 245.2,
-    "min": 233.06,
+    "max": 238.7,
+    "min": 226.65,
     "serie": [
-     258.39,
      256.68,
      250.36,
      238.7,
-     235.11
+     235.11,
+     227.18
     ],
-    "var": -1.5
+    "var": -3.37
    },
    {
     "nombre": "BeOne Medicines",
     "ticker": "ONC",
     "logo": "beone",
     "producto": "Brukinsa (zanubrutinib)",
-    "fecha": "2026-12-11",
-    "apertura": 440.76,
-    "cierre": 445.8,
-    "prev": 439.79,
+    "fecha": "2026-12-14",
+    "apertura": 437.33,
+    "cierre": 443.76,
+    "prev": 445.8,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 448.0,
-    "min": 437.16,
+    "max": 446.48,
+    "min": 435.08,
     "serie": [
-     452.62,
      448.76,
      449.35,
      439.79,
-     445.8
+     445.8,
+     443.76
     ],
-    "var": 1.37
+    "var": -0.46
    },
    {
     "nombre": "Genmab",
     "ticker": "GMAB",
     "logo": "genmab",
     "producto": "Epkinly, royalties de Darzalex",
-    "fecha": "2026-12-11",
-    "apertura": 56.32,
-    "cierre": 55.74,
-    "prev": 56.31,
+    "fecha": "2026-12-14",
+    "apertura": 54.45,
+    "cierre": 52.9,
+    "prev": 55.74,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 56.54,
-    "min": 55.7,
+    "max": 54.72,
+    "min": 52.63,
     "serie": [
-     56.25,
      56.67,
      57.23,
      56.31,
-     55.74
+     55.74,
+     52.9
     ],
-    "var": -1.01
+    "var": -5.1
    },
    {
     "nombre": "Alnylam",
     "ticker": "ALNY",
     "logo": "alnylam",
     "producto": "Amvuttra (ARNi)",
-    "fecha": "2026-12-11",
-    "apertura": 174.22,
-    "cierre": 170.96,
-    "prev": 173.52,
+    "fecha": "2026-12-14",
+    "apertura": 172.3,
+    "cierre": 168.07,
+    "prev": 170.96,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 176.86,
-    "min": 169.33,
+    "max": 174.16,
+    "min": 167.96,
     "serie": [
-     177.53,
      178.15,
      179.55,
      173.52,
-     170.96
+     170.96,
+     168.07
     ],
-    "var": -1.48
+    "var": -1.69
    },
    {
     "nombre": "Incyte",
     "ticker": "INCY",
     "logo": "incyte",
     "producto": "Jakafi, Opzelura",
-    "fecha": "2026-12-11",
-    "apertura": 116.59,
-    "cierre": 116.58,
-    "prev": 116.45,
+    "fecha": "2026-12-14",
+    "apertura": 118.15,
+    "cierre": 123.46,
+    "prev": 116.58,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 117.55,
-    "min": 115.95,
+    "max": 125.41,
+    "min": 117.6,
     "serie": [
-     120.11,
      116.84,
      118.8,
      116.45,
-     116.58
+     116.58,
+     123.46
     ],
-    "var": 0.11
+    "var": 5.9
    }
   ],
   "otros": [],
   "notas": [
    {
-    "titulo": "AstraZeneca, cerca de comprar Rhythm por unos 10.000 M$",
-    "medio": "Stocktwits (vía Yahoo Finance)",
-    "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-reportedly-nears-10b-deal-074555793.html",
-    "texto": "Información del FT publicada el fin de semana; Rhythm cerró el viernes en 125,67 $, por encima de la oferta de octubre (124 $)."
+    "titulo": "Incyte sube un 7 % con dos fases 3 positivas de povorcitinib en prurigo nodular",
+    "medio": "GuruFocus",
+    "url": "https://www.gurufocus.com/news/9255234/incyte-incy-rises-7-on-positive-povorcitinib-phase-3-prurigo-nodularis-data",
+    "texto": "STOP-PN1 y STOP-PN2 cumplen su objetivo principal; en la ASH, INCA033989 mejora anemia y bazo en mielofibrosis. Cierra con +5,9 %."
    },
    {
-    "titulo": "Wall Street frena la venta: S&P 500 +0,3 % el viernes",
-    "medio": "AP (vía ClickOnDetroit)",
-    "url": "https://www.clickondetroit.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/",
-    "texto": "El panel farma cerró mixto, con movimientos inferiores al 2 %; los futuros de EE. UU. suben un 0,5 % el lunes."
+    "titulo": "Genmab cae un 5,1 %",
+    "medio": "MarketBeat",
+    "url": "https://www.marketbeat.com/instant-alerts/price-genmab-as-nasdaq-gmab-shares-down-54-whats-next-2026-12-14/",
+    "texto": "Sin noticia propia identificada hoy; el valor arrastra la presión desde el 4 de diciembre, cuando Genmab y AbbVie retrasaron la solicitud de epcoritamab en primera línea de linfoma B difuso."
+   },
+   {
+    "titulo": "BMS se desploma en torno a un 8 % por el fracaso de milvexian en LIBREXIA Stroke",
+    "medio": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/why-bristol-myers-squibb-stock-145252121.html",
+    "texto": "El anticoagulante de BMS y J&J no reduce los ictus frente a placebo; Bayer, con asundexian, sube cerca de un 5 % en Fráncfort. J&J apenas lo nota (+0,4 %)."
+   },
+   {
+    "titulo": "AstraZeneca cae un 2,3 % mientras negocia la compra de Rhythm",
+    "medio": "GuruFocus (vía Yahoo Finance)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/astrazeneca-stocks-move-lower-1-173550350.html",
+    "texto": "Ninguna de las dos compañías ha confirmado la operación; la oferta rondaría 130 $ por acción más un derecho de valor contingente, según la prensa."
    }
   ]
  },
  "ensayos": {
   "resultados": [
+   {
+    "area": "Cardiología (ictus)",
+    "titulo": "LIBREXIA Stroke: milvexian de BMS y J&J no reduce los ictus frente a placebo en prevención secundaria",
+    "fase": "Fase 3",
+    "medio": "Bristol Myers Squibb (nota de prensa)",
+    "fecha": "2026-12-14",
+    "areas": [],
+    "url": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/default.aspx",
+    "puntos": [
+     "Milvexian 25 mg dos veces al día (inhibidor del factor XIa) añadido a antiagregantes tras ictus isquémico no cardioembólico o AIT de alto riesgo",
+     "No alcanza el objetivo principal (tiempo hasta el primer ictus isquémico): reducción solo numérica, sin cifras publicadas",
+     "Sin más hemorragias graves que placebo; LIBREXIA-AF (frente a apixabán) sigue y dará resultados en el primer trimestre de 2027",
+     "La acción de BMS cae en torno a un 8 %"
+    ],
+    "significa": "Tras el fracaso en síndrome coronario agudo, la apuesta para relevar a Eliquis depende ya de fibrilación auricular.",
+    "alerta": false,
+    "cierre": true,
+    "enlaces": [
+     {
+      "t": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-bristol-myers-squibb-stock-145252121.html"
+     }
+    ],
+    "keywords": [
+     "Bristol Myers Squibb",
+     "Johnson & Johnson",
+     "Milvexian",
+     "Factor XIa",
+     "Ictus"
+    ]
+   },
+   {
+    "area": "Dermatología (psoriasis)",
+    "titulo": "EVERLAST-A: ORKA-001 de Oruka mantiene el blanqueamiento total de la psoriasis a un año sin nueva dosis",
+    "fase": "Fase 2a",
+    "medio": "Oruka Therapeutics (SEC)",
+    "fecha": "2026-12-14",
+    "areas": [
+     "inmunologia"
+    ],
+    "url": "https://www.sec.gov/Archives/edgar/data/0000907654/000121390026129117/ea031535101ex99-1.htm",
+    "puntos": [
+     "Anticuerpo anti-IL-23p19 de vida media prolongada; 84 pacientes con psoriasis en placas moderada o grave",
+     "Semana 52: el 89 % de quienes no recibieron más dosis mantiene PASI 100; 79 % con dosis semestral",
+     "Sin acontecimientos adversos graves entre las semanas 28 y 52; la fase 3 arranca en el primer trimestre de 2027",
+     "La acción llegó a subir más de un 10 % durante la sesión"
+    ],
+    "significa": "Apunta a una inyección anual, una ventaja frente a Skyrizi y el resto de anti-IL-23.",
+    "alerta": false,
+    "cierre": true,
+    "keywords": [
+     "Oruka Therapeutics",
+     "ORKA-001",
+     "Psoriasis",
+     "IL-23",
+     "Skyrizi"
+    ]
+   },
+   {
+    "area": "Dermatología (prurigo nodular)",
+    "titulo": "STOP-PN1 y STOP-PN2: povorcitinib de Incyte cumple en las dos fases 3 en prurigo nodular",
+    "fase": "Fase 3",
+    "medio": "GuruFocus",
+    "fecha": "2026-12-14",
+    "areas": [
+     "inmunologia"
+    ],
+    "url": "https://www.gurufocus.com/news/9255234/incyte-incy-rises-7-on-positive-povorcitinib-phase-3-prurigo-nodularis-data",
+    "puntos": [
+     "Inhibidor oral de JAK1: ambos ensayos alcanzan su objetivo principal",
+     "En la ASH, su anticuerpo INCA033989 frente a la calreticulina mutada logra un 54 % de reducción esplénica ≥35 % en mielofibrosis sin JAK previo",
+     "La acción de Incyte sube un 6 %"
+    ],
+    "significa": "Refuerza la cartera de Incyte para compensar la pérdida de exclusividad de Jakafi.",
+    "alerta": false,
+    "cierre": true,
+    "enlaces": [
+     {
+      "t": "Vista Partners (mielofibrosis)",
+      "url": "https://vistapglobal.com/biotech-stocks-to-watch-monday-december-14-2026-orka-incy-brve-eprx/"
+     }
+    ],
+    "keywords": [
+     "Incyte",
+     "Povorcitinib",
+     "Prurigo nodular",
+     "JAK",
+     "Mielofibrosis"
+    ]
+   },
+   {
+    "area": "Hematología (HPN)",
+    "titulo": "Ciprocopan oral de Nuvectis mantiene la hemoglobina normalizada a 48 semanas en hemoglobinuria paroxística nocturna",
+    "fase": "Fase 3",
+    "medio": "Nuvectis Pharma (nota de prensa)",
+    "fecha": "2026-12-14",
+    "areas": [],
+    "url": "https://www.globenewswire.com/news-release/2026/12/14/3420713/0/en/nuvectis-pharma-highlights-48-week-phase-3-data-for-ciprocopan-nxp100-in-patients-with-pnh-presented-at-the-ash-annual-meeting.html",
+    "puntos": [
+     "Estudio 301 en China (socio Haisco): 73 pacientes sin inhibidor del complemento previo, ciprocopan 200 mg diarios frente a eculizumab",
+     "Tratamiento continuo: hemoglobina de 7,6 a 13,5 g/dl en la semana 48 y 94,6 % sin transfusiones",
+     "Hemólisis de brecha en el 5,4 %; prevé una IND en EE. UU. para otra indicación hematológica"
+    ],
+    "significa": "Otro inhibidor oral del complemento que presiona a los anticuerpos inyectables en HPN.",
+    "alerta": false,
+    "cierre": true,
+    "keywords": [
+     "Nuvectis",
+     "Ciprocopan",
+     "HPN",
+     "Complemento",
+     "ASH"
+    ]
+   },
    {
     "area": "Hematología (linfoma T)",
     "titulo": "APG-5918 de Ascentage, inhibidor oral de PRC2/EED, logra un 62,5 % de respuestas en linfoma T en recaída",
@@ -1482,7 +1790,7 @@
     ],
     "significa": "Refuerza la apuesta de J&J por combinar biespecíficos sin quimioterapia en las primeras recaídas.",
     "nct": "NCT06208150",
-    "alerta": true,
+    "alerta": false,
     "keywords": [
      "Johnson & Johnson",
      "Tecvayli",
@@ -1691,6 +1999,60 @@
   ]
  },
  "global": [
+  {
+   "titulo": "Las bolsas europeas cierran a la baja; Bayer sube cerca de un 5 % tras el tropiezo del rival de su anticoagulante",
+   "region": "Europa",
+   "impacto": "medio",
+   "categoria": "Mercados",
+   "medio": "DPA (vía Yahoo Finance)",
+   "fecha": "2026-12-14",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-weak-cautious-183329867.html",
+   "puntos": [
+    "Stoxx 600 −0,23 %, FTSE 100 −0,31 %, CAC 40 −0,17 % y DAX +0,17 %; salud, entre los sectores rezagados",
+    "AstraZeneca y GSK caen entre un 1 % y un 3,4 %",
+    "Bayer, de los mejores del día: el fallo de milvexian de BMS en ictus beneficia a su asundexian"
+   ],
+   "efecto": "El mercado premia a Bayer como líder de los inhibidores del factor XIa y castiga a AstraZeneca por el precio de Rhythm.",
+   "cierre": true,
+   "confirmacion": "confirmado",
+   "enlaces": [
+    {
+     "t": "Newsquawk",
+     "url": "https://stocknow.ai/en/breaking-news/vvaehcw5y8znq06axgw206lw/newsquawk-european-market-wrap-14th-december-2026"
+    }
+   ],
+   "keywords": [
+    "Bolsas europeas",
+    "Bayer",
+    "Asundexian",
+    "AstraZeneca",
+    "Stoxx 600"
+   ]
+  },
+  {
+   "titulo": "Oracle supera previsiones: ingresos +38 % y cartera de contratos de 638.000 millones, con 30.800 millones de inversión en el trimestre",
+   "region": "EE. UU.",
+   "impacto": "bajo",
+   "categoria": "Empresas",
+   "medio": "Oracle (nota de prensa)",
+   "fecha": "2026-12-14",
+   "url": "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html",
+   "puntos": [
+    "Ingresos de 22.100 M$ (+38 %); la nube crece un 80 % y la infraestructura, un 146 %",
+    "Cartera pendiente de 638.000 M$; flujo de caja libre negativo de 24.400 M$",
+    "Mantiene 90.000–95.000 M$ de inversión anual y prevé crecer un 36–40 % el próximo trimestre"
+   ],
+   "efecto": "Primer termómetro de la semana para el gasto en IA: si calma a los inversores, frena la rotación hacia valores defensivos como las farmacéuticas.",
+   "cierre": true,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Oracle",
+    "Inteligencia artificial",
+    "Resultados",
+    "Wall Street",
+    "Rotación sectorial"
+   ]
+  },
   {
    "titulo": "Suiza estudia subir el precio de los fármacos nuevos para que la industria no deje de lanzarlos por la política MFN de Trump",
    "region": "Suiza",
@@ -1978,8 +2340,39 @@
    "ticker": "NVO",
    "url": "https://stocktwits.com/news-articles/markets/equity/sellas-second-leukemia-bet-pfizer-2027-outlook-biotech-watchlist-2-fda-deadlines/cN5vg6bR9CT",
    "alerta": false
+  },
+  {
+   "fecha": "2027-03",
+   "fin": null,
+   "aprox": true,
+   "tipo": "Lectura",
+   "t": "Milvexian · resultados principales de LIBREXIA-AF frente a apixabán (primer trimestre)",
+   "compania": "Bristol Myers Squibb",
+   "ticker": "BMY",
+   "url": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/default.aspx",
+   "alerta": false
   }
  ],
  "acuerdos": [],
- "fuentes": "Fuentes revisadas: Diariofarma (artículos del 12 y 13 de diciembre), Redacción Médica (sección Medicamentos y artículos), Crónica Sanitaria, Infosalus (artículo), Gaceta Médica (artículo), Libertad Digital, notas informativas de la AEMPS, Faus Moliner (cápsulas), Healthcare Quant, Stocktwits, GlobeNewswire, BioSpace, AP, Reuters, Saxo Bank, ABC News, STL.News, EFE (Infobae), data/boe.json y data/suministro.json (sin novedades relevantes del 12 al 14 de diciembre). No accesibles: portadas de Redacción Médica, Diariofarma, Gaceta Médica, ConSalud, Infosalus, El Global, Médicos y Pacientes, Farmaindustria, AEMPS, FDA, EMA, Fierce Pharma, Fierce Biotech, BioPharma Dive y Endpoints (permiso de lectura no concedido); se cubrieron por búsqueda con sus artículos. Actualización de las 09:51: Moncloa.com, Redacción Médica, Seeking Alpha (WSJ), AstraZeneca, Reuters y Newsquawk (apertura europea). Actualización de las 13:51: Diariofarma, Redacción Médica, EFE (Infobae), Euronews, GlobeNewswire, data/boe.json y data/suministro.json (sin novedades relevantes); Bloomberg, The Pharma Letter y elEconomista no accesibles."
+ "fuentes": "Fuentes revisadas: Diariofarma (artículos del 12 y 13 de diciembre), Redacción Médica (sección Medicamentos y artículos), Crónica Sanitaria, Infosalus (artículo), Gaceta Médica (artículo), Libertad Digital, notas informativas de la AEMPS, Faus Moliner (cápsulas), Healthcare Quant, Stocktwits, GlobeNewswire, BioSpace, AP, Reuters, Saxo Bank, ABC News, STL.News, EFE (Infobae), data/boe.json y data/suministro.json (sin novedades relevantes del 12 al 14 de diciembre). No accesibles: portadas de Redacción Médica, Diariofarma, Gaceta Médica, ConSalud, Infosalus, El Global, Médicos y Pacientes, Farmaindustria, AEMPS, FDA, EMA, Fierce Pharma, Fierce Biotech, BioPharma Dive y Endpoints (permiso de lectura no concedido); se cubrieron por búsqueda con sus artículos. Actualización de las 09:51: Moncloa.com, Redacción Médica, Seeking Alpha (WSJ), AstraZeneca, Reuters y Newsquawk (apertura europea). Actualización de las 13:51: Diariofarma, Redacción Médica, EFE (Infobae), Euronews, GlobeNewswire, data/boe.json y data/suministro.json (sin novedades relevantes); Bloomberg, The Pharma Letter y elEconomista no accesibles. Cierre: Diariofarma (cuatro artículos de la tarde), STAT, notas de prensa de BMS, Oruka (SEC), Cabaletta (SEC), Nuvectis y Oracle, GuruFocus, Vista Partners, Yahoo Finance (DPA), Newsquawk y AP; Bloomberg, CNBC, Daily Herald e Interactive Brokers no accesibles.",
+ "manana": [
+  {
+   "tipo": "HTA (UE)",
+   "t": "Reunión del Grupo de Coordinación de HTA (HTACG)"
+  },
+  {
+   "tipo": "ASH",
+   "t": "Último día del congreso: Novo Nordisk presenta la fase 3 de etavopivat en drepanocitosis",
+   "url": "https://www.biospace.com/press-releases/novo-to-present-new-data-on-etavopivat-in-sickle-cell-disease-and-denecimig-in-hemophilia-a-at-the-american-society-of-hematology-2026-meeting"
+  },
+  {
+   "tipo": "Macro",
+   "t": "IPP de noviembre en EE. UU. y datos de actividad de China"
+  },
+  {
+   "tipo": "Geopolítica",
+   "t": "Cena de Trump y Xi Jinping en la semana del G20 de Miami",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html"
+  }
+ ]
 }

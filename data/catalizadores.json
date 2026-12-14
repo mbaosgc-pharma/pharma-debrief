@@ -140,6 +140,17 @@
    "compania": "Novartis",
    "ticker": "NVS",
    "url": "https://www.novartis.com/investors/event-calendar"
+  },
+  {
+   "fecha": "2027-03",
+   "fin": null,
+   "aprox": true,
+   "tipo": "Lectura",
+   "t": "Milvexian · resultados principales de LIBREXIA-AF frente a apixabán (primer trimestre)",
+   "compania": "Bristol Myers Squibb",
+   "ticker": "BMY",
+   "url": "https://news.bms.com/news/corporate-financial/2026/Update-on-Phase-3-LIBREXIA-Stroke-Trial/default.aspx",
+   "alerta": false
   }
  ]
 }
