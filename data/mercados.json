@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T10:29+00:00",
+ "actualizado": "2026-12-14T12:22+00:00",
  "pharma": [
   {
    "nombre": "Eli Lilly",
@@ -78,7 +78,7 @@
    "bolsa": "SIX Swiss",
    "fecha": "2026-12-14",
    "apertura": 391.6,
-   "cierre": 389.2,
+   "cierre": 390.0,
    "prev": 393.0,
    "moneda": "CHF",
    "estado": "en sesión",
@@ -90,9 +90,9 @@
     406.4,
     394.5,
     393.0,
-    389.2
+    390.0
    ],
-   "var": -0.97
+   "var": -0.76
   },
   {
    "nombre": "Merck & Co.",
