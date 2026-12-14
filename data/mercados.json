@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T19:37+00:00",
+ "actualizado": "2026-12-14T20:59+00:00",
  "pharma": [
   {
    "nombre": "Eli Lilly",
@@ -8,7 +8,7 @@
    "producto": "Obesidad y diabetes",
    "fecha": "2026-12-14",
    "apertura": 1368.95,
-   "cierre": 1363.76,
+   "cierre": 1364.31,
    "prev": 1374.86,
    "moneda": "USD",
    "estado": "en sesión",
@@ -20,9 +20,9 @@
     1407.69,
     1369.98,
     1374.86,
-    1363.76
+    1364.31
    ],
-   "var": -0.81
+   "var": -0.77
   },
   {
    "nombre": "Johnson & Johnson",
@@ -31,7 +31,7 @@
    "producto": "Oncología e inmunología",
    "fecha": "2026-12-14",
    "apertura": 256.06,
-   "cierre": 260.0,
+   "cierre": 260.25,
    "prev": 258.48,
    "moneda": "USD",
    "estado": "en sesión",
@@ -43,9 +43,9 @@
     266.58,
     257.19,
     258.48,
-    259.99
+    260.25
    ],
-   "var": 0.59
+   "var": 0.68
   },
   {
    "nombre": "AbbVie",
@@ -54,21 +54,21 @@
    "producto": "Skyrizi, Rinvoq",
    "fecha": "2026-12-14",
    "apertura": 290.88,
-   "cierre": 286.83,
+   "cierre": 287.03,
    "prev": 290.78,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
    "max": 291.8,
-   "min": 286.3,
+   "min": 286.26,
    "serie": [
     290.91,
     291.54,
     293.04,
     290.78,
-    286.83
+    287.03
    ],
-   "var": -1.36
+   "var": -1.29
   },
   {
    "nombre": "Roche",
@@ -101,21 +101,21 @@
    "producto": "Keytruda",
    "fecha": "2026-12-14",
    "apertura": 138.5,
-   "cierre": 138.19,
+   "cierre": 139.2,
    "prev": 139.17,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "max": 139.23,
+   "max": 139.51,
    "min": 136.83,
    "serie": [
     143.85,
     141.91,
     139.48,
     139.17,
-    138.19
+    139.2
    ],
-   "var": -0.7
+   "var": 0.02
   },
   {
    "nombre": "AstraZeneca",
@@ -124,21 +124,21 @@
    "producto": "Oncología, ADC",
    "fecha": "2026-12-14",
    "apertura": 183.17,
-   "cierre": 181.43,
+   "cierre": 180.83,
    "prev": 184.69,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
    "max": 184.76,
-   "min": 180.88,
+   "min": 180.72,
    "serie": [
     188.16,
     188.46,
     183.92,
     184.69,
-    181.43
+    180.83
    ],
-   "var": -1.77
+   "var": -2.09
   },
   {
    "nombre": "Novartis",
@@ -147,7 +147,7 @@
    "producto": "Radioligandos",
    "fecha": "2026-12-14",
    "apertura": 150.99,
-   "cierre": 149.34,
+   "cierre": 149.71,
    "prev": 151.71,
    "moneda": "USD",
    "estado": "en sesión",
@@ -159,9 +159,9 @@
     156.54,
     152.09,
     151.71,
-    149.34
+    149.71
    ],
-   "var": -1.56
+   "var": -1.32
   },
   {
    "nombre": "Novo Nordisk",
@@ -170,21 +170,21 @@
    "producto": "Semaglutida, CagriSema",
    "fecha": "2026-12-14",
    "apertura": 40.71,
-   "cierre": 39.81,
+   "cierre": 39.55,
    "prev": 40.67,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
    "max": 40.8,
-   "min": 39.75,
+   "min": 39.53,
    "serie": [
     40.74,
     41.51,
     40.57,
     40.67,
-    39.81
+    39.54
    ],
-   "var": -2.11
+   "var": -2.75
   },
   {
    "nombre": "Pfizer",
@@ -193,21 +193,21 @@
    "producto": "Oncología, vacunas",
    "fecha": "2026-12-14",
    "apertura": 27.69,
-   "cierre": 27.77,
+   "cierre": 27.98,
    "prev": 27.82,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "max": 27.93,
+   "max": 28.04,
    "min": 27.47,
    "serie": [
     28.73,
     28.37,
     28.05,
     27.82,
-    27.77
+    27.98
    ],
-   "var": -0.18
+   "var": 0.58
   },
   {
    "nombre": "Sanofi",
@@ -216,7 +216,7 @@
    "producto": "Dupixent",
    "fecha": "2026-12-14",
    "apertura": 52.93,
-   "cierre": 52.91,
+   "cierre": 52.94,
    "prev": 52.83,
    "moneda": "USD",
    "estado": "en sesión",
@@ -228,9 +228,9 @@
     53.97,
     52.22,
     52.83,
-    52.9
+    52.94
    ],
-   "var": 0.15
+   "var": 0.21
   }
  ],
  "biotech": [
@@ -241,21 +241,21 @@
    "producto": "MariTide (obesidad)",
    "fecha": "2026-12-14",
    "apertura": 474.15,
-   "cierre": 472.38,
+   "cierre": 475.38,
    "prev": 472.32,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "max": 476.19,
+   "max": 477.27,
    "min": 468.0,
    "serie": [
     481.12,
     481.92,
     471.67,
     472.32,
-    472.38
+    475.38
    ],
-   "var": 0.01
+   "var": 0.65
   },
   {
    "nombre": "Gilead",
@@ -264,7 +264,7 @@
    "producto": "Lenacapavir, anito-cel",
    "fecha": "2026-12-14",
    "apertura": 163.81,
-   "cierre": 160.09,
+   "cierre": 159.81,
    "prev": 166.23,
    "moneda": "USD",
    "estado": "en sesión",
@@ -276,9 +276,9 @@
     171.57,
     169.39,
     166.23,
-    160.1
+    159.8
    ],
-   "var": -3.69
+   "var": -3.86
   },
   {
    "nombre": "Vertex",
@@ -287,7 +287,7 @@
    "producto": "Dolor no opioide, renal",
    "fecha": "2026-12-14",
    "apertura": 526.42,
-   "cierre": 530.38,
+   "cierre": 530.21,
    "prev": 521.38,
    "moneda": "USD",
    "estado": "en sesión",
@@ -299,9 +299,9 @@
     541.07,
     524.58,
     521.38,
-    530.38
+    530.21
    ],
-   "var": 1.73
+   "var": 1.69
   },
   {
    "nombre": "Regeneron",
@@ -310,7 +310,7 @@
    "producto": "Dupixent, oncología",
    "fecha": "2026-12-14",
    "apertura": 1048.42,
-   "cierre": 1035.94,
+   "cierre": 1035.18,
    "prev": 1041.1,
    "moneda": "USD",
    "estado": "en sesión",
@@ -322,9 +322,9 @@
     1052.01,
     1035.6,
     1041.1,
-    1035.94
+    1035.18
    ],
-   "var": -0.5
+   "var": -0.57
   },
   {
    "nombre": "argenx",
@@ -333,21 +333,21 @@
    "producto": "Vyvgart (FcRn)",
    "fecha": "2026-12-14",
    "apertura": 1139.61,
-   "cierre": 1133.1,
+   "cierre": 1125.47,
    "prev": 1143.43,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
    "max": 1147.49,
-   "min": 1126.5,
+   "min": 1125.4,
    "serie": [
     1186.07,
     1191.43,
     1145.47,
     1143.43,
-    1133.1
+    1125.47
    ],
-   "var": -0.9
+   "var": -1.57
   },
   {
    "nombre": "Moderna",
@@ -356,7 +356,7 @@
    "producto": "Vacunas de ARNm",
    "fecha": "2026-12-14",
    "apertura": 231.28,
-   "cierre": 232.13,
+   "cierre": 227.44,
    "prev": 235.11,
    "moneda": "USD",
    "estado": "en sesión",
@@ -368,9 +368,9 @@
     250.36,
     238.7,
     235.11,
-    232.13
+    227.44
    ],
-   "var": -1.27
+   "var": -3.26
   },
   {
    "nombre": "BeOne Medicines",
@@ -379,21 +379,21 @@
    "producto": "Brukinsa (zanubrutinib)",
    "fecha": "2026-12-14",
    "apertura": 441.05,
-   "cierre": 444.72,
+   "cierre": 444.06,
    "prev": 445.8,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "max": 445.64,
+   "max": 446.48,
    "min": 435.08,
    "serie": [
     448.76,
     449.35,
     439.79,
     445.8,
-    444.72
+    444.06
    ],
-   "var": -0.24
+   "var": -0.39
   },
   {
    "nombre": "Genmab",
@@ -402,7 +402,7 @@
    "producto": "Epkinly, royalties de Darzalex",
    "fecha": "2026-12-14",
    "apertura": 54.45,
-   "cierre": 53.05,
+   "cierre": 52.91,
    "prev": 55.74,
    "moneda": "USD",
    "estado": "en sesión",
@@ -414,9 +414,9 @@
     57.23,
     56.31,
     55.74,
-    53.05
+    52.91
    ],
-   "var": -4.83
+   "var": -5.08
   },
   {
    "nombre": "Alnylam",
@@ -425,21 +425,21 @@
    "producto": "Amvuttra (ARNi)",
    "fecha": "2026-12-14",
    "apertura": 172.3,
-   "cierre": 169.72,
+   "cierre": 168.29,
    "prev": 170.96,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
    "max": 174.16,
-   "min": 168.4,
+   "min": 168.0,
    "serie": [
     178.15,
     179.55,
     173.52,
     170.96,
-    169.71
+    168.29
    ],
-   "var": -0.73
+   "var": -1.56
   },
   {
    "nombre": "Incyte",
@@ -448,7 +448,7 @@
    "producto": "Jakafi, Opzelura",
    "fecha": "2026-12-14",
    "apertura": 118.15,
-   "cierre": 124.31,
+   "cierre": 123.58,
    "prev": 116.58,
    "moneda": "USD",
    "estado": "en sesión",
@@ -460,9 +460,9 @@
     118.8,
     116.45,
     116.58,
-    124.32
+    123.58
    ],
-   "var": 6.63
+   "var": 6.0
   }
  ],
  "radar": [
@@ -474,21 +474,21 @@
    "cat": "Decisión de la FDA (PDUFA): 22 dic 2026",
    "fecha": "2026-12-14",
    "apertura": 13.92,
-   "cierre": 13.15,
+   "cierre": 13.12,
    "prev": 13.25,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
    "max": 13.92,
-   "min": 13.14,
+   "min": 13.08,
    "serie": [
     13.55,
     13.99,
     13.4,
     13.25,
-    13.15
+    13.12
    ],
-   "var": -0.75
+   "var": -0.98
   },
   {
    "nombre": "Dyne Therapeutics",
@@ -498,7 +498,7 @@
    "cat": "PDUFA: 21 ene 2027",
    "fecha": "2026-12-14",
    "apertura": 18.94,
-   "cierre": 18.5,
+   "cierre": 18.61,
    "prev": 18.78,
    "moneda": "USD",
    "estado": "en sesión",
@@ -510,9 +510,9 @@
     18.71,
     18.73,
     18.78,
-    18.5
+    18.6
    ],
-   "var": -1.49
+   "var": -0.91
   },
   {
    "nombre": "Praxis Precision Medicines",
@@ -522,21 +522,21 @@
    "cat": "PDUFA: 29 ene 2027",
    "fecha": "2026-12-14",
    "apertura": 386.06,
-   "cierre": 364.64,
+   "cierre": 364.04,
    "prev": 385.18,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
    "max": 391.2,
-   "min": 362.02,
+   "min": 361.23,
    "serie": [
     371.0,
     373.58,
     368.11,
     385.18,
-    364.64
+    364.04
    ],
-   "var": -5.33
+   "var": -5.49
   },
   {
    "nombre": "Intellia Therapeutics",
@@ -546,21 +546,21 @@
    "cat": "PDUFA: 10 mar 2027",
    "fecha": "2026-12-14",
    "apertura": 9.99,
-   "cierre": 9.13,
+   "cierre": 9.19,
    "prev": 9.95,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
    "max": 10.0,
-   "min": 9.1,
+   "min": 9.05,
    "serie": [
     10.43,
     11.02,
     9.98,
     9.95,
-    9.13
+    9.19
    ],
-   "var": -8.24
+   "var": -7.64
   },
   {
    "nombre": "Belite Bio",
@@ -570,7 +570,7 @@
    "cat": "PDUFA: 12 may 2027",
    "fecha": "2026-12-14",
    "apertura": 131.0,
-   "cierre": 128.92,
+   "cierre": 128.99,
    "prev": 128.49,
    "moneda": "USD",
    "estado": "en sesión",
@@ -582,9 +582,9 @@
     134.86,
     128.62,
     128.49,
-    128.92
+    128.99
    ],
-   "var": 0.33
+   "var": 0.39
   },
   {
    "nombre": "IDEAYA Biosciences",
@@ -594,7 +594,7 @@
    "cat": "PDUFA: 30 may 2027",
    "fecha": "2026-12-14",
    "apertura": 27.2,
-   "cierre": 26.86,
+   "cierre": 26.9,
    "prev": 27.07,
    "moneda": "USD",
    "estado": "en sesión",
@@ -606,9 +606,9 @@
     27.82,
     26.9,
     27.07,
-    26.86
+    26.9
    ],
-   "var": -0.78
+   "var": -0.63
   },
   {
    "nombre": "Disc Medicine",
@@ -618,21 +618,21 @@
    "cat": "Fase 3 APOLLO, late-breaker del ASH (15 dic)",
    "fecha": "2026-12-14",
    "apertura": 82.73,
-   "cierre": 81.94,
+   "cierre": 81.87,
    "prev": 82.68,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
    "max": 85.65,
-   "min": 81.6,
+   "min": 81.36,
    "serie": [
     83.7,
     84.09,
     83.17,
     82.68,
-    81.94
+    81.87
    ],
-   "var": -0.9
+   "var": -0.98
   },
   {
    "nombre": "Denali Therapeutics",
@@ -642,21 +642,21 @@
    "cat": "Solicitud de aprobación acelerada en 2027",
    "fecha": "2026-12-14",
    "apertura": 22.93,
-   "cierre": 23.24,
+   "cierre": 23.45,
    "prev": 22.76,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "max": 23.39,
+   "max": 23.53,
    "min": 22.73,
    "serie": [
     22.21,
     22.92,
     22.46,
     22.76,
-    23.24
+    23.45
    ],
-   "var": 2.11
+   "var": 3.03
   },
   {
    "nombre": "Xenon Pharmaceuticals",
@@ -666,7 +666,7 @@
    "cat": "PDUFA: 17 sep 2027",
    "fecha": "2026-12-14",
    "apertura": 41.38,
-   "cierre": 41.76,
+   "cierre": 41.52,
    "prev": 41.32,
    "moneda": "USD",
    "estado": "en sesión",
@@ -678,9 +678,9 @@
     41.01,
     40.38,
     41.32,
-    41.76
+    41.52
    ],
-   "var": 1.06
+   "var": 0.48
   },
   {
    "nombre": "Gossamer Bio",
@@ -690,21 +690,21 @@
    "cat": "PDUFA: 17 sep 2027",
    "fecha": "2026-12-14",
    "apertura": 8.5,
-   "cierre": 8.03,
+   "cierre": 7.81,
    "prev": 8.53,
    "moneda": "USD",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
    "max": 8.52,
-   "min": 7.86,
+   "min": 7.67,
    "serie": [
     9.62,
     9.29,
     8.71,
     8.53,
-    8.03
+    7.81
    ],
-   "var": -5.86
+   "var": -8.44
   }
  ]
 }
