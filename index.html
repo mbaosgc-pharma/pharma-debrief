@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-14T16:22:54+00:00 -->
+<!-- build-stamp 2026-12-14T16:30:57+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -1256,6 +1256,27 @@ html{background:var(--bg)}
 .edge{transform:translate3d(0,0,0)}
 .disc .pts{margin:2px 0;padding-left:18px}.disc .pts li{margin:6px 0;font-size:14.5px;line-height:1.45}
 .fsrc summary{cursor:pointer;font-weight:600;margin-bottom:6px}
+/* M&A: filas limpias con logos en marcos iguales */
+.mrk{padding:2px 0!important}
+.mrw{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;width:100%;border:0;background:none;color:var(--ink);font:inherit;text-align:left;padding:12px 14px;cursor:pointer;-webkit-touch-callout:none;user-select:none;-webkit-user-select:none}
+.mrw+.mrw{border-top:1px solid var(--line)}.mrw.on,.mrw:active{background:var(--acs)}
+.mtp{display:flex;align-items:baseline;gap:8px}
+.mty{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.mdt{font-size:12px;color:var(--mut)}
+.mvl{margin-left:auto;font-weight:700;font-size:16px;font-variant-numeric:tabular-nums;white-space:nowrap}.mvl.nd{font-weight:500;font-size:12.5px;color:var(--mut)}
+.mpr{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:center;min-height:30px}
+.mpr b{font-size:15px;font-weight:650;line-height:1.25;overflow-wrap:anywhere}
+.mvb{font-size:11.5px;color:var(--mut);font-weight:600}
+.mtl{width:64px;height:30px;border:1px solid var(--line);border-radius:8px;background:#fff;display:grid;place-items:center;overflow:hidden;padding:3px 6px;box-sizing:border-box}
+.mtl .lg{width:100%!important;height:100%!important;display:grid;place-items:center}
+.mtl img{width:auto!important;height:auto!important;max-width:100%!important;max-height:100%!important;object-fit:contain}
+.mtl .lg .lgd{display:none!important}.mtl .lg .lgl{display:block!important}
+.mtl .lg.nl b{display:block!important;font-size:10px;color:#23313c}
+.mtl.mono{background:hsl(var(--h) 35% 92%);border-color:transparent;color:hsl(var(--h) 40% 28%);font:700 13px Inter,sans-serif;letter-spacing:.04em}
+.mtl.ar{border:0;background:none;color:var(--mut);font-size:16px;height:16px;padding:0}
+.mpr.mtg{position:relative}.mpr.mtg::before{content:"";position:absolute;left:31px;top:-7px;height:6px;border-left:1.5px solid var(--line)}
+.mpr b small{display:block;font-size:11px;font-weight:600;color:var(--mut);letter-spacing:.02em;line-height:1.2}
+.mar2{font-size:12.5px;color:var(--mut);line-height:1.35;padding-left:74px}
 </style>
 <script>
 {
@@ -1953,14 +1974,21 @@ const coMark=(name,cls)=>coHas(name)?coLogo(name,cls||'mn'):`<span class="mnm">$
 /* ---------- M&A: ranking por valor con logos; nube con los activos al pulsar ---------- */
 let MNAL=[],morden='valor',LPF=false,LPT=null;
 const musd=v=>typeof v==='number'?v.toLocaleString('es-ES',{useGrouping:'always'})+' M$':'No revelado';
-function mnaRow(a,i,rank){return `<button type="button" class="mrow" data-mna="${i}" aria-label="${esc(a.comprador)} compra o licencia ${esc(a.objetivo)}: ${esc(musd(a.valor_musd))}. Ver activos"><span class="mrn">${rank||'·'}</span><span class="mlo">${coMark(a.comprador)}</span><span class="mar" aria-hidden="true">→</span><span class="mlo">${coMark(a.objetivo)}</span><span class="mval${typeof a.valor_musd==='number'?'':' nd'}">${esc(musd(a.valor_musd))}</span><small class="msub">${esc([a.tipo,a.area,fmtd(a.fecha)].filter(Boolean).join(' · '))}</small></button>`}
+function mTile(n){const nm=coShort(coBase(n))||coBase(n);if(coHas(n))return `<span class="mtl">${coLogo(n,'mn')}</span>`;
+  const ini=nm.split(/[\s-]+/).filter(Boolean).slice(0,2).map(w=>w[0]).join('').toUpperCase();return `<span class="mtl mono" style="--h:${hue(nm)}">${esc(ini)}</span>`}
+function mnaRow(a,i,rank){const v=typeof a.valor_musd==='number',lic=a.tipo==='Licencia';
+  return `<button type="button" class="mrw" data-mna="${i}" aria-label="${esc(a.comprador)} ${lic?'licencia':'compra'} ${esc(a.objetivo)}: ${esc(musd(a.valor_musd))}. Ver activos">`+
+  `<span class="mtp"><span class="mty${lic?' lic':''}">${rank?'#'+rank+' · ':''}${esc(a.tipo||'Operación')}</span><span class="mdt">${fmtd(a.fecha)}</span><span class="mvl${v?'':' nd'}">${esc(v?musd(a.valor_musd):'Importe no revelado')}</span></span>`+
+  `<span class="mpr">${mTile(a.comprador)}<b>${esc(coBase(a.comprador))}</b></span>`+
+  `<span class="mpr mtg">${mTile(a.objetivo)}<b><small>${lic?'licencia de':'compra'}</small>${esc(coBase(a.objetivo))}</b></span>`+
+  (a.area?`<span class="mar2">${esc(a.area)}</span>`:'')+`</button>`}
 let mnaMes='';
 V.mna=()=>{
   const A=((MNA&&MNA.acuerdos)||[]).filter(a=>dtipo==='todo'||a.tipo===dtipo).slice().sort((x,y)=>String(y.fecha).localeCompare(String(x.fecha)));
   const tot=A.reduce((t,a)=>t+(typeof a.valor_musd==='number'?a.valor_musd:0),0);MNAL=A;
   const y0=String((MNA&&MNA.desde)||'2026-01-01').slice(0,4);
   let s=head('mna');
-  s+=`<p class="sub">Compras y licencias de la industria desde enero de ${y0}. Toca o mantén pulsada una operación para ver qué medicamentos incluye; desde ahí, toca una compañía para abrir su ficha.</p>`;
+  s+=`<p class="sub">Compras y licencias de la industria desde enero de ${y0}. Toca una operación para ver qué medicamentos incluye y abrir la ficha de cada compañía.</p>`;
   s+=`<div class="chips">${['todo','Adquisición','Licencia'].map(k=>`<button type="button" data-dt="${k}" aria-pressed="${dtipo===k}">${k==='todo'?'Todo':k==='Adquisición'?'Adquisiciones':'Licencias'}</button>`).join('')}</div>`;
   s+=`<div class="figs"><div><b>${A.length}</b><span>Operaciones desde enero</span></div><div><b>${capTxt(tot)}</b><span>Valor anunciado (las que lo publican)</span></div></div>`;
   const top=A.map((a,i)=>i).filter(i=>typeof A[i].valor_musd==='number').sort((x,y)=>A[y].valor_musd-A[x].valor_musd).slice(0,5);
@@ -1969,8 +1997,6 @@ V.mna=()=>{
   const K=Object.keys(by).sort().reverse();if(!mnaMes||!by[mnaMes])mnaMes=K[0]||'';
   const mlab=k=>`${MESL[+k.slice(5,7)-1]} ${k.slice(0,4)}`,vsum=k=>by[k].reduce((t,i)=>t+(typeof A[i].valor_musd==='number'?A[i].valor_musd:0),0);
   s+=`<h2>Mes a mes</h2>`+K.map(k=>{const v=vsum(k);return `<details class="mmes" data-mmes="${k}"${k===mnaMes?' open':''}><summary><b>${mlab(k)}</b><span>${by[k].length} operaci${by[k].length===1?'ón':'ones'}${v?' · '+capTxt(v):''}</span></summary><div class="mrk">${by[k].map(i=>mnaRow(A[i],i,0)).join('')}</div></details>`}).join('');
-  {const Ks=K.slice().reverse(),mxV=Math.max(1,...Ks.map(vsum));
-   if(Ks.length>1)s+=`<div class="ych"><h3>Valor anunciado por mes</h3>${Ks.map(k=>`<div class="ybar"><b>${MES[+k.slice(5,7)-1]} ${k.slice(2,4)}</b><div class="t"><i style="width:${Math.max(2,vsum(k)/mxV*100)}%"></i></div><em>${vsum(k)?capTxt(vsum(k)):'s/d'}<small>${by[k].length} op.</small></em></div>`).join('')}</div>`}
   return s+`<p class="note">${esc((MNA&&MNA.criterio)||'')} Importes tal como los anuncian las compañías (pago inicial más hitos cuando se publican). Los logotipos pertenecen a sus titulares.</p>`;
 };
 function mnaOpen(el){const a=MNAL[+el.dataset.mna],p=document.getElementById('pop');if(!a||!p)return;popClose();
@@ -2805,7 +2831,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-14T16:22:54+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-14T16:30:57+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
