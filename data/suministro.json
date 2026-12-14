@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-14T07:41Z",
+ "actualizado": "2026-12-14T12:22Z",
  "fuente": "AEMPS · CIMA (problemas de suministro)",
- "activos": 954,
+ "activos": 944,
  "items": [
   {
    "cn": "964338",
@@ -372,14 +372,6 @@
    "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
   {
-   "cn": "730519",
-   "nombre": "PARACETAMOL PENSA PHARMA 650 MG COMPRIMIDOS EFG, 20 comprimidos",
-   "inicio": "2026-12-08",
-   "fin_previsto": "2027-10-29",
-   "tipo": 5,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
    "cn": "600514",
    "nombre": "PROPOFOL LIPOVEN FRESENIUS 20 mg/ml EMULSION INYECTABLE Y PARA PERFUSION , 10 viales de 50 ml",
    "inicio": "2026-12-08",
@@ -408,14 +400,6 @@
    "nombre": "RISPERIDONA NORMON 3 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 60 comprimidos",
    "inicio": "2026-12-08",
    "fin_previsto": "2027-01-28",
-   "tipo": 5,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
-   "cn": "662420",
-   "nombre": "ROCURONIO KABI 10 mg/ml SOLUCION INYECTABLE Y PARA PERFUSION EFG, 10 viales de 5 ml",
-   "inicio": "2026-12-08",
-   "fin_previsto": "2027-01-14",
    "tipo": 5,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -874,14 +858,6 @@
    "fin_previsto": null,
    "tipo": 3,
    "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
-  },
-  {
-   "cn": "733101",
-   "nombre": "ZONISAMIDA NORMON 200 MG CAPSULAS DURAS, 28 cápsulas (Al/PVC/PVDC)",
-   "inicio": "2026-11-26",
-   "fin_previsto": "2026-12-15",
-   "tipo": 5,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "718816",
@@ -1540,14 +1516,6 @@
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. La Agencia ha autorizado la comercialización excepcional de unidades acondicionadas en otro idioma para suministro a hospitales. Además hay unidades extranjeras disponibles para aquellas personas que no lo encuentren en su oficina de farmacia."
   },
   {
-   "cn": "730989",
-   "nombre": "ROCURONIO HIKMA 10 MG/ML SOLUCION INYECTABLE Y PARA PERFUSION EFG, 10 viales de 5 ml",
-   "inicio": "2026-11-15",
-   "fin_previsto": null,
-   "tipo": 10,
-   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. Unidades acondicionadas en un idioma distinto al castellano"
-  },
-  {
    "cn": "678912",
    "nombre": "BECLOENEMA, 6 enemas",
    "inicio": "2026-11-12",
@@ -1924,14 +1892,6 @@
    "observ": "Desabastecimiento temporal."
   },
   {
-   "cn": "700645",
-   "nombre": "TOBRADEX 1 MG/ML + 3 MG/ML COLIRIO EN SUSPENSIÓN , 1 frasco de 5 ml",
-   "inicio": "2026-11-03",
-   "fin_previsto": "2026-12-20",
-   "tipo": 3,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
-  },
-  {
    "cn": "658183",
    "nombre": "CALCIO/VITAMINA D3 ROVI 1000 mg/880 UI COMPRIMIDOS EFERVESCENTES, 30 comprimidos",
    "inicio": "2026-11-02",
@@ -2018,14 +1978,6 @@
    "fin_previsto": null,
    "tipo": 5,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
-   "cn": "725921",
-   "nombre": "AMOXICILINA/ACIDO CLAVULANICO PENSA PHARMA 875 MG/125 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 30 comprimidos",
-   "inicio": "2026-10-29",
-   "fin_previsto": "2027-10-29",
-   "tipo": 6,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
   {
    "cn": "765919",
@@ -2764,14 +2716,6 @@
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
-   "cn": "699822",
-   "nombre": "PRAMIPEXOL NORMON 2,1 mg COMPRIMIDOS DE LIBERACION PROLONGADA EFG , 30 comprimidos",
-   "inicio": "2026-10-08",
-   "fin_previsto": null,
-   "tipo": 5,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
    "cn": "766466",
    "nombre": "PREGABALINA NORMON 50 MG COMPRIMIDOS EFG, 56 comprimidos",
    "inicio": "2026-10-08",
@@ -2996,14 +2940,6 @@
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
-   "cn": "766702",
-   "nombre": "IVERTILENE 3 MG COMPRIMIDOS EFG, 4 comprimidos",
-   "inicio": "2026-10-04",
-   "fin_previsto": "2027-01-30",
-   "tipo": 5,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
    "cn": "706764",
    "nombre": "CAPECITABINA KERN PHARMA 300 MG COMPRIMIDOS RECUBIERTOS CON PELICULA , 60 comprimidos (Blister PVC/PVDC-ALUMINIO)",
    "inicio": "2026-09-30",
@@ -3200,6 +3136,70 @@
    "nombre": "PALONOSETRON ACCORD 250 MICROGRAMOS SOLUCION INYECTABLE EFG, 1 vial de 5 ml",
    "inicio": "2026-09-21",
    "fin_previsto": "2026-12-30",
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "728173",
+   "nombre": "PITAVASTATINA KERN PHARMA 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 28 comprimidos",
+   "inicio": "2026-09-21",
+   "fin_previsto": "2027-01-10",
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "653154",
+   "nombre": "PRIMENE 10% SOLUCIÓN PARA PERFUSIÓN , 1 frasco de 250 ml",
+   "inicio": "2026-09-21",
+   "fin_previsto": "2027-09-09",
+   "tipo": 10,
+   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano y con caducidad inferior a 3 meses."
+  },
+  {
+   "cn": "768972",
+   "nombre": "APREMILAST GLENMARK 10 MG + 20 MG + 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 27 comprimidos (4x10 mg + 4x20 mg + 19x30 mg)",
+   "inicio": "2026-09-20",
+   "fin_previsto": "2027-02-27",
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "731880",
+   "nombre": "DEVIK 10.000 UI/ML GOTAS ORALES EN SOLUCION, 1 frasco de 10 ml",
+   "inicio": "2026-09-20",
+   "fin_previsto": "2027-01-04",
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "758044",
+   "nombre": "FAMPRIDINA AUROVITAS 10 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG, 56 comprimidos",
+   "inicio": "2026-09-20",
+   "fin_previsto": "2027-02-25",
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "607861",
+   "nombre": "FLUARIX SUSPENSION INYECTABLE EN JERINGA PRECARGADA, 10 jeringas precargadas de 0,5 ml",
+   "inicio": "2026-09-20",
+   "fin_previsto": null,
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "697902",
+   "nombre": "METOCLOPRAMIDA ACCORD 10 MG COMPRIMIDOS EFG , 60 comprimidos",
+   "inicio": "2026-09-20",
+   "fin_previsto": null,
+   "tipo": 9,
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
+  },
+  {
+   "cn": "714085",
+   "nombre": "PALONOSETRON QILU 250 MICROGRAMOS SOLUCION INYECTABLE EFG, 1 vial de 5 ml",
+   "inicio": "2026-09-20",
+   "fin_previsto": null,
    "tipo": 5,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   }
