@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-14T13:20:50+00:00 -->
+<!-- build-stamp 2026-12-14T13:21:59+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -1196,7 +1196,9 @@ details.udt>summary,.lnk,a{color:var(--ac)}
 .grp a{font-size:15.5px}
 .grp a svg.i{background:var(--chip)!important;color:var(--ic)!important;border-radius:9px!important;width:32px!important;height:32px!important;padding:7px!important}
 .grp a svg.i.ch{background:none!important;width:16px!important;height:16px!important;padding:0!important;color:var(--mut)!important}
-.grp a[aria-current=page]{background:var(--acs)!important}
+.grp a[aria-current=page]{background:var(--acs)!important;color:var(--ink)!important;font-weight:650;box-shadow:inset 3px 0 0 var(--ac)}
+.grp a[aria-current=page] svg.i{background:var(--sf)!important;color:var(--ink)!important}
+.grp a[aria-current=page] svg.i.ch{background:none!important;color:var(--ac)!important}
 .dperf{background:var(--acs)!important}
 /* mercados */
 .heat2 button{color:#23313c!important;text-shadow:none!important;border-radius:10px!important}
@@ -2699,7 +2701,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-14T13:20:50+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-14T13:21:59+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
