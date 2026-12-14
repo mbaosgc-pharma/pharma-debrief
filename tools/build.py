@@ -224,6 +224,9 @@ def page(github):
     cond = root / "data" / "condiciones.json"
     if not github and cond.exists():  # la app de GitHub la descarga; la página de Claude no puede, va incluida
         out = out.replace("/*CONDICIONES*/null", js(json.loads(cond.read_text(encoding="utf-8"))["c"]))
+    pcf = root / "data" / "patentcliff.json"
+    if not github and pcf.exists():  # la página de Claude no puede descargarla: va incluida
+        out = out.replace("/*PATENTCLIFF*/null", js(json.loads(pcf.read_text(encoding="utf-8"))))
     if github:
         out = out.replace('<meta name="viewport" content="width=device-width, initial-scale=1">\n<!--HEAD-->', HEAD)
         out = out.replace("<!--PUSH-->", PUSH).replace("<!--TAIL-->", TAIL)

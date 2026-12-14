@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-14T13:28:25+00:00 -->
+<!-- build-stamp 2026-12-14T13:29:52+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -1231,6 +1231,7 @@ details.udt>summary,.lnk,a{color:var(--ac)}
 .uim{align-items:center;margin-right:2px}
 .impl>span{gap:10px!important}.chips .imp{margin-right:8px}
 .gib .imp{margin-right:6px}
+.pcsh{margin:0;padding:9px 12px 7px;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);background:var(--chip)}
 </style>
 <script>
 {
@@ -2184,9 +2185,10 @@ function sumBlock(){if(!SUM||!Array.isArray(SUM.items))return '';const d7=iso(ne
   return `<h2 id="v-sum">Problemas de suministro (AEMPS)</h2><p class="sub">${SUM.activos} problemas activos comunicados a la AEMPS; ${N.length} nuevo${N.length===1?'':'s'} en los últimos 7 días.</p><div class="card">${N.slice(0,15).map(x=>`<div class="it"><div class="meta"><span class="tag">Inicio ${fmtd(x.inicio)}</span>${x.fin_previsto?`<span>Fin previsto: ${fmtd(x.fin_previsto)}</span>`:''}${x.cn?`<span>CN ${esc(x.cn)}</span>`:''}</div><h3>${esc(x.nombre)}</h3>${x.observ?`<p class="sub" style="margin:0">${esc(x.observ)}</p>`:''}</div>`).join('')||'<p class="empty" style="padding:0">Sin problemas nuevos esta semana.</p>'}</div><p class="note">Fuente: <a href="https://cima.aemps.es/cima/publico/home.html" target="_blank" rel="noopener">AEMPS · CIMA</a> (datos abiertos). Actualizado ${esc(String(SUM.actualizado||'').replace('T',' ').replace('Z',' UTC'))}.</p>`}
 {const _reg=V.regulacion;V.regulacion=async()=>(await _reg())+boeBlock();const _vig=V.vigilancia;V.vigilancia=async()=>(await _vig())+sumBlock()}
 /* ---------- Patent Cliff: buscador por producto, compañía o área (FDA, EMA y ventas publicadas) ---------- */
-let PC=null,PCP=null,pcMode='producto',pcQ='',pcSel='',pcPick='';
+const PCEMB=/*PATENTCLIFF*/null;
+let PC=null,PCP=null,pcMode='producto',pcQ='',pcSel='',pcPick='',pcFoc=false;
 const PCM={producto:['Producto','Buscar producto o principio activo'],compania:['Compañía','Buscar compañía'],area:['Terapéutica','Buscar área terapéutica']};
-function pcLoad(){if(PC||PCP)return PCP;PCP=fetch((CFG.archivo?'':(CFG.base||''))+'data/patentcliff.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{PC=j&&Array.isArray(j.productos)?j:{productos:[]};PC.productos.forEach((p,i)=>{p._i=i;p._k=norm(p.n+' '+(p.a||''))});if(route==='patentes')render()}).catch(()=>{PC={productos:[],error:true};if(route==='patentes')render()});return PCP}
+function pcLoad(){if(PC||PCP)return PCP;if(PCEMB&&Array.isArray(PCEMB.productos)){PC=PCEMB;PC.productos.forEach((p,i)=>{p._i=i;p._k=norm(p.n+' '+(p.a||''))});PCP=Promise.resolve();return PCP}PCP=fetch((CFG.archivo?'':(CFG.base||''))+'data/patentcliff.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{PC=j&&Array.isArray(j.productos)?j:{productos:[]};PC.productos.forEach((p,i)=>{p._i=i;p._k=norm(p.n+' '+(p.a||''))});if(route==='patentes')render()}).catch(()=>{PC={productos:[],error:true};if(route==='patentes')render()});return PCP}
 const pcSales=p=>(p.bb&&typeof p.bb.sales_2025_musd==='number')?p.bb.sales_2025_musd:0;
 const pcCo=p=>(p.bb&&p.bb.company)||p.co||'';
 const pcLogo=(p,cls)=>coLogo(pcCo(p).split(/\s*[;/]\s*/)[0],cls);
@@ -2214,7 +2216,12 @@ function pcCard(p){const U=pcLoeUS(p),E=pcLoeEU(p),[est,ec]=pcEstado(p),S=pcSale
   <details class="pcmore"><summary>Ver análisis completo</summary><div>${pcNews(p)}<p class="pcsrc">${[p.us&&p.us.url?link('Ficha en Drugs@FDA ('+esc(p.us.ref)+')',p.us.url):'',p.eu&&p.eu.url?link('Ficha EPAR de la EMA',p.eu.url):'',p.bb&&p.bb.url_sales?link('Fuente de las ventas',p.bb.url_sales):'',p.bb&&p.bb.url_loe?link('Fuente de las fechas de exclusividad',p.bb.url_loe):''].filter(Boolean).join(' · ')}</p></div></details></article>`}
 function pcNews(p){const A=(ARCH||itemsOf(data)),k=[p.n,(p.a||'').split(/[;,]/)[0]].filter(x=>x&&x.length>3).map(x=>norm(x.trim()));const H=A.filter(n=>{const t=hay(n);return k.some(x=>t.includes(x))}).slice(0,5);
   return `<h4>En Pharma Debrief</h4>`+(H.length?`<ul class="pcnl">${H.map(n=>`<li>${n.url?link(n.titulo,n.url):esc(n.titulo)}<small>${esc([n.medio,n._f?fmtd(n._f):n.fecha?fmtd(n.fecha):''].filter(Boolean).join(' · '))}</small></li>`).join('')}</ul>`:'<p class="sub" style="margin:0 0 8px">Sin noticias recientes en el archivo.</p>')}
-function pcSug(){const q=norm(pcQ).trim();if(!PC||!q)return [];
+function pcTop(){const T=iso(today());
+  if(pcMode==='producto'){const B=pcBB().map(p=>[p,pcLoeUS(p)]).filter(([p,L])=>L&&String(L.f)>=T.slice(0,String(L.f).length)).sort((a,b)=>pcSales(b[0])-pcSales(a[0])).slice(0,8);
+    return B.map(([p,L])=>({k:'p'+p._i,t:p.n,s:[p.a,pcCo(p),'exclusividad EE. UU.: '+pcD(L.f).replace(/<[^>]+>/g,''),pcSales(p).toLocaleString('es-ES',{useGrouping:'always'})+' M$'].filter(Boolean).join(' · ')}))}
+  const m={},v={};pcBB().forEach(p=>{(pcMode==='compania'?pcCos(p):[pcArea(p)]).forEach(x=>{if(x){(m[x]=m[x]||[]).push(p);v[x]=(v[x]||0)+pcSales(p)}})});
+  return Object.keys(m).sort((x,y)=>v[y]-v[x]).slice(0,8).map(x=>({k:'g'+x,t:x,s:m[x].length+' blockbuster'+(m[x].length===1?'':'s')+' · '+Math.round(v[x]/1000).toLocaleString('es-ES')+' mil M$ en ventas 2025'}))}
+function pcSug(){const q=norm(pcQ).trim();if(!PC)return [];if(!q)return pcFoc&&!pcSel&&!pcPick?pcTop():[];
   if(pcMode==='producto'){const a=[],b=[];for(const p of PC.productos){const n=norm(p.n),i=norm(p.a||'');if(n.startsWith(q)||i.startsWith(q))a.push(p);else if(p._k.includes(q))b.push(p);if(a.length>=12)break}return a.concat(b).slice(0,12).map(p=>({k:'p'+p._i,t:p.n,s:[p.a,pcCo(p)].filter(Boolean).join(' · ')}))}
   const m={};pcBB().forEach(p=>{(pcMode==='compania'?pcCos(p):[pcArea(p)]).forEach(v=>{if(v)(m[v]=m[v]||[]).push(p)})});
   return Object.keys(m).filter(v=>norm(v).includes(q)).sort((x,y)=>m[y].length-m[x].length).slice(0,12).map(v=>({k:'g'+v,t:v,s:m[v].length+' blockbuster'+(m[v].length===1?'':'s')}))}
@@ -2224,7 +2231,7 @@ function pcResults(){if(!PC)return '<p class="empty">Cargando la base de datos d
     return `<p class="sub">${L.length} blockbuster${L.length===1?'':'s'} (más de 1.000 M$ de ventas mundiales en 2025) de <b>${esc(pcPick)}</b>, ordenados por ventas.</p>`+L.map(pcCard).join('')}
   const B=pcBB().map(p=>[p,pcLoeUS(p)]).filter(([p,L])=>L&&String(L.f)>=iso(today()).slice(0,String(L.f).length)).sort((a,b)=>String(a[1].f).localeCompare(String(b[1].f))).slice(0,8);
   return `<h2>Próximos vencimientos de blockbusters</h2><p class="sub">Busca cualquier medicamento innovador autorizado por la FDA o la EMA; por compañía o área se muestran solo los blockbusters.</p><div class="mrk">${B.map(([p,L])=>`<button type="button" class="pcl" data-pcp="${p._i}">${pcLogo(p,'m')}<span><b>${esc(p.n)}</b><small>${esc(p.a||'')} · ${esc(pcCo(p))}</small></span><em>${pcD(L.f)}<small>${pcSales(p).toLocaleString('es-ES',{useGrouping:'always'})} M$</small></em></button>`).join('')}</div>`}
-function pcDrawSug(){const box=document.getElementById('pcs');if(!box)return;const S=pcSug();box.innerHTML=S.map(x=>`<button type="button" data-pcs="${esc(x.k)}"><b>${esc(x.t)}</b><small>${esc(x.s)}</small></button>`).join('');box.hidden=!S.length}
+function pcDrawSug(){const box=document.getElementById('pcs');if(!box)return;const S=pcSug(),hd=!norm(pcQ).trim()&&S.length?`<p class="pcsh">${{producto:'Blockbusters con más ventas y exclusividad vigente',compania:'Compañías con más ventas en blockbusters',area:'Áreas con más ventas en blockbusters'}[pcMode]}</p>`:'';box.innerHTML=hd+S.map(x=>`<button type="button" data-pcs="${esc(x.k)}"><b>${esc(x.t)}</b><small>${esc(x.s)}</small></button>`).join('');box.hidden=!S.length}
 V.patentes=async()=>{pcLoad();const tot=PC?PC.productos.length:0;
   let s=head('patentes')+`<p class="sub">Cuándo pierden la exclusividad los medicamentos innovadores en EE. UU., la UE y otros mercados${tot?` · ${tot.toLocaleString('es-ES',{useGrouping:'always'})} productos de FDA y EMA`:''}.</p>`;
   s+=`<div class="seg pcseg" role="group" aria-label="Buscar por">${Object.entries(PCM).map(([k,[t]])=>`<button type="button" data-pcm="${k}" aria-pressed="${pcMode===k}">${t}</button>`).join('')}</div>`;
@@ -2234,6 +2241,8 @@ V.patentes=async()=>{pcLoad();const tot=PC?PC.productos.length:0;
   if(PC&&PC.nota)s+=`<p class="note">${esc(PC.nota)} Ventas: informes de las compañías (2025). Actualizado ${esc(String(PC.actualizado||'').slice(0,10))}.</p>`;
   return s};
 document.addEventListener('input',e=>{if(e.target&&e.target.id==='pcq'){pcQ=e.target.value;pcSel='';pcPick='';pcDrawSug()}});
+document.addEventListener('focusin',e=>{if(e.target&&e.target.id==='pcq'){pcFoc=true;pcDrawSug()}});
+document.addEventListener('focusout',e=>{if(e.target&&e.target.id==='pcq')setTimeout(()=>{if(document.activeElement&&document.activeElement.id==='pcq')return;pcFoc=false;const b=document.getElementById('pcs');if(b&&!norm(pcQ).trim())b.hidden=true},220)});
 V.archivo=async()=>{let s=head('archivo','Todas las ediciones publicadas.');
   if(!CFG.archivo)return s+'<p class="empty">El archivo está disponible en la web app.</p>';
   try{const j=await (await fetch('archivo/ediciones.json',{cache:'no-store'})).json();s+=`<div class="arc">${Object.entries(j).map(([d,e])=>`<a href="${e.html?'archivo/'+esc(d)+'.html':'?d='+esc(d)}"><b>${esc(e.label)}</b><span>${esc(e.kind||'')}</span></a>`).join('')}</div>`}catch(e){s+='<p class="empty">No se pudo cargar el archivo.</p>'}
@@ -2707,7 +2716,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-14T13:28:25+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-14T13:29:52+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
