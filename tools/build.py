@@ -74,8 +74,8 @@ HEAD = """<meta name="viewport" content="width=device-width, initial-scale=1, vi
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Pharma Debrief">
-<meta name="theme-color" content="#f8faf9" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0d1315" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f1f2f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121619" media="(prefers-color-scheme: dark)">
 <meta http-equiv="Cache-Control" content="no-cache">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" sizes="180x180" href="icons/diario-180.png">
@@ -86,7 +86,11 @@ HEAD = """<meta name="viewport" content="width=device-width, initial-scale=1, vi
 <meta property="og:title" content="Pharma Debrief · Inteligencia farmacéutica diaria">
 <meta property="og:description" content="Lo que ha pasado en lo tuyo, qué significa y qué vigilar después. Cada mañana antes de las 08:00, con fuente en cada dato.">
 <meta property="og:url" content="https://mbaosgc-pharma.github.io/pharma-debrief/">
-<meta property="og:image" content="https://mbaosgc-pharma.github.io/pharma-debrief/icons/diario-512.png">
+<meta property="og:image" content="https://mbaosgc-pharma.github.io/pharma-debrief/icons/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pharma Debrief · Inteligencia farmacéutica diaria">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary">
 <script data-goatcounter="https://pharmadebrief.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="https://gc.zgo.at/count.js"></script>"""
