@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-14T16:21:28+00:00 -->
+<!-- build-stamp 2026-12-14T16:22:43+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -2248,12 +2248,20 @@ let ERR=null,SUM=null,BOEJ=null;
 V.como=async()=>{
   if(CFG.archivo&&!ERR){try{ERR=await (await fetch('data/erratas.json',{cache:'no-store'})).json()}catch(_){ERR={erratas:[]}}}
   const E=(ERR&&ERR.erratas)||[];
-  return head('como')+`<div class="card disc"><ul class="pts">
-  <li><b>Elaborado con IA.</b> Claude (Anthropic) selecciona y resume las noticias a partir de fuentes enlazadas. Puede contener errores: comprueba siempre la fuente original.</li>
-  <li><b>No es asesoramiento</b> médico, jurídico, regulatorio ni de inversión, ni sustituye a la ficha técnica o a la fuente oficial. Las cotizaciones llegan con retraso.</li>
-  <li><b>Fuentes citadas.</b> Titulares y resúmenes propios, con enlace al original. Se indica si un dato está confirmado o procede de fuentes no confirmadas.</li>
-  <li><b>Tus datos.</b> Tu perfil se guarda en tu dispositivo; el registro y los avisos usan solo lo necesario. Analítica sin cookies ni datos personales.${CFG.archivo?` <button type="button" class="lnk" data-anal>${gcOff()?'Activarla':'Desactivarla'}</button>`:''}</li>
-  </ul></div>`+(E.length?`<details class="fold"><summary><span><b>Fe de erratas</b><span>${E.length} corrección${E.length===1?'':'es'}</span></span>${CHEV}</summary><div class="fb2">${E.slice(0,30).map(x=>`<div class="it"><div class="meta"><span class="tag">${fmtd(x.fecha)}</span></div><h3>${x.url?link(x.titulo,x.url):esc(x.titulo)}</h3><p class="sub">${esc(x.correccion||'')}</p></div>`).join('')}</div></details>`:'')+
+  const sec=(t,x)=>`<h2>${t}</h2><div class="card disc"><ul class="pts">${x}</ul></div>`;
+  return head('como')+`<p class="sub">Pharma Debrief es un servicio de información para profesionales del sector farmacéutico. Esto es lo que conviene saber antes de usarlo.</p>`+
+  sec('Qué es',`<li><b>Inteligencia diaria</b> sobre la actualidad farmacéutica y biotech de España, la UE y el mundo: regulación, acceso al mercado, ensayos, operaciones y mercados.</li>
+  <li><b>Cuándo se publica.</b> Edición de apertura entre las 08:00 y las 09:00, actualizaciones a lo largo del día y cierre a las 22:00, de lunes a viernes; resumen semanal el sábado y del fin de semana el domingo, si hay algo relevante.</li>`)+
+  sec('Cómo se elabora',`<li><b>Con inteligencia artificial.</b> Claude (Anthropic) lee las fuentes, selecciona, resume y clasifica. Puede contener errores: comprueba siempre la fuente original antes de usar un dato.</li>
+  <li><b>Fuentes oficiales, notas de prensa y medios</b> generales y especializados. Los titulares y resúmenes son propios y breves, citan el medio y enlazan al original; no reproducimos artículos completos.</li>
+  <li><b>Confirmado o no.</b> Cada pieza indica si lo confirma la compañía o el organismo o si procede de fuentes no confirmadas.</li>
+  <li><b>Controles.</b> Cada edición se valida automáticamente y los errores corregidos se publican en la fe de erratas.</li>`)+
+  sec('Límites',`<li><b>No es asesoramiento</b> médico, jurídico, regulatorio ni de inversión, ni sustituye a la ficha técnica o a la fuente oficial.</li>
+  <li><b>Cotizaciones con retraso</b> (Yahoo Finance): no son una recomendación de compra o venta de valores.</li>
+  <li><b>Sin publicidad</b> de medicamentos.</li>`)+
+  sec('Tus datos',`<li><b>En tu dispositivo:</b> tu perfil, tus preferencias y tu última visita.</li>
+  <li><b>Registro y avisos:</b> solo tu nombre, tus intereses y una suscripción técnica cifrada para enviarte las notificaciones. No vendemos datos ni usamos cookies publicitarias.</li>
+  <li><b>Analítica anónima</b> y sin cookies para saber qué secciones se usan.${CFG.archivo?` <button type="button" class="lnk" data-anal>${gcOff()?'Activarla':'Desactivarla'} en este dispositivo</button>`:''}</li>`)+(E.length?`<details class="fold"><summary><span><b>Fe de erratas</b><span>${E.length} corrección${E.length===1?'':'es'}</span></span>${CHEV}</summary><div class="fb2">${E.slice(0,30).map(x=>`<div class="it"><div class="meta"><span class="tag">${fmtd(x.fecha)}</span></div><h3>${x.url?link(x.titulo,x.url):esc(x.titulo)}</h3><p class="sub">${esc(x.correccion||'')}</p></div>`).join('')}</div></details>`:'')+
   `<p class="note">¿Eres titular de un contenido enlazado? Retiramos o modificamos la referencia en 48 horas.</p>`;
 };
 /* ---------- datos abiertos: BOE (Sanidad y medicamentos) y suministro (AEMPS · CIMA) ---------- */
@@ -2797,7 +2805,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-14T16:21:28+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-14T16:22:43+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
