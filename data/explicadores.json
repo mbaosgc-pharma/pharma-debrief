@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-14",
  "explicadores": [
   {
    "id": "mfn",
@@ -23,13 +23,19 @@
      "Europa: Reino Unido pactó con EE. UU. y la agencia sueca TLV advierte que el acuerdo puede encarecer sus medicamentos; Suiza aplaza a 2027 su reforma de precios por miedo a represalias.",
      "STAT",
      "https://www.statnews.com/pharmalot/2026/12/08/swedish-agency-different-approach-than-uk-trump-mfn-policy-assessing-drugs/"
+    ],
+    [
+     "Canadá: 23 lanzamientos cancelados y 28 retrasados por el efecto de la política MFN, según una encuesta de EY para Innovative Medicines Canada (diciembre de 2026).",
+     "Diariofarma",
+     "https://diariofarma.com/2026/12/12/canada-acusa-el-efecto-de-la-politica-mfn-con-23-lanzamientos-cancelados"
     ]
    ],
    "afecta": [
     "Márgenes en EE. UU., el primer mercado del mundo",
     "Precios y lanzamientos en Europa, que pueden subir o retrasarse",
     "Decisiones de inversión en fábricas en EE. UU."
-   ]
+   ],
+   "actualizado": "2026-12-14"
   },
   {
    "id": "biosecure",
@@ -83,13 +89,19 @@
      "Decayó con la disolución de las Cortes (5 de octubre) por las elecciones del 29 de noviembre: el nuevo Gobierno tendrá que volver a presentarlo.",
      "Diariofarma",
      "https://diariofarma.com/2026/10/05/29-n-la-disolucion-de-las-cortes-aboca-al-decaimiento-de-nueve-proyectos-en-sanidad"
+    ],
+    [
+     "El proyecto decayó con el fin de la legislatura tras las elecciones del 29-N; Madrid pide readaptarlo junto con la ley de contratación pública (13 de diciembre de 2026).",
+     "Diariofarma",
+     "https://diariofarma.com/2026/12/13/matute-defiende-el-rol-de-la-farmacia-comunitaria-y-readaptar-la-ley-del-medicamento"
     ]
    ],
    "afecta": [
     "Precio y financiación de los medicamentos",
     "Genéricos, biosimilares y precios de referencia",
     "Dispensación y venta a distancia"
-   ]
+   ],
+   "actualizado": "2026-12-14"
   },
   {
    "id": "ets",

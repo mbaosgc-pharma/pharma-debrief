@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09",
+ "actualizado": "2026-12-14",
  "titulos": {
   "NCT04601831": "Radioterapia de «recebado» tras respuesta incompleta a CAR-T en linfoma no Hodgkin en recaída o refractario",
   "NCT03179930": "Entinostat más pembrolizumab en linfomas en recaída o refractarios",
@@ -45,6 +45,22 @@
   "NCT03625622": "AR1001 durante 26 semanas en alzhéimer leve a moderado",
   "NCT06237309": "REGN5381 en insuficiencia cardiaca con fracción de eyección reducida",
   "NCT05655299": "VTX958 frente a placebo en psoriasis moderada a grave",
-  "NCT03512405": "Pembrolizumab y blinatumomab en leucemia linfoblástica aguda en recaída o refractaria"
+  "NCT03512405": "Pembrolizumab y blinatumomab en leucemia linfoblástica aguda en recaída o refractaria",
+  "NCT05450692": "Ceralasertib más durvalumab frente a docetaxel en cáncer de pulmón no microcítico tras anti-PD-(L)1 y platino (fase 3)",
+  "NCT04984343": "Cinco frente a dos sesiones de radioterapia adaptativa guiada por resonancia en cáncer de próstata",
+  "NCT06584916": "Orforglipron para mantener la pérdida de peso en obesidad o sobrepeso con comorbilidades (ATTAIN-MAINTAIN)",
+  "NCT05378100": "Ketamina para la fatiga en la esclerosis múltiple",
+  "NCT05309460": "Labetalol o nifedipino para controlar la hipertensión posparto: ensayo aleatorizado",
+  "NCT02566395": "Trasplante de progenitores de donante emparentado parcialmente compatible (HLA) en neoplasias hematológicas",
+  "NCT05931367": "Retatrutida semanal en obesidad o sobrepeso con artrosis de rodilla",
+  "NCT06484920": "Pembrolizumab más ATRA en linfoma de Hodgkin y linfoma B no Hodgkin en recaída (fase 2)",
+  "NCT05442190": "SGX302 tópico en psoriasis leve a moderada",
+  "NCT03070886": "Antiandrógenos y radioterapia con o sin docetaxel tras prostatectomía por cáncer de próstata",
+  "NCT04775082": "SCALE KIDS: eficacia de un nuevo fármaco para reducir peso en niños con obesidad",
+  "NCT03850782": "Duración del efecto del implante de bimatoprost de liberación sostenida en glaucoma de ángulo abierto o hipertensión ocular",
+  "NCT05575037": "Mecanismos del beneficio de bloquear IL-4Rα en la enfermedad respiratoria exacerbada por aspirina",
+  "NCT02436993": "Carboplatino y paclitaxel con pertuzumab y trastuzumab o bevacizumab en cáncer de mama (fase 2)",
+  "NCT05459571": "Axicabtagén ciloleucel con corticoides en linfoma B de células grandes en recaída o refractario",
+  "NCT05093634": "EMANATE: setmelanotida en pacientes con variantes genéticas de la vía MC4R"
  }
 }

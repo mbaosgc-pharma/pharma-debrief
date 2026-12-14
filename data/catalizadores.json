@@ -1,37 +1,12 @@
 {
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-14",
  "eventos": [
-  {
-   "fecha": "2026-12-11",
-   "tipo": "Lectura",
-   "t": "Inluriyo (imlunestrant): supervivencia global final de EMBER-3 en cáncer de mama",
-   "compania": "Eli Lilly",
-   "ticker": "LLY",
-   "url": "https://stocktwits.com/news-articles/markets/equity/biotech-stocks-december-strong-arrowhead-obesity-bet-lilly-cancer-test-vanda-fda-deadline-next/cN5WT0SR9tX"
-  },
-  {
-   "fecha": "2026-12-12",
-   "tipo": "PDUFA",
-   "t": "Imsidolimab (Quimilza) en psoriasis pustulosa generalizada",
-   "compania": "Vanda / AnaptysBio",
-   "ticker": "VNDA",
-   "url": "https://biopharmawatch.substack.com/p/20-fda-decisions-by-may-2027-the"
-  },
   {
    "fecha": "2026-12-12",
    "fin": "2026-12-15",
    "tipo": "Congreso",
    "t": "Congreso de la ASH (hematología), Nueva Orleans",
    "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html"
-  },
-  {
-   "fecha": "2026-12-12",
-   "fin": null,
-   "tipo": "Lectura",
-   "t": "Anito-cel · datos a dos años de iMMagine-1 en mieloma (ASH)",
-   "compania": "Gilead / Arcellx",
-   "ticker": "GILD",
-   "url": "https://www.biospace.com/drug-development/gilead-car-t-verdict-looms-over-ash-as-multiple-myeloma-showdown-shapes-up"
   },
   {
    "fecha": "2026-12-14",
@@ -62,10 +37,30 @@
    "url": "https://www.biospace.com/drug-development/gilead-car-t-verdict-looms-over-ash-as-multiple-myeloma-showdown-shapes-up"
   },
   {
+   "fecha": "2026-12-14",
+   "fin": null,
+   "tipo": "Lectura",
+   "t": "SLS009 (tambiciclib) + venetoclax y azacitidina en LMA tras venetoclax (ASH)",
+   "compania": "Sellas Life Sciences",
+   "ticker": "SLS",
+   "url": "https://stocktwits.com/news-articles/markets/equity/sellas-second-leukemia-bet-pfizer-2027-outlook-biotech-watchlist-2-fda-deadlines/cN5vg6bR9CT",
+   "alerta": false
+  },
+  {
    "fecha": "2026-12-15",
    "tipo": "Congreso",
    "t": "Sesión de late-breakers del ASH: CELESTIMO, MagnetisMM-32, HIBISCUS y APOLLO",
    "url": "https://onlineprogram.hematology.org/session-details.aspx?sid=119600"
+  },
+  {
+   "fecha": "2026-12-15",
+   "fin": null,
+   "tipo": "Lectura",
+   "t": "Etavopivat · fase 3 en drepanocitosis (ASH)",
+   "compania": "Novo Nordisk",
+   "ticker": "NVO",
+   "url": "https://stocktwits.com/news-articles/markets/equity/sellas-second-leukemia-bet-pfizer-2027-outlook-biotech-watchlist-2-fda-deadlines/cN5vg6bR9CT",
+   "alerta": false
   },
   {
    "fecha": "2026-12-17",
