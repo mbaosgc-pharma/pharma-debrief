@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-14",
  "etiqueta": "Lunes 14 de diciembre de 2026",
- "tipo": "Edición diaria · actualizada a las 09:51",
- "actualizado": "09:51",
+ "tipo": "Edición diaria · actualizada a las 11:53",
+ "actualizado": "11:53",
  "resumen": [
   {
    "t": "AstraZeneca ultima la compra de Rhythm Pharmaceuticals por más de 10.500 millones de dólares (unos 130 $ por acción), según el WSJ: sería su mayor operación desde Alexion",
@@ -53,6 +53,32 @@
   }
  ],
  "actualidad": [
+  {
+   "id": "n15",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [],
+   "titulo": "Idorsia asegura 72 millones de francos con sus bonistas para lanzar Tryvio/Jeraygo (aprocitentán)",
+   "medio": "Idorsia (nota de prensa)",
+   "fecha": "2026-12-14",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3420414/0/en/idorsia-secures-dedicated-launch-funding-for-tryvio-jeraygo-and-advances-specialist-led-commercialization.html",
+   "puntos": [
+    "Una sociedad vehículo acordada con los bonistas emite 72 M CHF en bonos nuevos al 6 %, con vencimiento en 2050",
+    "Dos tramos de 36 M CHF: el primero, desembolsado el 11 de diciembre; el segundo, previsto para el T4 2027",
+    "Idorsia recibe el 30 % de los ingresos netos mundiales de aprocitentán y aporta 48 M CHF en 2027-2028",
+    "Prevé alcanzar el equilibrio en 2029 y tener su red comercial en EE. UU. en abril de 2027"
+   ],
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Idorsia",
+    "Aprocitentán",
+    "Tryvio",
+    "Hipertensión",
+    "Financiación"
+   ]
+  },
   {
    "id": "n13",
    "ambito": "ccaa",
@@ -824,7 +850,7 @@
     "producto": "Obesidad y diabetes",
     "fecha": "2026-12-11",
     "apertura": 1368.0,
-    "cierre": 1374.24,
+    "cierre": 1374.86,
     "prev": 1369.98,
     "moneda": "USD",
     "estado": "cerrado",
@@ -836,9 +862,9 @@
      1424.1,
      1407.69,
      1369.98,
-     1374.24
+     1374.86
     ],
-    "var": 0.31
+    "var": 0.36
    },
    {
     "nombre": "Johnson & Johnson",
@@ -847,7 +873,7 @@
     "producto": "Oncología e inmunología",
     "fecha": "2026-12-11",
     "apertura": 257.58,
-    "cierre": 258.51,
+    "cierre": 258.48,
     "prev": 257.19,
     "moneda": "USD",
     "estado": "cerrado",
@@ -859,9 +885,9 @@
      267.84,
      266.58,
      257.19,
-     258.51
+     258.48
     ],
-    "var": 0.51
+    "var": 0.5
    },
    {
     "nombre": "AbbVie",
@@ -870,19 +896,19 @@
     "producto": "Skyrizi, Rinvoq",
     "fecha": "2026-12-11",
     "apertura": 292.98,
-    "cierre": 290.77,
+    "cierre": 290.78,
     "prev": 293.04,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 295.11,
+    "max": 295.2,
     "min": 290.46,
     "serie": [
      289.37,
      290.91,
      291.54,
      293.04,
-     290.77
+     290.78
     ],
     "var": -0.77
    },
@@ -892,23 +918,23 @@
     "logo": "roche",
     "producto": "Oncología y diagnóstico",
     "bolsa": "SIX Swiss",
-    "fecha": "2026-12-11",
-    "apertura": 392.0,
-    "cierre": 393.0,
-    "prev": 394.5,
+    "fecha": "2026-12-14",
+    "apertura": 391.6,
+    "cierre": 389.2,
+    "prev": 393.0,
     "moneda": "CHF",
-    "estado": "cerrado",
+    "estado": "en sesión",
     "fuente": "Yahoo Finance",
-    "max": 394.4,
-    "min": 390.2,
+    "max": 392.7,
+    "min": 388.3,
     "serie": [
-     406.5,
      407.3,
      406.4,
      394.5,
-     393.0
+     393.0,
+     389.2
     ],
-    "var": -0.38
+    "var": -0.97
    },
    {
     "nombre": "Merck & Co.",
@@ -917,7 +943,7 @@
     "producto": "Keytruda",
     "fecha": "2026-12-11",
     "apertura": 140.0,
-    "cierre": 139.23,
+    "cierre": 139.17,
     "prev": 139.48,
     "moneda": "USD",
     "estado": "cerrado",
@@ -929,9 +955,9 @@
      143.85,
      141.91,
      139.48,
-     139.23
+     139.17
     ],
-    "var": -0.18
+    "var": -0.22
    },
    {
     "nombre": "AstraZeneca",
@@ -940,21 +966,21 @@
     "producto": "Oncología, ADC",
     "fecha": "2026-12-11",
     "apertura": 184.34,
-    "cierre": 184.87,
+    "cierre": 184.69,
     "prev": 183.92,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 186.34,
-    "min": 183.86,
+    "min": 183.84,
     "serie": [
      189.3,
      188.16,
      188.46,
      183.92,
-     184.87
+     184.69
     ],
-    "var": 0.52
+    "var": 0.42
    },
    {
     "nombre": "Novartis",
@@ -963,21 +989,21 @@
     "producto": "Radioligandos",
     "fecha": "2026-12-11",
     "apertura": 152.67,
-    "cierre": 151.75,
+    "cierre": 151.71,
     "prev": 152.09,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 152.85,
-    "min": 151.59,
+    "min": 151.58,
     "serie": [
      157.03,
      156.25,
      156.54,
      152.09,
-     151.75
+     151.71
     ],
-    "var": -0.22
+    "var": -0.25
    },
    {
     "nombre": "Novo Nordisk",
@@ -986,21 +1012,21 @@
     "producto": "Semaglutida, CagriSema",
     "fecha": "2026-12-11",
     "apertura": 41.21,
-    "cierre": 40.68,
+    "cierre": 40.67,
     "prev": 40.57,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 41.48,
-    "min": 40.68,
+    "min": 40.67,
     "serie": [
      40.91,
      40.74,
      41.51,
      40.57,
-     40.68
+     40.67
     ],
-    "var": 0.27
+    "var": 0.25
    },
    {
     "nombre": "Pfizer",
@@ -1062,7 +1088,7 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 478.86,
+    "max": 478.9,
     "min": 470.89,
     "serie": [
      481.26,
@@ -1079,13 +1105,13 @@
     "logo": "gilead",
     "producto": "Lenacapavir, anito-cel",
     "fecha": "2026-12-11",
-    "apertura": 168.73,
+    "apertura": 169.14,
     "cierre": 166.23,
     "prev": 169.39,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 170.29,
+    "max": 170.3,
     "min": 166.09,
     "serie": [
      173.35,
@@ -1102,7 +1128,7 @@
     "logo": "vertex",
     "producto": "Dolor no opioide, renal",
     "fecha": "2026-12-11",
-    "apertura": 527.4,
+    "apertura": 525.73,
     "cierre": 521.38,
     "prev": 524.58,
     "moneda": "USD",
@@ -1148,7 +1174,7 @@
     "logo": "argenx",
     "producto": "Vyvgart (FcRn)",
     "fecha": "2026-12-11",
-    "apertura": 1146.94,
+    "apertura": 1148.24,
     "cierre": 1143.43,
     "prev": 1145.47,
     "moneda": "USD",
@@ -1171,7 +1197,7 @@
     "logo": "moderna",
     "producto": "Vacunas de ARNm",
     "fecha": "2026-12-11",
-    "apertura": 239.89,
+    "apertura": 240.0,
     "cierre": 235.11,
     "prev": 238.7,
     "moneda": "USD",
@@ -1217,13 +1243,13 @@
     "logo": "genmab",
     "producto": "Epkinly, royalties de Darzalex",
     "fecha": "2026-12-11",
-    "apertura": 56.3,
+    "apertura": 56.32,
     "cierre": 55.74,
     "prev": 56.31,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 56.53,
+    "max": 56.54,
     "min": 55.7,
     "serie": [
      56.25,
@@ -1240,14 +1266,14 @@
     "logo": "alnylam",
     "producto": "Amvuttra (ARNi)",
     "fecha": "2026-12-11",
-    "apertura": 174.45,
+    "apertura": 174.22,
     "cierre": 170.96,
     "prev": 173.52,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 176.86,
-    "min": 169.32,
+    "min": 169.33,
     "serie": [
      177.53,
      178.15,
@@ -1299,6 +1325,32 @@
  },
  "ensayos": {
   "resultados": [
+   {
+    "area": "Hematología (linfoma T)",
+    "titulo": "APG-5918 de Ascentage, inhibidor oral de PRC2/EED, logra un 62,5 % de respuestas en linfoma T en recaída",
+    "fase": "Fase 1",
+    "medio": "Ascentage Pharma (nota de prensa)",
+    "fecha": "2026-12-14",
+    "areas": [
+     "oncologia"
+    ],
+    "url": "https://globenewswire.com/news-release/2026/12/14/3420399/0/en/ash2026-ascentage-pharma-presents-encouraging-antitumor-activity-of-prc2-eed-inhibitor-apg-5918-in-r-r-tcl-in-its-oral-presentation.html",
+    "puntos": [
+     "Fase 1 en EE. UU. y China con dosis orales diarias de 50 a 800 mg; presentación oral en la ASH",
+     "Cohorte de 600 mg (32 pacientes): respuesta global del 62,5 % (12,5 % completas) y mediana de supervivencia libre de progresión de 19,1 meses",
+     "Toxicidad de grado ≥3 sobre todo hematológica (neutropenia 28,9 %, trombocitopenia 25 %); sin toxicidades limitantes hasta 800 mg"
+    ],
+    "significa": "Abre una vía epigenética en un linfoma con pocas opciones tras la recaída.",
+    "nct": "NCT05415098",
+    "alerta": false,
+    "keywords": [
+     "Ascentage Pharma",
+     "APG-5918",
+     "Linfoma T",
+     "Epigenética",
+     "ASH"
+    ]
+   },
    {
     "area": "Hematología (leucemia linfocítica crónica)",
     "titulo": "AMPLIFY y ELEVATE-TN: Calquence de AstraZeneca mantiene el beneficio a cinco y diez años en leucemia linfocítica crónica de primera línea",
@@ -1551,6 +1603,35 @@
   ]
  },
  "global": [
+  {
+   "titulo": "Suiza estudia subir el precio de los fármacos nuevos para que la industria no deje de lanzarlos por la política MFN de Trump",
+   "region": "Suiza",
+   "impacto": "medio",
+   "categoria": "Política de precios",
+   "medio": "Swissinfo (Bloomberg)",
+   "fecha": "2026-12-11",
+   "url": "https://swissinfo.ch/eng/swiss-review-drug-pricing-to-protect-pharma-from-trump-push/92528452",
+   "puntos": [
+    "Un grupo de trabajo del Gobierno propone precios más altos desde el lanzamiento, con un fondo que evite cargarlos al seguro obligatorio",
+    "Un panel con representantes de la industria calcula hasta 1.000 M CHF (1.200 M$) de coste adicional",
+    "El Gobierno da de plazo a los departamentos hasta junio de 2027 y niega ceder a la presión de la Casa Blanca"
+   ],
+   "efecto": "Primer país de la cesta MFN que se plantea subir precios: favorece a Roche y Novartis y sienta precedente para que Europa pague más por la innovación.",
+   "confirmacion": "confirmado",
+   "enlaces": [
+    {
+     "t": "Le Temps",
+     "url": "https://www.letemps.ch/en/switzerland/to-placate-donald-trump-on-drug-prices-bern-risks-pushing-up-health-insurance-premiums"
+    }
+   ],
+   "keywords": [
+    "Suiza",
+    "MFN",
+    "Precios de medicamentos",
+    "Roche",
+    "Novartis"
+   ]
+  },
   {
    "titulo": "Wall Street frena la venta el viernes, pero cierra su peor semana en meses: el S&P 500 cae un 3,2 %",
    "region": "EE. UU.",
