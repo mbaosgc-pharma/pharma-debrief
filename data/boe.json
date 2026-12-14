@@ -1,7 +1,55 @@
 {
- "actualizado": "2026-12-11T17:06Z",
+ "actualizado": "2026-12-14T07:41Z",
  "fuente": "BOE · API de datos abiertos (sumario)",
  "dias": [
+  {
+   "fecha": "2026-12-14",
+   "total": 297,
+   "items": [
+    {
+     "id": "BOE-B-2026-40851",
+     "titulo": "Anuncio de formalización de contratos de: Gerencia de Atención Sanitaria de Melilla - Instituto Nacional de Gestión Sanitaria. Objeto: Mantenimiento integral de los edificios e instalaciones de la Gerencia de Atención Sanitaria en Melilla, dependientes del Instituto Nacional de Gestión Sanitaria. Expediente: P.A. 2026-108-GME.",
+     "departamento": "MINISTERIO DE SANIDAD",
+     "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+     "epigrafe": "",
+     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40851",
+     "url_pdf": "https://www.boe.es/boe/dias/2026/12/14/pdfs/BOE-B-2026-40851.pdf"
+    },
+    {
+     "id": "BOE-B-2026-40852",
+     "titulo": "Anuncio de formalización de contratos de: Gerencia del Centro Nacional de Dosimetría del Instituto Nacional de Gestión Sanitaria. Objeto: Suministro de dosímetros de radiaciones ionizantes por termoluminiscencia (TLD), para el Centro Nacional de Dosimetría. Expediente: PNSP/2026/045/CND.",
+     "departamento": "MINISTERIO DE SANIDAD",
+     "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+     "epigrafe": "",
+     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40852",
+     "url_pdf": "https://www.boe.es/boe/dias/2026/12/14/pdfs/BOE-B-2026-40852.pdf"
+    },
+    {
+     "id": "BOE-B-2026-40860",
+     "titulo": "Anuncio de licitación de: Dirección del Instituto de Salud Carlos III. Objeto: Redacción de proyecto y ejecución de las obras de construcción de salas blancas de grado farmacéutico en el edificio del Centro de Terapias Avanzadas (CTA) del campus Majadahonda del ISCIII . Expediente: OM0212/2026.",
+     "departamento": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
+     "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+     "epigrafe": "",
+     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-40860",
+     "url_pdf": "https://www.boe.es/boe/dias/2026/12/14/pdfs/BOE-B-2026-40860.pdf"
+    }
+   ]
+  },
+  {
+   "fecha": "2026-12-12",
+   "total": 171,
+   "items": [
+    {
+     "id": "BOE-A-2026-26113",
+     "titulo": "Real Decreto 1094/2026, de 10 de diciembre, por el que se regula el Comité de Cuidados en Salud.",
+     "departamento": "MINISTERIO DE SANIDAD",
+     "seccion": "I. Disposiciones generales",
+     "epigrafe": "Organización",
+     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26113",
+     "url_pdf": "https://www.boe.es/boe/dias/2026/12/12/pdfs/BOE-A-2026-26113.pdf"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-11",
    "total": 210,
