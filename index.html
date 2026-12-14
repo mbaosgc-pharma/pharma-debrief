@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-14T16:19:33+00:00 -->
+<!-- build-stamp 2026-12-14T16:21:28+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -1254,6 +1254,8 @@ html{background:var(--bg)}
 .tabbar{background:var(--sf)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;transform:translate3d(0,0,0);-webkit-backface-visibility:hidden;backface-visibility:hidden;will-change:transform;contain:layout paint}
 .top{background:var(--bg)!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;transform:translate3d(0,0,0);-webkit-backface-visibility:hidden;backface-visibility:hidden}
 .edge{transform:translate3d(0,0,0)}
+.disc .pts{margin:2px 0;padding-left:18px}.disc .pts li{margin:6px 0;font-size:14.5px;line-height:1.45}
+.fsrc summary{cursor:pointer;font-weight:600;margin-bottom:6px}
 </style>
 <script>
 {
@@ -2246,15 +2248,13 @@ let ERR=null,SUM=null,BOEJ=null;
 V.como=async()=>{
   if(CFG.archivo&&!ERR){try{ERR=await (await fetch('data/erratas.json',{cache:'no-store'})).json()}catch(_){ERR={erratas:[]}}}
   const E=(ERR&&ERR.erratas)||[];
-  const sec=(t,x)=>`<h2>${t}</h2><div class="card">${x}</div>`;
-  return head('como')+`<p class="sub">Qué fuentes usamos, cuándo se publica, cómo interviene la inteligencia artificial y cómo corregimos errores.</p>`+
-  sec('Cuándo se publica',`<ul class="pts"><li>Edición de apertura de lunes a viernes entre las 08:00 y las 09:00 (hora de Madrid).</li><li>Actualizaciones a las 09:00, 13:00, 17:00 y 21:00, sin avisos, y cierre a las 22:00 con la sesión de Wall Street.</li><li>Resumen semanal el sábado a las 08:00 y resumen del fin de semana el domingo a las 22:00, solo si ha pasado algo relevante.</li><li>Cotizaciones cada 30 minutos en horario de mercado; notas de la CIPM e IPT tres veces al día; BOE y problemas de suministro de la AEMPS por sus datos abiertos.</li></ul>`)+
-  sec('De dónde sale la información',`<ul class="pts"><li><b>Fuentes oficiales</b>: BOE y boletines autonómicos, Ministerio de Sanidad (CIPM, BIFIMED), AEMPS, EMA, Comisión Europea, FDA y ClinicalTrials.gov.</li><li><b>Notas de prensa</b> de compañías y organismos.</li><li><b>Medios</b> generales y especializados: redactamos titulares y resúmenes propios y breves, citamos siempre el medio y enlazamos al artículo original. No reproducimos artículos completos, imágenes ni capturas.</li><li>Cada pieza indica si está <b>confirmada</b> por la compañía o el organismo o si procede de <b>fuentes</b> no confirmadas.</li></ul>`)+
-  sec('Inteligencia artificial',`<p>Las ediciones se elaboran automáticamente con inteligencia artificial (Claude, de Anthropic): lee las fuentes, selecciona, resume y clasifica. Puede cometer errores, por eso cada dato lleva su enlace a la fuente original y conviene comprobarla antes de usarlo.</p><p>Hay controles automáticos de calidad (validación de cada edición, avisos si una fuente falla o si una publicación se retrasa) y una fe de erratas pública.</p>`)+
-  sec('Para qué sirve y para qué no',`<p>Pharma Debrief es un servicio de información para profesionales. No es asesoramiento médico, jurídico, regulatorio ni de inversión, no sustituye a la ficha técnica ni a la fuente oficial y no contiene publicidad de medicamentos. Las cotizaciones llegan con retraso y no son recomendaciones de compra o venta de valores.</p>`)+
-  sec('Tus datos',`<p>El perfil, las preferencias y la última visita se guardan en tu dispositivo. Si te registras o activas los avisos, se guardan tu nombre, tus áreas de interés y una suscripción técnica cifrada para enviarte los avisos. No usamos cookies publicitarias ni vendemos datos.</p><p>Para saber qué secciones se usan, contamos las pantallas vistas y algunas acciones (compartir, añadir al calendario, «¿Te ha sido útil?») con GoatCounter, una analítica que no usa cookies ni identifica a las personas, y las anotamos de forma anónima (sin nombre ni identificador) en nuestra hoja de registros: fecha, sección, acción, perfil de consulta y tipo de dispositivo.</p>${CFG.archivo?`<p><button type="button" class="lnk" data-anal>${gcOff()?'Activar':'Desactivar'} la analítica en este dispositivo</button></p>`:''}`)+
-  sec('Fe de erratas',E.length?E.slice(0,30).map(x=>`<div class="it"><div class="meta"><span class="tag">${fmtd(x.fecha)}</span></div><h3>${x.url?link(x.titulo,x.url):esc(x.titulo)}</h3><p class="sub">${esc(x.correccion||'')}</p></div>`).join(''):'<p class="empty" style="padding:0">Aún no hay correcciones publicadas.</p>')+
-  `<p class="note">Si eres titular de un contenido enlazado y quieres que modifiquemos o retiremos una referencia, lo atenderemos en 48 horas.</p>`;
+  return head('como')+`<div class="card disc"><ul class="pts">
+  <li><b>Elaborado con IA.</b> Claude (Anthropic) selecciona y resume las noticias a partir de fuentes enlazadas. Puede contener errores: comprueba siempre la fuente original.</li>
+  <li><b>No es asesoramiento</b> médico, jurídico, regulatorio ni de inversión, ni sustituye a la ficha técnica o a la fuente oficial. Las cotizaciones llegan con retraso.</li>
+  <li><b>Fuentes citadas.</b> Titulares y resúmenes propios, con enlace al original. Se indica si un dato está confirmado o procede de fuentes no confirmadas.</li>
+  <li><b>Tus datos.</b> Tu perfil se guarda en tu dispositivo; el registro y los avisos usan solo lo necesario. Analítica sin cookies ni datos personales.${CFG.archivo?` <button type="button" class="lnk" data-anal>${gcOff()?'Activarla':'Desactivarla'}</button>`:''}</li>
+  </ul></div>`+(E.length?`<details class="fold"><summary><span><b>Fe de erratas</b><span>${E.length} corrección${E.length===1?'':'es'}</span></span>${CHEV}</summary><div class="fb2">${E.slice(0,30).map(x=>`<div class="it"><div class="meta"><span class="tag">${fmtd(x.fecha)}</span></div><h3>${x.url?link(x.titulo,x.url):esc(x.titulo)}</h3><p class="sub">${esc(x.correccion||'')}</p></div>`).join('')}</div></details>`:'')+
+  `<p class="note">¿Eres titular de un contenido enlazado? Retiramos o modificamos la referencia en 48 horas.</p>`;
 };
 /* ---------- datos abiertos: BOE (Sanidad y medicamentos) y suministro (AEMPS · CIMA) ---------- */
 function boeBlock(){if(!BOEJ||!BOEJ.dias)return '';const D=BOEJ.dias.filter(d=>(d.items||[]).length).slice(0,3);if(!D.length)return '';
@@ -2604,7 +2604,7 @@ function refreshBadge(){const H=alertHits(),b=document.getElementById('abadge');
   const vis=getV(),n=route==='alertas'?0:H.reduce((t,{a,hits})=>t+hits.filter(x=>!vis.has(hkey(a,x))).length,0);
   if(b){b.hidden=!n;b.textContent=n>99?'99+':n}
   const bt=b&&b.closest('button');if(bt)bt.setAttribute('aria-label',n?`Mis alertas: ${n} novedad${n===1?'':'es'}`:'Mis alertas')}
-const foot=()=>`<div class="foot">${data.fuentes?`<p>${esc(data.fuentes)}</p>`:''}${data.actualizado?`<p>Actualizado: ${esc(data.actualizado)} (hora de Madrid).</p>`:''}<p class="aiw">Edición elaborada automáticamente con inteligencia artificial (Claude, de Anthropic) a partir de las fuentes enlazadas en cada pieza; puede contener errores: comprueba siempre la fuente original. Información para profesionales: no es asesoramiento médico, jurídico, regulatorio ni de inversión.${/^(mercados|catalizadores|mna|pipeline|compet)$/.test(route)?' Cotizaciones con retraso (Yahoo Finance): no son una recomendación de compra o venta de valores.':''} <a href="#como" data-go="como">Cómo trabajamos</a></p></div>`;
+const foot=()=>route==='como'?'':`<div class="foot">${data.fuentes?`<details class="fsrc"><summary>Fuentes revisadas en esta edición</summary><p>${esc(data.fuentes)}</p></details>`:''}${data.actualizado?`<p>Actualizado: ${esc(data.actualizado)} (hora de Madrid).</p>`:''}<p class="aiw">Edición elaborada automáticamente con inteligencia artificial (Claude, de Anthropic) a partir de las fuentes enlazadas en cada pieza; puede contener errores: comprueba siempre la fuente original. Información para profesionales: no es asesoramiento médico, jurídico, regulatorio ni de inversión.${/^(mercados|catalizadores|mna|pipeline|compet)$/.test(route)?' Cotizaciones con retraso (Yahoo Finance): no son una recomendación de compra o venta de valores.':''} <a href="#como" data-go="como">Cómo trabajamos</a></p></div>`;
 function menu(){const P=PF();
   $('#menulist').innerHTML=MENU.map(([g,its])=>`<div class="grp"><p>${esc(g)}</p>${its.map(([k,t])=>`<a href="#${k}" data-go="${k}" ${route===k?'aria-current="page"':''}>${IC[k]}<span>${esc(t)}</span>${CHEV}</a>`).join('')}${g==='Ajustes'?`<a href="#" data-perfil-open>${IC[P.ic]||IC.hoy}<span>Qué consulto: ${esc(P.c)}</span>${CHEV}</a>`:''}</div>`).join('')+
   `<div class="mapr"><p>Apariencia</p><div class="seg" role="group" aria-label="Modo">${[['auto','Automático'],['light','Claro'],['dark','Oscuro']].map(([k,t])=>`<button type="button" data-tema-ui="${k}" aria-pressed="${TEMA===k}">${t}</button>`).join('')}</div><div class="seg" role="group" aria-label="Tamaño de letra">${[[1,'A'],[1.1,'A+'],[1.2,'A++']].map(([k,t])=>`<button type="button" data-letra="${k}" aria-pressed="${LETRA===k}">${t}</button>`).join('')}</div></div>`}
@@ -2797,7 +2797,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-14T16:19:33+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-14T16:21:28+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
