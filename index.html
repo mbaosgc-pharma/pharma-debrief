@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-14T16:37:23+00:00 -->
+<!-- build-stamp 2026-12-14T16:37:56+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -1486,7 +1486,7 @@ function regForm(ctx){const A=AREAS||[],sel=A.filter(a=>FD.areas.includes(a.id))
   const grp=(g,t)=>`<p class="msg" data-ag="${g}">${t}</p>`+A.filter(a=>a.g===g).map(a=>`<label class="mso" data-g="${g}" data-aq="${esc(aq(a))}"><input type="checkbox" data-farea="${esc(a.id)}"${FD.areas.includes(a.id)?' checked':''}><span>${esc(a.n)}</span></label>`).join('');
   return `<div class="rf" id="regf" data-rctx="${ctx}">
   <div class="yrow"><label>Nombre *<input id="f-nombre" value="${esc(FD.nombre||'')}" autocomplete="given-name" enterkeyhint="next"></label><label>Apellidos *<input id="f-apellidos" value="${esc(FD.apellidos||'')}" autocomplete="family-name" enterkeyhint="next"></label></div>
-  <label class="ytg noi"><input type="checkbox" id="f-noind"${FD.noind?' checked':''}><span>No pertenezco al sector farmacéutico ni a un sector afín<span>No es necesario indicar compañía; tus áreas y enfermedades de interés se mantienen.</span></span></label>
+  <label class="ytg noi"><input type="checkbox" id="f-noind"${FD.noind?' checked':''}><span>No pertenezco al sector farmacéutico ni a un sector afín</span></label>
   ${FD.noind?'':`<label>Compañía <small>(opcional)</small><input id="f-compania" value="${esc(FD.compania||'')}" list="fcos" autocomplete="organization" enterkeyhint="next"></label><datalist id="fcos">${cos.map(c=>`<option value="${esc(c)}">`).join('')}</datalist>`}
   <div><span class="flb">País principal</span><select id="f-pais" class="fsel"><option value="">Selecciona tu país</option>${Object.entries(TERR).map(([k,t])=>`<option value="${k}"${FD.pais===k?' selected':''}>${esc(t.n)}</option>`).join('')}<option value="OT"${FD.pais==='OT'?' selected':''}>Otro país</option></select></div>
   <div><span class="flb">Ámbito de tu puesto</span><div class="seg fseg" role="group" aria-label="Ámbito">${Object.entries(TAMB).map(([k,t])=>`<button type="button" data-famb="${k}" aria-pressed="${FD.ambito===k}">${t}</button>`).join('')}</div></div>
@@ -2823,7 +2823,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-14T16:37:23+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-14T16:37:56+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
