@@ -1191,6 +1191,14 @@ details.udt>summary,.lnk,a{color:var(--ac)}
 .pf[aria-pressed=true]{outline-color:var(--ink)!important;border-color:var(--ink)!important}
 .nvb{background:var(--acs)!important}.nvb i{background:var(--ac)!important}
 .toast{background:var(--ink)!important;color:var(--sf)!important}
+/* importancia: barra de cobertura (1/3, 2/3, completa) */
+.imp{display:inline-block!important;position:relative;width:30px!important;min-width:30px!important;height:6px;border-radius:3px;background:var(--line);overflow:hidden;vertical-align:middle;flex:none;font-size:0!important;gap:0!important}
+.imp i{position:absolute!important;left:0;top:0;bottom:0;width:33.4%;border-radius:3px;background:var(--mut);opacity:1!important}
+.imp.i2 i{width:66.7%;background:var(--ac)}
+.imp.i3 i{width:100%;background:var(--al)}
+.uim{align-items:center;margin-right:2px}
+.impl>span{gap:10px!important}.chips .imp{margin-right:8px}
+.gib .imp{margin-right:6px}
 </style>
 <script>
 {
@@ -2273,7 +2281,7 @@ function drawSheet(){const el=$('#sheet');if(!SHEET){el.innerHTML='';return}cons
   ${r.cat?`<div class="qc">${IC.catalizadores}<span>${esc(r.cat)}</span></div>`:''}
   <a class="go" href="${yu}" target="_blank" rel="noopener"><span>Ver gráfico y precio actual en Yahoo Finanzas</span>${CHEV}</a></div>`}
 const lvl=n=>n.nivel||({alto:3,medio:2,bajo:1}[n.impacto])||1;
-const bars=n=>`<span class="imp i${n}" role="img" aria-label="Importancia ${['','baja','media','alta'][n]}"><i>!</i><i>!</i><i>!</i></span>`;
+const bars=n=>`<span class="imp i${n}" role="img" aria-label="Importancia ${['','baja','media','alta'][n]}" title="Importancia ${['','baja','media','alta'][n]}"><i></i></span>`;
 let gimp='todas',fopen='';
 const SLD='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6h17M3.5 12h17M3.5 18h17"/><circle cx="15.5" cy="6" r="2.4" fill="var(--sf)"/><circle cx="7" cy="12" r="2.4" fill="var(--sf)"/><circle cx="12" cy="18" r="2.4" fill="var(--sf)"/></svg>';
 function fbar(kind,label,opts,cur,extra){const sel=opts.find(o=>o[0]===cur),on=cur!==opts[0][0];
@@ -2290,7 +2298,7 @@ function glist(){const G=gsorted(),old=new Date(today());old.setDate(old.getDate
     <div class="gi"><span class="gil">Impacto en el sector farma</span><span class="gib">${bars(L)}<b>${IMN[L]}</b></span></div>${n.efecto?`<p class="ge">${esc(n.efecto)}</p>`:''}
     ${(n.puntos||[]).length||(n.enlaces||[]).length?`<details class="gdt"><summary>Ver detalles</summary>${pts(n)}${more(n.enlaces)}${glos(n)}${kwchips(n)}</details>`:''}</article>`};
   if(!f.length)return '<p class="empty">Ninguna noticia con estos filtros.</p>';
-  return `<p class="note" style="margin:2px 0 6px">${f.length} de ${G.length} noticias, de la más reciente a la más antigua (impacto en el sector farma: ${bars(3)} alto · ${bars(2)} medio · ${bars(1)} bajo).</p>`+f.map(card).join('')}
+  return f.map(card).join('')}
 V.global=()=>{const G=gsorted(),c=k=>G.filter(n=>lvl(n)===k).length,cc=k=>G.filter(n=>gcatOf(n)===k).length,nA=(gcat!=='todas')+(gimp!=='todas')+!!gq.trim();
   let s=head('global')+`<p class="sub">El contexto en el que se mueven las farmacéuticas: economía, empresas, política, aranceles, precios y geopolítica, y cómo afecta a la inversión.</p>`;
   s+=`<div class="fb"><button type="button" class="fbtn" data-fopen="glob" aria-expanded="${fopen==='glob'}">${SLD}<span>Filtrar</span>${nA?`<em>${nA}</em>`:''}</button>${nA&&fopen!=='glob'?`<button type="button" class="lnk" data-gclr>Quitar filtros</button>`:''}</div>`;
