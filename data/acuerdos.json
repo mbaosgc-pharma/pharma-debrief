@@ -41,6 +41,40 @@
    ]
   },
   {
+   "fecha": "2026-12-15",
+   "tipo": "Licencia",
+   "comprador": "Chugai",
+   "objetivo": "Frontier Medicines",
+   "titulo": "Chugai licencia la plataforma CovalentAI de Frontier Medicines para dianas oncológicas por hasta 1.046 M$",
+   "importe": "20 M$ por adelantado + hasta 1.026 M$ en hitos",
+   "valor_musd": 1046,
+   "area": "Oncología",
+   "areas": [
+    "oncologia"
+   ],
+   "puntos": [
+    "Descubrimiento de moléculas pequeñas covalentes contra dianas oncológicas con la plataforma CovalentAI",
+    "Chugai financia la I+D y pagará royalties además de los hitos"
+   ],
+   "url": "https://finance.yahoo.com/news/chugai-frontier-agree-1-046bn-104635066.html",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "activos": [
+    {
+     "nombre": "Plataforma CovalentAI (dianas oncológicas)",
+     "area": "Oncología",
+     "fase": "Preclínico"
+    }
+   ],
+   "keywords": [
+    "Chugai",
+    "Frontier Medicines",
+    "Licencias",
+    "Oncología",
+    "Inteligencia artificial"
+   ]
+  },
+  {
    "fecha": "2026-12-11",
    "tipo": "Licencia",
    "comprador": "Aerska",

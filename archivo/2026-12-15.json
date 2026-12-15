@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-15",
  "etiqueta": "Martes 15 de diciembre de 2026",
- "tipo": "Edición diaria · actualizada a las 09:14",
- "actualizado": "09:14",
+ "tipo": "Edición diaria · actualizada a las 13:09",
+ "actualizado": "13:09",
  "resumen": [
   {
    "t": "AstraZeneca compra Rhythm Pharmaceuticals por 128 $ por acción (unos 10.100 millones) más un CVR de hasta 14 $: entra en obesidad rara con Imcivree",
@@ -13,6 +13,11 @@
    "t": "La FDA aprueba Khondaya (ianalumab) de Novartis, primer tratamiento dirigido para el síndrome de Sjögren en EE. UU.",
    "url": "https://finance.yahoo.com/healthcare/articles/novartis-receives-fda-approval-khondaya-060000016.html",
    "alerta": true
+  },
+  {
+   "t": "Kodiak supera la fase 3 PEAK: Keyzelody (KSI-101) gana 12–15 letras de visión frente a 2 con placebo en edema macular inflamatorio",
+   "url": "https://www.stocktitan.net/news/KOD/keyzelody-tm-ksi-101-meets-primary-and-key-secondary-endpoints-in-lhelwqe9yiod.html",
+   "alerta": false
   },
   {
    "t": "Sanidad (CIPM) propone sacar de la financiación pública varios formatos de Apiretal y Buscapina por existir alternativas",
@@ -48,6 +53,175 @@
   }
  ],
  "actualidad": [
+  {
+   "id": "u1",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "areas": [],
+   "titulo": "El precio de los medicamentos sube un 1,9 % en noviembre, frente al 4,1 % del IPC general",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-15",
+   "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261215/el-precio-de-los-medicamentos-modera-su-subida-al-en-noviembre-mientras-la-inflacion-escala/368374_0.html",
+   "puntos": [
+    "Medicamentos +1,9 % interanual en noviembre, 2,2 puntos por debajo del IPC (4,1 %), según el INE",
+    "En el mes, −0,1 % en medicamentos frente a −0,8 % del índice general",
+    "Las primas de seguros de salud suben un 8,9 % interanual"
+   ],
+   "porque": "Con precios intervenidos, la brecha con la inflación general estrecha los márgenes de los laboratorios en España.",
+   "alerta": false,
+   "cierre": false,
+   "confirmacion": "confirmado",
+   "enlaces": [],
+   "keywords": [
+    "INE",
+    "IPC",
+    "Precio de los medicamentos",
+    "España",
+    "Market Access"
+   ]
+  },
+  {
+   "id": "u2",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [
+    "obesidad"
+   ],
+   "titulo": "La OMS precalifica la semaglutida de Novo Nordisk para la diabetes tipo 2",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-15",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261215/la-oms-emite-su-sello-de-calidad-para-el-principio-activo-ozempic-con-estas-tres-implicaciones/368373_0.html",
+   "puntos": [
+    "Precalificación solo para diabetes tipo 2, no para obesidad; Novo es la primera compañía en obtenerla",
+    "Facilita compras de agencias internacionales y países de renta baja y media",
+    "La patente ya ha expirado en India, China, Brasil y Canadá"
+   ],
+   "alerta": false,
+   "cierre": false,
+   "confirmacion": "confirmado",
+   "enlaces": [],
+   "keywords": [
+    "OMS",
+    "Novo Nordisk",
+    "Semaglutida",
+    "Ozempic",
+    "Obesidad"
+   ]
+  },
+  {
+   "id": "u3",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "seguridad",
+   "areas": [],
+   "titulo": "Stock de seguridad y cadena de frío, ejes del Plan de Contingencia del SNS ante apagones",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-15",
+   "url": "https://diariofarma.com/2026/12/15/stock-de-seguridad-y-cadena-de-frio-marcan-el-plan-de-contingencia-del-sns-ante-apagones",
+   "puntos": [
+    "Plan marco nacido del apagón de abril de 2025: 61 procesos, 122 escenarios de riesgo y 333 medidas",
+    "Primera entrega con 84 fichas operativas para 17 procesos críticos; 249 medidas quedan para una segunda fase",
+    "Aplicación voluntaria, sin calendario único ni presupuesto obligatorio"
+   ],
+   "porque": "Afecta a la logística de medicamentos termolábiles y a los stocks de seguridad que exigirán los hospitales.",
+   "alerta": false,
+   "cierre": false,
+   "confirmacion": "confirmado",
+   "enlaces": [],
+   "keywords": [
+    "Ministerio de Sanidad",
+    "SNS",
+    "Plan de contingencia",
+    "Cadena de frío",
+    "Problemas de suministro"
+   ]
+  },
+  {
+   "id": "u4",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [],
+   "titulo": "El informe JIACRA V de ECDC, EFSA, EMA y EEA asocia menos uso de antimicrobianos a menos resistencias en Europa",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-15",
+   "url": "https://diariofarma.com/2026/12/15/el-informe-jiacra-v-asocia-menos-uso-de-antimicrobianos-a-menor-resistencia-en-europa",
+   "puntos": [
+    "El consumo en animales productores de alimentos cayó un 45 % entre 2015 y 2024",
+    "El consumo medio de antibióticos subió en torno a un 6 % en 2022–2024 en personas y animales",
+    "La Agencia Europea de Medio Ambiente participa por primera vez"
+   ],
+   "alerta": false,
+   "cierre": false,
+   "confirmacion": "confirmado",
+   "enlaces": [],
+   "keywords": [
+    "EMA",
+    "ECDC",
+    "Resistencia antimicrobiana",
+    "Antibióticos",
+    "JIACRA"
+   ]
+  },
+  {
+   "id": "u5",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [],
+   "titulo": "El ISCIII y Farmaindustria exploran marcos de colaboración con IMPaCT para la I+D en medicina de precisión",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-15",
+   "url": "https://diariofarma.com/2026/12/15/el-isciii-y-farmaindustria-analizan-marcos-de-colaboracion-con-impact-para-la-id-en-salud",
+   "puntos": [
+    "Encuentro en el ISCIII con Marina Pollán y Juan López-Belmonte; IMPaCT se articula en Cohorte, Data y Genómica",
+    "Participaron Pfizer, Roche, Amgen, Gilead y Boehringer Ingelheim",
+    "Desarrolla el protocolo general firmado en junio de 2025"
+   ],
+   "alerta": false,
+   "cierre": false,
+   "confirmacion": "confirmado",
+   "enlaces": [
+    {
+     "t": "Redacción Médica",
+     "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261215/el-isciii-farmaindustria-avanzan-en-su-colaboracion-para-impulsar-la-medicina-de-precision-espana/368412_0.html"
+    }
+   ],
+   "keywords": [
+    "ISCIII",
+    "Farmaindustria",
+    "IMPaCT",
+    "Medicina de precisión",
+    "I+D"
+   ]
+  },
+  {
+   "id": "u6",
+   "ambito": "ccaa",
+   "tipo": "norma",
+   "tema": "regulacion",
+   "areas": [],
+   "titulo": "La Comunitat Valenciana autoriza 18 nuevas farmacias tras la anulación judicial del concurso de 2024",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-15",
+   "url": "https://diariofarma.com/2026/12/15/c-valenciana-aprueba-18-nuevas-farmacias-tras-anularse-el-acuerdo-de-2024",
+   "puntos": [
+    "Resolución publicada en el DOGV tras la sentencia del TSJCV de 21 de abril de 2026, que anuló la de 2025 por caducidad",
+    "Población de referencia a 8 de marzo de 2024; el anexo enumera 18 municipios"
+   ],
+   "alerta": false,
+   "cierre": false,
+   "confirmacion": "confirmado",
+   "enlaces": [],
+   "keywords": [
+    "Comunitat Valenciana",
+    "Oficinas de farmacia",
+    "TSJCV",
+    "Planificación farmacéutica"
+   ]
+  },
   {
    "id": "n9",
    "ambito": "estatal",
@@ -588,6 +762,31 @@
  ],
  "aprobaciones": [
   {
+   "titulo": "La FDA amplía Anzupgo (delgocitinib crema) de LEO Pharma a adolescentes con eccema crónico de manos",
+   "medio": "Pharmacally",
+   "fecha": "2026-12-15",
+   "tema": "regulacion",
+   "areas": [
+    "inmunologia"
+   ],
+   "url": "https://pharmacally.com/anzupgo-fda-approval-adolescents-chronic-hand-eczema/",
+   "puntos": [
+    "Indicación ampliada a 12–17 años con eccema crónico de manos moderado a grave",
+    "DELTA TEEN: éxito IGA-CHE a 16 semanas del 63 % frente al 25 % con vehículo; HECSI-90 72 % frente a 38 %",
+    "Sin acontecimientos adversos graves ni recuadro de advertencia"
+   ],
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "LEO Pharma",
+    "Anzupgo",
+    "Delgocitinib",
+    "Eccema crónico de manos",
+    "FDA",
+    "Dermatología"
+   ]
+  },
+  {
    "titulo": "La FDA aprueba Khondaya (ianalumab) de Novartis, primer tratamiento dirigido para el síndrome de Sjögren",
    "medio": "Novartis (nota de prensa)",
    "fecha": "2026-12-15",
@@ -655,7 +854,7 @@
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 262.1,
-    "min": 253.53,
+    "min": 253.52,
     "serie": [
      267.84,
      266.58,
@@ -694,23 +893,23 @@
     "logo": "roche",
     "producto": "Oncología y diagnóstico",
     "bolsa": "SIX Swiss",
-    "fecha": "2026-12-14",
-    "apertura": 391.6,
-    "cierre": 387.7,
-    "prev": 393.0,
+    "fecha": "2026-12-15",
+    "apertura": 385.5,
+    "cierre": 387.8,
+    "prev": 387.7,
     "moneda": "CHF",
-    "estado": "cerrado",
+    "estado": "en sesión",
     "fuente": "Yahoo Finance",
-    "max": 392.7,
-    "min": 386.4,
+    "max": 389.9,
+    "min": 385.5,
     "serie": [
-     407.3,
      406.4,
      394.5,
      393.0,
-     387.7
+     387.7,
+     387.8
     ],
-    "var": -1.35
+    "var": 0.03
    },
    {
     "nombre": "Merck & Co.",
@@ -724,7 +923,7 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 139.41,
+    "max": 139.51,
     "min": 136.83,
     "serie": [
      143.85,
@@ -748,7 +947,7 @@
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 184.76,
-    "min": 180.47,
+    "min": 180.46,
     "serie": [
      188.16,
      188.46,
@@ -793,7 +992,7 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 40.8,
+    "max": 40.81,
     "min": 39.5,
     "serie": [
      40.74,
@@ -839,8 +1038,8 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 52.99,
-    "min": 52.48,
+    "max": 53.0,
+    "min": 52.47,
     "serie": [
      53.72,
      53.97,
@@ -858,7 +1057,7 @@
     "logo": "amgen",
     "producto": "MariTide (obesidad)",
     "fecha": "2026-12-14",
-    "apertura": 474.15,
+    "apertura": 476.0,
     "cierre": 474.83,
     "prev": 472.32,
     "moneda": "USD",
@@ -888,7 +1087,7 @@
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 166.3,
-    "min": 158.54,
+    "min": 158.53,
     "serie": [
      171.72,
      171.57,
@@ -910,7 +1109,7 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 535.94,
+    "max": 536.0,
     "min": 521.17,
     "serie": [
      540.0,
@@ -950,7 +1149,7 @@
     "logo": "argenx",
     "producto": "Vyvgart (FcRn)",
     "fecha": "2026-12-14",
-    "apertura": 1139.61,
+    "apertura": 1140.31,
     "cierre": 1125.22,
     "prev": 1143.43,
     "moneda": "USD",
@@ -980,7 +1179,7 @@
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 238.7,
-    "min": 226.65,
+    "min": 226.64,
     "serie": [
      256.68,
      250.36,
@@ -1042,7 +1241,7 @@
     "logo": "alnylam",
     "producto": "Amvuttra (ARNi)",
     "fecha": "2026-12-14",
-    "apertura": 172.3,
+    "apertura": 172.99,
     "cierre": 168.07,
     "prev": 170.96,
     "moneda": "USD",
@@ -1101,6 +1300,33 @@
  },
  "ensayos": {
   "resultados": [
+   {
+    "area": "Oftalmología",
+    "titulo": "PEAK: Keyzelody (KSI-101) de Kodiak cumple los objetivos principal y secundarios clave en edema macular inflamatorio",
+    "fase": "Fase 3",
+    "medio": "Kodiak Sciences (nota de prensa)",
+    "fecha": "2026-12-15",
+    "areas": [
+     "inmunologia"
+    ],
+    "url": "https://www.stocktitan.net/news/KOD/keyzelody-tm-ksi-101-meets-primary-and-key-secondary-endpoints-in-lhelwqe9yiod.html",
+    "puntos": [
+     "Biológico intravítreo mensual frente a simulación; agudeza visual a 24 semanas: +15,2 (5 mg) y +12,3 letras (10 mg) frente a +2,2",
+     "Ganancia de ≥ 15 letras: 57,1 % y 51,1 % frente a 3,9 % (p < 0,0001)",
+     "Seguridad similar a la simulación, sin inflamación intraocular; segundo análisis (PEAK+PINNACLE) en el 2T de 2027"
+    ],
+    "significa": "Abre la puerta a un tratamiento biológico local para el edema macular uveítico, hoy dominado por corticoides.",
+    "alerta": false,
+    "cierre": false,
+    "enlaces": [],
+    "keywords": [
+     "Kodiak Sciences",
+     "Keyzelody",
+     "KSI-101",
+     "Edema macular",
+     "Oftalmología"
+    ]
+   },
    {
     "area": "Oncohematología",
     "titulo": "Ronde-cel de Lyell logra un 73 % de respuestas completas en linfoma B de células grandes en segunda línea, pero la acción cae un 15,7 %",
@@ -1230,6 +1456,30 @@
   ]
  },
  "global": [
+  {
+   "titulo": "Las bolsas europeas abren a la baja (STOXX 600 −0,27 %) con tecnología y bancos en rojo; el IPC español queda en el 4,1 %",
+   "region": "Europa",
+   "impacto": "bajo",
+   "categoria": "Mercados",
+   "medio": "Reuters (KFGO)",
+   "fecha": "2026-12-15",
+   "url": "https://kfgo.com/2026/12/15/european-shares-open-lower-as-tech-banks-weigh/",
+   "puntos": [
+    "STOXX 600 en 640,41 puntos a las 08:13 GMT; tecnología y bancos −0,7 %",
+    "Pesan la cartera de Oracle y la suspensión de envíos de chips de Nvidia a China",
+    "El IPC de España se sitúa en el 4,1 % interanual en noviembre"
+   ],
+   "efecto": "En sesiones de aversión al riesgo las grandes farmacéuticas europeas actúan como refugio, mientras la inflación alta presiona costes con precios regulados.",
+   "confirmacion": "confirmado",
+   "enlaces": [],
+   "keywords": [
+    "STOXX 600",
+    "Bolsas europeas",
+    "IPC",
+    "España",
+    "Mercados"
+   ]
+  },
   {
    "titulo": "Wall Street pierde un 1,15 % tras evaporarse las ganancias iniciales, con bancos y tecnología a la baja",
    "region": "EE. UU.",
@@ -1513,6 +1763,40 @@
  "acuerdos": [
   {
    "fecha": "2026-12-15",
+   "tipo": "Licencia",
+   "comprador": "Chugai",
+   "objetivo": "Frontier Medicines",
+   "titulo": "Chugai licencia la plataforma CovalentAI de Frontier Medicines para dianas oncológicas por hasta 1.046 M$",
+   "importe": "20 M$ por adelantado + hasta 1.026 M$ en hitos",
+   "valor_musd": 1046,
+   "area": "Oncología",
+   "areas": [
+    "oncologia"
+   ],
+   "puntos": [
+    "Descubrimiento de moléculas pequeñas covalentes contra dianas oncológicas con la plataforma CovalentAI",
+    "Chugai financia la I+D y pagará royalties además de los hitos"
+   ],
+   "url": "https://finance.yahoo.com/news/chugai-frontier-agree-1-046bn-104635066.html",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "activos": [
+    {
+     "nombre": "Plataforma CovalentAI (dianas oncológicas)",
+     "area": "Oncología",
+     "fase": "Preclínico"
+    }
+   ],
+   "keywords": [
+    "Chugai",
+    "Frontier Medicines",
+    "Licencias",
+    "Oncología",
+    "Inteligencia artificial"
+   ]
+  },
+  {
+   "fecha": "2026-12-15",
    "tipo": "Adquisición",
    "comprador": "AstraZeneca",
    "objetivo": "Rhythm Pharmaceuticals",
@@ -1549,5 +1833,5 @@
    ]
   }
  ],
- "fuentes": "Fuentes revisadas: nota de prensa de AstraZeneca y Rhythm (StockTitan), Novartis (Yahoo Finance), Redacción Médica (artículos), Infobae (ANMAT y agenda de EFE), StockTitan y AP (cierre de Wall Street), Newsquawk y StockNow (apertura europea), Investing.com (Asia), The Company Chronicle (China), PharmaShots, America Pharma Today, PR Newswire y GlobeNewswire, Faus Moliner (cápsulas), El Español, GRM (resumen regulatorio), data/boe.json y data/suministro.json. No accesibles por lectura directa (permiso no concedido): portadas de Diariofarma, Redacción Médica, Gaceta Médica, ConSalud, El Global, Infosalus, Médicos y Pacientes, AEMPS, Farmaindustria, Diario Médico, FDA, EMA, Fierce Pharma, Fierce Biotech, Endpoints y BioPharma Dive; se cubrieron por búsqueda, sin novedades propias del día localizadas para la mayoría."
+ "fuentes": "Fuentes revisadas: nota de prensa de AstraZeneca y Rhythm (StockTitan), Novartis (Yahoo Finance), Redacción Médica (artículos), Infobae (ANMAT y agenda de EFE), StockTitan y AP (cierre de Wall Street), Newsquawk y StockNow (apertura europea), Investing.com (Asia), The Company Chronicle (China), PharmaShots, America Pharma Today, PR Newswire y GlobeNewswire, Faus Moliner (cápsulas), El Español, GRM (resumen regulatorio), data/boe.json y data/suministro.json. No accesibles por lectura directa (permiso no concedido): portadas de Diariofarma, Redacción Médica, Gaceta Médica, ConSalud, El Global, Infosalus, Médicos y Pacientes, AEMPS, Farmaindustria, Diario Médico, FDA, EMA, Fierce Pharma, Fierce Biotech, Endpoints y BioPharma Dive; se cubrieron por búsqueda, sin novedades propias del día localizadas para la mayoría. Actualización de las 13:09: Redacción Médica y Diariofarma (artículos), StockTitan (Kodiak), Pharmacally, Yahoo Finance (Chugai), Reuters vía KFGO."
 }
