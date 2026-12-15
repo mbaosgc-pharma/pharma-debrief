@@ -144,7 +144,7 @@ for grupo in ("pharma", "biotech"):
         except Exception as e:  # noqa: BLE001
             print(sym, "fecha:", e)
         try:
-            rows = ((nq(f"analyst/{sym}/earnings-surprise")["data"] or {}).get("earningsSurpriseTable") or {}).get("rows") or []
+            rows = ((nq(f"company/{sym}/earnings-surprise")["data"] or {}).get("earningsSurpriseTable") or {}).get("rows") or []
             if rows:
                 r = rows[0]
                 row["ultimo"] = {"periodo": r.get("fiscalQtrEnd"), "fecha": mdy(r.get("dateReported") or ""), "bpa": num(r.get("eps")), "bpa_est": num(r.get("consensusForecast")), "sorpresa_pct": num(r.get("percentageSurprise"))}
@@ -172,7 +172,7 @@ for grupo in ("pharma", "biotech"):
             u["url"] = old["ultimo"]["url"]
         elif u.get("fecha"):
             u["url"] = sec_release(c["ticker"], u["fecha"])
-        if not row.get("ultimo") and not row.get("proximo") and old:
+        if not row.get("ultimo") and not row.get("proximo") and old and "texto" not in (old.get("proximo") or {}):
             row = old
         row["moneda"] = "USD"
         out["companias"].append(row)
