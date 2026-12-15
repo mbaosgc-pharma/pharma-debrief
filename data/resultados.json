@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T11:39:06+00:00",
+ "actualizado": "2026-12-15T22:50:45+00:00",
  "fuentes": "Nasdaq (fechas, BPA y consenso, ingresos) y SEC EDGAR (comunicados)",
  "companias": [
   {
@@ -10,7 +10,7 @@
    "proximo": {
     "fecha": "2027-02-03",
     "estimada": true,
-    "bpa_est": 11.16,
+    "bpa_est": 11.17,
     "periodo": "Dec 2026"
    },
    "ultimo": {
@@ -212,7 +212,7 @@
    "proximo": {
     "fecha": "2027-02-02",
     "estimada": true,
-    "bpa_est": 1.78,
+    "bpa_est": 1.77,
     "periodo": "Dec 2026"
    },
    "ultimo": {
@@ -412,7 +412,7 @@
    "proximo": {
     "fecha": "2027-02-02",
     "estimada": true,
-    "bpa_est": 0.67,
+    "bpa_est": 0.68,
     "periodo": "Dec 2026"
    },
    "ultimo": {
