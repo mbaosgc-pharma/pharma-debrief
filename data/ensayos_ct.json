@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T08:30+00:00",
+ "actualizado": "2026-12-15T08:03+00:00",
  "fuente": "ClinicalTrials.gov",
  "enfermedades": [
   {
@@ -7,6 +7,23 @@
    "nombre": "Cáncer de mama",
    "q": "breast cancer",
    "estudios": [
+    {
+     "nct": "NCT02993198",
+     "titulo": "A Prospective Study of Breast Cancer Patients With Abnormal Strain Imaging",
+     "fase": "Fase 2",
+     "estado": "Completado",
+     "patrocinador": "Northwestern University",
+     "n": 134,
+     "resultados": "2026-12-14",
+     "fin": "2025-12-01",
+     "intervenciones": [
+      "Carvedilol"
+     ],
+     "condiciones": [
+      "HER2 Positive Breast Cancer",
+      "Cardiovascular Abnormalities"
+     ]
+    },
     {
      "nct": "NCT03927027",
      "titulo": "Axillary Reverse Mapping in Preventing Lymphedema in Patients With Breast Cancer Undergoing Axillary Lymph Node Dissection",
@@ -202,24 +219,6 @@
      ],
      "condiciones": [
       "Breast Cancer"
-     ]
-    },
-    {
-     "nct": "NCT05132582",
-     "titulo": "A Study of Tucatinib or Placebo With Trastuzumab and Pertuzumab for Metastatic HER2+ Breast Cancer",
-     "fase": "Fase 3",
-     "estado": "Activo, sin reclutar",
-     "patrocinador": "Seagen, a wholly owned subsidiary of Pfizer",
-     "n": 654,
-     "resultados": "2026-09-29",
-     "fin": "2025-09-05",
-     "intervenciones": [
-      "Tucatinib",
-      "Trastuzumab",
-      "Pertuzumab"
-     ],
-     "condiciones": [
-      "HER2 Positive Breast Cancer"
      ]
     }
    ]
@@ -579,22 +578,6 @@
      ]
     },
     {
-     "nct": "NCT01913106",
-     "titulo": "HSV-tk + Valacyclovir Therapy in Combination With Brachytherapy for Recurrent Prostate Cancer",
-     "fase": "Fase 1 / Fase 2",
-     "estado": "Completado",
-     "patrocinador": "The Methodist Hospital Research Institute",
-     "n": 4,
-     "resultados": "2026-11-04",
-     "fin": "2016-12",
-     "intervenciones": [
-      "HSV-tk with Valacyclovir & Brachytherapy"
-     ],
-     "condiciones": [
-      "Prostatic Neoplasms"
-     ]
-    },
-    {
      "nct": "NCT04720157",
      "titulo": "An International Prospective Open-label, Randomized, Phase III Study Comparing 177Lu-PSMA-617 in Combination With Standard of Care (SoC), Versus SoC Alone, in Adult Male Patients With Metastatic Hormone Sensitive Prostate Cancer (mHSPC)",
      "fase": "Fase 3",
@@ -607,6 +590,22 @@
       "177Lu-PSMA-617",
       "68Ga-PSMA-11",
       "ARDT"
+     ],
+     "condiciones": [
+      "Prostatic Neoplasms"
+     ]
+    },
+    {
+     "nct": "NCT01913106",
+     "titulo": "HSV-tk + Valacyclovir Therapy in Combination With Brachytherapy for Recurrent Prostate Cancer",
+     "fase": "Fase 1 / Fase 2",
+     "estado": "Completado",
+     "patrocinador": "The Methodist Hospital Research Institute",
+     "n": 4,
+     "resultados": "2026-11-04",
+     "fin": "2016-12",
+     "intervenciones": [
+      "HSV-tk with Valacyclovir & Brachytherapy"
      ],
      "condiciones": [
       "Prostatic Neoplasms"
@@ -1105,19 +1104,23 @@
      ]
     },
     {
-     "nct": "NCT04817761",
-     "titulo": "SPARK-ALL: Calaspargase Pegol in Adults With ALL",
-     "fase": "Fase 2 / Fase 3",
-     "estado": "Terminado",
-     "patrocinador": "Institut de Recherches Internationales Servier",
-     "n": 42,
+     "nct": "NCT03712202",
+     "titulo": "Brentuximab Vedotin and Nivolumab in Treating Patients With Early Stage Classic Hodgkin Lymphoma",
+     "fase": "Fase 2",
+     "estado": "Activo, sin reclutar",
+     "patrocinador": "City of Hope Medical Center",
+     "n": 159,
      "resultados": "2026-10-29",
-     "fin": "2025-04-06",
+     "fin": "2024-11-30",
      "intervenciones": [
-      "Calaspargase pegol (S95015)"
+      "Bleomycin",
+      "Brentuximab Vedotin",
+      "Dacarbazine"
      ],
      "condiciones": [
-      "Acute Lymphoblastic Leukemia"
+      "Ann Arbor Stage I Hodgkin Lymphoma",
+      "Ann Arbor Stage I Mixed Cellularity Classic Hodgkin Lymphoma",
+      "Ann Arbor Stage I Nodular Sclerosis Classic Hodgkin Lymphoma"
      ]
     }
    ]
@@ -1222,22 +1225,6 @@
      ]
     },
     {
-     "nct": "NCT04817761",
-     "titulo": "SPARK-ALL: Calaspargase Pegol in Adults With ALL",
-     "fase": "Fase 2 / Fase 3",
-     "estado": "Terminado",
-     "patrocinador": "Institut de Recherches Internationales Servier",
-     "n": 42,
-     "resultados": "2026-10-29",
-     "fin": "2025-04-06",
-     "intervenciones": [
-      "Calaspargase pegol (S95015)"
-     ],
-     "condiciones": [
-      "Acute Lymphoblastic Leukemia"
-     ]
-    },
-    {
      "nct": "NCT01742299",
      "titulo": "Study to Allow Access to Imatinib for Patients Who Are on Imatinib Treatment in a Novartis-sponsored Study and Are Benefiting From the Treatment as Judged by the Investigator",
      "fase": "Fase 4",
@@ -1251,6 +1238,22 @@
      ],
      "condiciones": [
       "GIST and CML"
+     ]
+    },
+    {
+     "nct": "NCT04817761",
+     "titulo": "SPARK-ALL: Calaspargase Pegol in Adults With ALL",
+     "fase": "Fase 2 / Fase 3",
+     "estado": "Terminado",
+     "patrocinador": "Institut de Recherches Internationales Servier",
+     "n": 42,
+     "resultados": "2026-10-29",
+     "fin": "2025-04-06",
+     "intervenciones": [
+      "Calaspargase pegol (S95015)"
+     ],
+     "condiciones": [
+      "Acute Lymphoblastic Leukemia"
      ]
     },
     {
@@ -1350,24 +1353,6 @@
    "q": "melanoma",
    "estudios": [
     {
-     "nct": "NCT04700072",
-     "titulo": "Substudy 02D: Safety and Efficacy of Pembrolizumab in Combination With Investigational Agents or Pembrolizumab Alone in Participants With Melanoma Brain Metastasis (MK-3475-02D/KEYMAKER-U02)",
-     "fase": "Fase 1 / Fase 2",
-     "estado": "Completado",
-     "patrocinador": "Merck Sharp & Dohme LLC",
-     "n": 56,
-     "resultados": "2026-12-07",
-     "fin": "2025-10-17",
-     "intervenciones": [
-      "Pembrolizumab",
-      "Pembrolizumab/Quavonlimab",
-      "Lenvatinib"
-     ],
-     "condiciones": [
-      "Melanoma"
-     ]
-    },
-    {
      "nct": "NCT04074967",
      "titulo": "Study of ARRY-614 Plus Either Nivolumab or Nivolumab+Ipilimumab",
      "fase": "Fase 1 / Fase 2",
@@ -1385,6 +1370,24 @@
       "Renal Cell Carcinoma",
       "Melanoma",
       "Solid Tumor"
+     ]
+    },
+    {
+     "nct": "NCT04700072",
+     "titulo": "Substudy 02D: Safety and Efficacy of Pembrolizumab in Combination With Investigational Agents or Pembrolizumab Alone in Participants With Melanoma Brain Metastasis (MK-3475-02D/KEYMAKER-U02)",
+     "fase": "Fase 1 / Fase 2",
+     "estado": "Completado",
+     "patrocinador": "Merck Sharp & Dohme LLC",
+     "n": 56,
+     "resultados": "2026-12-07",
+     "fin": "2025-10-17",
+     "intervenciones": [
+      "Pembrolizumab",
+      "Pembrolizumab/Quavonlimab",
+      "Lenvatinib"
+     ],
+     "condiciones": [
+      "Melanoma"
      ]
     },
     {
@@ -1481,23 +1484,6 @@
      ]
     },
     {
-     "nct": "NCT01029873",
-     "titulo": "QUILT-2.008: Study of ALT-801 With Cisplatin in Patients With Metastatic Melanoma",
-     "fase": "Fase 1 / Fase 2",
-     "estado": "Terminado",
-     "patrocinador": "Altor BioScience",
-     "n": 22,
-     "resultados": "2026-09-10",
-     "fin": "2011-11",
-     "intervenciones": [
-      "Cisplatin",
-      "ALT-801"
-     ],
-     "condiciones": [
-      "Metastatic Melanoma"
-     ]
-    },
-    {
      "nct": "NCT04796194",
      "titulo": "Intratumoral Injection of LTX-315 in Combination With Pembrolizumab in Advanced Melanoma",
      "fase": "Fase 2",
@@ -1528,6 +1514,23 @@
      "condiciones": [
       "Ocular Melanoma",
       "Uveal Melanoma"
+     ]
+    },
+    {
+     "nct": "NCT01029873",
+     "titulo": "QUILT-2.008: Study of ALT-801 With Cisplatin in Patients With Metastatic Melanoma",
+     "fase": "Fase 1 / Fase 2",
+     "estado": "Terminado",
+     "patrocinador": "Altor BioScience",
+     "n": 22,
+     "resultados": "2026-09-10",
+     "fin": "2011-11",
+     "intervenciones": [
+      "Cisplatin",
+      "ALT-801"
+     ],
+     "condiciones": [
+      "Metastatic Melanoma"
      ]
     },
     {
@@ -2018,6 +2021,23 @@
    "q": "Alzheimer disease",
    "estudios": [
     {
+     "nct": "NCT03393520",
+     "titulo": "Assessment of the Efficacy, Safety, and Tolerability of AVP-786 (Deudextromethorphan Hydrobromide [d6-DM]/Quinidine Sulfate [Q]) for the Treatment of Agitation in Patients With Dementia of the Alzheimer's Type",
+     "fase": "Fase 3",
+     "estado": "Completado",
+     "patrocinador": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
+     "n": 601,
+     "resultados": "2026-12-14",
+     "fin": "2023-11-17",
+     "intervenciones": [
+      "Placebo",
+      "AVP-786"
+     ],
+     "condiciones": [
+      "Agitation in Patients With Dementia of the Alzheimer's Type"
+     ]
+    },
+    {
      "nct": "NCT04522739",
      "titulo": "Spironolactone Safety in African Americans With Mild Cognitive Impairment and Early Dementia",
      "fase": "Fase 4",
@@ -2210,24 +2230,6 @@
       "Alzheimer Disease",
       "Dementia",
       "Brain Diseases"
-     ]
-    },
-    {
-     "nct": "NCT06736509",
-     "titulo": "An Open-Label Study to Assess the Long-term Safety of AXS-05 in Subjects With Dementia of the Alzheimer's Type, ADVANCE-2 and ACCORD-2 Extension Study",
-     "fase": "Fase 3",
-     "estado": "Terminado",
-     "patrocinador": "Axsome Therapeutics, Inc.",
-     "n": 139,
-     "resultados": "2026-06-25",
-     "fin": "2025-02-17",
-     "intervenciones": [
-      "AXS-05 (dextromethorphan-bupropion)"
-     ],
-     "condiciones": [
-      "Agitation in Patients With Dementia of the Alzheimer's Type",
-      "Alzheimer Disease",
-      "Agitation, Psychomotor"
      ]
     }
    ]
@@ -2511,24 +2513,6 @@
      ]
     },
     {
-     "nct": "NCT04649229",
-     "titulo": "Mechanisms Underlying Hypotensive Response to ARB/NEP Inhibition - Aim 3",
-     "fase": "Fase 4",
-     "estado": "Completado",
-     "patrocinador": "Yale University",
-     "n": 46,
-     "resultados": "2026-10-27",
-     "fin": "2025-05-22",
-     "intervenciones": [
-      "LCZ 696",
-      "Placebo",
-      "Para-aminohippurate"
-     ],
-     "condiciones": [
-      "Heart Failure"
-     ]
-    },
-    {
      "nct": "NCT05737940",
      "titulo": "A Study of AZD3427 in Participants With Heart Failure and Pulmonary Hypertension Group 2",
      "fase": "Fase 2",
@@ -2543,6 +2527,24 @@
      ],
      "condiciones": [
       "Pulmonary Hypertension (World Health Organization Group 2)",
+      "Heart Failure"
+     ]
+    },
+    {
+     "nct": "NCT04649229",
+     "titulo": "Mechanisms Underlying Hypotensive Response to ARB/NEP Inhibition - Aim 3",
+     "fase": "Fase 4",
+     "estado": "Completado",
+     "patrocinador": "Yale University",
+     "n": 46,
+     "resultados": "2026-10-27",
+     "fin": "2025-05-22",
+     "intervenciones": [
+      "LCZ 696",
+      "Placebo",
+      "Para-aminohippurate"
+     ],
+     "condiciones": [
       "Heart Failure"
      ]
     },
@@ -2679,6 +2681,23 @@
    "nombre": "Hipertensión",
    "q": "hypertension",
    "estudios": [
+    {
+     "nct": "NCT06833190",
+     "titulo": "REGN5381 in Adult Participants With Uncontrolled Hypertension",
+     "fase": "Fase 2",
+     "estado": "Terminado",
+     "patrocinador": "Regeneron Pharmaceuticals",
+     "n": 34,
+     "resultados": "2026-12-14",
+     "fin": "2025-10-15",
+     "intervenciones": [
+      "REGN5381",
+      "Placebo"
+     ],
+     "condiciones": [
+      "Uncontrolled Hypertension"
+     ]
+    },
     {
      "nct": "NCT05309460",
      "titulo": "Labetalol or Nifedipine for Control of Postpartum Hypertension: A Randomized Controlled Trial",
@@ -2874,26 +2893,6 @@
      "condiciones": [
       "Open Angle Glaucoma",
       "Ocular Hypertension"
-     ]
-    },
-    {
-     "nct": "NCT05700903",
-     "titulo": "Contributions to Hypertension With Androgen Deprivation Therapy",
-     "fase": "Fase 4",
-     "estado": "Terminado",
-     "patrocinador": "University of Colorado, Denver",
-     "n": 10,
-     "resultados": "2026-09-02",
-     "fin": "2025-07-16",
-     "intervenciones": [
-      "Gonadotropin Releasing Hormone Agonists (GNRH)",
-      "Androgen receptor (AR) inhibitor",
-      "Placebo"
-     ],
-     "condiciones": [
-      "Androgen Deprivation Therapy",
-      "Prostate Cancer",
-      "Hypertension"
      ]
     }
    ]
@@ -3503,23 +3502,6 @@
      ]
     },
     {
-     "nct": "NCT04277546",
-     "titulo": "Open-label Extension Study of Brazikumab in Ulcerative Colitis",
-     "fase": "Fase 2",
-     "estado": "Terminado",
-     "patrocinador": "AstraZeneca",
-     "n": 57,
-     "resultados": "2026-06-23",
-     "fin": "2023-10-10",
-     "intervenciones": [
-      "Brazikumab Maintenance Dose",
-      "Brazikumab Induction Dose"
-     ],
-     "condiciones": [
-      "Ulcerative Colitis"
-     ]
-    },
-    {
      "nct": "NCT03759288",
      "titulo": "An Active and Placebo-Controlled Study of Brazikumab in Participants With Moderately to Severely Active Crohn's Disease",
      "fase": "Fase 2 / Fase 3",
@@ -3537,6 +3519,24 @@
       "Crohn's Disease",
       "IBD"
      ]
+    },
+    {
+     "nct": "NCT03616821",
+     "titulo": "Placebo-Controlled Study of Brazikumab in Participants With Moderately to Severely Active Ulcerative Colitis",
+     "fase": "Fase 2",
+     "estado": "Terminado",
+     "patrocinador": "AstraZeneca",
+     "n": 242,
+     "resultados": "2026-06-23",
+     "fin": "2023-10-23",
+     "intervenciones": [
+      "Brazikumab",
+      "Placebo"
+     ],
+     "condiciones": [
+      "Ulcerative Colitis",
+      "IBD"
+     ]
     }
    ]
   },
@@ -3545,6 +3545,23 @@
    "nombre": "Asma",
    "q": "asthma",
    "estudios": [
+    {
+     "nct": "NCT00781443",
+     "titulo": "A Study to Evaluate MILR1444A in the Prevention of Allergen-Induced Airway Obstruction in Adults With Mild Allergic Asthma",
+     "fase": "Fase 2",
+     "estado": "Completado",
+     "patrocinador": "Genentech, Inc.",
+     "n": 29,
+     "resultados": "2026-12-14",
+     "fin": "2009-08-14",
+     "intervenciones": [
+      "Lebrikizumab",
+      "Placebo"
+     ],
+     "condiciones": [
+      "Allergic Asthma"
+     ]
+    },
     {
      "nct": "NCT02099656",
      "titulo": "A Study Evaluating the Effects of Lebrikizumab on Airway Eosinophilic Inflammation in Participants With Uncontrolled Asthma",
@@ -3703,24 +3720,6 @@
      ]
     },
     {
-     "nct": "NCT02104674",
-     "titulo": "A Study Evaluating the Efficacy and Safety of Lebrikizumab in Adult Patients With Mild to Moderate Asthma",
-     "fase": "Fase 3",
-     "estado": "Completado",
-     "patrocinador": "Hoffmann-La Roche",
-     "n": 313,
-     "resultados": "2026-07-17",
-     "fin": "2016-01-22",
-     "intervenciones": [
-      "Lebrikizumab",
-      "Montelukast",
-      "Placebo"
-     ],
-     "condiciones": [
-      "Asthma"
-     ]
-    },
-    {
      "nct": "NCT01867125",
      "titulo": "A Study of Lebrikizumab in Participants With Uncontrolled Asthma Who Are on Inhaled Corticosteroids and a Second Controller Medication",
      "fase": "Fase 3",
@@ -3738,16 +3737,18 @@
      ]
     },
     {
-     "nct": "NCT05329194",
-     "titulo": "Effectiveness and Safety Study of Tezepelumab in Adults & Adolescent Participants With Severe Asthma in the United States",
-     "fase": "Fase 4",
+     "nct": "NCT02104674",
+     "titulo": "A Study Evaluating the Efficacy and Safety of Lebrikizumab in Adult Patients With Mild to Moderate Asthma",
+     "fase": "Fase 3",
      "estado": "Completado",
-     "patrocinador": "AstraZeneca",
-     "n": 286,
-     "resultados": "2026-07-16",
-     "fin": "2025-10-01",
+     "patrocinador": "Hoffmann-La Roche",
+     "n": 313,
+     "resultados": "2026-07-17",
+     "fin": "2016-01-22",
      "intervenciones": [
-      "Tezepelumab"
+      "Lebrikizumab",
+      "Montelukast",
+      "Placebo"
      ],
      "condiciones": [
       "Asthma"
@@ -3760,6 +3761,23 @@
    "nombre": "EPOC",
    "q": "COPD",
    "estudios": [
+    {
+     "nct": "NCT03611699",
+     "titulo": "Static Lung Hyperinflation and Sympathetic Nerve Activity-Associated Large Artery Stiffness in COPD Patients",
+     "fase": "Fase 4",
+     "estado": "Completado",
+     "patrocinador": "University of Iowa",
+     "n": 14,
+     "resultados": "2026-12-14",
+     "fin": "2020-04-01",
+     "intervenciones": [
+      "Umeclidinium / Vilanterol Dry Powder Inhaler",
+      "Placebo"
+     ],
+     "condiciones": [
+      "COPD"
+     ]
+    },
     {
      "nct": "NCT07132983",
      "titulo": "A Trial to Evaluate Single Inhaled Doses of Ensifentrine-Glycopyrrolate Fixed Dose Combination, Ensifentrine, and Glycopyrrolate in Participants With Chronic Obstructive Pulmonary Disease (MK-5884A-030)",
@@ -3949,23 +3967,6 @@
      "condiciones": [
       "Chronic Obstructive Pulmonary Disease"
      ]
-    },
-    {
-     "nct": "NCT01245569",
-     "titulo": "A Study in Patients With Chronic Obstructive Pulmonary Disease",
-     "fase": "Fase 3",
-     "estado": "Completado",
-     "patrocinador": "Chiesi Farmaceutici S.p.A.",
-     "n": 419,
-     "resultados": "2026-08-10",
-     "fin": "2012-03-13",
-     "intervenciones": [
-      "Beclomethasone Dipropionate - Formoterol",
-      "Fluticasone - Salmeterol"
-     ],
-     "condiciones": [
-      "Chronic Obstructive Pulmonary Disease"
-     ]
     }
    ]
   },
@@ -3974,6 +3975,22 @@
    "nombre": "Esclerosis múltiple",
    "q": "multiple sclerosis",
    "estudios": [
+    {
+     "nct": "NCT05864846",
+     "titulo": "A Study to Investigate Behavioral and Other Co-Occurring Outcomes With Epidiolex as Add-On Therapy in Participants Aged 1 to 65 Years of Age With Tuberous Sclerosis Complex",
+     "fase": "Fase 4",
+     "estado": "Completado",
+     "patrocinador": "Jazz Pharmaceuticals",
+     "n": 79,
+     "resultados": "2026-12-14",
+     "fin": "2026-04-06",
+     "intervenciones": [
+      "Cannabidiol Oral Solution [Epidiolex]"
+     ],
+     "condiciones": [
+      "Tuberous Sclerosis Complex Associated Neuropsychiatric Disease"
+     ]
+    },
     {
      "nct": "NCT05378100",
      "titulo": "Ketamine for Multiple Sclerosis Fatigue",
@@ -4166,23 +4183,6 @@
       "Spasticity",
       "Cerebrovascular Accident",
       "Multiple Sclerosis"
-     ]
-    },
-    {
-     "nct": "NCT02283853",
-     "titulo": "Phase 3 Efficacy and Safety Study of BG00012 in Pediatric Participants With Relapsing-Remitting Multiple Sclerosis (RRMS)",
-     "fase": "Fase 3",
-     "estado": "Completado",
-     "patrocinador": "Biogen",
-     "n": 156,
-     "resultados": "2026-05-19",
-     "fin": "2025-07-08",
-     "intervenciones": [
-      "dimethyl fumarate",
-      "Interferon β-1a"
-     ],
-     "condiciones": [
-      "Relapsing-Remitting Multiple Sclerosis"
      ]
     }
    ]
@@ -4498,22 +4498,6 @@
      ]
     },
     {
-     "nct": "NCT05695391",
-     "titulo": "Safety and Efficacy of FVIIa to Prevent Excessive Bleeding in Hemophilia Patients With Inhibitors Undergoing Major Surgery",
-     "fase": "Fase 3",
-     "estado": "Terminado",
-     "patrocinador": "Laboratoire français de Fractionnement et de Biotechnologies",
-     "n": 2,
-     "resultados": "2026-07-31",
-     "fin": "2025-05-28",
-     "intervenciones": [
-      "Coagulation Factor VIIa (Recombinant)"
-     ],
-     "condiciones": [
-      "Hemophilia"
-     ]
-    },
-    {
      "nct": "NCT05164471",
      "titulo": "Phase 1/2 Dose Confirmation Study of FLT180a in Hemophilia B",
      "fase": "Fase 1 / Fase 2",
@@ -4527,6 +4511,22 @@
      ],
      "condiciones": [
       "Hemophilia B"
+     ]
+    },
+    {
+     "nct": "NCT05695391",
+     "titulo": "Safety and Efficacy of FVIIa to Prevent Excessive Bleeding in Hemophilia Patients With Inhibitors Undergoing Major Surgery",
+     "fase": "Fase 3",
+     "estado": "Terminado",
+     "patrocinador": "Laboratoire français de Fractionnement et de Biotechnologies",
+     "n": 2,
+     "resultados": "2026-07-31",
+     "fin": "2025-05-28",
+     "intervenciones": [
+      "Coagulation Factor VIIa (Recombinant)"
+     ],
+     "condiciones": [
+      "Hemophilia"
      ]
     },
     {
@@ -4553,6 +4553,23 @@
    "nombre": "Migraña",
    "q": "migraine",
    "estudios": [
+    {
+     "nct": "NCT04686136",
+     "titulo": "A Long-Term Safety and Tolerability Extension Study Evaluating Atogepant for the Prevention of Chronic or Episodic Migraine",
+     "fase": "Fase 3",
+     "estado": "Completado",
+     "patrocinador": "AbbVie",
+     "n": 596,
+     "resultados": "2026-12-14",
+     "fin": "2025-10-20",
+     "intervenciones": [
+      "Atogepant 60 mg"
+     ],
+     "condiciones": [
+      "Episodic Migraine",
+      "Chronic Migraine"
+     ]
+    },
     {
      "nct": "NCT07116499",
      "titulo": "A Study of K-645 in the Treatment of Multiple Migraine Attacks",
@@ -4740,23 +4757,6 @@
      "condiciones": [
       "Migraine"
      ]
-    },
-    {
-     "nct": "NCT05989048",
-     "titulo": "A Study to Learn About Zavegepant as the Acute Treatment of Migraine in Asian Adults",
-     "fase": "Fase 3",
-     "estado": "Completado",
-     "patrocinador": "Pfizer",
-     "n": 1414,
-     "resultados": "2026-05-22",
-     "fin": "2025-05-30",
-     "intervenciones": [
-      "Zavegepant",
-      "Placebo"
-     ],
-     "condiciones": [
-      "Migraine"
-     ]
     }
    ]
   },
@@ -4765,6 +4765,22 @@
    "nombre": "Epilepsia",
    "q": "epilepsy",
    "estudios": [
+    {
+     "nct": "NCT05226780",
+     "titulo": "Extension Study to Evaluate How Safe and Tolerable NBI-921352 is as an Adjunctive Therapy for Participants With SCN8A-DEE",
+     "fase": "Fase 2",
+     "estado": "Terminado",
+     "patrocinador": "Neurocrine Biosciences",
+     "n": 8,
+     "resultados": "2026-12-14",
+     "fin": "2025-11-12",
+     "intervenciones": [
+      "NBI-921352"
+     ],
+     "condiciones": [
+      "SCN8A Developmental and Epileptic Encephalopathy Syndrome"
+     ]
+    },
     {
      "nct": "NCT05076838",
      "titulo": "Pharmacokinetics Study of VALTOCO® in Pediatric Subjects With Epilepsy",
