@@ -228,6 +228,9 @@ def page(github):
     cond = root / "data" / "condiciones.json"
     if not github and cond.exists():  # la app de GitHub la descarga; la página de Claude no puede, va incluida
         out = out.replace("/*CONDICIONES*/null", js(json.loads(cond.read_text(encoding="utf-8"))["c"]))
+    ctf = root / "data" / "ensayos_ct.json"
+    if not github and ctf.exists():  # Clinical Terminal: la página de Claude no puede descargar los ensayos, van incluidos
+        out = out.replace("/*ENSAYOSCT*/null", js(json.loads(ctf.read_text(encoding="utf-8"))))
     pcf = root / "data" / "patentcliff.json"
     if not github and pcf.exists():  # la página de Claude no puede descargarla: va incluida
         out = out.replace("/*PATENTCLIFF*/null", js(json.loads(pcf.read_text(encoding="utf-8"))))

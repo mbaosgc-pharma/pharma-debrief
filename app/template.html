@@ -1311,6 +1311,280 @@ html{background:var(--bg)}
 .mxs{grid-column:1/-1;font-size:12px;color:var(--mut);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mxs b{color:var(--ink)}
 @media(max-width:400px){.mrw{grid-template-columns:minmax(0,1fr) 16px minmax(0,1fr) auto;gap:4px 6px;padding:10px 10px}.mx1 .lg.mx{width:74px}.mx1 .lg.mx img{max-width:74px!important}.mvl{font-size:14.5px;min-width:64px}}
 </style>
+<style>
+/* ===== Clinical Terminal · Ensayos clínicos (diciembre de 2026) =====
+   Terminal de consulta sobre ClinicalTrials.gov: filas finas, sin tarjetas, sombras ni degradados.
+   Tinta #22313D · azul pizarra #506C89 · metadatos #8695A4 (texto pequeño en #66778A por contraste AA) · separadores #DDE2E7 · fondo #F6F7F9 */
+body.r-ensayos{--t-ink:#22313D;--t-ac:#506C89;--t-mut:#66778A;--t-dim:#8695A4;--t-line:#DDE2E7;--t-bg:#F6F7F9;--t-sf:#fff;--t-sel:#EEF2F6;--t-g:#3D7A5A;--t-r:#A65A4C;--t-o:#B7791F;background:var(--t-bg)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) body.r-ensayos{--t-ink:#E3E8ED;--t-ac:#9FB3C6;--t-mut:#A3AFBA;--t-dim:#7D8A96;--t-line:#2A323A;--t-bg:#121619;--t-sf:#1A2026;--t-sel:#222B34;--t-g:#7FBF9A;--t-r:#DC9A8B;--t-o:#E0A54A}}
+:root[data-theme=dark] body.r-ensayos{--t-ink:#E3E8ED;--t-ac:#9FB3C6;--t-mut:#A3AFBA;--t-dim:#7D8A96;--t-line:#2A323A;--t-bg:#121619;--t-sf:#1A2026;--t-sel:#222B34;--t-g:#7FBF9A;--t-r:#DC9A8B;--t-o:#E0A54A}
+body.r-ensayos #main.col,body.r-ensayos .top .col{max-width:1480px}
+.tx{color:var(--t-ink);font-variant-numeric:tabular-nums;font-size:14px;line-height:1.4}
+.tx *:focus-visible{outline:2px solid var(--t-ac);outline-offset:-2px}
+.tx .mono{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,monospace;font-size:.92em;letter-spacing:-.01em}
+.tx .txvh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tx button{font-family:inherit}
+.txhd{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin:4px 0 12px}
+.txhd h1{margin:0;font-size:26px}
+.txhd h1::before{display:none}
+.txhd span{font-size:12px;color:var(--t-mut);letter-spacing:.06em;text-transform:uppercase;font-weight:600;white-space:nowrap}
+/* buscador universal */
+.txsrch{position:relative;margin:0 0 10px}
+.txsrch form{display:flex;align-items:center;gap:8px;background:var(--t-sf);border:1px solid var(--t-line);border-radius:8px;padding:0 6px 0 12px;min-height:46px}
+.txsrch form:focus-within{border-color:var(--t-ac)}
+.txsrch svg{width:18px;height:18px;fill:none;stroke:var(--t-dim);stroke-width:1.8;stroke-linecap:round;flex:none}
+.txsrch input{flex:1;min-width:0;border:0;background:transparent;color:var(--t-ink);font:16px Inter,sans-serif;padding:11px 0;outline:none}
+.txsrch input::placeholder{color:var(--t-mut)}
+.txsrch kbd{font:600 11px Inter,sans-serif;color:var(--t-mut);border:1px solid var(--t-line);border-radius:4px;padding:1px 6px}
+@media(max-width:1023px){.txsrch kbd{display:none}}
+.txsrch .txgo{border:0;background:var(--t-ac);color:#fff;font:600 14px Inter,sans-serif;border-radius:6px;padding:0 14px;min-height:36px;cursor:pointer}
+:root[data-theme=dark] body.r-ensayos .txsrch .txgo{color:#121619}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) body.r-ensayos .txsrch .txgo{color:#121619}}
+.txsug{position:absolute;left:0;right:0;max-width:680px;top:calc(100% + 4px);z-index:25;background:var(--t-sf);border:1px solid var(--t-line);border-radius:8px;max-height:60vh;overflow:auto;padding:4px 0}
+.txsug[hidden]{display:none}
+.txsug p{margin:8px 12px 2px;font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--t-mut)}
+.txsug button{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;border:0;background:none;color:var(--t-ink);font-size:14.5px;padding:9px 12px;min-height:40px;cursor:pointer;align-items:center}
+.txsug button small{color:var(--t-mut);font-size:12px;white-space:nowrap}
+.txsug button[aria-selected=true],.txsug button:hover{background:var(--t-sel)}
+/* pestañas de ámbito */
+.txtabs{display:flex;gap:2px;border-bottom:1px solid var(--t-line);margin:2px 0 10px;overflow-x:auto;scrollbar-width:none}
+.txtabs button{border:0;background:none;color:var(--t-mut);font-size:14px;font-weight:600;padding:10px 12px 9px;min-height:42px;border-bottom:2px solid transparent;margin-bottom:-1px;cursor:pointer;white-space:nowrap}
+.txtabs button[aria-selected=true]{color:var(--t-ink);border-bottom-color:var(--t-ac)}
+.txtabs em{font-style:normal;font-weight:500;color:var(--t-mut);margin-left:4px}
+/* filtros rápidos y barra de herramientas */
+.txqk{display:flex;flex-wrap:nowrap;gap:6px;align-items:center;margin:0 -16px 8px;padding:0 16px 2px;overflow-x:auto;scrollbar-width:none}
+.txqk::-webkit-scrollbar{display:none}
+.txqk>*{flex:none}
+.txqs{width:1px;height:22px;background:var(--t-line);margin:0 2px}
+.txqk .txchip svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+.txso{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;color:var(--t-mut);margin-top:2px}
+.txlh .txso select{border:0;background:none;color:var(--t-ac);font:600 12.5px Inter,sans-serif;padding:4px 2px;min-height:32px;cursor:pointer}
+.txvw{flex:none;align-self:flex-start}
+.txvw button{min-width:36px;min-height:34px;padding:0 8px}
+.txseg{display:inline-flex;border:1px solid var(--t-line);border-radius:6px;overflow:hidden;background:var(--t-sf)}
+.txseg button{border:0;border-left:1px solid var(--t-line);background:none;color:var(--t-mut);font-size:13px;font-weight:600;min-width:38px;min-height:36px;padding:0 10px;cursor:pointer}
+.txseg button:first-child{border-left:0}
+.txseg button[aria-pressed=true]{background:var(--t-ac);color:#fff}
+:root[data-theme=dark] body.r-ensayos .txseg button[aria-pressed=true]{color:#121619}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) body.r-ensayos .txseg button[aria-pressed=true]{color:#121619}}
+.txseg svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;vertical-align:-3px}
+.txchip{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--t-line);background:var(--t-sf);color:var(--t-ink);font-size:13px;font-weight:500;border-radius:6px;padding:0 10px;min-height:36px;cursor:pointer;white-space:nowrap}
+.txchip[aria-pressed=true]{border-color:var(--t-ac);background:var(--t-sel);color:var(--t-ink);font-weight:600}
+.txchip em{font-style:normal;font-weight:700;color:var(--t-ac)}
+.txtool{display:flex;gap:8px;align-items:center;margin:0 0 8px;flex-wrap:wrap}
+.txtool .sp{flex:1}
+.txtool svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round}
+/* filtros activos */
+.txact{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:2px 0 10px}
+.txact:empty{display:none}
+.txact .txchip{background:var(--t-sel);border-color:transparent;font-size:12.5px;min-height:32px;padding:0 6px 0 10px}
+.txact .txchip b{font-weight:600}
+.txact .txchip i{font-style:normal;color:var(--t-mut);font-size:16px;line-height:1;padding:0 2px}
+.txact .txclr{border:0;background:none;color:var(--t-ac);font-size:12.5px;font-weight:600;cursor:pointer;padding:6px 4px;text-decoration:underline;text-underline-offset:3px}
+/* estructura de tres paneles */
+.txw{display:block}
+.txside{display:none}
+.txpane{display:none}
+@media(min-width:1240px){
+  .txw{display:grid;grid-template-columns:252px minmax(0,1fr) minmax(420px,38%);align-items:start;border-top:1px solid var(--t-line);margin-top:4px}
+  .txside,.txpane{display:block;position:sticky;top:calc(55px + env(safe-area-inset-top,0px));height:calc(100vh - 55px - 66px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));overflow:auto;overscroll-behavior:contain}
+  .txmain .txqk{display:none}
+  .txside{border-right:1px solid var(--t-line);padding:14px 16px 24px 0}
+  .txpane{border-left:1px solid var(--t-line);background:var(--t-sf)}
+  .txmain{padding:14px 0 24px 20px;min-width:0;margin-right:20px}
+  .txmain .txfilbox,.txmain .txazbox{display:none}
+}
+/* panel lateral: navegación */
+.txnav h3,.txfil legend,.txfil .lb{display:block;margin:16px 0 6px;font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--t-mut);padding:0}
+.txnav h3:first-child{margin-top:2px}
+.txnav h3.txsec{margin:22px 0 0;padding-top:14px;border-top:1px solid var(--t-line);color:var(--t-ink)}
+.txnav button{display:flex;justify-content:space-between;gap:8px;width:100%;text-align:left;border:0;background:none;color:var(--t-ink);font-size:13.5px;padding:6px 8px;min-height:32px;border-radius:4px;cursor:pointer;align-items:center}
+.txnav button small{color:var(--t-mut);font-size:11.5px}
+.txnav button[aria-pressed=true]{background:var(--t-sel);font-weight:600}
+.txnav button:hover{background:var(--t-sel)}
+.txaz{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:2px;margin:2px 0 6px}
+.txaz button{justify-content:center;padding:0;min-height:30px;font-size:12.5px;font-weight:600;color:var(--t-ac)}
+.txazl{max-height:300px;overflow:auto;border-top:1px solid var(--t-line);border-bottom:1px solid var(--t-line);margin-bottom:4px}
+@media(max-width:1239px){.txazl{max-height:46vh}}
+.txfilbox,.txazbox{background:var(--t-sf);border:1px solid var(--t-line);border-radius:8px;padding:4px 14px 14px;margin:0 0 10px}
+.txazbox .txaz{grid-template-columns:repeat(9,minmax(0,1fr))}
+.txazbox .txaz button{min-height:36px}
+/* filtros avanzados */
+.txfil{display:block}
+.txfil fieldset{border:0;margin:16px 0 0;padding:0;min-width:0}
+.txfil fieldset:first-child{margin-top:8px}
+.txfil legend{margin:0 0 6px!important;float:left;width:100%}
+.txfil fieldset>.txch,.txfil fieldset>select{clear:both}
+.tx .txclr{border:0;background:none;color:var(--t-ac);font-size:12.5px;font-weight:600;cursor:pointer;padding:6px 4px;text-decoration:underline;text-underline-offset:3px}
+.txdph{display:inline-flex;align-items:center;gap:8px}
+.txdres{display:inline-flex;align-items:center;gap:6px}
+.txfil .txch{display:flex;flex-wrap:wrap;gap:4px}
+.txfil .txchip{min-height:32px;font-size:12.5px;padding:0 9px}
+.txfil label.tf{display:block;font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--t-mut);margin:14px 0 0}
+.txfil input,.txfil select{display:block;width:100%;margin-top:5px;font:15px Inter,sans-serif;color:var(--t-ink);background:var(--t-sf);border:1px solid var(--t-line);border-radius:6px;padding:8px 10px;min-height:38px;text-transform:none;letter-spacing:0}
+.txfil select{appearance:auto}
+.txfil .txfa{display:flex;gap:8px;margin-top:14px}
+.txb{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--t-line);background:var(--t-sf);color:var(--t-ink);font-size:13.5px;font-weight:600;border-radius:6px;padding:0 14px;min-height:40px;cursor:pointer;text-decoration:none}
+.txb.p{background:var(--t-ac);border-color:var(--t-ac);color:#fff}
+:root[data-theme=dark] body.r-ensayos .txb.p{color:#121619}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) body.r-ensayos .txb.p{color:#121619}}
+.txfnote{font-size:12px;color:var(--t-mut);margin:10px 0 0;line-height:1.45}
+/* cabecera del listado */
+.txlh{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin:4px 0 4px}
+.txlh>div:first-child{min-width:0}
+.txlh h2{margin:0;font-size:15px;font-weight:650;display:block}
+.txlh h2::before{display:none}
+.txlh p{margin:0;font-size:12.5px;color:var(--t-mut)}
+.txcols{display:grid;grid-template-columns:minmax(0,1fr) 64px 44px;gap:0 12px;padding:6px 8px 6px 10px;border-bottom:1px solid var(--t-line);font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--t-mut)}
+.txcols span:nth-child(n+2){text-align:center}
+/* filas */
+.txlist{border-top:1px solid var(--t-line)}
+.txcols+.txlist{border-top:0}
+.txr{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 64px 44px;gap:0 12px;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--t-line);padding:11px 8px 12px 10px;color:inherit;cursor:pointer;align-items:center;font-size:14px}
+.txr:hover{background:var(--t-sel)}
+.txr[aria-current=true]{background:var(--t-sel)}
+.txr[aria-current=true]::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--t-ac)}
+.txc1{display:block;min-width:0}
+.txn{display:block;font-weight:600;font-size:15px;line-height:1.3;color:var(--t-ink);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.txi{display:block;font-size:13.5px;line-height:1.35;color:var(--t-ink);margin-top:1px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.txm{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:12.5px;color:var(--t-mut);margin-top:3px;min-width:0}
+.txm>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.txm em{font-style:normal;color:var(--t-dim)}
+.txo{display:block;font-size:12.5px;color:var(--t-mut);margin-top:4px;line-height:1.4;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.txs{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:center;font-size:12.5px;color:var(--t-mut);margin-top:5px}
+.txs time{color:var(--t-ink)}
+.txc2,.txc3{display:flex;justify-content:center}
+/* estado: punto cromático */
+.txst{display:inline-flex;align-items:center;gap:6px;color:var(--t-mut);white-space:nowrap}
+.txst::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--t-dim);flex:none}
+.txst.s-g::before{background:var(--t-g)}
+.txst.s-o::before{background:transparent;box-shadow:inset 0 0 0 1.5px var(--t-g)}
+.txst.s-b::before{background:var(--t-ac)}
+.txst.s-k::before{background:var(--t-ink)}
+.txst.s-r::before{background:var(--t-r)}
+.txst.s-u::before{background:transparent;box-shadow:inset 0 0 0 1.5px var(--t-dim)}
+/* indicador de fase: numeral romano + cuatro segmentos (solo se marca la fase del estudio) */
+.txph{display:inline-flex;flex-direction:column;align-items:center;gap:5px;min-width:52px}
+.txph b{font-size:15px;line-height:1;font-weight:650;letter-spacing:.03em;color:var(--t-ink);white-space:nowrap}
+.txsg{display:grid;grid-template-columns:repeat(4,10px);gap:2px}
+.txsg i{display:block;height:4px;border-radius:1px;background:var(--t-line)}
+.txsg i.on{background:var(--t-ac)}
+.txsg i.e{background:transparent;box-shadow:inset 0 0 0 1px var(--t-ac)}
+.txph small{font-size:9.5px;line-height:1;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--t-mut);margin-top:-1px}
+.txph.na b{color:var(--t-mut);font-size:12.5px}
+.txph.na .txsg i{background:transparent;box-shadow:inset 0 0 0 1px var(--t-line)}
+.txph.h{flex-direction:row;gap:8px;min-width:0}
+.txph.h small{margin:0}
+/* disponibilidad de resultados: iconografía documental */
+.txdi{display:inline-grid;place-items:center;width:32px;height:32px}
+.txdi svg{width:20px;height:20px;fill:none;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+.txdi.y svg{stroke:var(--t-ac)}
+.txdi.y svg path:first-child{fill:var(--t-sel)}
+.txdi.n svg{stroke:var(--t-dim)}
+.txdi.d svg{stroke:var(--t-ac)}
+/* vista rápida en línea (móvil y tableta) */
+.txq{background:var(--t-sf);border-bottom:1px solid var(--t-line);padding:4px 12px 14px;border-left:2px solid var(--t-ac)}
+.txkv{display:grid;grid-template-columns:minmax(104px,32%) minmax(0,1fr);margin:0;font-size:13.5px}
+.txkv dt{color:var(--t-mut);padding:7px 10px 7px 0;border-bottom:1px solid var(--t-line);font-size:12.5px}
+.txkv dd{margin:0;padding:7px 0;border-bottom:1px solid var(--t-line);min-width:0;overflow-wrap:anywhere}
+.txkv dt:last-of-type,.txkv dd:last-of-type{border-bottom:0}
+.txkv ul{margin:0;padding:0;list-style:none}
+.txkv li{margin:0 0 2px}
+.txkv li em{font-style:normal;color:var(--t-mut);font-size:12px;margin-left:4px}
+.txnc{color:var(--t-mut)}
+.txbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+/* tabla */
+.txtw{overflow-x:auto;border-top:1px solid var(--t-line);-webkit-overflow-scrolling:touch}
+.txt{width:100%;border-collapse:collapse;font-size:13px;min-width:1080px}
+.txt th{position:sticky;top:0;background:var(--t-bg);text-align:left;font-size:10.5px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--t-mut);padding:8px;border-bottom:1px solid var(--t-line);white-space:nowrap}
+.txt td{padding:8px;border-bottom:1px solid var(--t-line);vertical-align:top;color:var(--t-ink)}
+.txt td.c,.txt th.c{text-align:center}
+.txt td.r,.txt th.r{text-align:right}
+.txt td.nw{white-space:nowrap}
+.txt tbody tr{cursor:pointer}
+.txt tbody tr:hover,.txt tbody tr[aria-current=true]{background:var(--t-sel)}
+.txt td:first-child,.txt th:first-child{position:sticky;left:0;background:var(--t-bg)}
+.txt tbody tr:hover td:first-child,.txt tbody tr[aria-current=true] td:first-child{background:var(--t-sel)}
+.txt td .t{font-weight:600;max-width:260px}
+.txt td .d{color:var(--t-mut);max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.txt .txph{min-width:0}
+/* estados de carga, error y paginación */
+.txsk{padding:12px 4px;border-bottom:1px solid var(--t-line)}
+.txsk i{display:block;height:10px;border-radius:2px;background:var(--t-line);margin:6px 0;animation:txp 1.4s ease-in-out infinite}
+.txsk i:first-child{width:46%;height:12px}.txsk i:nth-child(2){width:72%}.txsk i:nth-child(3){width:30%}
+@keyframes txp{50%{opacity:.45}}
+.txmsg{padding:22px 4px;color:var(--t-mut);font-size:14px;border-bottom:1px solid var(--t-line)}
+.txmsg b{display:block;color:var(--t-ink);margin-bottom:4px}
+.txmsg .txb{margin-top:10px}
+.txmore{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 4px;font-size:12.5px;color:var(--t-mut)}
+.txsrc{font-size:12px;color:var(--t-mut);margin:14px 4px 0;line-height:1.5}
+/* Clinical Dossier */
+.txdos{background:var(--t-sf);min-height:100%}
+.txdh{padding:16px 20px 10px}
+.txdk{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:12.5px;color:var(--t-mut)}
+.txdk .mono{color:var(--t-ink);font-size:13px}
+.txdk .lbl{font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--t-ac)}
+.txdt{margin:6px 0 4px;font-size:20px;line-height:1.25;font-weight:650;display:block}
+.txdt::before{display:none}
+.txdo{margin:0;font-size:13px;line-height:1.45;color:var(--t-mut)}
+.txdb{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;margin-top:10px;font-size:13px;color:var(--t-mut)}
+.txdb .txdi{width:auto;height:auto;display:inline-flex;gap:5px;align-items:center}
+.txdb .txdi svg{width:16px;height:16px}
+.txdtabs{position:sticky;top:0;z-index:2;background:var(--t-sf);display:flex;border-bottom:1px solid var(--t-line);padding:0 12px;overflow-x:auto;scrollbar-width:none}
+.txdtabs button{border:0;background:none;color:var(--t-mut);font-size:13.5px;font-weight:600;padding:11px 9px 10px;min-height:44px;border-bottom:2px solid transparent;margin-bottom:-1px;cursor:pointer;white-space:nowrap}
+.txdtabs button[aria-selected=true]{color:var(--t-ink);border-bottom-color:var(--t-ac)}
+.txdtabs button[disabled]{opacity:.45;cursor:default}
+.txdp{padding:4px 20px 28px}
+.txh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin:20px 0 6px;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--t-mut)}
+.txh small{text-transform:none;letter-spacing:0;font-weight:500}
+.txp{font-size:13.5px;line-height:1.55;margin:0;white-space:pre-line;overflow-wrap:anywhere}
+.txdp details{border-top:1px solid var(--t-line);padding:8px 0}
+.txdp details:last-child{border-bottom:1px solid var(--t-line)}
+.txdp summary{cursor:pointer;font-size:13.5px;font-weight:600;padding:2px 0;list-style-position:inside}
+.txdp summary small{color:var(--t-mut);font-weight:500}
+.txnote{font-size:12.5px;color:var(--t-mut);border-left:2px solid var(--t-line);padding:2px 0 2px 10px;margin:12px 0;line-height:1.5}
+.txnote.w{border-left-color:var(--t-o)}
+.txmt{width:100%;border-collapse:collapse;font-size:12.5px;margin:6px 0}
+.txmtw{overflow-x:auto;margin:6px 0}
+.txmt th{text-align:left;font-weight:600;color:var(--t-mut);padding:6px 8px 6px 0;border-bottom:1px solid var(--t-line);vertical-align:bottom;min-width:90px}
+.txmt td{padding:6px 8px 6px 0;border-bottom:1px solid var(--t-line);vertical-align:top}
+.txmt td:first-child{color:var(--t-mut);min-width:120px}
+.txmt td.r,.txmt th.r{text-align:right}
+.txmt small{color:var(--t-mut)}
+.txan{margin:4px 0 0;padding-left:16px;font-size:12.5px}
+.txan li{margin:3px 0}
+.txarms{margin:0;padding:0;list-style:none}
+.txarms li{padding:8px 0;border-bottom:1px solid var(--t-line);font-size:13.5px}
+.txarms li b{display:block;font-weight:600}
+.txarms li small{display:block;color:var(--t-mut);font-size:12.5px;margin-top:2px}
+.txarms li p{margin:4px 0 0;font-size:12.5px;line-height:1.45;color:var(--t-ink)}
+.txdocs{margin:0;padding:0;list-style:none}
+.txdocs li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--t-line);font-size:13.5px}
+.txdocs li small{color:var(--t-mut);white-space:nowrap}
+.txdocs li .c{display:block;font-size:12.5px;color:var(--t-mut);margin-top:2px}
+.txempty{padding:40px 24px;color:var(--t-mut);font-size:14px;text-align:center}
+.txempty b{display:block;color:var(--t-ink);font-size:15px;margin-bottom:4px}
+/* ficha en móvil: pantalla completa */
+.txov{position:fixed;inset:0;z-index:55;background:var(--t-sf);overflow-y:auto;overscroll-behavior:contain;padding-bottom:env(safe-area-inset-bottom,0px)}
+.txov[hidden]{display:none}
+.txovb{position:sticky;top:0;z-index:3;display:flex;align-items:center;gap:8px;background:var(--t-sf);border-bottom:1px solid var(--t-line);padding:calc(6px + env(safe-area-inset-top,0px)) 10px 6px}
+.txovb button{border:0;background:none;color:var(--t-ink);min-width:44px;min-height:44px;display:grid;place-items:center;cursor:pointer;border-radius:6px}
+.txovb svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.txovb b{flex:1;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--t-ac)}
+.txovb a{font-size:13px;font-weight:600;color:var(--t-ac);padding:8px}
+.txov .txdtabs{top:calc(57px + env(safe-area-inset-top,0px))}
+@media(min-width:1240px){.txov{display:none}}
+.txpane .txempty{margin-top:60px}
+@media(max-width:520px){
+  .txhd h1{font-size:23px}
+  .txr{grid-template-columns:minmax(0,1fr) 56px 34px;gap:0 8px;padding:11px 4px 12px 10px}
+  .txcols{grid-template-columns:minmax(0,1fr) 56px 34px;gap:0 8px;padding:6px 4px 6px 10px}
+  .txdtabs button{padding:11px 7px 10px;font-size:13px}
+  .txn{font-size:14.5px}
+  .txdh{padding:14px 16px 8px}.txdp{padding:4px 16px 28px}.txdtabs{padding:0 6px}
+  .txkv{grid-template-columns:minmax(96px,34%) minmax(0,1fr)}
+}
+</style>
 <script>
 {
 let ED=/*EDICION*/null;
@@ -2342,7 +2616,370 @@ function ctBlock(){let s=`<form class="ctf" data-ctform><input id="ctq" type="se
   if(!CT)return s+`<p class="empty">${CFG.archivo?'Cargando ensayos de ClinicalTrials.gov…':'Elige una enfermedad para ver sus ensayos en ClinicalTrials.gov.'}</p>`;
   const rows=ctAll().sort((a,b)=>String(b.resultados).localeCompare(String(a.resultados))).slice(0,12);
   return s+`<h2>Últimos resultados publicados</h2>`+rows.map(ctCard).join('')+`<p class="note">Fuente: ClinicalTrials.gov · actualizado ${esc(new Date(CT.actualizado).toLocaleDateString('es-ES',{day:'numeric',month:'short'}))}. Ensayos de fase 2 a 4 con resultados publicados en el último año, de las enfermedades destacadas.</p>`}
-V.ensayos=()=>{const E=data.ensayos||{};return head('ensayos')+ctBlock()+`<h2>Destacados de la edición</h2>`+((E.resultados||[]).map(trial).join('')||'<p class="empty">Sin resultados relevantes hoy.</p>')+`<h2>Nuevos ensayos con nuevos productos</h2>`+((E.nuevos||[]).map(trial).join('')||'<p class="empty">Sin nuevos ensayos destacados hoy.</p>')};
+/* ===== Clinical Terminal · Ensayos clínicos (ClinicalTrials.gov, API v2) =====
+   Listado de tres columnas (estudio · fase · datos), filtros reales sobre el conjunto de datos (en la app, en la propia API;
+   sin conexión, sobre la última descarga completa), vista rápida y ficha completa (Clinical Dossier) con los campos estructurados
+   del registro. No se generan textos: lo que falta en el registro se indica como «No consta». */
+const CTX=/*ENSAYOSCT*/null;
+const TXAPI='https://clinicaltrials.gov/api/v2/studies';
+const TXF='NCTId,BriefTitle,Acronym,Condition,LeadSponsorName,Phase,OverallStatus,StudyType,ResultsFirstPostDate,LastUpdatePostDate,StartDate,PrimaryCompletionDate,EnrollmentCount,InterventionName,InterventionType,LocationCountry';
+const TXPH=[['EARLY_PHASE1','I temprana'],['PHASE1','I'],['PHASE2','II'],['PHASE3','III'],['PHASE4','IV'],['NA','N/A']];
+const TXST={RECRUITING:['Reclutando','g'],NOT_YET_RECRUITING:['Aún sin reclutar','o'],ENROLLING_BY_INVITATION:['Reclutando por invitación','g'],ACTIVE_NOT_RECRUITING:['Activo, sin reclutar','b'],COMPLETED:['Completado','k'],SUSPENDED:['Suspendido','r'],TERMINATED:['Terminado','r'],WITHDRAWN:['Retirado','r'],UNKNOWN:['Estado desconocido','u'],WITHHELD:['Sin publicar','u'],AVAILABLE:['Disponible','g'],NO_LONGER_AVAILABLE:['Ya no disponible','u'],TEMPORARILY_NOT_AVAILABLE:['No disponible temporalmente','u'],APPROVED_FOR_MARKETING:['Aprobado para comercialización','k']};
+const TXSTG=[['rec','Reclutando',['RECRUITING','NOT_YET_RECRUITING','ENROLLING_BY_INVITATION'],'g'],['act','Activo',['ACTIVE_NOT_RECRUITING'],'b'],['comp','Completado',['COMPLETED'],'k'],['term','Terminado',['TERMINATED','SUSPENDED','WITHDRAWN'],'r'],['unk','Desconocido',['UNKNOWN'],'u']];
+const TXES={'Completado':'COMPLETED','Activo, sin reclutar':'ACTIVE_NOT_RECRUITING','Terminado':'TERMINATED','Reclutando':'RECRUITING','Retirado':'WITHDRAWN','Suspendido':'SUSPENDED','Desconocido':'UNKNOWN'};
+const TXTIPO={INTERVENTIONAL:'Intervencional',OBSERVATIONAL:'Observacional',EXPANDED_ACCESS:'Acceso expandido'};
+const TXTI=[['','Todos',''],['int','Intervencional','INTERVENTIONAL'],['obs','Observacional','OBSERVATIONAL'],['exp','Acceso expandido','EXPANDED_ACCESS']];
+const TXRES=[['','Todos'],['with','Con resultados'],['without','Sin resultados']];
+const TXIT={DRUG:'Fármaco',BIOLOGICAL:'Biológico',DEVICE:'Dispositivo',PROCEDURE:'Procedimiento',RADIATION:'Radioterapia',BEHAVIORAL:'Conductual',GENETIC:'Genética',DIETARY_SUPPLEMENT:'Suplemento dietético',COMBINATION_PRODUCT:'Producto combinado',DIAGNOSTIC_TEST:'Prueba diagnóstica',OTHER:'Otra'};
+const TXARM={EXPERIMENTAL:'Experimental',ACTIVE_COMPARATOR:'Comparador activo',PLACEBO_COMPARATOR:'Comparador placebo',SHAM_COMPARATOR:'Comparador simulado',NO_INTERVENTION:'Sin intervención',OTHER:'Otro'};
+const TXDES={RANDOMIZED:'Aleatorizado',NON_RANDOMIZED:'No aleatorizado',NA:'No aplica',PARALLEL:'Grupos paralelos',SINGLE_GROUP:'Grupo único',CROSSOVER:'Cruzado',FACTORIAL:'Factorial',SEQUENTIAL:'Secuencial',TREATMENT:'Tratamiento',PREVENTION:'Prevención',DIAGNOSTIC:'Diagnóstico',SUPPORTIVE_CARE:'Tratamiento de soporte',SCREENING:'Cribado',HEALTH_SERVICES_RESEARCH:'Investigación en servicios de salud',BASIC_SCIENCE:'Ciencia básica',DEVICE_FEASIBILITY:'Viabilidad de dispositivo',OTHER:'Otro',NONE:'Abierto (sin enmascaramiento)',SINGLE:'Simple ciego',DOUBLE:'Doble ciego',TRIPLE:'Triple ciego',QUADRUPLE:'Cuádruple ciego',PARTICIPANT:'participante',CARE_PROVIDER:'profesional sanitario',INVESTIGATOR:'investigador',OUTCOMES_ASSESSOR:'evaluador de resultados',ALL:'Todos',FEMALE:'Mujeres',MALE:'Hombres',COHORT:'Cohortes',CASE_CONTROL:'Casos y controles',CASE_ONLY:'Solo casos',CASE_CROSSOVER:'Casos cruzados',ECOLOGIC_OR_COMMUNITY:'Ecológico o comunitario',FAMILY_BASED:'Basado en familias',PROSPECTIVE:'Prospectivo',RETROSPECTIVE:'Retrospectivo',CROSS_SECTIONAL:'Transversal'};
+const TXPT={MEAN:'Media',MEDIAN:'Mediana',COUNT_OF_PARTICIPANTS:'Número de participantes',NUMBER:'Número',LEAST_SQUARES_MEAN:'Media por mínimos cuadrados',GEOMETRIC_MEAN:'Media geométrica',GEOMETRIC_LEAST_SQUARES_MEAN:'Media geométrica por mínimos cuadrados',COUNT_OF_UNITS:'Número de unidades',LOG_MEAN:'Media logarítmica'};
+const TXDT={STANDARD_DEVIATION:'desviación estándar',STANDARD_ERROR:'error estándar',INTER_QUARTILE_RANGE:'rango intercuartílico',FULL_RANGE:'rango',CONFIDENCE_INTERVAL_80:'IC 80 %',CONFIDENCE_INTERVAL_90:'IC 90 %',CONFIDENCE_INTERVAL_95:'IC 95 %',CONFIDENCE_INTERVAL_975:'IC 97,5 %',CONFIDENCE_INTERVAL_99:'IC 99 %',GEOMETRIC_COEFFICIENT:'coeficiente de variación geométrico'};
+const TXSORT=[['','Relevancia',''],['res','Resultados más recientes','ResultsFirstPostDate:desc'],['upd','Última actualización','LastUpdatePostDate:desc'],['ini','Inicio más reciente','StartDate:desc'],['reg','Registro más reciente','StudyFirstPostDate:desc']];
+const TXPER=[['','Todo',0],['1m','30 días',30],['6m','6 meses',182],['1y','1 año',365],['2y','2 años',730],['5y','5 años',1826]];
+const TXPF=[['res','Primeros resultados','ResultsFirstPostDate'],['ini','Inicio del estudio','StartDate'],['upd','Última actualización','LastUpdatePostDate']];
+const TXDTABS=[['res','Resumen'],['dis','Diseño'],['rdo','Resultados'],['seg','Seguridad'],['doc','Documentación']];
+const TXF0=()=>({fase:[],est:[],res:'',tipo:'',cond:'',intr:'',spons:'',pais:'',per:'',perf:'res'});
+const TX={q:'',kind:'',lab:'',all:false,scope:'reg',sort:'',f:TXF0(),view:'',sel:'',open:'',dos:'',tab:'res',fil:false,az:null,lim:30,live:null,seq:0,sug:-1};
+try{const o=JSON.parse(sessionStorage.getItem('pd-ct')||'null');if(o&&typeof o==='object'){['q','kind','lab','all','scope','sort'].forEach(k=>{if(k in o)TX[k]=o[k]});TX.f=Object.assign(TXF0(),o.f||{})}}catch(_){}
+try{const v=localStorage.getItem('pd-ct-vista');if(['compact','detail','table'].includes(v))TX.view=v}catch(_){}
+const txSave=()=>{try{sessionStorage.setItem('pd-ct',JSON.stringify({q:TX.q,kind:TX.kind,lab:TX.lab,all:TX.all,scope:TX.scope,sort:TX.sort,f:TX.f}))}catch(_){}};
+const txWide=()=>matchMedia('(min-width:1240px)').matches;
+const txView=()=>TX.view||'compact';
+const txN=n=>Number(n).toLocaleString('es-ES');
+const txD=d=>{const m=/^(\d{4})-(\d{2})(?:-(\d{2}))?/.exec(d||'');return m?(m[3]?(+m[3])+' ':'')+MES[+m[2]-1]+' '+m[1]:''};
+const txT=d=>d?`<time datetime="${esc(d)}">${txD(d)}</time>`:'';
+const txCut=(s,n)=>{s=String(s||'').replace(/\s+/g,' ').trim();if(s.length<=n)return s;const c=s.slice(0,n-1),i=c.lastIndexOf(' ');return (i>n*.6?c.slice(0,i):c).replace(/[\s,;:(\-–/]+$/,'')+'…'};
+const txCap=s=>s?s.charAt(0).toUpperCase()+s.slice(1):s;
+const txPhEs=s=>{const o=[],m=/Fase\s*([\d\s\/Fase]+)/i.exec(String(s||''));if(m)(m[1].match(/\d/g)||[]).forEach(n=>o.push('PHASE'+n));return [...new Set(o)]};
+const txUrl=n=>'https://clinicaltrials.gov/study/'+encodeURIComponent(n);
+const TXICR='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h7l3.5 3.5v11.5h-10.5z"/><path d="M12 2.5V6h3.5"/><path d="M7.5 9.5h5M7.5 12h5M7.5 14.5h3"/></svg>';
+const TXICN='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h7l3.5 3.5v11.5h-10.5z" stroke-dasharray="2.2 2"/><path d="M12 2.5V6h3.5"/></svg>';
+const TXICD='<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.5h7l3.5 3.5v11.5h-10.5z"/><path d="M12 2.5V6h3.5"/><path d="M10 9v6M7 12h6"/></svg>';
+const TXIS='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>';
+const TXIV={compact:['Compacta','<path d="M4 6h16M4 12h16M4 18h16"/>'],detail:['Detallada','<path d="M4 5h16M4 9h10M4 14h16M4 18h10"/>'],table:['Tabla','<rect x="3.5" y="4.5" width="17" height="15" rx="1"/><path d="M3.5 9.5h17M3.5 14.5h17M9.5 4.5v15"/>']};
+const TXIF='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg>';
+
+/* ---- datos: normalización de registros ---- */
+function txRec(e){const ph=(e.ph&&e.ph.length)?e.ph:txPhEs(e.fase);
+  return {nct:e.nct||'',titulo:e.titulo||'',acr:e.acr||'',ph,st:e.st||TXES[e.estado]||'',tipo:e.tipo||'',res:e.resultados||'',upd:e.act||'',ini:e.inicio||'',fin:e.fin||'',n:e.n==null?null:e.n,spons:e.patrocinador||'',
+    iv:Array.isArray(e.interv)?e.interv:(e.intervenciones||[]).map(n=>({n,t:''})),cond:e.condiciones||[],paises:Array.isArray(e.paises)?e.paises:null,enfs:[],src:'local'}}
+function txApi(s){const p=(s&&s.protocolSection)||{},id=p.identificationModule||{},st=p.statusModule||{},sp=p.sponsorCollaboratorsModule||{},dm=p.designModule||{},am=p.armsInterventionsModule||{},cm=p.conditionsModule||{},lm=p.contactsLocationsModule||{},d=k=>(st[k]||{}).date||'',en=dm.enrollmentInfo||{};
+  return {nct:id.nctId||'',titulo:id.briefTitle||'',acr:id.acronym||'',ph:dm.phases||[],st:st.overallStatus||'',tipo:dm.studyType||'',res:d('resultsFirstPostDateStruct'),upd:d('lastUpdatePostDateStruct'),ini:d('startDateStruct'),fin:d('primaryCompletionDateStruct'),
+    n:en.count==null?null:en.count,spons:(sp.leadSponsor||{}).name||'',iv:(am.interventions||[]).filter(i=>i.name).map(i=>({n:i.name,t:i.type||''})),cond:cm.conditions||[],
+    paises:[...new Set((lm.locations||[]).map(l=>l.country).filter(Boolean))].sort(),enfs:[],src:'api'}}
+let TXL=null,TXLs=null,TXCAP={};
+function txLocal(){const src=CT||CTX;if(!src||!src.enfermedades)return null;if(TXLs===src)return TXL;const m=new Map();
+  src.enfermedades.forEach(d=>(d.estudios||[]).forEach(e=>{if(!e.nct)return;const r=m.get(e.nct);if(r){if(d.nombre&&!r.enfs.includes(d.nombre))r.enfs.push(d.nombre);return}const x=txRec(e);x.enfs=[d.nombre];m.set(e.nct,x)}));
+  TXLs=src;TXL=[...m.values()];TXCAP={tipo:TXL.some(r=>r.tipo),pais:TXL.some(r=>r.paises),upd:TXL.some(r=>r.upd),ini:TXL.some(r=>r.ini)};return TXL}
+/* nombre breve a partir de los datos estructurados: fármacos o biológicos del estudio; si no hay, título en español
+   revisado o intervenciones registradas; en último caso, el título original abreviado */
+const TXPLAC=/\b(placebo|vehicle|sham|standard of care|usual care|best supportive care|no intervention|saline)\b/i;
+const TXRX=/^(DRUG|BIOLOGICAL|GENETIC|COMBINATION_PRODUCT)$/;
+function txName(r){if(r._nm)return r._nm;const all=r.iv||[],iv=all.filter(i=>i.n&&!TXPLAC.test(i.n)),typed=all.some(i=>i.t),L=typed?iv.filter(i=>TXRX.test(i.t)):[];let t,k;
+  const j=a=>a.slice(0,2).map(i=>txCap(txCut(i.n,40))).join(' + ')+(a.length>2?` (+${a.length-2})`:'');
+  if(L.length){t=j(L);k='iv'}else if(CTES&&CTES[r.nct]){t=CTES[r.nct];k='es'}else if(iv.length){t=j(iv);k='iv'}else{t=txCut(r.titulo,90)||r.nct;k='ti'}
+  return r._nm={t,k}}
+const txInd=r=>(r.cond&&r.cond[0])||(r.enfs&&r.enfs[0])||'';
+function txPhase(ph){ph=ph||[];const map={EARLY_PHASE1:1,PHASE1:1,PHASE2:2,PHASE3:3,PHASE4:4},n=[...new Set(ph.map(x=>map[x]).filter(Boolean))].sort(),early=ph.includes('EARLY_PHASE1')&&!ph.includes('PHASE1');
+  if(!n.length){const na=ph.includes('NA');return {l:na?'N/A':'—',s:[],e:false,na:true,a:na?'Fase no aplicable':'Fase no indicada en el registro',t:na?'No aplicable':''}}
+  const l=n.map(i=>['I','II','III','IV'][i-1]).join('/');return {l,s:n,e:early,na:false,a:'Fase '+l+(early?' temprana':''),t:'Fase '+l+(early?' temprana':'')}}
+function txPh(ph,cls){const P=txPhase(ph);return `<span class="txph${P.na?' na':''}${cls?' '+cls:''}" role="img" aria-label="${P.a}" title="${P.a}"><b>${P.l}</b><span class="txsg">${[1,2,3,4].map(i=>`<i${P.s.includes(i)?` class="${P.e?'e':'on'}"`:''}></i>`).join('')}</span>${P.e?'<small>temprana</small>':''}</span>`}
+const txSt=c=>{if(!c)return '';const s=TXST[c];return `<span class="txst s-${s?s[1]:'u'}">${esc(s?s[0]:c)}</span>`};
+const txData=r=>{const y=!!r.res,t=y?'Resultados publicados en el registro ('+txD(r.res)+')':'Sin resultados publicados en el registro';return `<span class="txdi ${y?'y':'n'}" title="${t}">${y?TXICR:TXICN}<span class="txvh">${t}</span></span>`};
+function txWhen(r){const s=TX.sort;if(s==='upd'&&r.upd)return ['Actualizado',r.upd];if(s==='ini'&&r.ini)return ['Inicio',r.ini];if(r.res)return ['Resultados',r.res];if(r.upd)return ['Actualizado',r.upd];if(r.ini)return ['Inicio',r.ini];return null}
+const txIvList=iv=>(iv||[]).length?`<ul>${iv.map(x=>`<li>${esc(x.n)}${x.t?`<em>${esc(TXIT[x.t]||x.t)}</em>`:''}</li>`).join('')}</ul>`:'';
+const txPaises=P=>P&&P.length?esc(P.slice(0,8).join(', '))+(P.length>8?` y ${P.length-8} más`:'')+` <span class="txnc">(${P.length})</span>`:'';
+const txKV=(rows,all)=>`<dl class="txkv">${rows.filter(x=>all||x[1]).map(([k,v])=>`<dt>${k}</dt><dd>${v||'<span class="txnc">No consta</span>'}</dd>`).join('')}</dl>`;
+
+/* ---- origen de los datos ---- */
+const txOnline=()=>!!CFG.archivo;
+const txText=()=>!!(TX.q.trim()||TX.f.cond||TX.f.intr||TX.f.spons||TX.f.pais);
+const txFiltered=()=>{const f=TX.f;return !!(f.fase.length||f.est.length||f.res||f.tipo||f.per||TX.sort)};
+function txMode(){if(TX.scope==='ed')return 'ed';const L=txLocal(),q=TX.all||txText()||txFiltered();if(txOnline()&&!L&&!q&&!TX.ctto)return 'wait';if(txOnline()&&(q||!L))return 'live';return 'local'}
+function txStc(){return TX.f.est.flatMap(k=>{const g=TXSTG.find(x=>x[0]===k);return g?g[2]:[]})}
+function txPerD(k){const p=TXPER.find(x=>x[0]===k);if(!p||!p[2])return '';const d=new Date();d.setDate(d.getDate()-p[2]);return iso(d)}
+function txFiltLocal(L){const f=TX.f,q=norm(TX.q.trim()),stc=txStc(),per=txPerD(f.per),pf={res:'res',ini:'ini',upd:'upd'}[f.perf]||'res',tt=(TXTI.find(x=>x[0]===f.tipo)||[])[2];
+  const R=L.filter(r=>{if(f.fase.length&&!f.fase.some(x=>r.ph.includes(x)))return false;if(stc.length&&!stc.includes(r.st))return false;
+    if(f.res==='with'&&!r.res)return false;if(f.res==='without'&&r.res)return false;if(tt&&r.tipo!==tt)return false;
+    if(f.cond&&!norm((r.cond||[]).join(' ')+' '+r.enfs.join(' ')).includes(norm(f.cond)))return false;
+    if(f.intr&&!norm(r.iv.map(x=>x.n).join(' ')).includes(norm(f.intr)))return false;
+    if(f.spons&&!norm(r.spons).includes(norm(f.spons)))return false;
+    if(f.pais&&!(r.paises||[]).some(p=>norm(p).includes(norm(f.pais))))return false;
+    if(per){const d=r[pf];if(!d||d<per)return false}
+    if(q&&!norm([r.nct,r.titulo,r.acr,r.spons,(r.cond||[]).join(' '),r.enfs.join(' '),r.iv.map(x=>x.n).join(' '),(CTES&&CTES[r.nct])||''].join(' ')).includes(q))return false;return true});
+  const k=TX.sort==='upd'?'upd':TX.sort==='ini'?'ini':'res';return R.sort((a,b)=>String(b[k]||'').localeCompare(String(a[k]||''))||String(b.res).localeCompare(String(a.res)))}
+function txParams(){const f=TX.f,p={format:'json',countTotal:'true',pageSize:'25',fields:TXF},adv=[],ag=[],q=TX.q.trim(),latest=!q&&!f.cond&&!f.intr&&!f.spons&&!f.pais;
+  const and=(k,v)=>{p[k]=p[k]?`(${p[k]}) AND (${v})`:v};
+  if(q)and({cond:'query.cond',intr:'query.intr',spons:'query.spons'}[TX.kind]||'query.term',q);
+  if(f.cond)and('query.cond',f.cond);if(f.intr)and('query.intr',f.intr);if(f.spons)and('query.spons',f.spons);if(f.pais)p['query.locn']=f.pais;
+  const cur=latest&&!TX.all,E=ctEnf();if(cur&&E.length)p['query.cond']=E.map(d=>`(${d.q})`).join(' OR ');
+  const fs=f.fase.length?f.fase:(cur?['PHASE2','PHASE3','PHASE4']:[]);if(fs.length)adv.push('('+fs.map(x=>'AREA[Phase]'+x).join(' OR ')+')');
+  let per=f.per,perf=f.perf;if(cur&&!per&&f.res!=='without'){per='1y';perf='res'}
+  if(per){adv.push(`AREA[${(TXPF.find(x=>x[0]===perf)||TXPF[0])[2]}]RANGE[${txPerD(per)},MAX]`)}
+  if(adv.length)p['filter.advanced']=adv.join(' AND ');
+  const stc=txStc();if(stc.length)p['filter.overallStatus']=stc.join(',');
+  const res=f.res||(latest?'with':'');if(res)ag.push('results:'+res);if(f.tipo)ag.push('studyType:'+f.tipo);if(ag.length)p.aggFilters=ag.join(',');
+  const so=TX.sort?(TXSORT.find(x=>x[0]===TX.sort)||[])[2]:(latest&&res!=='without'?'ResultsFirstPostDate:desc':'');if(so)p.sort=so;
+  return p}
+async function txFetch(u,ms){const c=new AbortController(),t=setTimeout(()=>c.abort(),ms||15000);try{const r=await fetch(u,{signal:c.signal});if(r.status===404)return null;if(!r.ok)throw new Error('HTTP '+r.status);return await r.json()}finally{clearTimeout(t)}}
+const TXC=new Map(),TXD=new Map();
+async function txLoad(more){const nct=TX.kind==='nct'&&/^NCT\d{8}$/i.test(TX.q.trim())?TX.q.trim().toUpperCase():'',p=txParams(),key=nct||JSON.stringify(p),my=++TX.seq;
+  if(!more){const c=TXC.get(key);if(c&&Date.now()-c.t<6e5){TX.live=Object.assign({k:key,st:'ok'},c);txDraw();return}TX.live={k:key,st:'load',rows:[],total:0,next:''}}
+  else if(TX.live){TX.live.st='more';TX.live.err=0}
+  txDraw();
+  try{let j;
+    if(nct){const s=await txFetch(TXAPI+'/'+nct+'?format=json',20000);if(s)TXD.set(nct,{st:'ok',s});j={studies:s?[s]:[],totalCount:s?1:0}}
+    else{const q=Object.assign({},p);if(more&&TX.live.next)q.pageToken=TX.live.next;j=await txFetch(TXAPI+'?'+new URLSearchParams(q))}
+    if(my!==TX.seq)return;j=j||{};
+    const rows=(more?TX.live.rows:[]).concat((j.studies||[]).map(txApi)),o={rows,total:j.totalCount!=null?j.totalCount:rows.length,next:j.nextPageToken||'',t:Date.now()};
+    TX.live=Object.assign({k:key,st:'ok'},o);TXC.set(key,o);if(TXC.size>40)TXC.delete(TXC.keys().next().value);
+    if(nct&&rows.length===1&&!more){TX.sel=rows[0].nct;if(!txWide())TX.open=rows[0].nct}}
+  catch(_){if(my!==TX.seq)return;if(more&&TX.live){TX.live.st='ok';TX.live.err=1}else TX.live={k:key,st:'err',rows:[],total:0,next:''}}
+  if(route==='ensayos')txDraw()}
+function txRows(){const m=txMode();if(m==='ed')return {m,rows:txEdRows()};if(m==='wait')return {m,rows:[]};if(m==='local'){const L=txLocal()||[];return {m,rows:txFiltLocal(L),base:L.length}}
+  const nct=TX.kind==='nct'&&/^NCT\d{8}$/i.test(TX.q.trim())?TX.q.trim().toUpperCase():'',k=nct||JSON.stringify(txParams());
+  return {m,rows:(TX.live&&TX.live.k===k)?TX.live.rows:[],live:TX.live&&TX.live.k===k?TX.live:null,key:k}}
+function txFind(n){if(!n)return null;const L=txLocal()||[];return (TX.live&&TX.live.rows.find(r=>r.nct===n))||L.find(r=>r.nct===n)||((TXD.get(n)||{}).s?txApi(TXD.get(n).s):null)}
+async function txDet(n){const d=TXD.get(n);if(d&&(d.st==='ok'||d.st==='load'))return;if(!txOnline()){TXD.set(n,{st:'off'});return}
+  TXD.set(n,{st:'load'});try{const s=await txFetch(TXAPI+'/'+encodeURIComponent(n)+'?format=json',20000);TXD.set(n,s?{st:'ok',s}:{st:'none'})}catch(_){TXD.set(n,{st:'err'})}
+  if(route==='ensayos')txDrawDos()}
+
+/* ---- edición de hoy (destacados del Pharma Debrief) ---- */
+function txEdRows(){const E=data.ensayos||{};return [...(E.resultados||[]).map((n,i)=>({ed:1,k:'res',nct:'ed-r'+i,n})),...(E.nuevos||[]).map((n,i)=>({ed:1,k:'new',nct:'ed-n'+i,n}))]}
+function txEdRow(x){const n=x.n,sel=TX.sel===x.nct,op=TX.open===x.nct&&!txWide(),sub=[n.area||n.modalidad,n.medio||n.promotor,n.fecha?txD(n.fecha):''].filter(Boolean);
+  const ic=x.k==='res'?`<span class="txdi d" title="Resultados comunicados (fuente: ${esc(n.medio||'nota de prensa')})">${TXICR}<span class="txvh">Resultados comunicados</span></span>`:`<span class="txdi d" title="Nuevo ensayo">${TXICD}<span class="txvh">Nuevo ensayo</span></span>`;
+  return `<button type="button" class="txr" data-txr="${x.nct}" aria-current="${sel}" aria-expanded="${op}"><span class="txc1"><span class="txn">${esc(n.titulo)}</span><span class="txm"><span>${esc(sub.join(' · '))}</span></span>${n.nct?`<span class="txs"><span class="mono">${esc(n.nct)}</span></span>`:''}</span><span class="txc2">${txPh(txPhEs(n.fase))}</span><span class="txc3">${ic}</span></button>`+(op?`<div class="txq">${txEdBody(n)}</div>`:'')}
+const txEdBody=n=>`${(n.puntos||[]).length?`<ul class="txan" style="margin:10px 0">${n.puntos.map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}${n.significa?`<p class="txnote">${esc(n.significa)}</p>`:''}<div class="txbtns">${url(n.url)?`<a class="txb p" href="${url(n.url)}" target="_blank" rel="noopener">Abrir la fuente ↗</a>`:''}${n.nct&&/^NCT\d{8}$/.test(n.nct)?`<a class="txb" href="${txUrl(n.nct)}" target="_blank" rel="noopener">${esc(n.nct)} ↗</a>`:''}</div>`;
+
+/* ---- filas, vista rápida y tabla ---- */
+function txRow(r){const nm=txName(r),w=txWhen(r),ind=txInd(r),det=txView()==='detail',sel=TX.sel===r.nct,op=TX.open===r.nct&&!txWide();
+  let s=`<button type="button" class="txr" data-txr="${esc(r.nct)}" aria-current="${sel}" aria-expanded="${op}"><span class="txc1"><span class="txn">${esc(nm.t)}</span>${ind?`<span class="txi">${esc(ind)}</span>`:''}`;
+  if(det){s+=`<span class="txm"><span class="mono">${esc(r.nct)}</span>${r.acr?`<span>${esc(r.acr)}</span>`:''}${r.spons?`<span>${esc(r.spons)}</span>`:''}${r.n?`<span>${txN(r.n)} participantes</span>`:''}${r.paises&&r.paises.length?`<span>${r.paises.length===1?esc(r.paises[0]):r.paises.length+' países'}</span>`:''}</span>`;
+    const iv=(r.iv||[]).filter(x=>x.n);if(iv.length)s+=`<span class="txm">${iv.slice(0,4).map(x=>`<span>${esc(x.n)}${x.t?` <em>${esc((TXIT[x.t]||x.t).toLowerCase())}</em>`:''}</span>`).join('')}</span>`;
+    if(nm.k!=='ti')s+=`<span class="txo">${esc(r.titulo)}</span>`}
+  else{const c=[r.acr&&r.acr!==nm.t?r.acr:'',r.spons].filter(Boolean).join(' · ');if(c)s+=`<span class="txm"><span>${esc(c)}</span></span>`}
+  s+=`<span class="txs">${w?`<span>${w[0]} ${txT(w[1])}</span>`:''}${txSt(r.st)}</span></span><span class="txc2">${txPh(r.ph)}</span><span class="txc3">${txData(r)}</span></button>`;
+  return s+(op?txQuick(r):'')}
+function txQuick(r){return `<div class="txq">${txKV([['NCT',`<span class="mono">${esc(r.nct)}</span>`],['Título original',esc(r.titulo)],['Indicación',esc((r.cond||[]).join(' · '))],['Intervención',txIvList(r.iv)],['Promotor',esc(r.spons)],['Participantes',r.n?txN(r.n):''],['Fase',txPhase(r.ph).t],['Tipo',esc(TXTIPO[r.tipo]||'')],['Estado',txSt(r.st)],['Inicio',txD(r.ini)],['Fin primario',txD(r.fin)],['Primeros resultados',r.res?txD(r.res):'Sin resultados publicados'],['Última actualización',txD(r.upd)],['Países',txPaises(r.paises)]])}
+<div class="txbtns"><button type="button" class="txb p" data-txdos="${esc(r.nct)}">Abrir Clinical Dossier</button><a class="txb" href="${txUrl(r.nct)}" target="_blank" rel="noopener">ClinicalTrials.gov ↗</a></div></div>`}
+function txTable(rows){return `<div class="txtw"><table class="txt"><thead><tr><th>NCT</th><th>Estudio</th><th>Indicación</th><th class="c">Fase</th><th>Estado</th><th>Promotor</th><th class="r">N</th><th>Inicio</th><th>Resultados</th><th>Actualizado</th><th class="c">Datos</th></tr></thead><tbody>${rows.map(r=>`<tr data-txr="${esc(r.nct)}" tabindex="0" aria-current="${TX.sel===r.nct}"><td class="nw mono">${esc(r.nct)}</td><td><div class="t">${esc(txName(r).t)}</div>${r.acr?`<div class="d">${esc(r.acr)}</div>`:''}</td><td><div class="d" title="${esc(txInd(r))}">${esc(txInd(r))}</div></td><td class="c">${txPh(r.ph)}</td><td class="nw">${txSt(r.st)}</td><td><div class="d" title="${esc(r.spons)}">${esc(r.spons)}</div></td><td class="r">${r.n?txN(r.n):''}</td><td class="nw">${txD(r.ini)}</td><td class="nw">${txD(r.res)}</td><td class="nw">${txD(r.upd)}</td><td class="c">${txData(r)}</td></tr>`).join('')}</tbody></table></div>`}
+const txSkel=n=>Array.from({length:n},()=>'<div class="txsk" aria-hidden="true"><i></i><i></i><i></i></div>').join('');
+
+/* ---- listado ---- */
+function txListHTML(){const R=txRows(),m=R.m;let head='',body='',foot='';
+  const sortSel=m==='ed'?'':`<label class="txso"><span>Orden:</span><select data-txsort>${TXSORT.filter(x=>m!=='local'||!['reg'].includes(x[0])).map(([v,t])=>`<option value="${v}"${TX.sort===v?' selected':''}>${v?t:(m==='local'||!txText()?'Resultados más recientes':'Relevancia')}</option>`).join('')}</select></label>`;
+  if(m==='ed'){const n=R.rows.length;head=`<div class="txlh"><div><h2>Destacados de la edición</h2><p>${n?n+' ensayos seleccionados por la redacción hoy':'Sin ensayos destacados hoy'}</p></div></div>`;
+    body=n?`<div class="txcols" aria-hidden="true"><span>Estudio</span><span>Fase</span><span>Datos</span></div><div class="txlist">${R.rows.map(txEdRow).join('')}</div>`:'<div class="txempty"><b>Sin ensayos destacados hoy</b>La edición de hoy no incluye resultados ni nuevos ensayos.</div>';
+    return head+body}
+  const q=TX.q.trim(),lab=TX.lab||q;
+  const title=q?`Resultados para «${esc(lab)}»`:TX.all?'Últimos resultados · todo el registro':'Últimos resultados publicados';
+  if(m==='local'){const n=R.rows.length,L=txLocal(),src=CT||CTX;
+    const sub=`${txN(n)} estudio${n===1?'':'s'}${n!==R.base?` de ${txN(R.base)}`:''} · ${txText()?'búsqueda en la última descarga':'fases II–IV con resultados en los últimos 12 meses'} · ${ctEnf().length} enfermedades en seguimiento`;
+    head=`<div class="txlh"><div><h2>${title}</h2><p>${sub}</p>${sortSel}</div>${txTool()}</div>`;
+    const shown=R.rows.slice(0,TX.lim);
+    body=n?txListBody(shown):`<div class="txempty"><b>Ningún estudio con estos criterios</b>${txOnline()?'':'Sin conexión con ClinicalTrials.gov se consulta la última descarga. '}Prueba a quitar algún filtro.</div>`;
+    if(n>TX.lim)foot=`<div class="txmore"><span>Mostrando ${txN(Math.min(TX.lim,n))} de ${txN(n)}</span><button type="button" class="txb" data-txmore>Mostrar ${Math.min(30,n-TX.lim)} más</button></div>`;
+    foot+=`<p class="txsrc">Fuente: ClinicalTrials.gov${src&&src.actualizado?' · descarga del '+txD(String(src.actualizado).slice(0,10)):''}.${txOnline()?'':' La búsqueda en todo el registro y la ficha completa se consultan en directo desde la app.'}${TXCAP.pais||!L?'':' Algunos filtros estarán disponibles con la próxima descarga diaria.'}</p>`;
+    return head+body+foot}
+  if(m==='wait')return `<div class="txlh"><div><h2>${title}</h2><p>Cargando la última descarga de ClinicalTrials.gov…</p></div>${txTool()}</div><div class="txcols" aria-hidden="true"><span>Estudio</span><span>Fase</span><span>Datos</span></div><div class="txlist" aria-busy="true">${txSkel(8)}</div>`;
+  const lv=R.live;
+  if(!lv||lv.st==='load'){head=`<div class="txlh"><div><h2>${title}</h2><p>Consultando ClinicalTrials.gov…</p>${sortSel}</div>${txTool()}</div>`;return head+`<div class="txcols" aria-hidden="true"><span>Estudio</span><span>Fase</span><span>Datos</span></div><div class="txlist" aria-busy="true">${txSkel(8)}</div>`}
+  if(lv.st==='err')return `<div class="txlh"><div><h2>${title}</h2>${sortSel}</div>${txTool()}</div><div class="txmsg" role="alert"><b>No se ha podido consultar ClinicalTrials.gov</b>El registro no ha respondido. Los filtros se mantienen.<br><button type="button" class="txb" data-txretry>Reintentar</button></div>`;
+  const n=lv.total;head=`<div class="txlh"><div><h2>${title}</h2><p>${txN(n)} estudio${n===1?'':'s'} en ClinicalTrials.gov${lv.rows.length<n?` · mostrando ${txN(lv.rows.length)}`:''}</p>${sortSel}</div>${txTool()}</div>`;
+  body=lv.rows.length?txListBody(lv.rows):`<div class="txempty"><b>Ningún estudio con estos criterios</b>Prueba a quitar algún filtro o a buscar por otro campo.</div>`;
+  if(lv.next)foot=`<div class="txmore"><span>${lv.err?'No se pudo cargar la página siguiente.':`Mostrando ${txN(lv.rows.length)} de ${txN(n)}`}</span><button type="button" class="txb" data-txmore${lv.st==='more'?' disabled':''}>${lv.st==='more'?'Cargando…':lv.err?'Reintentar':'Cargar 25 más'}</button></div>`;
+  foot+=`<p class="txsrc">Fuente: ClinicalTrials.gov (API v2), consulta en directo${!q&&!TX.all?' sobre las '+ctEnf().length+' enfermedades en seguimiento':''}. La publicación de resultados en el registro no implica eficacia clínica.</p>`;
+  return head+body+foot}
+const txListBody=rows=>txView()==='table'?txTable(rows):`<div class="txcols" aria-hidden="true"><span>Estudio</span><span>Fase</span><span>Datos</span></div><div class="txlist">${rows.map(txRow).join('')}</div>`;
+
+/* ---- buscador universal, filtros rápidos y filtros activos ---- */
+function txSugList(v){const k=norm(v.trim());if(k.length<2)return [];const out=[],seen=new Set(),add=(g,kind,val,lab,n)=>{const id=kind+'|'+norm(val);if(seen.has(id))return;seen.add(id);out.push({g,kind,val,lab,n})};
+  if(/^nct\d{3,8}$/i.test(v.trim())){const L=txLocal()||[];L.filter(r=>norm(r.nct).startsWith(k)).slice(0,5).forEach(r=>add('Identificador','nct',r.nct,r.nct+' · '+txName(r).t));if(/^nct\d{8}$/i.test(v.trim()))add('Identificador','nct',v.trim().toUpperCase(),'Abrir '+v.trim().toUpperCase())}
+  ctEnf().filter(d=>norm(d.nombre).includes(k)||norm(d.q).includes(k)).slice(0,4).forEach(d=>add('Enfermedades','cond',d.q,d.nombre,ctN(d.q)));
+  if(COND){let c=0;for(const x of COND){if(c>=5)break;if(norm(x[0]).startsWith(k)){add('Enfermedades','cond',x[0],x[0],x[1]);c++}}if(c<5)for(const x of COND){if(c>=5)break;if(norm(x[0]).includes(k)&&!seen.has('cond|'+norm(x[0]))){add('Enfermedades','cond',x[0],x[0],x[1]);c++}}}
+  const L=txLocal()||[],iv=new Map(),sp=new Map();L.forEach(r=>{r.iv.forEach(x=>{if(x.n&&norm(x.n).includes(k)&&!TXPLAC.test(x.n))iv.set(norm(x.n),x.n)});if(r.spons&&norm(r.spons).includes(k))sp.set(norm(r.spons),r.spons)});
+  [...iv.values()].slice(0,4).forEach(x=>add('Medicamentos e intervenciones','intr',x,x));
+  if(!iv.size)add('Medicamentos e intervenciones','intr',v.trim(),'Intervención: «'+v.trim()+'»');
+  [...sp.values()].slice(0,3).forEach(x=>add('Promotores','spons',x,x));
+  if(!sp.size)add('Promotores','spons',v.trim(),'Promotor: «'+v.trim()+'»');
+  add('Todo el registro','term',v.trim(),'Buscar «'+v.trim()+'» en todos los campos');return out}
+function txSugHTML(v){const L=txSugList(v);TX._sug=L;if(!L.length)return '';let g='',s='';L.forEach((x,i)=>{if(x.g!==g){g=x.g;s+=`<p>${esc(g)}</p>`}s+=`<button type="button" role="option" id="txs-${i}" data-txs="${i}" aria-selected="${TX.sug===i}"><span>${esc(x.lab)}</span>${x.n?`<small>${txN(x.n)} estudios</small>`:''}</button>`});return s}
+function txSrch(){return `<div class="txsrch"><form data-txq role="search"><span aria-hidden="true">${TXIS}</span><label class="txvh" for="txq">Buscar ensayos</label><input id="txq" type="search" value="${esc(TX.q?(TX.lab||TX.q):'')}" placeholder="Enfermedad, medicamento, promotor o NCT" autocomplete="off" enterkeyhint="search" role="combobox" aria-expanded="false" aria-controls="txsug" aria-autocomplete="list"><kbd>/</kbd><button type="submit" class="txgo">Buscar</button></form><div class="txsug" id="txsug" role="listbox" hidden></div></div>`}
+function txQuickF(){const f=TX.f,n=txNF();return `<div class="txqk"><button type="button" class="txchip" data-txfopen aria-expanded="${TX.fil}">${TXIF}Filtros${n?` <em>${n}</em>`:''}</button><button type="button" class="txchip" data-txaz aria-expanded="${TX.az!==null}">A–Z</button><span class="txqs" aria-hidden="true"></span><div class="txseg" role="group" aria-label="Fase">${TXPH.slice(1,5).map(([v,t])=>`<button type="button" data-txf="fase" data-v="${v}" aria-pressed="${f.fase.includes(v)}" title="Fase ${t}">${t}</button>`).join('')}</div>${TXSTG.slice(0,4).map(([k,t,,c])=>`<button type="button" class="txchip" data-txf="est" data-v="${k}" aria-pressed="${f.est.includes(k)}"><span class="txst s-${c}"></span>${t}</button>`).join('')}</div>`}
+function txTool(){return `<div class="txseg txvw" role="group" aria-label="Densidad del listado">${Object.entries(TXIV).map(([k,[t,p]])=>`<button type="button" data-txv="${k}" aria-pressed="${txView()===k}" title="Vista ${t.toLowerCase()}" aria-label="Vista ${t.toLowerCase()}"><svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg></button>`).join('')}</div>`}
+function txNF(){const f=TX.f;return f.fase.length+f.est.length+!!f.res+!!f.tipo+!!f.cond+!!f.intr+!!f.spons+!!f.pais+!!f.per}
+function txActive(){const f=TX.f,c=[],x=(k,v,l)=>c.push(`<button type="button" class="txchip" data-txrm="${k}" data-v="${esc(v)}" aria-label="Quitar ${esc(l)}"><span>${l}</span><i aria-hidden="true">×</i></button>`);
+  if(TX.q.trim())x('q','',`${{cond:'Enfermedad',intr:'Intervención',spons:'Promotor',nct:'NCT'}[TX.kind]||'Búsqueda'}: <b>${esc(TX.lab||TX.q)}</b>`);
+  if(TX.all&&!TX.q.trim())x('all','','<b>Todo el registro</b>');
+  f.fase.forEach(v=>x('fase',v,'Fase <b>'+esc((TXPH.find(p=>p[0]===v)||[,v])[1])+'</b>'));
+  f.est.forEach(v=>x('est',v,'<b>'+esc((TXSTG.find(p=>p[0]===v)||[,v])[1])+'</b>'));
+  if(f.res)x('res','',`<b>${f.res==='with'?'Con':'Sin'} resultados</b>`);if(f.tipo)x('tipo','',`<b>${esc((TXTI.find(p=>p[0]===f.tipo)||[,''])[1])}</b>`);
+  if(f.cond)x('cond','',`Enfermedad: <b>${esc(f.cond)}</b>`);if(f.intr)x('intr','',`Intervención: <b>${esc(f.intr)}</b>`);if(f.spons)x('spons','',`Promotor: <b>${esc(f.spons)}</b>`);if(f.pais)x('pais','',`País: <b>${esc(f.pais)}</b>`);
+  if(f.per)x('per','',`${esc((TXPF.find(p=>p[0]===f.perf)||TXPF[0])[1])}: <b>${esc((TXPER.find(p=>p[0]===f.per)||[,''])[1])}</b>`);
+  return c.length?c.join('')+(c.length>1?'<button type="button" class="txclr" data-txclr>Quitar todo</button>':''):''}
+function txFil(){const f=TX.f,ch=(k,arr,cur,multi)=>`<div class="txch">${arr.map(([v,t])=>`<button type="button" class="txchip" data-txf="${k}" data-v="${v}" aria-pressed="${multi?cur.includes(v):cur===v}">${t}</button>`).join('')}</div>`;
+  const L=txLocal()||[],paises=[...new Set(L.flatMap(r=>r.paises||[]))].sort();
+  return `<form class="txfil" data-txform>
+<fieldset><legend>Fase clínica</legend>${ch('fase',TXPH,f.fase,true)}</fieldset>
+<fieldset><legend>Estado del estudio</legend><div class="txch">${TXSTG.map(([k,t,,c])=>`<button type="button" class="txchip" data-txf="est" data-v="${k}" aria-pressed="${f.est.includes(k)}"><span class="txst s-${c}"></span>${t}</button>`).join('')}</div></fieldset>
+<fieldset><legend>Resultados en el registro</legend>${ch('res',TXRES,f.res)}</fieldset>
+<fieldset><legend>Tipo de estudio</legend>${ch('tipo',TXTI,f.tipo)}</fieldset>
+<label class="tf">Enfermedad<input name="cond" value="${esc(f.cond)}" list="txdl-cond" placeholder="p. ej. Psoriasis" autocomplete="off"></label>
+<label class="tf">Intervención<input name="intr" value="${esc(f.intr)}" placeholder="p. ej. tirzepatide" autocomplete="off"></label>
+<label class="tf">Promotor<input name="spons" value="${esc(f.spons)}" placeholder="p. ej. Novartis" autocomplete="off"></label>
+<label class="tf">País<input name="pais" value="${esc(f.pais)}" list="txdl-pais" placeholder="p. ej. Spain" autocomplete="off"></label>
+<fieldset><legend>Periodo</legend><select name="perf" aria-label="Fecha de referencia del periodo">${TXPF.map(([v,t])=>`<option value="${v}"${f.perf===v?' selected':''}>${t}</option>`).join('')}</select><div class="txch" style="margin-top:6px">${TXPER.map(([v,t])=>`<button type="button" class="txchip" data-txf="per" data-v="${v}" aria-pressed="${f.per===v}">${t}</button>`).join('')}</div></fieldset>
+<div class="txfa"><button type="submit" class="txb p">Aplicar</button>${txNF()?'<button type="button" class="txb" data-txclr>Limpiar filtros</button>':''}</div>
+<p class="txfnote">${txOnline()?'Los filtros se aplican en ClinicalTrials.gov sobre todo el conjunto de estudios, no solo sobre la página visible.':'Sin conexión, los filtros se aplican sobre la última descarga completa.'}</p></form>
+<datalist id="txdl-cond">${ctEnf().map(d=>`<option value="${esc(d.q)}">${esc(d.nombre)}</option>`).join('')}${(COND||[]).slice(0,300).map(c=>`<option value="${esc(c[0])}"></option>`).join('')}</datalist><datalist id="txdl-pais">${paises.map(p=>`<option value="${esc(p)}"></option>`).join('')}</datalist>`}
+function txAZ(){const L=COND?[...new Set(COND.map(c=>{const x=norm(c[0]).charAt(0).toUpperCase();return /[A-Z]/.test(x)?x:'#'}))].sort():[];
+  const az=TX.az||'',items=!az?ctEnf().map(d=>`<button type="button" data-txpick="cond" data-v="${esc(d.q)}" data-l="${esc(d.nombre)}" aria-pressed="${TX.kind==='cond'&&TX.q===d.q}"><span>${esc(d.nombre)}</span></button>`).join('')
+    :COND.filter(c=>{const x=norm(c[0]).charAt(0).toUpperCase();return az==='#'?!/[A-Z]/.test(x):x===az}).sort((a,b)=>a[0].localeCompare(b[0])).map(c=>`<button type="button" data-txpick="cond" data-v="${esc(c[0])}" aria-pressed="${TX.kind==='cond'&&TX.q===c[0]}"><span>${esc(c[0])}</span><small>${txN(c[1])}</small></button>`).join('');
+  return `<div class="txnav"><h3>${az?'Letra '+az:'Enfermedades en seguimiento'}</h3>${L.length?`<div class="txaz" role="group" aria-label="Índice alfabético"><button type="button" data-txazl="" aria-pressed="${!az}" title="Enfermedades en seguimiento">★</button>${L.map(x=>`<button type="button" data-txazl="${x}" aria-pressed="${az===x}">${x}</button>`).join('')}</div>`:''}<div class="txazl">${items||'<p class="txfnote">Cargando el índice de enfermedades…</p>'}</div>${COND?`<p class="txfnote">${txN(COND.length)} enfermedades con ensayos (términos MeSH de ClinicalTrials.gov).</p>`:''}</div>`}
+function txSide(){const E=data.ensayos||{},ne=(E.resultados||[]).length+(E.nuevos||[]).length;
+  return `<div class="txnav"><h3>Consulta</h3><button type="button" data-txhome aria-pressed="${TX.scope==='reg'&&!TX.q.trim()&&!TX.all}"><span>Últimos resultados</span><small>${ctEnf().length} enf.</small></button><button type="button" data-txall aria-pressed="${TX.scope==='reg'&&!TX.q.trim()&&TX.all}"${txOnline()?'':' disabled'}><span>Todo el registro</span></button><button type="button" data-txscope="ed" aria-pressed="${TX.scope==='ed'}"><span>Destacados de la edición</span><small>${ne}</small></button><h3 class="txsec">Filtros</h3></div>`+txFil()+`<div class="txnav"><h3 class="txsec">Índice de enfermedades</h3></div>`+txAZ()}
+
+/* ---- Clinical Dossier ---- */
+function txRecFull(n){const r=txFind(n),D=TXD.get(n)||{},S=D.st==='ok'?D.s:null;if(S){const a=txApi(S);a.enfs=r?r.enfs:[];return a}return r}
+function txDossier(n,ov){const D=TXD.get(n)||{},S=D.st==='ok'?D.s:null,R=txRecFull(n);
+  if(!R){if(D.st==='load'||!D.st)return '<div class="txempty"><b>Cargando la ficha…</b></div>';return `<div class="txempty"><b>Estudio no encontrado</b>${esc(n)} no figura en ClinicalTrials.gov.</div>`}
+  const nm=txName(R),P=txPhase(R.ph);
+  let s=`<article class="txdos" aria-label="Clinical Dossier ${esc(R.nct)}"><header class="txdh"><div class="txdk">${ov?'':'<span class="lbl">Clinical Dossier</span>'}<span class="mono">${esc(R.nct)}</span>${R.acr?`<span>${esc(R.acr)}</span>`:''}</div><h2 class="txdt">${esc(nm.t)}</h2>${nm.k!=='ti'?`<p class="txdo">${esc(R.titulo)}</p>`:''}<div class="txdb"><span class="txdph">Fase ${txPh(R.ph,'h')}</span>${txSt(R.st)}${R.tipo?`<span>${esc(TXTIPO[R.tipo]||R.tipo)}</span>`:''}<span class="txdres">${txData(R)}${R.res?'Resultados publicados '+txD(R.res):'Sin resultados publicados'}</span></div></header>`;
+  s+=`<div class="txdtabs" role="tablist" aria-label="Secciones de la ficha">${TXDTABS.map(([k,t])=>`<button type="button" role="tab" id="txt-${k}" data-txtab="${k}" aria-selected="${TX.tab===k}" aria-controls="txp-${k}" tabindex="${TX.tab===k?0:-1}">${t}</button>`).join('')}</div>`;
+  const st=D.st,stn=st==='load'?'<p class="txnote">Cargando la ficha completa de ClinicalTrials.gov…</p>':st==='err'?`<p class="txnote w">No se ha podido cargar la ficha completa. <button type="button" class="txclr" data-txdret="${esc(R.nct)}">Reintentar</button></p>`:st==='off'?'<p class="txnote">La ficha completa se consulta en directo desde la app. Aquí se muestran los datos de la última descarga.</p>':'';
+  const need=b=>S?b():(stn||'<p class="txnote">Ficha completa no disponible.</p>')+`<p><a class="txb" href="${txUrl(R.nct)}" target="_blank" rel="noopener">Ver en ClinicalTrials.gov ↗</a></p>`;
+  const body={res:()=>txDRes(R,S,stn),dis:()=>need(()=>txDDis(S)),rdo:()=>need(()=>txDRdo(S,R)),seg:()=>need(()=>txDSeg(S)),doc:()=>txDDoc(R,S,stn)}[TX.tab]||(()=>txDRes(R,S,stn));
+  return s+`<div class="txdp" role="tabpanel" id="txp-${TX.tab}" aria-labelledby="txt-${TX.tab}">${body()}</div></article>`}
+function txDRes(R,S,stn){const p=(S&&S.protocolSection)||{},id=p.identificationModule||{},st=p.statusModule||{},sp=p.sponsorCollaboratorsModule||{},dm=p.designModule||{},cm=p.conditionsModule||{},ds=p.descriptionModule||{},en=dm.enrollmentInfo||{},lm=p.contactsLocationsModule||{};
+  let s=stn;
+  s+=`<h3 class="txh">Ficha</h3>`+txKV([['NCT',`<span class="mono">${esc(R.nct)}</span>`],['Título original',esc(R.titulo)],['Título oficial',S?esc(id.officialTitle||''):''],['Acrónimo',esc(R.acr)],
+    ['Indicación',esc((R.cond||[]).join(' · '))],['Palabras clave',S?esc((cm.keywords||[]).join(' · ')):''],['Intervención',txIvList(R.iv)],['Promotor',esc(R.spons)],
+    ['Colaboradores',S?esc((sp.collaborators||[]).map(c=>c.name).join(' · ')):''],['Participantes',R.n?txN(R.n)+(en.type?` <span class="txnc">(${en.type==='ACTUAL'?'reales':'estimados'})</span>`:''):''],
+    ['Fase',txPhase(R.ph).t],['Tipo de estudio',esc(TXTIPO[R.tipo]||R.tipo||'')],['Estado',txSt(R.st)+(st.whyStopped?`<br><span class="txnc">Motivo: ${esc(st.whyStopped)}</span>`:'')],
+    ['Centros',S&&(lm.locations||[]).length?txN(lm.locations.length):''],['Países',txPaises(R.paises)]],!!S);
+  s+=txDates(R,S);
+  if(S&&(ds.briefSummary||ds.detailedDescription))s+=`<h3 class="txh">Resumen del registro <small>texto original</small></h3>${ds.briefSummary?`<p class="txp">${esc(ds.briefSummary)}</p>`:''}${ds.detailedDescription?`<details><summary>Descripción detallada</summary><p class="txp">${esc(ds.detailedDescription)}</p></details>`:''}`;
+  return s}
+function txDates(R,S){const st=((S&&S.protocolSection)||{}).statusModule||{},d=k=>(st[k]||{}),ty=o=>o.type==='ESTIMATED'?' <span class="txnc">(estimada)</span>':'';
+  return `<h3 class="txh">Fechas</h3>`+txKV([['Inicio',R.ini?txD(R.ini)+ty(d('startDateStruct')):''],['Fin primario',R.fin?txD(R.fin)+ty(d('primaryCompletionDateStruct')):''],['Fin del estudio',S&&d('completionDateStruct').date?txD(d('completionDateStruct').date)+ty(d('completionDateStruct')):''],
+    ['Primer registro',S?txD(d('studyFirstPostDateStruct').date):''],['Primeros resultados publicados',R.res?txD(R.res):'Sin resultados publicados'],['Última actualización',txD(R.upd)]],!!S)}
+function txDDis(S){const p=S.protocolSection||{},dm=p.designModule||{},di=dm.designInfo||{},mk=di.maskingInfo||{},am=p.armsInterventionsModule||{},om=p.outcomesModule||{},el=p.eligibilityModule||{},en=dm.enrollmentInfo||{},tr=x=>x?esc(TXDES[x]||x):'';
+  const arms=am.armGroups||[],comp=arms.filter(a=>/COMPARATOR|NO_INTERVENTION/.test(a.type||''));
+  let s=`<h3 class="txh">Diseño</h3>`+txKV([['Tipo de estudio',esc(TXTIPO[dm.studyType]||dm.studyType||'')],['Fase',txPhase(dm.phases||[]).t],['Asignación',tr(di.allocation)],['Modelo',tr(di.interventionModel||di.observationalModel)+(di.interventionModelDescription?`<br><span class="txnc">${esc(di.interventionModelDescription)}</span>`:'')],['Perspectiva temporal',tr(di.timePerspective)],
+    ['Objetivo principal',tr(di.primaryPurpose)],['Enmascaramiento',mk.masking?tr(mk.masking)+((mk.whoMasked||[]).length?` <span class="txnc">(${mk.whoMasked.map(w=>TXDES[w]||w).join(', ')})</span>`:''):''],['Participantes',en.count!=null?txN(en.count)+` <span class="txnc">(${en.type==='ACTUAL'?'reales':'estimados'})</span>`:'']].filter(x=>x[1]||['Asignación','Enmascaramiento','Participantes'].includes(x[0])),true);
+  s+=`<h3 class="txh">Brazos <small>${arms.length}</small></h3>`+(arms.length?`<ul class="txarms">${arms.map(a=>`<li><b>${esc(a.label||'')}</b><small>${esc(TXARM[a.type]||a.type||'')}${(a.interventionNames||[]).length?' · '+esc(a.interventionNames.join(', ')):''}</small>${a.description?`<p>${esc(txCut(a.description,420))}</p>`:''}</li>`).join('')}</ul>`:'<p class="txnote">No consta en el registro.</p>');
+  s+=`<h3 class="txh">Comparadores</h3>`+(comp.length?`<p class="txp">${comp.map(a=>`<b>${esc(TXARM[a.type]||a.type)}</b>: ${esc(a.label||'')}`).join('<br>')}</p>`:'<p class="txnote">El registro no declara brazos comparadores.</p>');
+  const po=om.primaryOutcomes||[],so=om.secondaryOutcomes||[],oc=o=>`<li><b>${esc(o.measure||'')}</b>${o.timeFrame?`<small>Plazo: ${esc(o.timeFrame)}</small>`:''}${o.description?`<p>${esc(txCut(o.description,360))}</p>`:''}</li>`;
+  s+=`<h3 class="txh">Variables principales <small>${po.length}</small></h3>`+(po.length?`<ul class="txarms">${po.map(oc).join('')}</ul>`:'<p class="txnote">No consta en el registro.</p>');
+  if(so.length)s+=`<details><summary>Variables secundarias <small>(${so.length})</small></summary><ul class="txarms">${so.map(oc).join('')}</ul></details>`;
+  s+=`<h3 class="txh">Población</h3>`+txKV([['Sexo',tr(el.sex)],['Edad',[el.minimumAge?'desde '+el.minimumAge:'',el.maximumAge?'hasta '+el.maximumAge:''].filter(Boolean).join(' ')],['Voluntarios sanos',el.healthyVolunteers==null?'':el.healthyVolunteers?'Sí':'No']],true);
+  if(el.eligibilityCriteria)s+=`<details><summary>Criterios de selección <small>texto original</small></summary><p class="txp">${esc(el.eligibilityCriteria)}</p></details>`;
+  return s}
+function txOM(o){const G=o.groups||[],den=(o.denoms||[])[0],cnt={};((den&&den.counts)||[]).forEach(c=>{cnt[c.groupId]=c.value});const rows=[];
+  (o.classes||[]).forEach(c=>(c.categories&&c.categories.length?c.categories:[{}]).forEach(k=>{const m={};(k.measurements||[]).forEach(x=>{m[x.groupId]=x});rows.push({l:[c.title,k.title].filter(Boolean).join(' · '),m})}));
+  const cell=x=>!x?'':esc(x.value||'')+(x.spread?` <small>(${esc(x.spread)})</small>`:'')+(x.lowerLimit||x.upperLimit?` <small>[${esc(x.lowerLimit||'')} – ${esc(x.upperLimit||'')}]</small>`:'')+(x.comment?` <small>${esc(x.comment)}</small>`:'');
+  const meta=[TXPT[o.paramType]||o.paramType,TXDT[o.dispersionType]||o.dispersionType,o.unitOfMeasure,o.timeFrame?'plazo: '+o.timeFrame:''].filter(Boolean).map(x=>esc(String(x).toLowerCase()===String(x)?x:x)).join(' · ');
+  let s=`<p class="txp" style="font-weight:600;margin-top:6px">${esc(o.title||'')}</p>${meta?`<p class="txnc" style="font-size:12px;margin:2px 0 0">${meta}</p>`:''}`;
+  if(G.length&&rows.length)s+=`<div class="txmtw"><table class="txmt"><thead><tr><th></th>${G.map(g=>`<th class="r" title="${esc(g.description||'')}">${esc(g.title||g.id)}</th>`).join('')}</tr></thead><tbody>${Object.keys(cnt).length?`<tr><td>Analizados</td>${G.map(g=>`<td class="r">${esc(cnt[g.id]||'')}</td>`).join('')}</tr>`:''}${rows.map(r=>`<tr><td>${esc(r.l||'Valor')}</td>${G.map(g=>`<td class="r">${cell(r.m[g.id])}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+  const A=o.analyses||[];if(A.length)s+=`<ul class="txan">${A.map(a=>{const gs=(a.groupIds||[]).map(i=>(G.find(g=>g.id===i)||{}).title||i).join(' frente a ');const est=[a.paramType,a.paramValue].filter(Boolean).join(' ');
+    return `<li>${esc(gs)}${est?' · '+esc(est):''}${a.ciLowerLimit||a.ciUpperLimit?` (IC ${esc(a.ciPctValue||'95')} %: ${esc(a.ciLowerLimit||'')} – ${esc(a.ciUpperLimit||'')})`:''}${a.pValue?` · p ${/^[<>=≤≥]/.test(a.pValue)?'':'= '}${esc(a.pValue)}`:''}${a.statisticalMethod?` · ${esc(a.statisticalMethod)}`:''}</li>`}).join('')}</ul>`;
+  return s}
+function txDRdo(S,R){const rs=S.resultsSection;if(!rs||!rs.outcomeMeasuresModule)return `<p class="txnote">${R.res?'El registro indica resultados publicados, pero no incluye medidas de resultado estructuradas.':'El promotor no ha publicado resultados en ClinicalTrials.gov.'}</p>`;
+  const O=rs.outcomeMeasuresModule.outcomeMeasures||[],pri=O.filter(o=>o.type==='PRIMARY'),oth=O.filter(o=>o.type!=='PRIMARY');
+  let s=`<p class="txnote">Resultados tal como los publica el promotor en el registro (primera publicación: ${txD(R.res)||'no consta'}). La publicación de resultados no implica eficacia clínica.</p>`;
+  s+=`<h3 class="txh">Variables principales <small>${pri.length}</small></h3>`+(pri.length?pri.map(txOM).join('<hr style="border:0;border-top:1px solid var(--t-line);margin:14px 0 4px">'):'<p class="txnote">Sin variables principales publicadas.</p>');
+  if(oth.length)s+=`<h3 class="txh">Otras variables <small>${oth.length}</small></h3>`+oth.map(o=>`<details><summary>${esc(o.title||'')} <small>${o.type==='SECONDARY'?'secundaria':'otra'}</small></summary>${txOM(o)}</details>`).join('');
+  const pf=rs.participantFlowModule;if(pf&&(pf.groups||[]).length)s+=`<h3 class="txh">Flujo de participantes</h3>`+((pf.periods||[]).slice(0,1).map(pd=>`<div class="txmtw"><table class="txmt"><thead><tr><th></th>${pf.groups.map(g=>`<th class="r">${esc(g.title||g.id)}</th>`).join('')}</tr></thead><tbody>${(pd.milestones||[]).map(m=>`<tr><td>${esc({STARTED:'Iniciaron',COMPLETED:'Completaron','NOT COMPLETED':'No completaron'}[m.type]||m.type||'')}</td>${pf.groups.map(g=>`<td class="r">${esc(((m.achievements||[]).find(a=>a.groupId===g.id)||{}).numSubjects||'')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`).join(''));
+  return s}
+function txDSeg(S){const A=(S.resultsSection||{}).adverseEventsModule;if(!A)return '<p class="txnote">El registro no incluye datos de acontecimientos adversos.</p>';
+  const G=A.eventGroups||[],pc=(a,n)=>a==null||!n?esc(a==null?'':a):`${esc(a)}/${esc(n)} <small>(${(a/n*100).toFixed(1).replace('.',',')} %)</small>`;
+  let s=`<p class="txnote">Acontecimientos adversos tal como figuran en el registro${A.timeFrame?` · plazo: ${esc(A.timeFrame)}`:''}${A.frequencyThreshold?` · umbral de notificación de otros AA: ${esc(A.frequencyThreshold)} %`:''}.</p>`;
+  s+=`<div class="txmtw"><table class="txmt"><thead><tr><th>Grupo</th><th class="r">Muertes</th><th class="r">AA graves</th><th class="r">Otros AA</th></tr></thead><tbody>${G.map(g=>`<tr><td title="${esc(g.description||'')}">${esc(g.title||g.id)}</td><td class="r">${pc(g.deathsNumAffected,g.deathsNumAtRisk)}</td><td class="r">${pc(g.seriousNumAffected,g.seriousNumAtRisk)}</td><td class="r">${pc(g.otherNumAffected,g.otherNumAtRisk)}</td></tr>`).join('')}</tbody></table></div>`;
+  const top=(E,t,open)=>{const m=new Map();(E||[]).forEach(e=>{const k=e.term||'';const o=m.get(k)||{t:k,os:e.organSystem||'',n:0,by:{}};(e.stats||[]).forEach(x=>{o.n+=x.numAffected||0;o.by[x.groupId]=x});m.set(k,o)});const L=[...m.values()].filter(o=>o.n>0).sort((a,b)=>b.n-a.n).slice(0,12);
+    if(!L.length)return '';const tb=`<div class="txmtw"><table class="txmt"><thead><tr><th>Acontecimiento</th>${G.map(g=>`<th class="r">${esc(g.title||g.id)}</th>`).join('')}</tr></thead><tbody>${L.map(o=>`<tr><td>${esc(o.t)}${o.os?`<br><small>${esc(o.os)}</small>`:''}</td>${G.map(g=>{const x=o.by[g.id];return `<td class="r">${x?pc(x.numAffected,x.numAtRisk):''}</td>`}).join('')}</tr>`).join('')}</tbody></table></div>`;
+    return open?`<h3 class="txh">${t} <small>más frecuentes</small></h3>`+tb:`<details><summary>${t} <small>más frecuentes</small></summary>${tb}</details>`};
+  s+=top(A.seriousEvents,'AA graves',true)+top(A.otherEvents,'Otros AA',false);return s}
+function txDDoc(R,S,stn){const n=R.nct,dsec=((S||{}).documentSection||{}).largeDocumentModule,docs=(dsec&&dsec.largeDocs)||[],rm=((S||{}).protocolSection||{}).referencesModule||{},refs=rm.references||[],see=rm.seeAlsoLinks||[];
+  let s=stn;
+  s+=`<h3 class="txh">Registro</h3><ul class="txdocs"><li><a href="${txUrl(n)}" target="_blank" rel="noopener">Ficha en ClinicalTrials.gov ↗</a><small class="mono">${esc(n)}</small></li>${R.res?`<li><a href="${txUrl(n)}?tab=results" target="_blank" rel="noopener">Resultados en el registro ↗</a><small>${txD(R.res)}</small></li>`:''}<li><a href="${txUrl(n)}?tab=history" target="_blank" rel="noopener">Historial de versiones ↗</a><small>${R.upd?'act. '+txD(R.upd):''}</small></li><li><a href="${TXAPI}/${encodeURIComponent(n)}" target="_blank" rel="noopener">Registro estructurado (API, JSON) ↗</a><small></small></li></ul>`;
+  s+=txDates(R,S);
+  if(S){s+=`<h3 class="txh">Documentos del estudio <small>${docs.length}</small></h3>`+(docs.length?`<ul class="txdocs">${docs.map(d=>{const t=d.label||[d.hasProtocol&&'Protocolo',d.hasSap&&'Plan de análisis estadístico',d.hasIcf&&'Consentimiento informado'].filter(Boolean).join(' y ')||d.typeAbbrev||'Documento';return `<li><a href="https://cdn.clinicaltrials.gov/large-docs/${esc(n.slice(-2))}/${esc(n)}/${encodeURIComponent(d.filename||'')}" target="_blank" rel="noopener">${esc(t)} (PDF) ↗</a><small>${txD(d.date)}</small></li>`}).join('')}</ul>`:'<p class="txnote">El registro no incluye protocolo, plan de análisis ni consentimiento.</p>');
+    s+=`<h3 class="txh">Publicaciones <small>${refs.length}</small></h3>`+(refs.length?`<ul class="txdocs">${refs.map(r=>`<li><span>${r.pmid?`<a href="https://pubmed.ncbi.nlm.nih.gov/${encodeURIComponent(r.pmid)}/" target="_blank" rel="noopener">PubMed ${esc(r.pmid)} ↗</a>`:'Referencia'}<span class="c">${esc(txCut(r.citation||'',260))}</span></span><small>${esc({RESULT:'Resultados',BACKGROUND:'Contexto',DERIVED:'Derivada'}[r.type]||'')}</small></li>`).join('')}</ul>`:'<p class="txnote">El registro no enlaza publicaciones.</p>');
+    if(see.length)s+=`<h3 class="txh">Enlaces del promotor</h3><ul class="txdocs">${see.map(l=>url(l.url)?`<li><a href="${url(l.url)}" target="_blank" rel="noopener">${esc(l.label||l.url)} ↗</a><small></small></li>`:'').join('')}</ul>`}
+  return s+`<p class="txsrc">Fuente: ClinicalTrials.gov (U.S. National Library of Medicine). Los textos del registro se muestran en su idioma original.</p>`}
+
+/* ---- composición y repintado parcial ---- */
+function txPaneHTML(){const n=TX.sel;if(!n)return '<div class="txempty"><b>Selecciona un estudio</b>La ficha completa aparece aquí: resumen, diseño, resultados, seguridad y documentación.</div>';
+  if(n.startsWith('ed-')){const x=txEdRows().find(r=>r.nct===n);return x?`<article class="txdos"><header class="txdh"><div class="txdk"><span class="lbl">Destacado de la edición</span></div><h2 class="txdt">${esc(x.n.titulo)}</h2><div class="txdb">${txPh(txPhEs(x.n.fase),'h')}<span>${esc([x.n.area||x.n.modalidad,x.n.medio||x.n.promotor,txD(x.n.fecha)].filter(Boolean).join(' · '))}</span></div></header><div class="txdp">${txEdBody(x.n)}</div></article>`:''}
+  return txDossier(n,false)}
+const txOvHTML=()=>TX.dos&&!txWide()?`<div class="txov" id="txov" role="dialog" aria-modal="true" aria-label="Clinical Dossier"><div class="txovb"><button type="button" data-txclose aria-label="Cerrar ficha"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><b>Clinical Dossier</b><a href="${txUrl(TX.dos)}" target="_blank" rel="noopener">Registro ↗</a></div>${txDossier(TX.dos,true)}</div>`:'';
+function txTopHTML(){const E=data.ensayos||{},ne=(E.resultados||[]).length+(E.nuevos||[]).length;
+  return `<div class="txtabs" role="tablist" aria-label="Ámbito"><button type="button" role="tab" data-txscope="reg" aria-selected="${TX.scope!=='ed'}">ClinicalTrials.gov</button><button type="button" role="tab" data-txscope="ed" aria-selected="${TX.scope==='ed'}">Edición de hoy<em>${ne}</em></button></div>`+
+    (TX.scope==='ed'?'':txQuickF()+(TX.fil&&!txWide()?`<div class="txfilbox">${txFil()}</div>`:'')+(TX.az!==null&&!txWide()?`<div class="txazbox">${txAZ()}</div>`:'')+`<div class="txact" aria-label="Filtros activos">${txActive()}</div>`)}
+function txHTML(){return `<div class="tx" id="tx"><div class="txhd"><h1>${esc(TITLES.ensayos||'Ensayos clínicos')}</h1><span>Clinical Terminal</span></div>${txSrch()}
+<div class="txw"><aside class="txside" id="txside" aria-label="Navegación y filtros">${txWide()?txSide():''}</aside><section class="txmain" aria-label="Estudios"><div id="txtop">${txTopHTML()}</div><div id="txlist">${txListHTML()}</div></section><aside class="txpane" id="txpane" aria-label="Ficha del estudio" aria-live="polite">${txPaneHTML()}</aside></div><div id="txovw">${txOvHTML()}</div></div>`}
+function txDraw(){if(route!=='ensayos'||!document.getElementById('tx'))return;const a=document.activeElement,aid=a&&a.dataset?(a.dataset.txr||''):'';
+  const t=document.getElementById('txtop'),l=document.getElementById('txlist'),sd=document.getElementById('txside');
+  if(t)t.innerHTML=txTopHTML();if(l)l.innerHTML=txListHTML();if(sd&&txWide()){const y=sd.scrollTop,az=sd.querySelector('.txazl'),ay=az?az.scrollTop:0;sd.innerHTML=txSide();sd.scrollTop=y;const az2=sd.querySelector('.txazl');if(az2)az2.scrollTop=ay}
+  txDrawDos();if(aid){const el=document.querySelector(`[data-txr="${CSS.escape(aid)}"]`);if(el)el.focus({preventScroll:true})}}
+function txDrawDos(){const p=document.getElementById('txpane');if(p&&txWide())p.innerHTML=txPaneHTML();const o=document.getElementById('txovw');if(o){const had=!!o.querySelector('.txov'),y=had?o.querySelector('.txov').scrollTop:0;o.innerHTML=txOvHTML();const n=o.querySelector('.txov');if(n&&had)n.scrollTop=y}}
+function txSelect(n){TX.sel=n;document.querySelectorAll('#tx [data-txr]').forEach(e=>e.setAttribute('aria-current',String(e.dataset.txr===n)));
+  if(!n.startsWith('ed-')){txDet(n)}
+  if(txWide()){const p=document.getElementById('txpane');if(p){p.innerHTML=txPaneHTML();p.scrollTop=0}}else{TX.open=TX.open===n?'':n;const l=document.getElementById('txlist');if(l)l.innerHTML=txListHTML();const el=document.querySelector(`[data-txr="${CSS.escape(n)}"]`);if(el)el.focus({preventScroll:true})}}
+function txOpenDos(n){TX.dos=n;TX.tab='res';txDet(n);if(txWide()){txSelect(n);return}txDrawDos();try{history.pushState({txd:1},'')}catch(_){}const o=document.querySelector('#txov .txovb button');if(o)o.focus()}
+function txCloseDos(fromPop){if(!TX.dos)return;const n=TX.dos;TX.dos='';txDrawDos();if(!fromPop&&history.state&&history.state.txd){try{history.back()}catch(_){}}const el=document.querySelector(`[data-txr="${CSS.escape(n)}"]`);if(el)el.focus({preventScroll:true})}
+function txTop(){const w=document.querySelector('#tx .txw');if(!w)return;const y=w.getBoundingClientRect().top+scrollY-70;if(scrollY>y)scrollTo(0,Math.max(0,y))}
+function txApply(o){Object.assign(TX,o||{});TX.lim=30;TX.open='';txSave();txTop();if(txMode()==='live'){const R=txRows();if(!R.live||R.live.st==='err')txLoad();else txDraw()}else txDraw()}
+function txSetQ(kind,v,lab){v=String(v||'').trim();if(!v){txApply({q:'',kind:'',lab:''});return}if(/^NCT\d{8}$/i.test(v)){kind='nct';v=v.toUpperCase()}
+  TX.scope='reg';txApply({q:v,kind:kind||'term',lab:lab||''});pdCount('evento/ensayos-busqueda',true,v);const i=document.getElementById('txq');if(i&&document.activeElement!==i)i.value=lab||v;txSugClose()}
+function txSugClose(){clearTimeout(window.__txst);const b=document.getElementById('txsug'),i=document.getElementById('txq');TX.sug=-1;if(b){b.hidden=true;b.innerHTML=''}if(i)i.setAttribute('aria-expanded','false')}
+function txAfter(){const R=txRows();if(R.m==='wait'&&!TX.ctt)TX.ctt=setTimeout(()=>{TX.ctto=true;if(route==='ensayos'&&txMode()==='live'){txLoad()}},4000);if(R.m==='live'&&(!R.live))txLoad();if(TX.sel&&!TX.sel.startsWith('ed-'))txDet(TX.sel)}
+V.ensayos=()=>{setTimeout(txAfter,0);return txHTML()};
+window.addEventListener('popstate',()=>{if(TX.dos)txCloseDos(true)});
+matchMedia('(min-width:1240px)').addEventListener('change',()=>{if(route==='ensayos'){if(txWide()&&TX.dos){TX.sel=TX.dos;TX.dos=''}render()}});
+document.addEventListener('click',e=>{if(route!=='ensayos'||!e.target.closest)return;const t=e.target;let b;
+  if((b=t.closest('[data-txs]'))){const x=(TX._sug||[])[+b.dataset.txs];if(x)txSetQ(x.kind,x.val,x.kind==='cond'?x.lab:'');return}
+  if(!t.closest('.txsrch'))txSugClose();
+  if((b=t.closest('[data-txr]'))&&!t.closest('a')){e.preventDefault();txSelect(b.dataset.txr);return}
+  if((b=t.closest('[data-txdos]'))){txOpenDos(b.dataset.txdos);return}
+  if(t.closest('[data-txclose]')){txCloseDos();return}
+  if((b=t.closest('[data-txtab]'))){TX.tab=b.dataset.txtab;txDrawDos();const f=document.querySelector(`${txWide()?'#txpane':'#txov'} [data-txtab="${TX.tab}"]`);if(f)f.focus();return}
+  if((b=t.closest('[data-txdret]'))){TXD.delete(b.dataset.txdret);txDet(b.dataset.txdret);txDrawDos();return}
+  if((b=t.closest('[data-txf]'))){const k=b.dataset.txf,v=b.dataset.v,f=TX.f;if(k==='fase'||k==='est')f[k]=f[k].includes(v)?f[k].filter(x=>x!==v):f[k].concat(v);else f[k]=f[k]===v?'':v;txApply();return}
+  if((b=t.closest('[data-txrm]'))){const k=b.dataset.txrm,v=b.dataset.v,f=TX.f;if(k==='q'){const i=document.getElementById('txq');if(i)i.value='';txApply({q:'',kind:'',lab:''});return}if(k==='all'){txApply({all:false});return}if(k==='fase'||k==='est')f[k]=f[k].filter(x=>x!==v);else f[k]='';txApply();return}
+  if(t.closest('[data-txclr]')){const i=document.getElementById('txq');if(i)i.value='';TX.f=TXF0();txApply({q:'',kind:'',lab:'',all:false,sort:''});return}
+  if(t.closest('[data-txfopen]')){TX.fil=!TX.fil;TX.az=TX.fil?null:TX.az;txDraw();return}
+  if(t.closest('[data-txaz]')){TX.az=TX.az===null?'':null;if(TX.az!==null)TX.fil=false;txDraw();return}
+  if((b=t.closest('[data-txazl]'))){TX.az=b.dataset.txazl;txDraw();return}
+  if((b=t.closest('[data-txpick]'))){if(!txWide())TX.az=null;txSetQ(b.dataset.txpick,b.dataset.v,b.dataset.l||'');return}
+  if((b=t.closest('[data-txv]'))){TX.view=b.dataset.txv;try{localStorage.setItem('pd-ct-vista',TX.view)}catch(_){}txDraw();return}
+  if((b=t.closest('[data-txscope]'))){TX.scope=b.dataset.txscope;TX.open='';txSave();txTop();if(TX.scope!=='ed'&&txMode()==='live'&&!txRows().live)txLoad();else txDraw();return}
+  if(t.closest('[data-txhome]')){const i=document.getElementById('txq');if(i)i.value='';txApply({scope:'reg',q:'',kind:'',lab:'',all:false});return}
+  if(t.closest('[data-txall]')){const i=document.getElementById('txq');if(i)i.value='';txApply({scope:'reg',q:'',kind:'',lab:'',all:true});return}
+  if(t.closest('[data-txmore]')){if(txMode()==='local'){TX.lim+=30;txDraw()}else txLoad(true);return}
+  if(t.closest('[data-txretry]')){TXC.clear();txLoad();return}});
+document.addEventListener('submit',e=>{if(route!=='ensayos'||!e.target.closest)return;
+  if(e.target.closest('[data-txq]')){e.preventDefault();const i=document.getElementById('txq'),v=(i&&i.value||'').trim();const L=TX._sug||[];
+    if(TX.sug>=0&&L[TX.sug]){const x=L[TX.sug];txSetQ(x.kind,x.val,x.kind==='cond'?x.lab:'');return}
+    const d=ctEnf().find(x=>norm(x.nombre)===norm(v)),c=COND&&COND.find(x=>norm(x[0])===norm(v));
+    if(d)txSetQ('cond',d.q,d.nombre);else if(c)txSetQ('cond',c[0]);else txSetQ('term',v);if(i)i.blur();return}
+  const fm=e.target.closest('[data-txform]');if(fm){e.preventDefault();const g=k=>((fm.querySelector(`[name="${k}"]`)||{}).value||'').trim();['cond','intr','spons','pais'].forEach(k=>{TX.f[k]=g(k)});TX.f.perf=g('perf')||'res';if(!txWide())TX.fil=false;txApply()}});
+document.addEventListener('change',e=>{if(route!=='ensayos'||!e.target.closest)return;if(e.target.matches('[data-txsort]')){txApply({sort:e.target.value});return}
+  if(e.target.matches('[data-txform] [name="perf"]')){TX.f.perf=e.target.value;if(TX.f.per)txApply()}});
+document.addEventListener('input',e=>{if(route!=='ensayos'||e.target.id!=='txq')return;const b=document.getElementById('txsug'),v=e.target.value;TX.sug=-1;clearTimeout(window.__txst);
+  window.__txst=setTimeout(()=>{if(!b||document.activeElement!==e.target)return;const h=txSugHTML(v);b.innerHTML=h;b.hidden=!h;e.target.setAttribute('aria-expanded',String(!!h))},110)});
+document.addEventListener('keydown',e=>{if(route!=='ensayos')return;const t=e.target,typing=/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName||'');
+  if(t.id==='txq'){const L=TX._sug||[],b=document.getElementById('txsug');if(b&&!b.hidden&&L.length&&(e.key==='ArrowDown'||e.key==='ArrowUp')){e.preventDefault();TX.sug=(TX.sug+(e.key==='ArrowDown'?1:-1)+L.length)%L.length;b.querySelectorAll('[data-txs]').forEach(x=>x.setAttribute('aria-selected',String(+x.dataset.txs===TX.sug)));const a=b.querySelector(`[data-txs="${TX.sug}"]`);if(a){a.scrollIntoView({block:'nearest'});t.setAttribute('aria-activedescendant',a.id)}return}
+    if(e.key==='Escape'){if(b&&!b.hidden){e.stopPropagation();txSugClose()}else t.blur();return}return}
+  if(e.key==='/'&&!typing&&!e.metaKey&&!e.ctrlKey){const i=document.getElementById('txq');if(i){e.preventDefault();i.focus();i.select()}return}
+  if(e.key==='Escape'&&TX.dos){txCloseDos();return}
+  if(typing)return;
+  const tab=t.closest&&t.closest('[data-txtab]');if(tab&&(e.key==='ArrowRight'||e.key==='ArrowLeft')){e.preventDefault();const i=TXDTABS.findIndex(x=>x[0]===tab.dataset.txtab),k=TXDTABS[(i+(e.key==='ArrowRight'?1:-1)+TXDTABS.length)%TXDTABS.length][0];TX.tab=k;txDrawDos();const f=document.querySelector(`${txWide()?'#txpane':'#txov'} [data-txtab="${k}"]`);if(f)f.focus();return}
+  const row=t.closest&&t.closest('[data-txr]');if(row&&(e.key==='ArrowDown'||e.key==='ArrowUp'||e.key==='j'||e.key==='k')){e.preventDefault();const all=[...document.querySelectorAll('#txlist [data-txr]')],i=all.indexOf(row),n=all[i+((e.key==='ArrowDown'||e.key==='j')?1:-1)];if(n){n.focus();if(txWide())txSelect(n.dataset.txr)}return}
+  if(row&&row.tagName==='TR'&&(e.key==='Enter'||e.key===' ')){e.preventDefault();txSelect(row.dataset.txr);return}
+  if(row&&e.key==='Enter'&&e.shiftKey&&!row.dataset.txr.startsWith('ed-')){e.preventDefault();txOpenDos(row.dataset.txr)}});
+/* ===== fin Clinical Terminal ===== */
 V.regulacion=()=>{
   const A=(data.actualidad||[]).filter(n=>n.tema==='acceso'),R=(data.actualidad||[]).filter(n=>n.tema!=='acceso'&&(n.tema==='regulacion'||n.tipo==='norma'));
   const C=calItems().filter(c=>/CIPM|Precios|HTA|CHMP|Nomencl|IPT|reforma|consulta|bono/i.test(c.t));
@@ -2790,6 +3427,7 @@ async function render(){
   document.querySelectorAll('.tabbar [data-go]').forEach(b=>b.removeAttribute('aria-current'));
   const tb=document.querySelector(`.tabbar [data-go="${route}"]`);if(tb)tb.setAttribute('aria-current','page');
   popClose();SHR.length=0;
+  document.body.classList.toggle('r-ensayos',route==='ensayos');if(route!=='ensayos')TX.dos='';
   const h=await V[route]();
   $('#main').innerHTML=h+foot();
   pdCount('/'+route,false,TITLES[route]||route);
