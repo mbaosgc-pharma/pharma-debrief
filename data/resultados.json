@@ -1,6 +1,6 @@
 {
- "actualizado": "2026-12-15T11:31:48+00:00",
- "fuentes": "Yahoo Finance, Nasdaq y SEC EDGAR",
+ "actualizado": "2026-12-15T11:35:20+00:00",
+ "fuentes": "Nasdaq (fechas, BPA y consenso, ingresos) y SEC EDGAR (comunicados)",
  "companias": [
   {
    "ticker": "LLY",
@@ -8,9 +8,30 @@
    "grupo": "pharma",
    "logo": "lilly",
    "proximo": {
-    "texto": "Feb 3, 2027",
-    "estimada": true
-   }
+    "fecha": "2027-02-03",
+    "estimada": true,
+    "bpa_est": 11.16,
+    "periodo": "Dec 2026"
+   },
+   "ingresos": [
+    {
+     "periodo": "12/31/2025",
+     "ingresos": 19292000000.0
+    },
+    {
+     "periodo": "3/31/2026",
+     "ingresos": 19799000000.0
+    },
+    {
+     "periodo": "6/30/2026",
+     "ingresos": 22974000000.0
+    },
+    {
+     "periodo": "9/30/2026",
+     "ingresos": 24397000000.0
+    }
+   ],
+   "moneda": "USD"
   },
   {
    "ticker": "JNJ",
@@ -18,9 +39,30 @@
    "grupo": "pharma",
    "logo": "jnj",
    "proximo": {
-    "texto": "Jan 20, 2027",
-    "estimada": true
-   }
+    "fecha": "2027-01-20",
+    "estimada": true,
+    "bpa_est": 2.65,
+    "periodo": "Dec 2026"
+   },
+   "ingresos": [
+    {
+     "periodo": "12/28/2025",
+     "ingresos": 24564000000.0
+    },
+    {
+     "periodo": "3/29/2026",
+     "ingresos": 24062000000.0
+    },
+    {
+     "periodo": "6/28/2026",
+     "ingresos": 25310000000.0
+    },
+    {
+     "periodo": "9/30/2026",
+     "ingresos": 25399000000.0
+    }
+   ],
+   "moneda": "USD"
   },
   {
    "ticker": "ABBV",
@@ -28,9 +70,30 @@
    "grupo": "pharma",
    "logo": "abbvie",
    "proximo": {
-    "texto": "Feb 3, 2027",
-    "estimada": true
-   }
+    "fecha": "2027-02-03",
+    "estimada": true,
+    "bpa_est": 3.9,
+    "periodo": "Dec 2026"
+   },
+   "ingresos": [
+    {
+     "periodo": "12/31/2025",
+     "ingresos": 16618000000.0
+    },
+    {
+     "periodo": "3/31/2026",
+     "ingresos": 15002000000.0
+    },
+    {
+     "periodo": "6/30/2026",
+     "ingresos": 16990000000.0
+    },
+    {
+     "periodo": "9/30/2026",
+     "ingresos": 17404000000.0
+    }
+   ],
+   "moneda": "USD"
   },
   {
    "ticker": "ROP",
@@ -40,7 +103,8 @@
    "proximo": {
     "texto": "Jan 26, 2027",
     "estimada": true
-   }
+   },
+   "moneda": "USD"
   },
   {
    "ticker": "MRK",
@@ -48,15 +112,37 @@
    "grupo": "pharma",
    "logo": "merck",
    "proximo": {
-    "texto": "Feb 2, 2027",
-    "estimada": true
-   }
+    "fecha": "2027-02-02",
+    "estimada": true,
+    "bpa_est": 1.78,
+    "periodo": "Dec 2026"
+   },
+   "ingresos": [
+    {
+     "periodo": "12/31/2025",
+     "ingresos": 16400000000.0
+    },
+    {
+     "periodo": "3/31/2026",
+     "ingresos": 16286000000.0
+    },
+    {
+     "periodo": "6/30/2026",
+     "ingresos": 16607000000.0
+    },
+    {
+     "periodo": "9/30/2026",
+     "ingresos": 18085000000.0
+    }
+   ],
+   "moneda": "USD"
   },
   {
    "ticker": "AZN",
    "nombre": "AstraZeneca",
    "grupo": "pharma",
-   "logo": "astrazeneca"
+   "logo": "astrazeneca",
+   "moneda": "USD"
   },
   {
    "ticker": "NVS",
@@ -64,9 +150,12 @@
    "grupo": "pharma",
    "logo": "novartis",
    "proximo": {
-    "texto": "Feb 3, 2027",
-    "estimada": true
-   }
+    "fecha": "2027-02-03",
+    "estimada": true,
+    "bpa_est": 2.26,
+    "periodo": "Dec 2026"
+   },
+   "moneda": "USD"
   },
   {
    "ticker": "NVO",
@@ -74,9 +163,12 @@
    "grupo": "pharma",
    "logo": "novo",
    "proximo": {
-    "texto": "Feb 3, 2027",
-    "estimada": true
-   }
+    "fecha": "2027-02-03",
+    "estimada": true,
+    "bpa_est": 0.68,
+    "periodo": "Dec 2026"
+   },
+   "moneda": "USD"
   },
   {
    "ticker": "PFE",
@@ -84,9 +176,30 @@
    "grupo": "pharma",
    "logo": "pfizer",
    "proximo": {
-    "texto": "Feb 2, 2027",
-    "estimada": true
-   }
+    "fecha": "2027-02-02",
+    "estimada": true,
+    "bpa_est": 0.67,
+    "periodo": "Dec 2026"
+   },
+   "ingresos": [
+    {
+     "periodo": "12/31/2025",
+     "ingresos": 17557000000.0
+    },
+    {
+     "periodo": "3/29/2026",
+     "ingresos": 14451000000.0
+    },
+    {
+     "periodo": "6/28/2026",
+     "ingresos": 15033000000.0
+    },
+    {
+     "periodo": "9/27/2026",
+     "ingresos": 16583000000.0
+    }
+   ],
+   "moneda": "USD"
   },
   {
    "ticker": "SNY",
@@ -94,9 +207,12 @@
    "grupo": "pharma",
    "logo": "sanofi",
    "proximo": {
-    "texto": "Feb 4, 2027",
-    "estimada": true
-   }
+    "fecha": "2027-02-04",
+    "estimada": true,
+    "bpa_est": 0.85,
+    "periodo": "Dec 2026"
+   },
+   "moneda": "USD"
   },
   {
    "ticker": "AMGN",
@@ -104,21 +220,44 @@
    "grupo": "biotech",
    "logo": "amgen",
    "proximo": {
-    "texto": "Feb 2, 2027",
-    "estimada": true
-   }
+    "fecha": "2027-02-02",
+    "estimada": true,
+    "bpa_est": 5.5,
+    "periodo": "Dec 2026"
+   },
+   "ingresos": [
+    {
+     "periodo": "12/31/2025",
+     "ingresos": 9866000000.0
+    },
+    {
+     "periodo": "3/31/2026",
+     "ingresos": 8618000000.0
+    },
+    {
+     "periodo": "6/30/2026",
+     "ingresos": 10054000000.0
+    },
+    {
+     "periodo": "9/30/2026",
+     "ingresos": 10365000000.0
+    }
+   ],
+   "moneda": "USD"
   },
   {
    "ticker": "GILD",
    "nombre": "Gilead",
    "grupo": "biotech",
-   "logo": "gilead"
+   "logo": "gilead",
+   "moneda": "USD"
   },
   {
    "ticker": "VRTX",
    "nombre": "Vertex",
    "grupo": "biotech",
-   "logo": "vertex"
+   "logo": "vertex",
+   "moneda": "USD"
   },
   {
    "ticker": "REGN",
@@ -126,45 +265,72 @@
    "grupo": "biotech",
    "logo": "regeneron",
    "proximo": {
-    "texto": "Jan 29, 2027",
-    "estimada": true
-   }
+    "fecha": "2027-01-29",
+    "estimada": true,
+    "bpa_est": 22.67,
+    "periodo": "Dec 2026"
+   },
+   "ingresos": [
+    {
+     "periodo": "12/31/2025",
+     "ingresos": 3884300000.0
+    },
+    {
+     "periodo": "3/31/2026",
+     "ingresos": 3605400000.0
+    },
+    {
+     "periodo": "6/30/2026",
+     "ingresos": 4290700000.0
+    },
+    {
+     "periodo": "9/30/2026",
+     "ingresos": 5115800000.0
+    }
+   ],
+   "moneda": "USD"
   },
   {
    "ticker": "ARGX",
    "nombre": "argenx",
    "grupo": "biotech",
-   "logo": "argenx"
+   "logo": "argenx",
+   "moneda": "USD"
   },
   {
    "ticker": "MRNA",
    "nombre": "Moderna",
    "grupo": "biotech",
-   "logo": "moderna"
+   "logo": "moderna",
+   "moneda": "USD"
   },
   {
    "ticker": "ONC",
    "nombre": "BeOne Medicines",
    "grupo": "biotech",
-   "logo": "beone"
+   "logo": "beone",
+   "moneda": "USD"
   },
   {
    "ticker": "GMAB",
    "nombre": "Genmab",
    "grupo": "biotech",
-   "logo": "genmab"
+   "logo": "genmab",
+   "moneda": "USD"
   },
   {
    "ticker": "ALNY",
    "nombre": "Alnylam",
    "grupo": "biotech",
-   "logo": "alnylam"
+   "logo": "alnylam",
+   "moneda": "USD"
   },
   {
    "ticker": "INCY",
    "nombre": "Incyte",
    "grupo": "biotech",
-   "logo": "incyte"
+   "logo": "incyte",
+   "moneda": "USD"
   }
  ]
 }
