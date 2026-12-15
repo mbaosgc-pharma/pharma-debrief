@@ -1,8 +1,24 @@
 {
- "actualizado": "2026-12-15T07:22Z",
+ "actualizado": "2026-12-15T12:10Z",
  "fuente": "AEMPS · CIMA (problemas de suministro)",
- "activos": 948,
+ "activos": 942,
  "items": [
+  {
+   "cn": "680418",
+   "nombre": "MICOFENOLATO MOFETILO NORMON 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 50 comprimidos",
+   "inicio": "2026-12-14",
+   "fin_previsto": "2027-01-14",
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "762399",
+   "nombre": "PLERIXAFOR EUGIA 20 MG/ML SOLUCIÓN INYECTABLE EFG, 1 vial",
+   "inicio": "2026-12-14",
+   "fin_previsto": "2027-02-01",
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
   {
    "cn": "732153",
    "nombre": "ARIPIPRAZOL PENSA 15 MG COMPRIMIDOS EFG, 28 comprimidos",
@@ -668,14 +684,6 @@
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
-   "cn": "768001",
-   "nombre": "OMLYCLO 150 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA, 1 pluma precargada de 1 ml",
-   "inicio": "2026-12-01",
-   "fin_previsto": "2026-12-30",
-   "tipo": 9,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. Además, la AEMPS ha autorizado unidades por comercialización excepcional acondicionadas en un idioma distinto al castellano."
-  },
-  {
    "cn": "660946",
    "nombre": "RETACRIT 30000 UI/0,75 ml SOLUCION INYECTABLE EN JERINGA PRECARGADA, 1 jeringa precargada de 0,75 ml",
    "inicio": "2026-12-01",
@@ -1096,14 +1104,6 @@
    "nombre": "ENALAPRIL NORMON 10 MG COMPRIMIDOS EFG, 28 comprimidos",
    "inicio": "2026-11-23",
    "fin_previsto": "2027-03-29",
-   "tipo": 5,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
-   "cn": "701898",
-   "nombre": "ESCITALOPRAM FLAS STADA 20 MG COMPRIMIDOS BUCODISPERSABLES EFG, 28 comprimidos",
-   "inicio": "2026-11-23",
-   "fin_previsto": "2026-12-19",
    "tipo": 5,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -1536,14 +1536,6 @@
    "nombre": "MONOPROST 50 MICROGRAMOS/ML COLIRIO EN SOLUCION , 1 frasco de 6 ml",
    "inicio": "2026-11-15",
    "fin_previsto": "2027-07-29",
-   "tipo": 5,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
-   "cn": "768370",
-   "nombre": "MYNZEPLI 40 MG/ML SOLUCION INYECTABLE EN JERINGA PRECARGADA, 1 jeringa precargada de 0,09 ml",
-   "inicio": "2026-11-15",
-   "fin_previsto": "2027-04-29",
    "tipo": 5,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -2640,8 +2632,8 @@
    "nombre": "VINBLASTINA STADA 10 MG POLVO PARA SOLUCIÓN INYECTABLE , 1 vial",
    "inicio": "2026-10-15",
    "fin_previsto": "2027-04-12",
-   "tipo": 2,
-   "observ": "Suministro sólo a hospitales."
+   "tipo": 10,
+   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano."
   },
   {
    "cn": "765647",
@@ -2884,14 +2876,6 @@
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
-   "cn": "723751",
-   "nombre": "ADISOCOL 150 MG COMPRIMIDOS EFG 60 comprimidos",
-   "inicio": "2026-10-05",
-   "fin_previsto": "2026-12-30",
-   "tipo": 5,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
    "cn": "723750",
    "nombre": "ADISOCOL 300 MG COMPRIMIDOS EFG 60 comprimidos",
    "inicio": "2026-10-05",
@@ -3026,14 +3010,6 @@
    "fin_previsto": null,
    "tipo": 10,
    "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano."
-  },
-  {
-   "cn": "768002",
-   "nombre": "OMLYCLO 75 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA, 1 pluma precargada de 0,5 ml",
-   "inicio": "2026-09-30",
-   "fin_previsto": null,
-   "tipo": 10,
-   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano y caducidad inferior a 6 meses."
   },
   {
    "cn": "992420",
@@ -3200,6 +3176,30 @@
    "nombre": "APREMILAST GLENMARK 10 MG + 20 MG + 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 27 comprimidos (4x10 mg + 4x20 mg + 19x30 mg)",
    "inicio": "2026-09-20",
    "fin_previsto": "2027-02-27",
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "731880",
+   "nombre": "DEVIK 10.000 UI/ML GOTAS ORALES EN SOLUCION, 1 frasco de 10 ml",
+   "inicio": "2026-09-20",
+   "fin_previsto": "2027-01-04",
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "758044",
+   "nombre": "FAMPRIDINA AUROVITAS 10 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG, 56 comprimidos",
+   "inicio": "2026-09-20",
+   "fin_previsto": "2027-02-25",
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "607861",
+   "nombre": "FLUARIX SUSPENSION INYECTABLE EN JERINGA PRECARGADA, 10 jeringas precargadas de 0,5 ml",
+   "inicio": "2026-09-20",
+   "fin_previsto": null,
    "tipo": 5,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   }
