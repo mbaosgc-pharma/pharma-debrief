@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-15",
  "etiqueta": "Martes 15 de diciembre de 2026",
- "tipo": "Edición diaria",
- "actualizado": "08:22",
+ "tipo": "Edición diaria · actualizada a las 09:14",
+ "actualizado": "09:14",
  "resumen": [
   {
    "t": "AstraZeneca compra Rhythm Pharmaceuticals por 128 $ por acción (unos 10.100 millones) más un CVR de hasta 14 $: entra en obesidad rara con Imcivree",
@@ -48,6 +48,40 @@
   }
  ],
  "actualidad": [
+  {
+   "id": "n9",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [],
+   "titulo": "Grifols elige a Bank of America, JPMorgan y Santander para sacar a bolsa en EE. UU. su negocio de Biopharma",
+   "medio": "Expansión (vía Matrix News)",
+   "fecha": "2026-12-15",
+   "url": "https://web.matrixnews.in/news/cewkiep4dltvq/grifols-and-acerinox-prepare-possible-us-subsidiary-listings-in-2027",
+   "puntos": [
+    "Bank of America, JPMorgan y Santander coordinarían la posible OPV de una participación minoritaria de Grifols Biopharma en EE. UU.",
+    "La salida a bolsa podría hacerse en primavera de 2027, tras cerrar las cuentas de 2026, si las condiciones de mercado lo permiten",
+    "Las estimaciones citadas valoran el negocio estadounidense en 15.000–20.000 millones de euros, frente a unos 7.000 millones de capitalización de todo el grupo",
+    "Acerinox prepara una operación similar con Goldman Sachs, Morgan Stanley y Citi"
+   ],
+   "porque": "La OPV es la principal palanca de Grifols para reducir deuda y aflorar el valor de sus plasmaderivados en EE. UU.; la diferencia de valoración frente a la matriz puede mover su cotización en el Ibex.",
+   "alerta": false,
+   "cierre": false,
+   "confirmacion": "fuentes",
+   "enlaces": [
+    {
+     "t": "Grifols prepara la OPV de su negocio de Biopharma en EE. UU. (nota de prensa, marzo de 2026)",
+     "url": "https://www.grifols.com/documents/6155538/8389606/np-20260324-en.pdf/9b46ebef-36ea-e6e2-9652-012c1ec7b9f7"
+    }
+   ],
+   "keywords": [
+    "Grifols",
+    "Salida a bolsa",
+    "Hemoderivados",
+    "EE. UU.",
+    "Ibex 35"
+   ]
+  },
   {
    "id": "n1",
    "ambito": "internacional",
