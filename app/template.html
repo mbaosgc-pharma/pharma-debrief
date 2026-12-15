@@ -653,7 +653,7 @@ svg.cosp{width:100%;height:56px;margin:10px 0 4px;display:block}svg.cosp .ln{fil
 .ftl{background:var(--sf);border:1px solid var(--line);border-radius:18px;box-shadow:var(--sh);padding:12px 12px 4px;margin:8px 0 14px}
 .fti{display:grid;grid-template-columns:62px 16px minmax(0,1fr);gap:0 8px;position:relative;padding-bottom:14px}.fti>b{font-size:12px;color:var(--mut);text-align:right;font-weight:600;padding-top:1px;text-transform:capitalize}
 .fti>i{position:relative}.fti>i::before{content:"";position:absolute;left:3px;top:4px;width:10px;height:10px;border-radius:50%;background:#14857a}.fti>i::after{content:"";position:absolute;left:7px;top:16px;bottom:-14px;width:2px;background:var(--line)}.fti:last-child>i::after{display:none}
-.fti.ind>i::before{background:#2f6fd0}.fti.fut>i::before,.fti.loe>i::before{background:#d9822b}.fti.es>i::before{background:#14857a}.fti.seg>i::before{background:#7c8794}
+.fti.ind>i::before{background:#2f6fd0}.fti.pub>i::before{background:#7a4cc2}a.fti{color:inherit;text-decoration:none}a.fti span em{font-style:normal;color:var(--ac);font-size:12px;margin-left:5px;font-weight:600}a.fti:active span{color:var(--ac)}.fti.fut>i::before,.fti.loe>i::before{background:#d9822b}.fti.es>i::before{background:#14857a}.fti.seg>i::before{background:#7c8794}
 .fti span{display:block;font-weight:700;font-size:14.5px;line-height:1.3}.fti small{display:block;color:var(--mut);font-size:12.5px;line-height:1.35;margin-top:1px}
 .bifres{margin:8px 0 0}
 .poi b{display:block;font-size:14.5px;font-weight:600;line-height:1.3;margin-top:5px}
@@ -1059,6 +1059,14 @@ details.ipt h4{margin:10px 0 2px;font-size:12px;text-transform:uppercase;letter-
 .cmpi{background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:6px 0 12px;font-size:14px;line-height:1.5}
 .cmpi b{display:block;font-size:14.5px;margin:0 0 2px}.cmpi p{margin:0 0 8px}.cmpi p:last-child{margin:0}
 /* Market Access */
+.cdn{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--grad);color:#fff;border-radius:18px;padding:14px 16px;margin:10px 0 6px;box-shadow:0 8px 22px rgba(20,60,80,.22)}
+.cdr{width:74px;height:74px;border-radius:50%;display:grid;place-content:center;text-align:center;background:conic-gradient(#fff calc(var(--p)*1%),rgba(255,255,255,.22) 0);position:relative}
+.cdr::before{content:"";position:absolute;inset:6px;border-radius:50%;background:rgba(10,40,50,.55)}
+.cdr b,.cdr small{position:relative;line-height:1}.cdr b{font-size:28px;font-weight:800}.cdr small{font-size:11px;opacity:.85;margin-top:2px}
+.cdt span{display:block;font-size:12.5px;opacity:.85;text-transform:uppercase;letter-spacing:.06em}.cdt b{display:block;font-size:19px;font-weight:700;margin:2px 0}.cdt small{display:block;font-size:12.5px;opacity:.9}
+.cdb{height:5px;border-radius:3px;background:rgba(255,255,255,.25);margin-top:8px;overflow:hidden}.cdb i{display:block;height:100%;background:#fff;border-radius:3px}
+.cdl{width:52px;border-radius:10px;overflow:hidden;background:#fff;text-align:center;color:#13252a}.cdl i{display:block;font-style:normal;background:#d9822b;color:#fff;font-size:11px;font-weight:700;text-transform:uppercase;padding:2px 0}.cdl b{display:block;font-size:22px;font-weight:800;padding:3px 0}
+@media(max-width:380px){.cdl{display:none}}
 .acn2{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--grad);color:#fff;border-radius:14px;padding:10px 14px;margin:8px 0 4px;font-size:14px}
 .acn2 b{font-size:16px}
 .ipr{border-top:1px solid var(--line);padding:8px 0}
@@ -2054,19 +2062,23 @@ function pcMerge(p){const F=pcFam(p);if(F.length<2)return p;const by=(k,f)=>F.fi
   const m=Object.assign({},p);const U=by('us'),E=by('eu');if(U)m.us=Object.assign({},U.us,{indl:[...new Set(F.flatMap(q=>(q.us&&q.us.indl)||[]))].sort().slice(-4),ind:Math.max(...F.map(q=>(q.us&&q.us.ind)||0))});if(E)m.eu=E.eu;
   if(!m.bb){const B=F.find(q=>q.bb);if(B)m.bb=B.bb}return m}
 const fxNm=(a,b)=>{a=norm(String(a||'').replace(/\s*\(.*$/,'').trim());b=norm(String(b||'').replace(/\s*\(.*$/,'').trim());return a&&b&&(a===b||a.split(' ')[0]===b.split(' ')[0]&&a.split(' ')[0].length>=5)};
-function fxEvents(p,nm){const E=[],t0=iso(today()),add=(f,t,s,k)=>{if(f)E.push({f:String(f),t,s:s||'',k:k||(String(f)>t0.slice(0,String(f).length)?'fut':'ok')})};
+function fxEvents(p,nm){const E=[],t0=iso(today()),add=(f,t,s,k,u)=>{if(f)E.push({f:String(f),t,s:s||'',k:k||(String(f)>t0.slice(0,String(f).length)?'fut':'ok'),u:u||''})};
   const bio=p&&p.us&&/^BLA/.test(p.us.ref||'');
-  if(p){if(p.us&&p.us.ap)add(p.us.ap,'Autorización en EE. UU.',`FDA · ${p.us.ref||''}`);
-    if(p.eu&&p.eu.ap)add(p.eu.ap,'Autorización en la UE',`Comisión Europea${pcInd(p)?' · '+pcInd(p):''}`);
-    (p.us&&p.us.indl||[]).forEach(f=>add(f,'Nueva indicación en EE. UU.','Ampliación de eficacia aprobada por la FDA','ind'));
-    const U=pcLoeUS(p),Eu=pcLoeEU(p);if(U)add(U.f,'Fin de la exclusividad en EE. UU.',U.src,'loe');if(Eu)add(Eu.f,'Fin de la protección en la UE',(Eu.est?'Estimación: ':'')+Eu.src,'loe');
-    if(p.us&&p.us.gen)add(p.us.gen,bio?'Primer biosimilar aprobado (FDA)':'Primer genérico aprobado (FDA)','La comercialización depende de patentes y acuerdos','loe')}
+  const appl=p&&p.us&&(/(\d{5,6})/.exec(p.us.ref||'')||[])[1],qn=encodeURIComponent(String((p&&p.n)||nm||'').replace(/\s*\(.*$/,''));
+  const ob=bio?'https://purplebooksearch.fda.gov/results?query='+qn:appl?`https://www.accessdata.fda.gov/scripts/cder/ob/results_product.cfm?Appl_Type=${/^ANDA/.test(p.us.ref)?'A':'N'}&Appl_No=${appl}`:'';
+  const dfa=p&&p.us&&p.us.url||'',dsup=appl&&!bio?`https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=${appl}#collapseApproval`:dfa;
+  if(p){if(p.us&&p.us.ap)add(p.us.ap,'Autorización en EE. UU.',`FDA · ${p.us.ref||''}`,'',dfa);
+    if(p.eu&&p.eu.ap)add(p.eu.ap,'Autorización en la UE',`Comisión Europea${pcInd(p)?' · '+pcInd(p):''}`,'',p.eu.url);
+    (p.us&&p.us.indl||[]).forEach(f=>add(f,'Nueva indicación en EE. UU.','Ampliación de eficacia aprobada por la FDA','ind',dsup));
+    const U=pcLoeUS(p),Eu=pcLoeEU(p);if(U)add(U.f,'Fin de la exclusividad en EE. UU.',U.src,'loe',U.url&&U.url!==dfa?U.url:(ob||dfa));if(Eu)add(Eu.f,'Fin de la protección en la UE',Eu.src.charAt(0).toUpperCase()+Eu.src.slice(1),'loe',Eu.url);
+    if(p.us&&p.us.gen)add(p.us.gen,bio?'Primer biosimilar aprobado (FDA)':'Primer genérico aprobado (FDA)','La comercialización depende de patentes y acuerdos','loe',bio?'https://purplebooksearch.fda.gov/results?query='+encodeURIComponent(p.a||''):'https://www.fda.gov/drugs/drug-and-biologic-approval-and-ind-activity-reports/first-generic-drug-approvals');
+    (p.pub||[]).forEach(x=>add(x.f,'Ensayo publicado'+(x.j?' en '+x.j:''),x.t,'pub',x.u))}
   const names=[nm,p&&p.n].filter(Boolean);
-  ((ACC&&ACC.ipt&&ACC.ipt.iniciados)||[]).forEach(x=>[['nuevos','IPT iniciado (AEMPS)'],['extensiones','IPT de nueva indicación (AEMPS)']].forEach(([g,t])=>(x[g]||[]).forEach(tt=>{const y=iptSplit(tt);if(names.some(m=>fxNm(y.nombre,m)))add(x.fecha,t,(y.indicacion||'').slice(0,120)+((y.indicacion||'').length>120?'…':''))})));
-  let cipm=null;((ACC&&ACC.cipm&&ACC.cipm.docs)||[]).filter(d=>d.tipo==='nota').forEach(d=>[['nuevos','Financiación propuesta por la CIPM'],['indicaciones','Nueva indicación financiada (CIPM)']].forEach(([g,t])=>(d[g]||[]).forEach(x=>{if(names.some(m=>fxNm(x.nombre,m))){add(d.fecha,t,(x.indicacion||'').slice(0,120)+((x.indicacion||'').length>120?'…':''),'es');if(g==='nuevos'&&(!cipm||d.fecha>cipm))cipm=d.fecha}})));
-  if(cipm){const d=new Date(cipm+'T12:00');d.setMonth(d.getMonth()+2,1);add(iso(d).slice(0,7),'Entrada prevista en el Nomenclátor','Estimación: 1-2 meses tras la CIPM, con la resolución de financiación','fut')}
-  ((PIPE&&PIPE.farmacos)||[]).forEach(f=>{if(names.some(m=>fxNm(f.farmaco,m)))add(f.pdufa,'Decisión prevista de la FDA (PDUFA)',f.indicacion||'')});
-  ((MNA&&MNA.acuerdos)||[]).forEach(a=>(a.activos||[]).forEach(x=>{if(names.some(m=>fxNm(x.nombre,m)))add(a.fecha,`${a.tipo==='Licencia'?'Licenciado a':'Adquirido por'} ${coBase(a.comprador)}`,`${a.importe||musd(a.valor_musd)}`)}));
+  ((ACC&&ACC.ipt&&ACC.ipt.iniciados)||[]).forEach(x=>[['nuevos','IPT iniciado (AEMPS)'],['extensiones','IPT de nueva indicación (AEMPS)']].forEach(([g,t])=>(x[g]||[]).forEach(tt=>{const y=iptSplit(tt);if(names.some(m=>fxNm(y.nombre,m)))add(x.fecha,t,(y.indicacion||'').slice(0,120)+((y.indicacion||'').length>120?'…':''),'',x.url)})));
+  let cipm=null;((ACC&&ACC.cipm&&ACC.cipm.docs)||[]).filter(d=>d.tipo==='nota').forEach(d=>[['nuevos','Financiación propuesta por la CIPM'],['indicaciones','Nueva indicación financiada (CIPM)']].forEach(([g,t])=>(d[g]||[]).forEach(x=>{if(names.some(m=>fxNm(x.nombre,m))){add(d.fecha,t,(x.indicacion||'').slice(0,120)+((x.indicacion||'').length>120?'…':''),'es',d.url);if(g==='nuevos'&&(!cipm||d.fecha>cipm))cipm=d.fecha}})));
+  if(cipm){const d=new Date(cipm+'T12:00');d.setMonth(d.getMonth()+2,1);add(iso(d).slice(0,7),'Entrada prevista en el Nomenclátor','Estimación: 1-2 meses tras la CIPM, con la resolución de financiación','fut',bifUrl(nm,'nombre'))}
+  ((PIPE&&PIPE.farmacos)||[]).forEach(f=>{if(names.some(m=>fxNm(f.farmaco,m)))add(f.pdufa,'Decisión prevista de la FDA (PDUFA)',f.indicacion||'','',f.url)});
+  ((MNA&&MNA.acuerdos)||[]).forEach(a=>(a.activos||[]).forEach(x=>{if(names.some(m=>fxNm(x.nombre,m)))add(a.fecha,`${a.tipo==='Licencia'?'Licenciado a':'Adquirido por'} ${coBase(a.comprador)}`,`${a.importe||musd(a.valor_musd)}`,'',a.url)}));
   E.sort((a,b)=>a.f.localeCompare(b.f));return E}
 function fxComp(p){if(!p||!PC)return [];const ta=norm(((p.eu&&p.eu.ta)||'').split(/;/)[0]),ar=pcArea(p);
   const w=pcFw(p),seen=new Set([w]);
@@ -2106,8 +2118,7 @@ V.farmaco=()=>{pcLoad();const p=fxProd(),nm=(p&&pcNm(p))||(fxSel&&fxSel.n)||'';
   const co=p?pcCo(p):(fxSel.lab||''),E=fxEvents(p,nm),[est,ec]=p?pcEstado(p):['',''];
   let s=backBtn()+`<div class="coh">${co?coLogo(co.split(/\s*[;/]\s*/)[0],'m'):''}<div><h1>${esc(nm)}</h1><span>${esc([(p&&p.a)||(fxSel&&fxSel.a)||'',co].filter(Boolean).join(' · '))}</span></div></div>`;
   if(p)s+=`<div class="chips wrap">${pcInd(p)?`<span class="chip0">${esc(pcInd(p))}</span>`:''}${est?`<span class="pcb ${ec}">${est}</span>`:''}${pcSales(p)?`<span class="chip0">${pcSales(p).toLocaleString('es-ES',{useGrouping:'always'})} M$ en 2025</span>`:''}${co?`<button type="button" class="chip0 lnk" data-co="${esc(co.split(/\s*[;/]\s*/)[0])}">Ficha de ${esc(coShort(coBase(co.split(/\s*[;/]\s*/)[0])))}</button>`:''}</div>`;
-  s+=`<h2>Línea de tiempo</h2><div class="ftl">${E.map(e=>`<div class="fti ${e.k}"><b>${pcD(e.f)}</b><i></i><div><span>${esc(e.t)}</span><small>${esc(e.s)}</small></div></div>`).join('')}<div class="fti seg"><b>Seguim.</b><i></i><div><span>BIFIMED, precio y condiciones</span><small><a href="${esc(bifUrl(nm,'nombre'))}" target="_blank" rel="noopener">Consultar la financiación en BIFIMED</a></small></div></div></div>`;
-  s+=terrTL(p,nm,E);
+  s+=`<h2>Línea de tiempo</h2><p class="sub">Toca cada punto para abrir su fuente.</p><div class="ftl">${E.map(e=>{const u=url(e.u);return u?`<a class="fti ${e.k} fta" href="${u}" target="_blank" rel="noopener"><b>${pcD(e.f)}</b><i></i><div><span>${esc(e.t)}<em>↗</em></span><small>${esc(e.s)}</small></div></a>`:`<div class="fti ${e.k}"><b>${pcD(e.f)}</b><i></i><div><span>${esc(e.t)}</span><small>${esc(e.s)}</small></div></div>`}).join('')}<div class="fti seg"><b>Seguim.</b><i></i><div><span>BIFIMED, precio y condiciones</span><small><a href="${esc(bifUrl(nm,'nombre'))}" target="_blank" rel="noopener">Consultar la financiación en BIFIMED</a></small></div></div></div>`;
   if(p&&p.us&&p.us.ind)s+=`<p class="pcnote"><b>Nuevas indicaciones.</b> La FDA ha aprobado ${p.us.ind} ${p.us.ind===1?'ampliación':'ampliaciones'} de eficacia desde la primera autorización${(p.us.indl||[]).length?'; arriba, las más recientes':''}.</p>`;
   const C=fxComp(p);if(C.length)s+=`<h2>Competidores</h2><div class="mrk">${C.map(q=>`<button type="button" class="cpr" data-fx="${q._i}"><span><b>${esc(pcNm(q))}</b><small>${esc([q.a,pcCo(q)].filter(Boolean).join(' · '))}</small></span><em><small>${q.eu&&q.eu.ap?'UE '+pcD(q.eu.ap):q.us&&q.us.ap?'EE. UU. '+pcD(q.us.ap):''}</small></em></button>`).join('')}</div>`;
   s+=`<p class="note">${[p&&p.us&&p.us.url?link('Drugs@FDA',p.us.url):'',p&&p.eu&&p.eu.url?link('EPAR de la EMA',p.eu.url):'',link('Ensayos en ClinicalTrials.gov','https://clinicaltrials.gov/search?intr='+encodeURIComponent((p&&p.a)||nm)),'Notas de la CIPM e IPT de la AEMPS'].filter(Boolean).join(' · ')}. Las fechas futuras son previsiones.</p>`;
@@ -2263,7 +2274,7 @@ function sumBlock(){if(!SUM||!Array.isArray(SUM.items))return '';const d7=iso(ne
 const PCEMB=/*PATENTCLIFF*/null;
 let PC=null,PCP=null,pcMode='producto',pcQ='',pcSel='',pcPick='',pcFoc=false;
 const PCM={producto:['Producto','Buscar producto o principio activo'],compania:['Compañía','Buscar compañía'],area:['Terapéutica','Buscar área terapéutica']};
-function pcLoad(){if(PC||PCP)return PCP;if(PCEMB&&Array.isArray(PCEMB.productos)){PC=PCEMB;PC.productos.forEach((p,i)=>{p._i=i;p._k=norm(p.n+' '+(p.a||''))});PCP=Promise.resolve();return PCP}PCP=fetch((CFG.archivo?'':(CFG.base||''))+'data/patentcliff.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{PC=j&&Array.isArray(j.productos)?j:{productos:[]};PC.productos.forEach((p,i)=>{p._i=i;p._k=norm(p.n+' '+(p.a||''))});if(route==='patentes')render()}).catch(()=>{PC={productos:[],error:true};if(route==='patentes')render()});return PCP}
+function pcLoad(){if(PC||PCP)return PCP;if(PCEMB&&Array.isArray(PCEMB.productos)){PC=PCEMB;PC.productos.forEach((p,i)=>{p._i=i;p._k=norm(p.n+' '+(p.a||''))});PCP=Promise.resolve();return PCP}PCP=fetch((CFG.archivo?'':(CFG.base||''))+'data/patentcliff.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(j=>{PC=j&&Array.isArray(j.productos)?j:{productos:[]};PC.productos.forEach((p,i)=>{p._i=i;p._k=norm(p.n+' '+(p.a||''))});if(route==='patentes'||route==='farmaco')render()}).catch(()=>{PC={productos:[],error:true};if(route==='patentes')render()});return PCP}
 const pcSales=p=>(p.bb&&typeof p.bb.sales_2025_musd==='number')?p.bb.sales_2025_musd:0;
 const pcCo=p=>(p.bb&&p.bb.company)||p.co||'';
 const pcLogo=(p,cls)=>coLogo(pcCo(p).split(/\s*[;/]\s*/)[0],cls);
@@ -2502,7 +2513,8 @@ let bifk='nombre';
 V.acceso=()=>{const C=(ACC&&ACC.cipm)||{},D=C.docs||[],N=lastNota(),nx=cipmNext(),I=(ACC&&ACC.ipt&&ACC.ipt.iniciados)||[];MP=[];
   let s=head('acceso')+`<p class="sub">Precio y financiación en España. Toca un medicamento para ver su indicación.</p>`;
   if(!ACC)return s+'<p class="empty">Sin datos de acceso al mercado todavía.</p>';
-  if(nx){const d=dleft(nx);s+=`<div class="acn2"><span>Próxima CIPM</span><b>${DIA[new Date(nx+'T12:00').getDay()]} ${fmtd(nx)}${d>0?` · en ${d} día${d>1?'s':''}`:' · hoy'}</b></div>`}
+  if(nx){const d=dleft(nx),L=N&&N.fecha?N.fecha:null,tot=L?Math.max(1,Math.round((new Date(nx+'T12:00')-new Date(L+'T12:00'))/864e5)):30,pc=Math.max(4,Math.min(100,100-d/tot*100)),dt=new Date(nx+'T12:00');
+    s+=`<div class="cdn"><div class="cdr" style="--p:${pc}"><b>${d>0?d:'Hoy'}</b><small>${d>0?(d===1?'día':'días'):''}</small></div><div class="cdt"><span>Próxima reunión de la CIPM</span><b>${(d=>d[0].toUpperCase()+d.slice(1))(dt.toLocaleDateString('es-ES',{weekday:'long'}))} ${dt.getDate()} de ${dt.toLocaleDateString('es-ES',{month:'long'})}</b><small>${d===0?'Se reúne hoy':d===1?'Mañana':'Faltan '+d+' días'}${L?' · última: '+fmtd(L):''}</small><div class="cdb"><i style="width:${pc}%"></i></div></div><div class="cdl"><i>${MES[dt.getMonth()]}</i><b>${dt.getDate()}</b></div></div>`}
   if(I.length)s+=`<h2>IPT en marcha</h2><p class="sub">Informes de posicionamiento que la AEMPS ha iniciado tras cada CHMP: el primer paso hacia la financiación.</p><div class="card">${I.slice(0,6).map((p,i)=>`<details class="ipr"${i===0?' open':''}><summary>${p.chmp?'CHMP de '+esc(p.chmp):esc(p.titulo)}<span>${p.fecha?fmtd(p.fecha)+' · ':''}${(p.nuevos||[]).length} nuevos · ${(p.extensiones||[]).length} indicaciones</span></summary>${(p.nuevos||[]).length?`<h4>Nuevos medicamentos</h4><div class="mpg">${p.nuevos.map(mpill).join('')}</div>`:''}${(p.extensiones||[]).length?`<h4>Nuevas indicaciones</h4><div class="mpg">${p.extensiones.map(mpill).join('')}</div>`:''}</details>`).join('')}</div>`;
   if(N){s+=`<h2>Última reunión de la CIPM${N.fecha?' · '+fmtd(N.fecha):''}</h2><p class="sub">Financiación propuesta (provisional hasta la resolución). <span class="hbg" style="margin-left:0">H*</span> medicamento huérfano.</p>`;
     if((N.nuevos||[]).length)s+=`<p class="msg">Nuevos medicamentos</p><div class="mtg">${N.nuevos.map(mtile).join('')}</div>`;
