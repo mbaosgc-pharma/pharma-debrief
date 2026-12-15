@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14T21:18+00:00",
+ "actualizado": "2026-12-15T09:01+00:00",
  "pharma": [
   {
    "nombre": "Eli Lilly",
@@ -37,7 +37,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 262.1,
-   "min": 253.53,
+   "min": 253.52,
    "serie": [
     267.84,
     266.58,
@@ -76,23 +76,23 @@
    "logo": "roche",
    "producto": "Oncología y diagnóstico",
    "bolsa": "SIX Swiss",
-   "fecha": "2026-12-14",
-   "apertura": 391.6,
-   "cierre": 387.7,
-   "prev": 393.0,
+   "fecha": "2026-12-15",
+   "apertura": 385.5,
+   "cierre": 389.2,
+   "prev": 387.7,
    "moneda": "CHF",
-   "estado": "cerrado",
+   "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "max": 392.7,
-   "min": 386.4,
+   "max": 389.9,
+   "min": 385.5,
    "serie": [
-    407.3,
     406.4,
     394.5,
     393.0,
-    387.7
+    387.7,
+    389.2
    ],
-   "var": -1.35
+   "var": 0.39
   },
   {
    "nombre": "Merck & Co.",
@@ -106,7 +106,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 139.41,
+   "max": 139.51,
    "min": 136.83,
    "serie": [
     143.85,
@@ -130,7 +130,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 184.76,
-   "min": 180.47,
+   "min": 180.46,
    "serie": [
     188.16,
     188.46,
@@ -175,7 +175,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 40.8,
+   "max": 40.81,
    "min": 39.5,
    "serie": [
     40.74,
@@ -221,8 +221,8 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 52.99,
-   "min": 52.48,
+   "max": 53.0,
+   "min": 52.47,
    "serie": [
     53.72,
     53.97,
@@ -240,7 +240,7 @@
    "logo": "amgen",
    "producto": "MariTide (obesidad)",
    "fecha": "2026-12-14",
-   "apertura": 474.15,
+   "apertura": 476.0,
    "cierre": 474.83,
    "prev": 472.32,
    "moneda": "USD",
@@ -270,7 +270,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 166.3,
-   "min": 158.54,
+   "min": 158.53,
    "serie": [
     171.72,
     171.57,
@@ -292,7 +292,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 535.94,
+   "max": 536.0,
    "min": 521.17,
    "serie": [
     540.0,
@@ -332,7 +332,7 @@
    "logo": "argenx",
    "producto": "Vyvgart (FcRn)",
    "fecha": "2026-12-14",
-   "apertura": 1139.61,
+   "apertura": 1140.31,
    "cierre": 1125.22,
    "prev": 1143.43,
    "moneda": "USD",
@@ -362,7 +362,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 238.7,
-   "min": 226.65,
+   "min": 226.64,
    "serie": [
     256.68,
     250.36,
@@ -424,7 +424,7 @@
    "logo": "alnylam",
    "producto": "Amvuttra (ARNi)",
    "fecha": "2026-12-14",
-   "apertura": 172.3,
+   "apertura": 172.99,
    "cierre": 168.07,
    "prev": 170.96,
    "moneda": "USD",
@@ -569,7 +569,7 @@
    "producto": "Tinlarebant (enfermedad de Stargardt)",
    "cat": "PDUFA: 12 may 2027",
    "fecha": "2026-12-14",
-   "apertura": 131.0,
+   "apertura": 128.49,
    "cierre": 128.87,
    "prev": 128.49,
    "moneda": "USD",
@@ -671,7 +671,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 42.14,
+   "max": 42.18,
    "min": 41.03,
    "serie": [
     40.33,
@@ -696,7 +696,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 8.52,
-   "min": 7.67,
+   "min": 7.62,
    "serie": [
     9.62,
     9.29,
