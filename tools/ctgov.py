@@ -9,8 +9,9 @@ root = pathlib.Path(__file__).resolve().parent.parent
 ENF = json.loads((root / "data" / "enfermedades.json").read_text(encoding="utf-8"))
 OUT = root / "data" / "ensayos_ct.json"
 API = "https://clinicaltrials.gov/api/v2/studies"
-FIELDS = ",".join(["NCTId", "BriefTitle", "Condition", "LeadSponsorName", "Phase", "OverallStatus",
-                   "ResultsFirstPostDate", "PrimaryCompletionDate", "EnrollmentCount", "InterventionName"])
+FIELDS = ",".join(["NCTId", "BriefTitle", "Acronym", "Condition", "LeadSponsorName", "Phase", "OverallStatus", "StudyType",
+                   "ResultsFirstPostDate", "LastUpdatePostDate", "StartDate", "PrimaryCompletionDate", "EnrollmentCount",
+                   "InterventionName", "InterventionType", "LocationCountry"])
 UA = {"User-Agent": "pharma-debrief/1.0 (+https://mbaosgc-pharma.github.io/pharma-debrief/)", "Accept": "application/json"}
 FASE = {"EARLY_PHASE1": "Fase 1", "PHASE1": "Fase 1", "PHASE2": "Fase 2", "PHASE3": "Fase 3", "PHASE4": "Fase 4", "NA": ""}
 ESTADO = {"COMPLETED": "Completado", "ACTIVE_NOT_RECRUITING": "Activo, sin reclutar", "TERMINATED": "Terminado",
@@ -35,7 +36,13 @@ def study(s):
             "resultados": (st.get("resultsFirstPostDateStruct") or {}).get("date", ""),
             "fin": (st.get("primaryCompletionDateStruct") or {}).get("date", ""),
             "intervenciones": list(dict.fromkeys(i.get("name", "") for i in am.get("interventions", []) if i.get("name")))[:3],
-            "condiciones": cm.get("conditions", [])[:3]}
+            "condiciones": cm.get("conditions", [])[:3],
+            # Campos estructurados para la terminal de ensayos (códigos originales de la API v2)
+            "acr": idm.get("acronym", ""), "tipo": dm.get("studyType", ""), "ph": dm.get("phases", []),
+            "st": st.get("overallStatus", ""), "inicio": (st.get("startDateStruct") or {}).get("date", ""),
+            "act": (st.get("lastUpdatePostDateStruct") or {}).get("date", ""),
+            "interv": [{"n": n, "t": t} for n, t in dict.fromkeys((i.get("name", ""), i.get("type", "")) for i in am.get("interventions", []) if i.get("name"))][:6],
+            "paises": sorted({l.get("country") for l in (p.get("contactsLocationsModule") or {}).get("locations", []) if l.get("country")})}
 
 
 desde = (datetime.date.today() - datetime.timedelta(days=365)).isoformat()
