@@ -1073,6 +1073,27 @@ details.ipt h4{margin:10px 0 2px;font-size:12px;text-transform:uppercase;letter-
 .osh{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:16px 0 4px}
 .q{position:relative}.qdel{display:block;margin:6px 0 0 auto;border:1px solid var(--line);background:var(--sf);color:var(--mut);font:600 12.5px Figtree,sans-serif;border-radius:999px;padding:4px 12px;cursor:pointer}
 .qc small{display:block;color:var(--mut);font-size:12.5px;margin-top:2px;line-height:1.35}.qc a{color:var(--ac);font-weight:600}
+.nxs{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:none;margin:4px 0}
+.nxc{flex:none;width:150px;background:var(--sf);border:1px solid var(--line);border-top:4px solid var(--tc);border-radius:16px;box-shadow:var(--sh);padding:12px;display:flex;flex-direction:column;gap:4px}
+.nxc b{font-size:14.5px;line-height:1.25}.nxc small{font-size:12px;color:var(--mut);line-height:1.3}
+.cdr.sm{width:56px;height:56px;background:conic-gradient(var(--tc) calc(var(--p)*1%),var(--line) 0);margin-bottom:4px}.cdr.sm::before{inset:5px;background:var(--sf)}.cdr.sm b{font-size:19px;color:var(--ink)}.cdr.sm small{font-size:10px;color:var(--mut)}
+.dty{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.02em;color:var(--tc);text-transform:uppercase}
+.dcs{display:grid;gap:10px;margin:8px 0 6px}
+.dcd .leaf{align-self:start}.dcd{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;background:var(--sf);border:1px solid var(--line);border-left:4px solid var(--tc);border-radius:16px;box-shadow:var(--sh);padding:12px}
+.dct{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.dch{font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;background:var(--acs);color:var(--ac);white-space:nowrap}.dch.hot{background:var(--als);color:var(--al)}
+.dcm{display:flex;gap:10px;align-items:flex-start}.dcm strong{display:block;font-size:15px;line-height:1.3}.dcm small{display:block;color:var(--mut);font-size:12.5px;margin-top:2px}
+.dcl{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--ac)}
+.rcs{display:grid;gap:10px;margin:8px 0}
+.rcd{background:var(--sf);border:1px solid var(--line);border-radius:16px;box-shadow:var(--sh);padding:12px 14px}
+.rch{display:flex;align-items:center;gap:10px}.rch>div:nth-child(2){flex:1;min-width:0}.rch b{display:block;font-size:15.5px}.rch small{color:var(--mut);font-size:12px}
+.rnx{text-align:right}.rnx small{display:block;font-size:11px;color:var(--mut)}.rnx b{display:block;font-size:14.5px}.rnx .dch{display:inline-block;margin-top:3px}
+.rgr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.rgr small{display:block;font-size:11px;color:var(--mut);line-height:1.25}.rgr b{display:block;font-size:15px;margin:2px 0}.rgr b i{font-style:normal;color:var(--mut);font-weight:500;font-size:13px}
+.bt{display:inline-block;font-size:11.5px;font-weight:700;border-radius:6px;padding:1px 6px}.bt.up{background:color-mix(in srgb,var(--up) 14%,transparent);color:var(--up)}.bt.dn{background:color-mix(in srgb,var(--dn) 14%,transparent);color:var(--dn)}
+.rnote{font-size:12.5px;color:var(--mut)}.rft{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 12px;margin-top:6px}.rft .dcl{margin-top:0}
+.rbars{display:flex;gap:8px;align-items:flex-end;height:64px;margin-top:10px}.rbars div{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:3px}.rbars i{display:block;width:100%;max-width:38px;border-radius:5px 5px 2px 2px;background:linear-gradient(180deg,#9b7ad6,#7a4cc2)}.rbars div:last-child i{background:linear-gradient(180deg,#7a4cc2,#4f2c8f)}.rbars small{font-size:10.5px;color:var(--mut)}.rbars em{font-style:normal;font-size:10.5px;font-weight:600;color:var(--ink);order:-1}.rbars{height:84px}
+.evi{color:var(--mut)}.evi svg{width:20px;height:20px}
 .acn2{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--grad);color:#fff;border-radius:14px;padding:10px 14px;margin:8px 0 4px;font-size:14px}
 .acn2 b{font-size:16px}
 .ipr{border-top:1px solid var(--line);padding:8px 0}
@@ -1263,6 +1284,7 @@ let ED=/*EDICION*/null;
 const MKT0=/*MKT*/null;
 const PIPE=/*PIPELINE*/null;
 const CAT=/*CATALIZADORES*/null;
+const RES=/*RESULTADOS*/null;
 const PAT=/*PATENTES*/null;
 const MNA=/*ACUERDOS*/null;
 const RADAR=/*RADAR*/null;
@@ -1826,31 +1848,40 @@ V.noticias=()=>{const A=data.actualidad||[],cA=k=>A.filter(n=>k==='todo'||n.ambi
 let cmo=0,CALEV={},POPK=null,popT=null;
 const CTY={CIPM:['CIPM (España)','ty-c'],PDUFA:['Decisión FDA','ty-p'],CHMP:['CHMP (EMA)','ty-c'],Congreso:['Congreso','ty-g'],Lectura:['Lectura de datos','ty-l'],Resultados:['Resultados','ty-r']};
 const cty=t=>CTY[t]||[t||'Evento','ty-x'];
+/* ---------- Catalizadores: solo decisiones (FDA, EMA, CIPM) y resultados trimestrales de las compañías de Mercados ---------- */
+const DECT={PDUFA:['Decisión FDA','#2f6fd0'],AdCom:['Comité asesor FDA','#5b5fc7'],CHMP:['Opinión CHMP (EMA)','#14857a'],'Decisión CE':['Decisión Comisión Europea','#14857a'],CIPM:['CIPM (España)','#c2410c'],Resultados:['Resultados','#7a4cc2']};
+const resRows=()=>((RES&&RES.companias)||[]);
+const moneyB=(v,cur)=>v==null?'s/d':(Math.abs(v)>=1e9?(v/1e9).toLocaleString('es-ES',{maximumFractionDigits:2})+' mil M':(v/1e6).toLocaleString('es-ES',{maximumFractionDigits:0})+' M')+' '+(cur&&cur!=='USD'?cur:'$');
+const evLogo=e=>{if(e.tipo==='CIPM'||e.tipo==='CHMP')return `<span class="lg s evi">${IC.agenda}</span>`;const rw=e.ticker&&(mk().M.radar||[]).find(r=>r.ticker===e.ticker),t=e.ticker&&(TL[e.ticker]||(rw&&rw.logo));return t?logo(t,e.compania||e.t,'s'):e.compania?coLogo(String(e.compania).split(/\s*[\/;]\s*/)[0],'s'):`<span class="lg s nl"><b>${esc(ini(e.tipo))}</b></span>`};
+function decEvents(){const T0=iso(today()),ev=allCats().filter(e=>DECT[e.tipo]&&e.tipo!=='Resultados');
+  const seen=new Set(ev.map(e=>e.tipo+e.fecha+(e.ticker||'')));
+  resRows().forEach(c=>{const p=c.proximo;if(p&&p.fecha&&p.fecha>=T0){const k='Resultados'+p.fecha+c.ticker;if(!seen.has(k)){seen.add(k);ev.push({fecha:p.fecha,tipo:'Resultados',t:`Resultados trimestrales${p.estimada?' (fecha prevista)':''}`,compania:c.nombre,ticker:c.ticker,url:'',est:p.estimada})}}});
+  allCats().filter(e=>e.tipo==='Resultados').forEach(e=>{const k='Resultados'+e.fecha+(e.ticker||'');if(!seen.has(k)&&!ev.some(x=>x.tipo==='Resultados'&&x.ticker&&x.ticker===e.ticker)){seen.add(k);ev.push(e)}});
+  return ev.filter(e=>String(e.fin||e.fecha)>=T0.slice(0,String(e.fin||e.fecha).length)).sort((a,b)=>String(a.fecha).localeCompare(String(b.fecha)))}
+const dchip=f=>{if(!/^\d{4}-\d{2}-\d{2}$/.test(f||''))return '';const d=dleft(f);return `<span class="dch${d<=7?' hot':''}">${d<=0?'Hoy':d===1?'Mañana':'En '+d+' días'}</span>`};
+function decCard(e){const ty=DECT[e.tipo]||[e.tipo,'#7c8794'],u=url(e.url);
+  return `<div class="dcd" style="--tc:${ty[1]}">${leaf(e.fecha,ty[1])}<div class="dcb"><div class="dct"><span class="dty">${esc(ty[0])}</span>${dchip(e.fecha)}</div><div class="dcm">${evLogo(e)}<div><strong>${e.alerta?WARN:''}${esc(e.t)}</strong>${e.compania?`<small>${esc(e.compania)}${e.ticker?' · '+esc(e.ticker):''}${e.aprox||e.est?' · fecha aproximada':''}</small>`:''}</div></div>${u?`<a class="dcl" href="${u}" target="_blank" rel="noopener">Fuente ↗</a>`:''}</div></div>`}
+const qper=p=>{const m=/^([A-Za-z]{3})\s*(\d{4})$/.exec(String(p||''));if(!m)return esc(p||'');const M={Mar:1,Jun:2,Sep:3,Dec:4}[m[1]];return M?`T${M} ${m[2]}`:esc(p)};
+function resCard(c){const u=c.ultimo||{},p=c.proximo||{},I=(c.ingresos||[]).filter(x=>x.ingresos!=null),li=I[I.length-1],pv=I.length>1?I[I.length-2]:null,qq=li&&pv&&pv.ingresos?(li.ingresos/pv.ingresos-1)*100:null,sp=u.sorpresa_pct,mx=Math.max(1,...I.map(x=>x.ingresos)),mn=Math.min(...I.map(x=>x.ingresos));
+  const beat=sp==null?'':sp>=0?`<span class="bt up">+${sp.toLocaleString('es-ES')} % vs. consenso</span>`:`<span class="bt dn">${sp.toLocaleString('es-ES')} % vs. consenso</span>`;
+  return `<div class="rcd"><div class="rch">${logo(TL[c.ticker]||c.logo,c.nombre,'m')}<div><b>${esc(c.nombre)}</b><small>${esc(c.ticker)}</small></div>${p.fecha?`<div class="rnx"><small>Próximos resultados${p.estimada?' (previstos)':''}</small><b>${fmtd(p.fecha)}</b>${dchip(p.fecha)}</div>`:''}</div>
+  ${u.periodo?`<div class="rgr"><div><small>Último trimestre</small><b>${qper(u.periodo)}</b>${u.fecha?`<small>Publicado el ${fmtd(u.fecha)}</small>`:''}</div><div><small>BPA real / consenso</small><b>${u.bpa!=null?u.bpa.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2}):'s/d'} <i>/ ${u.bpa_est!=null?u.bpa_est.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2}):'s/d'}</i></b>${beat}</div><div><small>Ingresos del trimestre</small><b>${li?moneyB(li.ingresos,'USD'):'s/d'}</b>${qq!=null?`<span class="bt ${qq>=0?'up':'dn'}">${qq>=0?'+':''}${qq.toLocaleString('es-ES',{maximumFractionDigits:1})} % trim. ant.</span>`:''}</div></div>`:'<p class="sub" style="margin:6px 0 0">Sin datos del último trimestre.</p>'}
+  ${I.length>1?`<div class="rbars">${I.map(x=>`<div><i style="height:${mx>mn?25+75*(x.ingresos-mn)/(mx-mn):60}%"></i><em>${moneyB(x.ingresos,'USD').replace(' M $',' M').replace(' mil M $',' mm')}</em><small>${esc(String(x.periodo).replace(/^(\d+)\/\d+\/(\d{4})$/,(m,a,b)=>MES[+a-1]+' '+b.slice(2)))}</small></div>`).join('')}</div>`:''}
+  <div class="rft">${url(u.url)?`<a class="dcl" href="${url(u.url)}" target="_blank" rel="noopener">Comunicado de resultados ↗</a>`:''}${p.bpa_est!=null?`<span class="rnote">Consenso próximo trimestre: BPA ${p.bpa_est.toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2})}</span>`:''}</div></div>`}
+let rgrp='pharma';
 V.catalizadores=()=>{
-  const T=['todos','PDUFA','CHMP','Congreso','Lectura','Resultados'],pad=n=>String(n).padStart(2,'0');
-  const all=allCats().filter(e=>ctipo==='todos'||e.tipo===ctipo),t=today(),y0=t.getFullYear(),m0=t.getMonth(),T0=iso(t);
-  const lastF=all.map(e=>String(e.fin||e.fecha)).sort().pop()||T0,nM=Math.max(1,Math.min(12,(+lastF.slice(0,4)-y0)*12+(+lastF.slice(5,7)-1-m0)+1));
-  cmo=Math.max(0,Math.min(cmo,nM-1));
-  const Y=y0+Math.floor((m0+cmo)/12),M=(m0+cmo)%12,K=`${Y}-${pad(M+1)}`,byDay={},loose=[];
-  all.forEach(e=>{const f=String(e.fecha);
-    if(/^\d{4}-\d{2}-\d{2}$/.test(f)){const end=/^\d{4}-\d{2}-\d{2}$/.test(e.fin||'')?e.fin:f;const d=new Date(f+'T12:00:00'),de=new Date(end+'T12:00:00');for(let g=0;d<=de&&g<45;g++){const k=iso(d);(byDay[k]=byDay[k]||[]).push(e);d.setDate(d.getDate()+1)}}
-    else if(f.slice(0,7)===K)loose.push(e)});
-  CALEV={};
-  const first=(new Date(Y,M,1).getDay()+6)%7,days=new Date(Y,M+1,0).getDate();
-  let g=['L','M','X','J','V','S','D'].map(w=>`<i>${w}</i>`).join('')+'<span></span>'.repeat(first);
-  for(let d=1;d<=days;d++){const k=`${K}-${pad(d)}`,E=byDay[k]||[],cls=['cd',k===T0?'td':'',k<T0?'ps':'',E.some(e=>e.alerta)?'hot':''].filter(Boolean).join(' ');
-    if(E.length){CALEV[k]=E;const tys=[...new Set(E.map(e=>e.tipo))].slice(0,3);
-      g+=`<button type="button" class="${cls}" data-cday="${k}" aria-label="${d} de ${MES[M]}: ${esc(E.map(e=>cty(e.tipo)[0]+', '+e.t).join('; '))}"><b>${d}</b><span class="dots">${tys.map(ty=>`<i class="${cty(ty)[1]}"></i>`).join('')}</span>${E.length>1?`<em>${E.length}</em>`:''}</button>`}
-    else g+=`<span class="${cls}"><b>${d}</b></span>`}
-  const inM=all.filter(e=>String(e.fecha).slice(0,7)<=K&&String(e.fin||e.fecha).slice(0,7)>=K),cnt={};inM.forEach(e=>cnt[e.tipo]=(cnt[e.tipo]||0)+1);
-  let s=head('catalizadores')+`<p class="sub">Decisiones regulatorias, lecturas de datos, resultados y congresos que pueden mover las cotizaciones. Los días con un punto tienen eventos: tócalos o pasa el cursor para verlos.</p>`;
-  s+=fbar('ct','Tipo de evento',T.map(k=>[k,k==='todos'?'Todos':cty(k)[0]]),ctipo);
-  s+=`<div class="bcal"><div class="bch"><button type="button" data-cmo="-1" ${cmo?'':'disabled'} aria-label="Mes anterior">‹</button><b>${new Date(Y,M,1).toLocaleString('es-ES',{month:'long'})} ${Y}</b><button type="button" data-cmo="1" ${cmo<nM-1?'':'disabled'} aria-label="Mes siguiente">›</button></div><div class="bgd">${g}</div>`;
-  s+=`<div class="blg"><span>${inM.length?inM.length+' evento'+(inM.length>1?'s':'')+' este mes':'Sin eventos este mes'}</span></div>`;
-  if(loose.length)s+=`<div class="bls"><span>Sin día fijo este mes:</span>${loose.map((e,i)=>{const k='m'+i;CALEV[k]=[e];return `<button type="button" class="tkc" data-cday="${k}">${esc(String(e.compania||e.t).slice(0,30))}</button>`}).join('')}</div>`;
-  s+=`</div>`;
-  if(!inM.length)s+=`<p class="empty">Sin catalizadores${ctipo==='todos'?'':' de este tipo'} este mes.${cmo<nM-1?' Prueba con el mes siguiente.':''}</p>`;
-  return s+`<p class="note">Fechas publicadas por las compañías y las agencias; las decisiones de la FDA (PDUFA) salen del calendario de fármacos.</p>`;
+  const F=[['todos','Todos'],['PDUFA','FDA'],['CHMP','EMA'],['CIPM','CIPM'],['Resultados','Resultados']];
+  const ev=decEvents().filter(e=>ctipo==='todos'||e.tipo===ctipo||(ctipo==='PDUFA'&&e.tipo==='AdCom')||(ctipo==='CHMP'&&e.tipo==='Decisión CE'));
+  let s=head('catalizadores')+`<p class="sub">Solo decisiones que mueven cotizaciones: FDA, EMA y CIPM, y los resultados trimestrales de las compañías de Mercados.</p>`;
+  s+=`<div class="chips" role="group" aria-label="Tipo">${F.map(([k,t])=>`<button type="button" data-ct="${k}" aria-pressed="${ctipo===k}">${t}</button>`).join('')}</div>`;
+  const nx=ev.filter(e=>/^\d{4}-\d{2}-\d{2}$/.test(e.fecha)).slice(0,8);
+  if(nx.length)s+=`<div class="nxs">${nx.map(e=>{const ty=DECT[e.tipo]||[e.tipo,'#7c8794'],d=dleft(e.fecha),tot=Math.max(30,dleft(nx[nx.length-1].fecha)),pc=Math.max(6,100-d/tot*100);return `<div class="nxc" style="--tc:${ty[1]}"><div class="cdr sm" style="--p:${pc}"><b>${d<=0?'Hoy':d}</b><small>${d>0?(d===1?'día':'días'):''}</small></div><span class="dty">${esc(ty[0])}</span><b>${esc(e.compania?String(e.compania).split(/\s*[\/;]\s*/)[0]:'')}</b><small>${esc(String(e.t).split(' · ')[0].slice(0,60))}</small></div>`}).join('')}</div>`;
+  if(ctipo!=='Resultados'){const by={};ev.forEach(e=>{const k=String(e.fecha).slice(0,7);(by[k]=by[k]||[]).push(e)});
+    s+=Object.keys(by).sort().map(k=>`<div class="pyr"><b>${(m=>m[0].toUpperCase()+m.slice(1))(new Date(+k.slice(0,4),+k.slice(5,7)-1,1).toLocaleString('es-ES',{month:'long'}))} ${k.slice(0,4)}</b><span>${by[k].length} evento${by[k].length===1?'':'s'}</span></div><div class="dcs">${by[k].map(decCard).join('')}</div>`).join('')||'<p class="empty">Sin decisiones próximas de este tipo.</p>'}
+  if(ctipo==='todos'||ctipo==='Resultados'){const R=resRows().filter(c=>c.grupo===rgrp);
+    s+=`<h2>Resultados trimestrales</h2><p class="sub">Último trimestre publicado frente al consenso y fecha de la próxima presentación (earnings call).</p>`+`<div class="chips" role="group" aria-label="Grupo">${[['pharma','Top 10 farmacéuticas'],['biotech','Top 10 biotecnológicas']].map(([k,t])=>`<button type="button" data-rg="${k}" aria-pressed="${rgrp===k}">${t}</button>`).join('')}</div>`;
+    s+=R.length?`<div class="rcs">${R.slice().sort((a,b)=>String((a.proximo||{}).fecha||'9').localeCompare(String((b.proximo||{}).fecha||'9'))).map(resCard).join('')}</div>`:'<p class="empty">Los resultados aparecerán con la próxima actualización automática.</p>'}
+  return s+`<p class="note">Fechas publicadas por las compañías y las agencias; las decisiones de la FDA salen del calendario de fármacos. Resultados: Yahoo Finance, Nasdaq y SEC EDGAR${RES&&RES.actualizado?' · actualizado '+new Date(RES.actualizado).toLocaleString('es-ES',{timeZone:'Europe/Madrid',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):''}. No es una recomendación de inversión.</p>`;
 };
 function popOpen(el){const k=el.dataset.cday,E=CALEV[k],p=document.getElementById('pop');if(!E||!p)return;popClose();
   const d=/^\d{4}-\d{2}-\d{2}$/.test(k)?new Date(k+'T12:00:00'):null;
@@ -2736,6 +2767,7 @@ document.addEventListener('click',e=>{
   const oa=e.target.closest('[data-oadd]');if(oa){const A=getO();if(!A.includes(oa.dataset.oadd))A.push(oa.dataset.oadd);setO(A);oq='';render();toast('Añadida a Otras');return}
   const od=e.target.closest('[data-odel]');if(od){e.stopPropagation();setO(getO().filter(t=>t!==od.dataset.odel));render();return}
   if(e.target.closest('[data-nolink]'))return;
+  const rgb=e.target.closest('[data-rg]');if(rgb){rgrp=rgb.dataset.rg;render();return}
   const mt=e.target.closest('[data-mt]');if(mt){mtab=mt.dataset.mt;render();return}
   const cm=e.target.closest('[data-cmp]');if(cm){const t=cm.dataset.cmp;CMP=CMP.includes(t)?CMP.filter(x=>x!==t):CMP.concat(t).slice(-4);render();return}
   const tk=e.target.closest('[data-tk]');if(tk&&!e.target.closest('a')){openSheet(tk.dataset.tk);return}
