@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T11:35:20+00:00",
+ "actualizado": "2026-12-15T11:39:06+00:00",
  "fuentes": "Nasdaq (fechas, BPA y consenso, ingresos) y SEC EDGAR (comunicados)",
  "companias": [
   {
@@ -13,6 +13,40 @@
     "bpa_est": 11.16,
     "periodo": "Dec 2026"
    },
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-10-29",
+    "bpa": 7.48,
+    "bpa_est": 5.38,
+    "sorpresa_pct": 39.03,
+    "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000104/lly-20261029.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 7.48,
+     "bpa_est": 5.38,
+     "sorpresa_pct": 39.03
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 8.38,
+     "bpa_est": 6.01,
+     "sorpresa_pct": 39.43
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 8.55,
+     "bpa_est": 7.06,
+     "sorpresa_pct": 21.1
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 7.54,
+     "bpa_est": 6.99,
+     "sorpresa_pct": 7.87
+    }
+   ],
    "ingresos": [
     {
      "periodo": "12/31/2025",
@@ -44,6 +78,40 @@
     "bpa_est": 2.65,
     "periodo": "Dec 2026"
    },
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-10-13",
+    "bpa": 2.59,
+    "bpa_est": 2.53,
+    "sorpresa_pct": 2.37,
+    "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000189/jnj-20261013.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 2.59,
+     "bpa_est": 2.53,
+     "sorpresa_pct": 2.37
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 2.9,
+     "bpa_est": 2.84,
+     "sorpresa_pct": 2.11
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 2.7,
+     "bpa_est": 2.67,
+     "sorpresa_pct": 1.12
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 2.46,
+     "bpa_est": 2.43,
+     "sorpresa_pct": 1.23
+    }
+   ],
    "ingresos": [
     {
      "periodo": "12/28/2025",
@@ -75,6 +143,40 @@
     "bpa_est": 3.9,
     "periodo": "Dec 2026"
    },
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-10-30",
+    "bpa": 3.82,
+    "bpa_est": 3.74,
+    "sorpresa_pct": 2.14,
+    "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000033/abbv-20261030.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 3.82,
+     "bpa_est": 3.74,
+     "sorpresa_pct": 2.14
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 3.65,
+     "bpa_est": 3.64,
+     "sorpresa_pct": 0.27
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 2.65,
+     "bpa_est": 2.62,
+     "sorpresa_pct": 1.15
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 2.71,
+     "bpa_est": 2.66,
+     "sorpresa_pct": 1.88
+    }
+   ],
    "ingresos": [
     {
      "periodo": "12/31/2025",
@@ -100,10 +202,6 @@
    "nombre": "Roche",
    "grupo": "pharma",
    "logo": "roche",
-   "proximo": {
-    "texto": "Jan 26, 2027",
-    "estimada": true
-   },
    "moneda": "USD"
   },
   {
@@ -117,6 +215,40 @@
     "bpa_est": 1.78,
     "periodo": "Dec 2026"
    },
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-10-29",
+    "bpa": 2.49,
+    "bpa_est": 2.12,
+    "sorpresa_pct": 17.45,
+    "url": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_8k.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 2.49,
+     "bpa_est": 2.12,
+     "sorpresa_pct": 17.45
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": -0.13,
+     "bpa_est": -0.26,
+     "sorpresa_pct": 50.0
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": -1.28,
+     "bpa_est": -1.51,
+     "sorpresa_pct": 15.23
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 2.04,
+     "bpa_est": 2.03,
+     "sorpresa_pct": 0.49
+    }
+   ],
    "ingresos": [
     {
      "periodo": "12/31/2025",
@@ -142,6 +274,40 @@
    "nombre": "AstraZeneca",
    "grupo": "pharma",
    "logo": "astrazeneca",
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-10-30",
+    "bpa": 2.79,
+    "bpa_est": 2.6,
+    "sorpresa_pct": 7.31,
+    "url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426009359/a2828b.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 2.79,
+     "bpa_est": 2.6,
+     "sorpresa_pct": 7.31
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 2.63,
+     "bpa_est": 2.5,
+     "sorpresa_pct": 5.2
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 2.58,
+     "bpa_est": 2.57,
+     "sorpresa_pct": 0.39
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 1.06,
+     "bpa_est": 2.18,
+     "sorpresa_pct": -51.38
+    }
+   ],
    "moneda": "USD"
   },
   {
@@ -155,6 +321,40 @@
     "bpa_est": 2.26,
     "periodo": "Dec 2026"
    },
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-10-27",
+    "bpa": 2.46,
+    "bpa_est": 2.25,
+    "sorpresa_pct": 9.33,
+    "url": "https://www.sec.gov/Archives/edgar/data/1114448/000111444826000014/a261027-6k.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 2.46,
+     "bpa_est": 2.25,
+     "sorpresa_pct": 9.33
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 2.41,
+     "bpa_est": 2.2,
+     "sorpresa_pct": 9.55
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 1.99,
+     "bpa_est": 2.11,
+     "sorpresa_pct": -5.69
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 2.03,
+     "bpa_est": 1.99,
+     "sorpresa_pct": 2.01
+    }
+   ],
    "moneda": "USD"
   },
   {
@@ -168,6 +368,40 @@
     "bpa_est": 0.68,
     "periodo": "Dec 2026"
    },
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-11-04",
+    "bpa": 0.89,
+    "bpa_est": 0.81,
+    "sorpresa_pct": 9.88,
+    "url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007156/f6k_110526.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 0.89,
+     "bpa_est": 0.81,
+     "sorpresa_pct": 9.88
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 0.96,
+     "bpa_est": 0.82,
+     "sorpresa_pct": 17.07
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 1.04,
+     "bpa_est": 0.87,
+     "sorpresa_pct": 19.54
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 1.0,
+     "bpa_est": 0.9,
+     "sorpresa_pct": 11.11
+    }
+   ],
    "moneda": "USD"
   },
   {
@@ -181,6 +415,40 @@
     "bpa_est": 0.67,
     "periodo": "Dec 2026"
    },
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-11-03",
+    "bpa": 0.87,
+    "bpa_est": 0.72,
+    "sorpresa_pct": 20.83,
+    "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000125/pfe-20261103.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 0.87,
+     "bpa_est": 0.72,
+     "sorpresa_pct": 20.83
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 0.77,
+     "bpa_est": 0.68,
+     "sorpresa_pct": 13.24
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 0.75,
+     "bpa_est": 0.71,
+     "sorpresa_pct": 5.63
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 0.66,
+     "bpa_est": 0.57,
+     "sorpresa_pct": 15.79
+    }
+   ],
    "ingresos": [
     {
      "periodo": "12/31/2025",
@@ -212,6 +480,40 @@
     "bpa_est": 0.85,
     "periodo": "Dec 2026"
    },
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-10-30",
+    "bpa": 2.04,
+    "bpa_est": 1.63,
+    "sorpresa_pct": 25.15,
+    "url": "https://www.sec.gov/Archives/edgar/data/1121404/000112140426000009/a6kcoverpagepressreleaseq3.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 2.04,
+     "bpa_est": 1.63,
+     "sorpresa_pct": 25.15
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 1.21,
+     "bpa_est": 1.1,
+     "sorpresa_pct": 10.0
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 1.1,
+     "bpa_est": 1.06,
+     "sorpresa_pct": 3.77
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 0.89,
+     "bpa_est": 0.84,
+     "sorpresa_pct": 5.95
+    }
+   ],
    "moneda": "USD"
   },
   {
@@ -225,6 +527,40 @@
     "bpa_est": 5.5,
     "periodo": "Dec 2026"
    },
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-11-03",
+    "bpa": 6.45,
+    "bpa_est": 5.74,
+    "sorpresa_pct": 12.37,
+    "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20261103.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 6.45,
+     "bpa_est": 5.74,
+     "sorpresa_pct": 12.37
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 6.29,
+     "bpa_est": 5.6,
+     "sorpresa_pct": 12.32
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 5.15,
+     "bpa_est": 4.73,
+     "sorpresa_pct": 8.88
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 5.29,
+     "bpa_est": 4.76,
+     "sorpresa_pct": 11.13
+    }
+   ],
    "ingresos": [
     {
      "periodo": "12/31/2025",
@@ -250,6 +586,58 @@
    "nombre": "Gilead",
    "grupo": "biotech",
    "logo": "gilead",
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-10-29",
+    "bpa": 2.55,
+    "bpa_est": 2.17,
+    "sorpresa_pct": 17.51,
+    "url": "https://www.sec.gov/Archives/edgar/data/882095/000088209526000037/gild-20261029.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 2.55,
+     "bpa_est": 2.17,
+     "sorpresa_pct": 17.51
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": -6.75,
+     "bpa_est": -7.07,
+     "sorpresa_pct": 4.53
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 2.03,
+     "bpa_est": 1.89,
+     "sorpresa_pct": 7.41
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 1.86,
+     "bpa_est": 1.83,
+     "sorpresa_pct": 1.64
+    }
+   ],
+   "ingresos": [
+    {
+     "periodo": "12/31/2025",
+     "ingresos": 7925000000.0
+    },
+    {
+     "periodo": "3/31/2026",
+     "ingresos": 6960000000.0
+    },
+    {
+     "periodo": "6/30/2026",
+     "ingresos": 7803000000.0
+    },
+    {
+     "periodo": "9/30/2026",
+     "ingresos": 8300000000.0
+    }
+   ],
    "moneda": "USD"
   },
   {
@@ -257,6 +645,58 @@
    "nombre": "Vertex",
    "grupo": "biotech",
    "logo": "vertex",
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-11-02",
+    "bpa": 4.21,
+    "bpa_est": 4.36,
+    "sorpresa_pct": -3.44,
+    "url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/vrtx-20261102.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 4.21,
+     "bpa_est": 4.36,
+     "sorpresa_pct": -3.44
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 4.2,
+     "bpa_est": 4.15,
+     "sorpresa_pct": 1.2
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 3.95,
+     "bpa_est": 3.69,
+     "sorpresa_pct": 7.05
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 4.65,
+     "bpa_est": 4.4,
+     "sorpresa_pct": 5.68
+    }
+   ],
+   "ingresos": [
+    {
+     "periodo": "12/31/2025",
+     "ingresos": 3190000000.0
+    },
+    {
+     "periodo": "3/31/2026",
+     "ingresos": 2986900000.0
+    },
+    {
+     "periodo": "6/30/2026",
+     "ingresos": 3333900000.0
+    },
+    {
+     "periodo": "9/30/2026",
+     "ingresos": 3440800000.0
+    }
+   ],
    "moneda": "USD"
   },
   {
@@ -270,6 +710,40 @@
     "bpa_est": 22.67,
     "periodo": "Dec 2026"
    },
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-10-30",
+    "bpa": 18.43,
+    "bpa_est": 13.76,
+    "sorpresa_pct": 33.94,
+    "url": "https://www.sec.gov/Archives/edgar/data/872589/000087258926000032/regn-20261030.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 18.43,
+     "bpa_est": 13.76,
+     "sorpresa_pct": 33.94
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 12.53,
+     "bpa_est": 8.0,
+     "sorpresa_pct": 56.62
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 7.5,
+     "bpa_est": 6.28,
+     "sorpresa_pct": 19.43
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 9.3,
+     "bpa_est": 8.28,
+     "sorpresa_pct": 12.32
+    }
+   ],
    "ingresos": [
     {
      "periodo": "12/31/2025",
@@ -295,6 +769,40 @@
    "nombre": "argenx",
    "grupo": "biotech",
    "logo": "argenx",
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-10-22",
+    "bpa": 7.8,
+    "bpa_est": 7.44,
+    "sorpresa_pct": 4.84,
+    "url": "https://www.sec.gov/Archives/edgar/data/1697862/000169786226000034/a01coverpageforsecfilingq3.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 7.8,
+     "bpa_est": 7.44,
+     "sorpresa_pct": 4.84
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 7.32,
+     "bpa_est": 6.13,
+     "sorpresa_pct": 19.41
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 5.52,
+     "bpa_est": 5.16,
+     "sorpresa_pct": 6.98
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 8.02,
+     "bpa_est": 6.24,
+     "sorpresa_pct": 28.53
+    }
+   ],
    "moneda": "USD"
   },
   {
@@ -302,6 +810,58 @@
    "nombre": "Moderna",
    "grupo": "biotech",
    "logo": "moderna",
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-11-06",
+    "bpa": 0.38,
+    "bpa_est": -1.1,
+    "sorpresa_pct": 134.55,
+    "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/mrna-20261106.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 0.38,
+     "bpa_est": -1.1,
+     "sorpresa_pct": 134.55
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": -1.97,
+     "bpa_est": -1.97,
+     "sorpresa_pct": 0.0
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": -1.18,
+     "bpa_est": -3.02,
+     "sorpresa_pct": 60.93
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": -2.11,
+     "bpa_est": -2.6,
+     "sorpresa_pct": 18.85
+    }
+   ],
+   "ingresos": [
+    {
+     "periodo": "12/31/2025",
+     "ingresos": 678000000.0
+    },
+    {
+     "periodo": "3/31/2026",
+     "ingresos": 389000000.0
+    },
+    {
+     "periodo": "6/30/2026",
+     "ingresos": 145000000.0
+    },
+    {
+     "periodo": "9/30/2026",
+     "ingresos": 1313000000.0
+    }
+   ],
    "moneda": "USD"
   },
   {
@@ -309,6 +869,58 @@
    "nombre": "BeOne Medicines",
    "grupo": "biotech",
    "logo": "beone",
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-11-05",
+    "bpa": 3.64,
+    "bpa_est": 2.34,
+    "sorpresa_pct": 55.56,
+    "url": "https://www.sec.gov/Archives/edgar/data/1651308/000162828026070469/bgne-20261105.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 3.64,
+     "bpa_est": 2.34,
+     "sorpresa_pct": 55.56
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 2.05,
+     "bpa_est": 1.4,
+     "sorpresa_pct": 46.43
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 1.96,
+     "bpa_est": 0.73,
+     "sorpresa_pct": 168.49
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 0.58,
+     "bpa_est": 1.6,
+     "sorpresa_pct": -63.75
+    }
+   ],
+   "ingresos": [
+    {
+     "periodo": "12/31/2025",
+     "ingresos": 1498170000.0
+    },
+    {
+     "periodo": "3/31/2026",
+     "ingresos": 1513438000.0
+    },
+    {
+     "periodo": "6/30/2026",
+     "ingresos": 1705071000.0
+    },
+    {
+     "periodo": "9/30/2026",
+     "ingresos": 1889815000.0
+    }
+   ],
    "moneda": "USD"
   },
   {
@@ -316,6 +928,46 @@
    "nombre": "Genmab",
    "grupo": "biotech",
    "logo": "genmab",
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-11-05",
+    "bpa": 0.56,
+    "bpa_est": 0.36,
+    "sorpresa_pct": 55.56,
+    "url": "https://www.sec.gov/Archives/edgar/data/1434265/000143426526000146/gmab_202601105x6k.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 0.56,
+     "bpa_est": 0.36,
+     "sorpresa_pct": 55.56
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 0.54,
+     "bpa_est": 0.37,
+     "sorpresa_pct": 45.95
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 0.15,
+     "bpa_est": 0.15,
+     "sorpresa_pct": 0.0
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 0.05,
+     "bpa_est": 0.46,
+     "sorpresa_pct": -89.13
+    }
+   ],
+   "ingresos": [
+    {
+     "periodo": "3/31/2019",
+     "ingresos": 88892000.0
+    }
+   ],
    "moneda": "USD"
   },
   {
@@ -323,6 +975,58 @@
    "nombre": "Alnylam",
    "grupo": "biotech",
    "logo": "alnylam",
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-10-29",
+    "bpa": 15.72,
+    "bpa_est": 1.46,
+    "sorpresa_pct": 976.71,
+    "url": "https://www.sec.gov/Archives/edgar/data/1178670/000117867026000074/alny-20261029.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": 15.72,
+     "bpa_est": 1.46,
+     "sorpresa_pct": 976.71
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 1.21,
+     "bpa_est": 1.44,
+     "sorpresa_pct": -15.97
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 1.51,
+     "bpa_est": 0.91,
+     "sorpresa_pct": 65.93
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 0.82,
+     "bpa_est": 0.75,
+     "sorpresa_pct": 9.33
+    }
+   ],
+   "ingresos": [
+    {
+     "periodo": "12/31/2025",
+     "ingresos": 1097033000.0
+    },
+    {
+     "periodo": "3/31/2026",
+     "ingresos": 1167175000.0
+    },
+    {
+     "periodo": "6/30/2026",
+     "ingresos": 1290948000.0
+    },
+    {
+     "periodo": "9/30/2026",
+     "ingresos": 1458086000.0
+    }
+   ],
    "moneda": "USD"
   },
   {
@@ -330,6 +1034,58 @@
    "nombre": "Incyte",
    "grupo": "biotech",
    "logo": "incyte",
+   "ultimo": {
+    "periodo": "Sep 2026",
+    "fecha": "2026-10-29",
+    "bpa": -3.79,
+    "bpa_est": -4.27,
+    "sorpresa_pct": 11.24,
+    "url": "https://www.sec.gov/Archives/edgar/data/879169/000087916926000063/incy-20261029.htm"
+   },
+   "historico": [
+    {
+     "periodo": "Sep 2026",
+     "bpa": -3.79,
+     "bpa_est": -4.27,
+     "sorpresa_pct": 11.24
+    },
+    {
+     "periodo": "Jun 2026",
+     "bpa": 2.8,
+     "bpa_est": 1.76,
+     "sorpresa_pct": 59.09
+    },
+    {
+     "periodo": "Mar 2026",
+     "bpa": 1.55,
+     "bpa_est": 1.14,
+     "sorpresa_pct": 35.96
+    },
+    {
+     "periodo": "Dec 2025",
+     "bpa": 1.56,
+     "bpa_est": 1.64,
+     "sorpresa_pct": -4.88
+    }
+   ],
+   "ingresos": [
+    {
+     "periodo": "12/31/2025",
+     "ingresos": 1506835000.0
+    },
+    {
+     "periodo": "3/31/2026",
+     "ingresos": 1272676000.0
+    },
+    {
+     "periodo": "6/30/2026",
+     "ingresos": 1674039000.0
+    },
+    {
+     "periodo": "9/30/2026",
+     "ingresos": 1557204000.0
+    }
+   ],
    "moneda": "USD"
   }
  ]
