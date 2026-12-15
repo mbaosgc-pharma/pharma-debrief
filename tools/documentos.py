@@ -34,7 +34,8 @@ def get(url, binary=False, tries=3, timeout=40):
     err = None
     for i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=timeout) as r:
+            u = urllib.parse.quote(url, safe=":/?&=%#,+;@")
+            with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=timeout) as r:
                 b = r.read()
                 return b if binary else b.decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
@@ -204,13 +205,13 @@ def pubs(active):
     if len(a) < 5:
         return None
     c = cache["pub"].get(a)
-    if c and c.get("t", "") >= (datetime.date.today() - datetime.timedelta(days=30)).isoformat():
+    if c and c.get("v") == 2 and c.get("t", "") >= (datetime.date.today() - datetime.timedelta(days=30)).isoformat():
         return c
     if left() < 600:
         return c
-    c = {"t": datetime.date.today().isoformat(), "items": []}
+    c = {"t": datetime.date.today().isoformat(), "v": 2, "items": []}
     try:
-        term = f'("{a}"[Title/Abstract]) AND (Randomized Controlled Trial[pt] OR Clinical Trial, Phase III[pt]) AND ({" OR ".join(JOURNALS)})'
+        term = f'("{a}"[Title]) AND (Randomized Controlled Trial[pt] OR Clinical Trial, Phase III[pt]) AND ({" OR ".join(JOURNALS)})'
         ids = json.loads(get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?" + urllib.parse.urlencode({"db": "pubmed", "term": term, "retmax": 8, "sort": "pub_date", "retmode": "json"})))["esearchresult"]["idlist"]
         time.sleep(0.35)
         if ids:
