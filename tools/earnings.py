@@ -91,65 +91,91 @@ def sec_release(sym, fecha):
         return None
 
 
-cr = crumb()
-print("crumb:", bool(cr))
-out = {"actualizado": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "fuentes": "Yahoo Finance, Nasdaq y SEC EDGAR", "companias": []}
+NQ = {"ROP": "RHHBY"}
+
+
+def nq(path):
+    return json.loads(get("https://api.nasdaq.com/api/" + path, extra={"Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"}))
+
+
+def money(v):
+    try:
+        v = str(v).replace("$", "").replace(",", "").strip()
+        neg = v.startswith("(")
+        v = float(v.strip("()")) * 1000  # Nasdaq da miles
+        return -v if neg else v
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def num(v):
+    try:
+        return float(str(v).replace(",", ""))
+    except Exception:  # noqa: BLE001
+        return None
+
+
+def mdy(t):
+    try:
+        return datetime.datetime.strptime(t.strip(), "%m/%d/%Y").date().isoformat()
+    except Exception:  # noqa: BLE001
+        try:
+            return datetime.datetime.strptime(t.strip(), "%b %d, %Y").date().isoformat()
+        except Exception:  # noqa: BLE001
+            return None
+
+
+out = {"actualizado": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"), "fuentes": "Nasdaq (fechas, BPA y consenso, ingresos) y SEC EDGAR (comunicados)", "companias": []}
 prev = {}
 pf = root / "data" / "resultados.json"
 if pf.exists():
     prev = {c["ticker"]: c for c in json.loads(pf.read_text(encoding="utf-8")).get("companias", [])}
 for grupo in ("pharma", "biotech"):
     for c in wl[grupo]:
-        sym = c.get("yahoo") or c["ticker"]
+        sym = NQ.get(c["ticker"], c["ticker"])
         row = {"ticker": c["ticker"], "nombre": c["nombre"], "grupo": grupo, "logo": c.get("logo", "")}
-        y = yahoo(sym, cr)
-        if y:
-            ea = y.get("earnings") or {}
-            q = ((ea.get("earningsChart") or {}).get("quarterly") or [])
-            fin = ((ea.get("financialsChart") or {}).get("quarterly") or [])
-            hist = ((y.get("earningsHistory") or {}).get("history") or [])
-            if q:
-                last = q[-1]
-                row["ultimo"] = {"periodo": last.get("date"), "bpa": raw(last.get("actual")), "bpa_est": raw(last.get("estimate"))}
-                if hist:
-                    h = hist[-1]
-                    row["ultimo"]["sorpresa_pct"] = round(raw(h.get("surprisePercent")) * 100, 1) if raw(h.get("surprisePercent")) is not None else None
-                    q_date = raw(h.get("quarter"))
-                    if q_date:
-                        row["ultimo"]["cierre_trimestre"] = datetime.datetime.utcfromtimestamp(q_date).date().isoformat()
-            if fin:
-                row["ingresos"] = [{"periodo": f.get("date"), "ingresos": raw(f.get("revenue")), "beneficio": raw(f.get("earnings"))} for f in fin[-5:]]
-            ce = ((y.get("calendarEvents") or {}).get("earnings") or {})
-            ed = [raw(x) for x in (ce.get("earningsDate") or []) if raw(x)]
-            if ed:
-                row["proximo"] = {"fecha": datetime.datetime.utcfromtimestamp(ed[0]).date().isoformat(), "estimada": bool(ce.get("isEarningsDateEstimate"))}
-                est = raw(ce.get("earningsAverage"))
-                if est is not None:
-                    row["proximo"]["bpa_est"] = est
-                rv = raw(ce.get("revenueAverage"))
-                if rv is not None:
-                    row["proximo"]["ingresos_est"] = rv
-            row["moneda"] = ((y.get("price") or {}).get("financialCurrency")) or ((y.get("price") or {}).get("currency"))
-        if "proximo" not in row:
-            nd = nasdaq_date(c["ticker"])
-            if nd:
-                row["proximo"] = {"texto": nd, "estimada": True}
-        # fecha de la última presentación: la del cierre del trimestre + publicación (Yahoo no la da: se busca el comunicado en EDGAR)
         old = prev.get(c["ticker"], {})
-        if row.get("ultimo") and old.get("ultimo", {}).get("periodo") == row["ultimo"]["periodo"] and old.get("ultimo", {}).get("url"):
-            row["ultimo"]["url"], row["ultimo"]["fecha"] = old["ultimo"]["url"], old["ultimo"].get("fecha")
-        elif row.get("ultimo") and row["ultimo"].get("cierre_trimestre"):
-            ct = datetime.date.fromisoformat(row["ultimo"]["cierre_trimestre"])
-            for k in range(14, 75):
-                d = (ct + datetime.timedelta(days=k)).isoformat()
-                u = sec_release(c["ticker"], d) if k in (21, 28, 35, 42, 49, 56, 63, 70) else None
-                if u:
-                    row["ultimo"]["url"] = u
-                    break
-            time.sleep(0.3)
-        if not y and old:
+        try:
+            d = nq(f"analyst/{sym}/earnings-date")["data"] or {}
+            txt = (d.get("announcement") or "").split(":", 1)[-1].strip()
+            f = mdy(txt)
+            if f:
+                row["proximo"] = {"fecha": f, "estimada": "*" in (d.get("announcement") or "") or "estimat" in json.dumps(d).lower()}
+        except Exception as e:  # noqa: BLE001
+            print(sym, "fecha:", e)
+        try:
+            rows = ((nq(f"analyst/{sym}/earnings-surprise")["data"] or {}).get("earningsSurpriseTable") or {}).get("rows") or []
+            if rows:
+                r = rows[0]
+                row["ultimo"] = {"periodo": r.get("fiscalQtrEnd"), "fecha": mdy(r.get("dateReported") or ""), "bpa": num(r.get("eps")), "bpa_est": num(r.get("consensusForecast")), "sorpresa_pct": num(r.get("percentageSurprise"))}
+                row["historico"] = [{"periodo": x.get("fiscalQtrEnd"), "bpa": num(x.get("eps")), "bpa_est": num(x.get("consensusForecast")), "sorpresa_pct": num(x.get("percentageSurprise"))} for x in rows[:4]]
+        except Exception as e:  # noqa: BLE001
+            print(sym, "sorpresa:", e)
+        try:
+            fc = ((nq(f"analyst/{sym}/earnings-forecast")["data"] or {}).get("quarterlyForecast") or {}).get("rows") or []
+            if fc and row.get("proximo"):
+                row["proximo"]["bpa_est"] = num(fc[0].get("consensusEPSForecast"))
+                row["proximo"]["periodo"] = fc[0].get("fiscalEnd")
+        except Exception as e:  # noqa: BLE001
+            print(sym, "previsión:", e)
+        try:
+            t = ((nq(f"company/{sym}/financials?frequency=2")["data"] or {}).get("incomeStatementTable") or {})
+            hd, rr = t.get("headers") or {}, t.get("rows") or []
+            rev = next((x for x in rr if (x.get("value1") or "").lower().startswith("total revenue")), None)
+            if rev:
+                cols = [k for k in ("value2", "value3", "value4", "value5") if hd.get(k)]
+                row["ingresos"] = [{"periodo": hd[k], "ingresos": money(rev.get(k))} for k in reversed(cols)]
+        except Exception as e:  # noqa: BLE001
+            print(sym, "ingresos:", e)
+        u = row.get("ultimo") or {}
+        if u.get("periodo") and old.get("ultimo", {}).get("periodo") == u["periodo"] and old["ultimo"].get("url"):
+            u["url"] = old["ultimo"]["url"]
+        elif u.get("fecha"):
+            u["url"] = sec_release(c["ticker"], u["fecha"])
+        if not row.get("ultimo") and not row.get("proximo") and old:
             row = old
+        row["moneda"] = "USD"
         out["companias"].append(row)
-        print(c["ticker"], "ok" if y else "sin Yahoo", row.get("proximo"), (row.get("ultimo") or {}).get("periodo"))
-        time.sleep(0.6)
+        print(c["ticker"], row.get("proximo"), json.dumps(row.get("ultimo"))[:150], len(row.get("ingresos") or []))
+        time.sleep(0.8)
 pf.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
