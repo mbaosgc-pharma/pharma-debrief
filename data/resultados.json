@@ -1,0 +1,170 @@
+{
+ "actualizado": "2026-12-15T11:31:48+00:00",
+ "fuentes": "Yahoo Finance, Nasdaq y SEC EDGAR",
+ "companias": [
+  {
+   "ticker": "LLY",
+   "nombre": "Eli Lilly",
+   "grupo": "pharma",
+   "logo": "lilly",
+   "proximo": {
+    "texto": "Feb 3, 2027",
+    "estimada": true
+   }
+  },
+  {
+   "ticker": "JNJ",
+   "nombre": "Johnson & Johnson",
+   "grupo": "pharma",
+   "logo": "jnj",
+   "proximo": {
+    "texto": "Jan 20, 2027",
+    "estimada": true
+   }
+  },
+  {
+   "ticker": "ABBV",
+   "nombre": "AbbVie",
+   "grupo": "pharma",
+   "logo": "abbvie",
+   "proximo": {
+    "texto": "Feb 3, 2027",
+    "estimada": true
+   }
+  },
+  {
+   "ticker": "ROP",
+   "nombre": "Roche",
+   "grupo": "pharma",
+   "logo": "roche",
+   "proximo": {
+    "texto": "Jan 26, 2027",
+    "estimada": true
+   }
+  },
+  {
+   "ticker": "MRK",
+   "nombre": "Merck & Co.",
+   "grupo": "pharma",
+   "logo": "merck",
+   "proximo": {
+    "texto": "Feb 2, 2027",
+    "estimada": true
+   }
+  },
+  {
+   "ticker": "AZN",
+   "nombre": "AstraZeneca",
+   "grupo": "pharma",
+   "logo": "astrazeneca"
+  },
+  {
+   "ticker": "NVS",
+   "nombre": "Novartis",
+   "grupo": "pharma",
+   "logo": "novartis",
+   "proximo": {
+    "texto": "Feb 3, 2027",
+    "estimada": true
+   }
+  },
+  {
+   "ticker": "NVO",
+   "nombre": "Novo Nordisk",
+   "grupo": "pharma",
+   "logo": "novo",
+   "proximo": {
+    "texto": "Feb 3, 2027",
+    "estimada": true
+   }
+  },
+  {
+   "ticker": "PFE",
+   "nombre": "Pfizer",
+   "grupo": "pharma",
+   "logo": "pfizer",
+   "proximo": {
+    "texto": "Feb 2, 2027",
+    "estimada": true
+   }
+  },
+  {
+   "ticker": "SNY",
+   "nombre": "Sanofi",
+   "grupo": "pharma",
+   "logo": "sanofi",
+   "proximo": {
+    "texto": "Feb 4, 2027",
+    "estimada": true
+   }
+  },
+  {
+   "ticker": "AMGN",
+   "nombre": "Amgen",
+   "grupo": "biotech",
+   "logo": "amgen",
+   "proximo": {
+    "texto": "Feb 2, 2027",
+    "estimada": true
+   }
+  },
+  {
+   "ticker": "GILD",
+   "nombre": "Gilead",
+   "grupo": "biotech",
+   "logo": "gilead"
+  },
+  {
+   "ticker": "VRTX",
+   "nombre": "Vertex",
+   "grupo": "biotech",
+   "logo": "vertex"
+  },
+  {
+   "ticker": "REGN",
+   "nombre": "Regeneron",
+   "grupo": "biotech",
+   "logo": "regeneron",
+   "proximo": {
+    "texto": "Jan 29, 2027",
+    "estimada": true
+   }
+  },
+  {
+   "ticker": "ARGX",
+   "nombre": "argenx",
+   "grupo": "biotech",
+   "logo": "argenx"
+  },
+  {
+   "ticker": "MRNA",
+   "nombre": "Moderna",
+   "grupo": "biotech",
+   "logo": "moderna"
+  },
+  {
+   "ticker": "ONC",
+   "nombre": "BeOne Medicines",
+   "grupo": "biotech",
+   "logo": "beone"
+  },
+  {
+   "ticker": "GMAB",
+   "nombre": "Genmab",
+   "grupo": "biotech",
+   "logo": "genmab"
+  },
+  {
+   "ticker": "ALNY",
+   "nombre": "Alnylam",
+   "grupo": "biotech",
+   "logo": "alnylam"
+  },
+  {
+   "ticker": "INCY",
+   "nombre": "Incyte",
+   "grupo": "biotech",
+   "logo": "incyte"
+  }
+ ]
+}
