@@ -23,7 +23,7 @@ jobs:
       - name: Documentos
         env:
           MINUTOS: ${{ github.event.inputs.minutos || '300' }}
-        run: python3 tools/documentos.py
+        run: python3 -u tools/documentos.py
       - name: Guardar
         if: always()
         run: |

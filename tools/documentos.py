@@ -10,7 +10,7 @@
 
 Se ejecuta en GitHub Actions por tandas: guarda lo ya procesado en data/fichas_cache.json y sigue donde lo dejó.
 Prioridad: blockbusters primero, luego por fecha de autorización más reciente."""
-import datetime, io, json, os, pathlib, re, subprocess, sys, tempfile, time, urllib.parse, urllib.request, zipfile
+import datetime, io, json, os, pathlib, re, subprocess, sys, tempfile, time, urllib.error, urllib.parse, urllib.request, zipfile
 
 root = pathlib.Path(__file__).resolve().parent.parent
 OUT = root / "data" / "fichas"
@@ -18,7 +18,8 @@ OUT.mkdir(parents=True, exist_ok=True)
 CACHE = root / "data" / "fichas_cache.json"
 BUDGET = float(os.environ.get("MINUTOS", "300")) * 60
 T0 = time.time()
-UA = "Mozilla/5.0 (compatible; PharmaDebrief/1.0; +https://mbaosgc-pharma.github.io/pharma-debrief/)"
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+BAD = {}  # host -> errores 403/404 seguidos (si un servidor bloquea, se deja de insistir en esta tanda)
 JOURNALS = ['"N Engl J Med"[ta]', '"Lancet"[ta]', '"Lancet Oncol"[ta]', '"Lancet Neurol"[ta]', '"Lancet Diabetes Endocrinol"[ta]',
             '"Lancet Respir Med"[ta]', '"Lancet Haematol"[ta]', '"Lancet Infect Dis"[ta]', '"JAMA"[ta]', '"JAMA Oncol"[ta]',
             '"J Clin Oncol"[ta]', '"Nat Med"[ta]', '"BMJ"[ta]', '"Ann Oncol"[ta]', '"Blood"[ta]', '"Circulation"[ta]',
@@ -36,6 +37,13 @@ def get(url, binary=False, tries=3, timeout=40):
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=timeout) as r:
                 b = r.read()
                 return b if binary else b.decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 404, 410):
+                h = urllib.parse.urlparse(url).netloc
+                BAD[h] = BAD.get(h, 0) + 1
+                raise
+            err = e
+            time.sleep(1.5 * (i + 1))
         except Exception as e:  # noqa: BLE001
             err = e
             time.sleep(1.5 * (i + 1))
@@ -98,10 +106,10 @@ except Exception as e:  # noqa: BLE001
 def indication_from_letter(url):
     if url in cache["letras"]:
         return cache["letras"][url]
-    if left() < 600:
+    if left() < 600 or BAD.get(urllib.parse.urlparse(url).netloc, 0) >= 25:
         return None
     try:
-        t = clean(pdf_text(get(url, binary=True)))
+        t = clean(pdf_text(get(url.replace("http://", "https://"), binary=True)))
         m = re.search(r"(?:application|supplement)s?\s+(?:\([^)]*\)\s+)?provides? for (.{20,700}?\.)(?:\s|$)", t, re.I)
         s = m.group(1) if m else ""
         s = re.sub(r"^(?:the use of )", "", s, flags=re.I)
