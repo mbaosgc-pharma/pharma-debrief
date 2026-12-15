@@ -1,8 +1,45 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "desde": "2026-01-01",
  "criterio": "Compras de al menos 500 M$ y licencias de al menos 1.000 M$ (pago inicial más hitos), más compras sin importe revelado de grandes farmacéuticas. Biofarmacia: sin tecnología médica, diagnóstico ni CDMO.",
  "acuerdos": [
+  {
+   "fecha": "2026-12-15",
+   "tipo": "Adquisición",
+   "comprador": "AstraZeneca",
+   "objetivo": "Rhythm Pharmaceuticals",
+   "titulo": "AstraZeneca compra Rhythm Pharmaceuticals por 128 $ por acción más un CVR de hasta 14 $",
+   "importe": "10.100 M$ + CVR de hasta 1.100 M$",
+   "valor_musd": 11200,
+   "area": "Obesidad (enfermedades raras)",
+   "areas": [
+    "obesidad"
+   ],
+   "puntos": [
+    "128 $ por acción en efectivo, prima del 48 %; CVR de hasta 14 $ por hitos regulatorios",
+    "Imcivree aprobado en EE. UU., la UE y Japón; agonistas MC4R bivamelagon y RM-718 en desarrollo",
+    "Cierre previsto en el primer semestre de 2027, financiado con deuda"
+   ],
+   "url": "https://www.stocktitan.net/news/RYTM/astra-zeneca-to-acquire-rhythm-pharmaceuticals-expanding-its-rare-erdrh9bxvwwe.html",
+   "alerta": false,
+   "estado": "Pendiente",
+   "confirmacion": "confirmado",
+   "activos": [
+    {
+     "nombre": "Imcivree (setmelanotida)",
+     "area": "Obesidad genética e hipotalámica adquirida",
+     "fase": "Comercializado"
+    }
+   ],
+   "keywords": [
+    "AstraZeneca",
+    "Rhythm Pharmaceuticals",
+    "Imcivree",
+    "Setmelanotida",
+    "Fusiones y adquisiciones",
+    "Obesidad"
+   ]
+  },
   {
    "fecha": "2026-12-11",
    "tipo": "Licencia",
