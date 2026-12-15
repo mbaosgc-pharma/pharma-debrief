@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T08:03+00:00",
+ "actualizado": "2026-12-15T12:54+00:00",
  "fuente": "ClinicalTrials.gov",
  "enfermedades": [
   {
@@ -22,6 +22,23 @@
      "condiciones": [
       "HER2 Positive Breast Cancer",
       "Cardiovascular Abnormalities"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2015-04",
+     "act": "2026-12-14",
+     "interv": [
+      {
+       "n": "Carvedilol",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -42,6 +59,39 @@
       "Breast Cancer Stage I",
       "Breast Cancer Stage II",
       "Breast Cancer Stage III"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2019-07-29",
+     "act": "2026-11-24",
+     "interv": [
+      {
+       "n": "Isosulfan Blue",
+       "t": "DRUG"
+      },
+      {
+       "n": "Axillary Lymph Node Dissection",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Mapping",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Quality-of-Life Assessment",
+       "t": "OTHER"
+      },
+      {
+       "n": "Questionnaire Administration",
+       "t": "OTHER"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -60,6 +110,39 @@
      ],
      "condiciones": [
       "Breast Carcinoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2015-04",
+     "act": "2026-11-12",
+     "interv": [
+      {
+       "n": "Carboplatin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Paclitaxel",
+       "t": "DRUG"
+      },
+      {
+       "n": "Bevacizumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Trastuzumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Pertuzumab",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -76,6 +159,23 @@
      ],
      "condiciones": [
       "Triple Negative Breast Cancer"
+     ],
+     "acr": "EITHICS",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-06-11",
+     "act": "2026-11-10",
+     "interv": [
+      {
+       "n": "[18F]-DPA-714",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "France"
      ]
     },
     {
@@ -92,6 +192,24 @@
      ],
      "condiciones": [
       "Febrile Neutropenia"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2017-10-30",
+     "act": "2026-11-04",
+     "interv": [
+      {
+       "n": "EC-18",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "South Korea"
      ]
     },
     {
@@ -111,6 +229,27 @@
       "Anatomic Stage I Breast Cancer AJCC v8",
       "Anatomic Stage II Breast Cancer AJCC v8",
       "Anatomic Stage III Breast Cancer AJCC v8"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2020-01-10",
+     "act": "2026-11-02",
+     "interv": [
+      {
+       "n": "Abemaciclib",
+       "t": "DRUG"
+      },
+      {
+       "n": "Therapeutic Conventional Surgery",
+       "t": "PROCEDURE"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -129,6 +268,25 @@
       "Endometrial Cancer",
       "Ovarian Cancer",
       "Triple Negative Breast Cancer"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2024-01-03",
+     "act": "2026-10-29",
+     "interv": [
+      {
+       "n": "GEN1107",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "China",
+      "United States"
      ]
     },
     {
@@ -147,6 +305,63 @@
      ],
      "condiciones": [
       "Triple Negative Breast Neoplasms"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2017-03-07",
+     "act": "2026-10-22",
+     "interv": [
+      {
+       "n": "Pembrolizumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Carboplatin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Paclitaxel",
+       "t": "DRUG"
+      },
+      {
+       "n": "Doxorubicin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Epirubicin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Cyclophosphamide",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Brazil",
+      "Canada",
+      "Colombia",
+      "France",
+      "Germany",
+      "Ireland",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Poland",
+      "Portugal",
+      "Russia",
+      "Singapore",
+      "South Korea",
+      "Spain",
+      "Sweden",
+      "Taiwan",
+      "Turkey (Türkiye)",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -165,6 +380,23 @@
       "Brain Metastases",
       "Breast Cancer",
       "Lung Cancer"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2022-08-16",
+     "act": "2026-10-20",
+     "interv": [
+      {
+       "n": "QBS72S",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -184,6 +416,27 @@
       "Ductal Carcinoma In Situ",
       "Atypical Lobular Hyperplasia",
       "Atypical Ductal Hyperplasia"
+     ],
+     "acr": "TBCRC042",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2018-05-13",
+     "act": "2026-10-16",
+     "interv": [
+      {
+       "n": "Ruxolitinib",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo (for Ruxolitinib)",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -202,6 +455,43 @@
      ],
      "condiciones": [
       "Dense Breasts"
+     ],
+     "acr": "TRIDENT",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2019-08-27",
+     "act": "2026-10-09",
+     "interv": [
+      {
+       "n": "Denosumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "Calcium",
+       "t": "DRUG"
+      },
+      {
+       "n": "Vitamin D3",
+       "t": "DRUG"
+      },
+      {
+       "n": "Core needle biopsy",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Blood draw",
+       "t": "PROCEDURE"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -219,6 +509,35 @@
      ],
      "condiciones": [
       "Breast Cancer"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2024-02-19",
+     "act": "2026-09-30",
+     "interv": [
+      {
+       "n": "vepdegestrant",
+       "t": "DRUG"
+      },
+      {
+       "n": "PF-07220060",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "Canada",
+      "China",
+      "France",
+      "Japan",
+      "Puerto Rico",
+      "Spain",
+      "United States"
      ]
     }
    ]
@@ -244,6 +563,53 @@
      ],
      "condiciones": [
       "Advanced or Metastatic Non-Small Cell Lung Cancer"
+     ],
+     "acr": "LATIFY",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2022-09-15",
+     "act": "2026-12-11",
+     "interv": [
+      {
+       "n": "Ceralasertib",
+       "t": "DRUG"
+      },
+      {
+       "n": "Durvalumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Docetaxel",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Belgium",
+      "Brazil",
+      "Canada",
+      "China",
+      "France",
+      "Germany",
+      "Hong Kong",
+      "Hungary",
+      "India",
+      "Ireland",
+      "Italy",
+      "Japan",
+      "Netherlands",
+      "Poland",
+      "Romania",
+      "Serbia",
+      "South Korea",
+      "Spain",
+      "Taiwan",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -264,6 +630,40 @@
       "Renal Cell Carcinoma",
       "Melanoma",
       "Solid Tumor"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-06-11",
+     "act": "2026-12-07",
+     "interv": [
+      {
+       "n": "Phase Ib ARRY-614 + nivolumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Phase Ib ARRY-614 + nivolumab+ipilimumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Phase II ARRY-614 + nivolumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Phase II ARRY-614 + nivolumab+ipilimumab (melanoma)",
+       "t": "DRUG"
+      },
+      {
+       "n": "Phase II ARRY-614 + nivolumab+ipilimumab (RCC)",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -281,6 +681,27 @@
      ],
      "condiciones": [
       "Lung Cancer"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-11-21",
+     "act": "2026-12-02",
+     "interv": [
+      {
+       "n": "Abemaciclib",
+       "t": "DRUG"
+      },
+      {
+       "n": "Osimertinib",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -299,6 +720,39 @@
      ],
      "condiciones": [
       "Mesothelioma, Malignant"
+     ],
+     "acr": "CheckMate 6DW",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-01-25",
+     "act": "2026-11-27",
+     "interv": [
+      {
+       "n": "Nivolumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Ipilimumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Pemetrexed",
+       "t": "DRUG"
+      },
+      {
+       "n": "Cisplatin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Carboplatin",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "China"
      ]
     },
     {
@@ -319,6 +773,43 @@
       "Limited Stage Lung Small Cell Carcinoma",
       "Stage I Lung Cancer",
       "Stage II Lung Cancer"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2024-02-14",
+     "act": "2026-11-20",
+     "interv": [
+      {
+       "n": "Cisplatin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Carboplatin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Etoposide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Pembrolizumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Computed Tomography",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Positron Emission Tomography",
+       "t": "PROCEDURE"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -337,6 +828,53 @@
      ],
      "condiciones": [
       "Non-Small Cell Lung Cancer"
+     ],
+     "acr": "SKYSCRAPER-01",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-03-04",
+     "act": "2026-11-09",
+     "interv": [
+      {
+       "n": "Atezolizumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Tiragolumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Matching Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Austria",
+      "Brazil",
+      "China",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Italy",
+      "Japan",
+      "Mexico",
+      "Netherlands",
+      "Peru",
+      "Poland",
+      "Russia",
+      "Serbia",
+      "South Korea",
+      "Spain",
+      "Switzerland",
+      "Taiwan",
+      "Thailand",
+      "Turkey (Türkiye)",
+      "Ukraine",
+      "United States"
      ]
     },
     {
@@ -356,6 +894,27 @@
       "Tobacco Use",
       "Tobacco Smoking",
       "Tobacco Use Cessation"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-05-31",
+     "act": "2026-11-05",
+     "interv": [
+      {
+       "n": "opt out enrollment, tailored counseling, varenicline started prior to target quit date",
+       "t": "OTHER"
+      },
+      {
+       "n": "opt in enrollment, non-tailored counseling, varenicline started prior to target quit date",
+       "t": "OTHER"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -372,6 +931,23 @@
      ],
      "condiciones": [
       "Non-small Cell Lung Cancer (NSCLC)"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2023-05-16",
+     "act": "2026-12-11",
+     "interv": [
+      {
+       "n": "Alirocumab and Cemiplimab",
+       "t": "COMBINATION_PRODUCT"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -389,6 +965,27 @@
      ],
      "condiciones": [
       "Metastatic Colorectal Cancer"
+     ],
+     "acr": "RSCAMPTO",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2007-10-19",
+     "act": "2026-10-30",
+     "interv": [
+      {
+       "n": "Radiation",
+       "t": "RADIATION"
+      },
+      {
+       "n": "Irinotecan",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "France"
      ]
     },
     {
@@ -407,6 +1004,25 @@
       "Endometrial Cancer",
       "Ovarian Cancer",
       "Triple Negative Breast Cancer"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2024-01-03",
+     "act": "2026-10-29",
+     "interv": [
+      {
+       "n": "GEN1107",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "China",
+      "United States"
      ]
     },
     {
@@ -425,6 +1041,37 @@
      ],
      "condiciones": [
       "Carcinoma, Non-Small-Cell Lung"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-01-07",
+     "act": "2026-10-29",
+     "interv": [
+      {
+       "n": "Pembrolizumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "MK-4830",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "MK-0482",
+       "t": "BIOLOGICAL"
+      }
+     ],
+     "paises": [
+      "Hungary",
+      "Israel",
+      "Italy",
+      "Poland",
+      "South Korea",
+      "Spain",
+      "United States"
      ]
     },
     {
@@ -442,6 +1089,29 @@
      ],
      "condiciones": [
       "Small-cell Lung Cancer"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2017-12-21",
+     "act": "2026-10-28",
+     "interv": [
+      {
+       "n": "Pegzilarginase",
+       "t": "DRUG"
+      },
+      {
+       "n": "Pembrolizumab",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Puerto Rico",
+      "United States"
      ]
     }
    ]
@@ -465,6 +1135,24 @@
      ],
      "condiciones": [
       "Prostate Cancer"
+     ],
+     "acr": "FORT",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2022-02-11",
+     "act": "2026-12-11",
+     "interv": [
+      {
+       "n": "Radiation Therapy",
+       "t": "RADIATION"
+      }
+     ],
+     "paises": [
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -483,6 +1171,39 @@
      ],
      "condiciones": [
       "Metastatic Castration-Resistant Prostate Cancer"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-10-22",
+     "act": "2026-12-07",
+     "interv": [
+      {
+       "n": "Vudalimab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Olaparib",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Carboplatin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Cabazitaxel",
+       "t": "DRUG"
+      },
+      {
+       "n": "Docetaxel",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -501,6 +1222,35 @@
      ],
      "condiciones": [
       "Prostate Cancer"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2018-06-21",
+     "act": "2026-11-20",
+     "interv": [
+      {
+       "n": "Apalutamide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Abiraterone Acetate",
+       "t": "DRUG"
+      },
+      {
+       "n": "Prednisone",
+       "t": "DRUG"
+      },
+      {
+       "n": "GnRH agonist/antagonist",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -521,6 +1271,46 @@
       "Stage I Prostate Adenocarcinoma AJCC v7",
       "Stage II Prostate Adenocarcinoma AJCC v7",
       "Stage III Prostate Adenocarcinoma AJCC v7"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2",
+      "PHASE3"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2017-04-05",
+     "act": "2026-11-16",
+     "interv": [
+      {
+       "n": "Bicalutamide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Degarelix",
+       "t": "DRUG"
+      },
+      {
+       "n": "Docetaxel",
+       "t": "DRUG"
+      },
+      {
+       "n": "External Beam Radiation Therapy",
+       "t": "RADIATION"
+      },
+      {
+       "n": "Flutamide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Goserelin",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "Puerto Rico",
+      "United States"
      ]
     },
     {
@@ -540,6 +1330,29 @@
       "Prostate Cancer",
       "Neuroendocrine Tumors",
       "Small Cell Carcinoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2019-06-10",
+     "act": "2026-11-10",
+     "interv": [
+      {
+       "n": "Talabostat",
+       "t": "DRUG"
+      },
+      {
+       "n": "Pembrolizumab",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -558,6 +1371,35 @@
      ],
      "condiciones": [
       "Prostate Cancer"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2017-03-06",
+     "act": "2026-11-09",
+     "interv": [
+      {
+       "n": "Apalutamide",
+       "t": "DRUG"
+      },
+      {
+       "n": "LHRH Analogue",
+       "t": "DRUG"
+      },
+      {
+       "n": "Abiraterone Acetate",
+       "t": "DRUG"
+      },
+      {
+       "n": "Prednisone",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -575,6 +1417,27 @@
      ],
      "condiciones": [
       "Prostate Cancer"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2016-05-03",
+     "act": "2026-11-06",
+     "interv": [
+      {
+       "n": "Enzalutamide",
+       "t": "DRUG"
+      },
+      {
+       "n": "LY2157299",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -593,6 +1456,53 @@
      ],
      "condiciones": [
       "Prostatic Neoplasms"
+     ],
+     "acr": "PSMAddition",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2021-06-09",
+     "act": "2026-11-25",
+     "interv": [
+      {
+       "n": "177Lu-PSMA-617",
+       "t": "DRUG"
+      },
+      {
+       "n": "68Ga-PSMA-11",
+       "t": "DRUG"
+      },
+      {
+       "n": "ARDT",
+       "t": "DRUG"
+      },
+      {
+       "n": "ADT",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Austria",
+      "Belgium",
+      "Canada",
+      "China",
+      "Czechia",
+      "Denmark",
+      "France",
+      "Germany",
+      "Japan",
+      "Netherlands",
+      "Poland",
+      "Singapore",
+      "South Korea",
+      "Spain",
+      "Sweden",
+      "Switzerland",
+      "Taiwan",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -609,6 +1519,24 @@
      ],
      "condiciones": [
       "Prostatic Neoplasms"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2007-06",
+     "act": "2026-11-04",
+     "interv": [
+      {
+       "n": "HSV-tk with Valacyclovir & Brachytherapy",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -627,6 +1555,40 @@
      ],
      "condiciones": [
       "Stage II Prostate Adenocarcinoma AJCC v7"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2018-02-01",
+     "act": "2026-12-07",
+     "interv": [
+      {
+       "n": "Intensity-Modulated Radiation Therapy",
+       "t": "RADIATION"
+      },
+      {
+       "n": "Quality-of-Life Assessment",
+       "t": "OTHER"
+      },
+      {
+       "n": "Questionnaire Administration",
+       "t": "OTHER"
+      },
+      {
+       "n": "Stereotactic Body Radiation Therapy",
+       "t": "RADIATION"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "Hong Kong",
+      "India",
+      "Ireland",
+      "Switzerland",
+      "United States"
      ]
     },
     {
@@ -647,6 +1609,43 @@
       "Metastatic Prostate Adenocarcinoma",
       "Oligometastatic Prostate Carcinoma",
       "Prostate Adenocarcinoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2020-01-06",
+     "act": "2026-10-20",
+     "interv": [
+      {
+       "n": "Intensity-Modulated Radiation Therapy",
+       "t": "RADIATION"
+      },
+      {
+       "n": "Proton Beam Radiation Therapy",
+       "t": "RADIATION"
+      },
+      {
+       "n": "Quality-of-Life Assessment",
+       "t": "OTHER"
+      },
+      {
+       "n": "Questionnaire Administration",
+       "t": "OTHER"
+      },
+      {
+       "n": "Computed Tomography",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Magnetic Resonance Imaging",
+       "t": "PROCEDURE"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -667,6 +1666,43 @@
       "Metastatic Castration-Resistant Prostate Carcinoma",
       "Prostate Adenocarcinoma",
       "Stage IV Prostate Cancer AJCC v8"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2024-05-23",
+     "act": "2026-10-19",
+     "interv": [
+      {
+       "n": "Apalutamide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Biopsy",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Biospecimen Collection",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Computed Tomography",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Golimumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Magnetic Resonance Imaging",
+       "t": "PROCEDURE"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     }
    ]
@@ -691,6 +1727,28 @@
      ],
      "condiciones": [
       "Relapsed and/or Refractory Multiple Myeloma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2024-10-02",
+     "act": "2026-11-30",
+     "interv": [
+      {
+       "n": "ON 123300",
+       "t": "DRUG"
+      },
+      {
+       "n": "Dexamethasone",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -709,6 +1767,31 @@
      ],
      "condiciones": [
       "Multiple Myeloma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-02-13",
+     "act": "2026-11-19",
+     "interv": [
+      {
+       "n": "GPC-100",
+       "t": "DRUG"
+      },
+      {
+       "n": "Propranolol",
+       "t": "DRUG"
+      },
+      {
+       "n": "G-CSF",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -728,6 +1811,43 @@
      "condiciones": [
       "ISS Stage III Plasma Cell Myeloma",
       "Multiple Myeloma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2022-09-22",
+     "act": "2026-11-02",
+     "interv": [
+      {
+       "n": "Bone Marrow Aspiration and Biopsy",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Carfilzomib",
+       "t": "DRUG"
+      },
+      {
+       "n": "Computed Tomography",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Daratumumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Dexamethasone",
+       "t": "DRUG"
+      },
+      {
+       "n": "Lenalidomide",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -746,6 +1866,36 @@
      ],
      "condiciones": [
       "Myeloma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2015-10-22",
+     "act": "2026-12-02",
+     "interv": [
+      {
+       "n": "Clarithromycin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Dexamethasone",
+       "t": "DRUG"
+      },
+      {
+       "n": "Ixazomib Citrate",
+       "t": "DRUG"
+      },
+      {
+       "n": "Pomalidomide",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -764,6 +1914,23 @@
       "Advanced Lymphoma",
       "Advanced Malignant Solid Neoplasm",
       "Hematopoietic and Lymphoid Cell Neoplasm"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2017-03-24",
+     "act": "2026-11-18",
+     "interv": [
+      {
+       "n": "Adavosertib",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -782,6 +1949,37 @@
      ],
      "condiciones": [
       "Relapsed or Refractory Multiple Myeloma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2023-12-08",
+     "act": "2026-09-29",
+     "interv": [
+      {
+       "n": "Forimtamig",
+       "t": "DRUG"
+      },
+      {
+       "n": "Carfilzomib",
+       "t": "DRUG"
+      },
+      {
+       "n": "Daratumumab",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Canada",
+      "Italy",
+      "New Zealand",
+      "South Korea",
+      "Spain"
      ]
     },
     {
@@ -800,6 +1998,35 @@
      ],
      "condiciones": [
       "Multiple Myeloma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2012-12",
+     "act": "2026-09-25",
+     "interv": [
+      {
+       "n": "Pomalidomide",
+       "t": "DRUG"
+      },
+      {
+       "n": "stem cell",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Dexamethasone",
+       "t": "DRUG"
+      },
+      {
+       "n": "Clarithromycin",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -819,6 +2046,28 @@
       "Lymphoid Malignancies",
       "Multiple Myeloma",
       "Lymphoma"
+     ],
+     "acr": "PDX+Romi",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2013-09-09",
+     "act": "2026-09-16",
+     "interv": [
+      {
+       "n": "Pralatrexate",
+       "t": "DRUG"
+      },
+      {
+       "n": "Romidepsin",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -838,6 +2087,39 @@
      "condiciones": [
       "Recurrent Plasma Cell Myeloma",
       "Refractory Plasma Cell Myeloma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2022-12-08",
+     "act": "2026-09-15",
+     "interv": [
+      {
+       "n": "Carfilzomib",
+       "t": "DRUG"
+      },
+      {
+       "n": "Daratumumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Dexamethasone",
+       "t": "DRUG"
+      },
+      {
+       "n": "Quality-of-Life Assessment",
+       "t": "OTHER"
+      },
+      {
+       "n": "Selinexor",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -858,6 +2140,39 @@
       "Advanced Lymphoma",
       "Advanced Malignant Solid Neoplasm",
       "Refractory Lymphoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2017-08-21",
+     "act": "2026-11-05",
+     "interv": [
+      {
+       "n": "Biopsy Procedure",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Biospecimen Collection",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Computed Tomography",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Larotrectinib",
+       "t": "DRUG"
+      },
+      {
+       "n": "Magnetic Resonance Imaging",
+       "t": "PROCEDURE"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -875,6 +2190,27 @@
      ],
      "condiciones": [
       "Relapsed or Refractory Multiple Myeloma"
+     ],
+     "acr": "BENCH",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-07-12",
+     "act": "2026-08-10",
+     "interv": [
+      {
+       "n": "SVd (Selinexor+Bortezomib+dexamethasone)",
+       "t": "COMBINATION_PRODUCT"
+      },
+      {
+       "n": "Vd (Bortezomib+dexamethasone)",
+       "t": "COMBINATION_PRODUCT"
+      }
+     ],
+     "paises": [
+      "China"
      ]
     },
     {
@@ -893,6 +2229,35 @@
      ],
      "condiciones": [
       "Multiple Myeloma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2020-10-05",
+     "act": "2026-07-28",
+     "interv": [
+      {
+       "n": "Daratumumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Lenalidomide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Bortezomib",
+       "t": "DRUG"
+      },
+      {
+       "n": "Dexamethasone",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     }
    ]
@@ -920,6 +2285,35 @@
       "Acute Lymphoblastic Leukemia",
       "Acute Myelogenous Leukemia",
       "Myelodysplastic Syndrome"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2014-12",
+     "act": "2026-12-09",
+     "interv": [
+      {
+       "n": "Radiation",
+       "t": "RADIATION"
+      },
+      {
+       "n": "Cyclophosphamide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Donor Lymphocyte Infusion (DLI)",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Haploidentical Stem Cell Transplantation",
+       "t": "BIOLOGICAL"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -939,6 +2333,27 @@
       "Lymphoma",
       "Relapsed",
       "Refractory"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2017-06-07",
+     "act": "2026-12-08",
+     "interv": [
+      {
+       "n": "Entinostat",
+       "t": "DRUG"
+      },
+      {
+       "n": "Pembrolizumab",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -955,6 +2370,24 @@
      ],
      "condiciones": [
       "Non-Hodgkin Lymphoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-12-23",
+     "act": "2026-12-08",
+     "interv": [
+      {
+       "n": "Focal radiation therapy (RT)",
+       "t": "RADIATION"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -974,6 +2407,42 @@
      "condiciones": [
       "Relapsed/Refractory B-precursor Acute Lymphoblastic Leukemia",
       "Relapsed/Refractory B-Cell Non-Hodgkin Lymphoma"
+     ],
+     "acr": "ZUMA-4",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2016-02-01",
+     "act": "2026-11-30",
+     "interv": [
+      {
+       "n": "Brexucabtagene Autoleucel",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Fludarabine",
+       "t": "DRUG"
+      },
+      {
+       "n": "Cyclophosphamide",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "Canada",
+      "Czechia",
+      "France",
+      "Germany",
+      "Italy",
+      "Netherlands",
+      "Poland",
+      "Spain",
+      "Sweden",
+      "United States"
      ]
     },
     {
@@ -992,6 +2461,41 @@
      ],
      "condiciones": [
       "Diffuse Large B-cell Lymphoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2019-05-23",
+     "act": "2026-11-30",
+     "interv": [
+      {
+       "n": "Mosunetuzumab Intravenous (IV)",
+       "t": "DRUG"
+      },
+      {
+       "n": "Mosunetuzumab Subcutaneous (SC)",
+       "t": "DRUG"
+      },
+      {
+       "n": "Polatuzumab Vedotin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Tocilizumab",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Israel",
+      "Poland",
+      "South Korea",
+      "Spain",
+      "Taiwan",
+      "United States"
      ]
     },
     {
@@ -1010,6 +2514,25 @@
       "Renal Cell Carcinoma",
       "Nasopharyngeal Carcinoma",
       "Non Hodgkin Lymphoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2023-03-15",
+     "act": "2026-11-19",
+     "interv": [
+      {
+       "n": "GEN1160",
+       "t": "BIOLOGICAL"
+      }
+     ],
+     "paises": [
+      "China",
+      "United States"
      ]
     },
     {
@@ -1030,6 +2553,32 @@
       "CD19 Positive",
       "Philadelphia Chromosome Positive",
       "Recurrent Acute Lymphoblastic Leukemia"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2019-08-02",
+     "act": "2026-11-17",
+     "interv": [
+      {
+       "n": "Blinatumomab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Laboratory Biomarker Analysis",
+       "t": "OTHER"
+      },
+      {
+       "n": "Pembrolizumab",
+       "t": "BIOLOGICAL"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1049,6 +2598,27 @@
       "Relapsed Hodgkin Lymphoma",
       "Refractory Hodgkin Lymphoma",
       "Relapsed Non-Hodgkin Lymphoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2024-11-18",
+     "act": "2026-11-17",
+     "interv": [
+      {
+       "n": "ATRA",
+       "t": "DRUG"
+      },
+      {
+       "n": "Pembrolizumab",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1067,6 +2637,35 @@
      ],
      "condiciones": [
       "Relapsed or Refractory Large B-cell Lymphoma"
+     ],
+     "acr": "ZUMA-24",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-08-09",
+     "act": "2026-11-12",
+     "interv": [
+      {
+       "n": "Axicabtagene Ciloleucel",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Cyclophosphamide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Fludarabine",
+       "t": "DRUG"
+      },
+      {
+       "n": "Dexamethasone",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1084,6 +2683,27 @@
      ],
      "condiciones": [
       "Diffuse Large B-Cell Lymphoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2022-10-08",
+     "act": "2026-11-10",
+     "interv": [
+      {
+       "n": "Epcoritamab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Investigator's Choice Chemotherapy",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "China"
      ]
     },
     {
@@ -1101,6 +2721,50 @@
      ],
      "condiciones": [
       "Diffuse Large B-cell Lymphoma"
+     ],
+     "acr": "EPCORE DLBCL-1",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2021-01-13",
+     "act": "2026-11-03",
+     "interv": [
+      {
+       "n": "Epcoritamab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Investigator's Choice Chemotherapy",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Austria",
+      "Belgium",
+      "Canada",
+      "Denmark",
+      "Finland",
+      "France",
+      "Germany",
+      "Hungary",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Netherlands",
+      "Norway",
+      "Poland",
+      "Russia",
+      "Singapore",
+      "South Korea",
+      "Spain",
+      "Sweden",
+      "Taiwan",
+      "Turkey (Türkiye)",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -1121,6 +2785,43 @@
       "Ann Arbor Stage I Hodgkin Lymphoma",
       "Ann Arbor Stage I Mixed Cellularity Classic Hodgkin Lymphoma",
       "Ann Arbor Stage I Nodular Sclerosis Classic Hodgkin Lymphoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2018-11-28",
+     "act": "2026-10-29",
+     "interv": [
+      {
+       "n": "Bleomycin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Brentuximab Vedotin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Dacarbazine",
+       "t": "DRUG"
+      },
+      {
+       "n": "Doxorubicin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Nivolumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Quality-of-Life Assessment",
+       "t": "OTHER"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     }
    ]
@@ -1148,6 +2849,35 @@
       "Acute Lymphoblastic Leukemia",
       "Acute Myelogenous Leukemia",
       "Myelodysplastic Syndrome"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2014-12",
+     "act": "2026-12-09",
+     "interv": [
+      {
+       "n": "Radiation",
+       "t": "RADIATION"
+      },
+      {
+       "n": "Cyclophosphamide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Donor Lymphocyte Infusion (DLI)",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Haploidentical Stem Cell Transplantation",
+       "t": "BIOLOGICAL"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1167,6 +2897,42 @@
      "condiciones": [
       "Relapsed/Refractory B-precursor Acute Lymphoblastic Leukemia",
       "Relapsed/Refractory B-Cell Non-Hodgkin Lymphoma"
+     ],
+     "acr": "ZUMA-4",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2016-02-01",
+     "act": "2026-11-30",
+     "interv": [
+      {
+       "n": "Brexucabtagene Autoleucel",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Fludarabine",
+       "t": "DRUG"
+      },
+      {
+       "n": "Cyclophosphamide",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "Canada",
+      "Czechia",
+      "France",
+      "Germany",
+      "Italy",
+      "Netherlands",
+      "Poland",
+      "Spain",
+      "Sweden",
+      "United States"
      ]
     },
     {
@@ -1184,6 +2950,29 @@
      ],
      "condiciones": [
       "Leukemia, Myeloid, Acute"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-09-29",
+     "act": "2026-11-25",
+     "interv": [
+      {
+       "n": "Liposomal Annamycin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Cytarabine",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Italy",
+      "Poland"
      ]
     },
     {
@@ -1204,6 +2993,32 @@
       "CD19 Positive",
       "Philadelphia Chromosome Positive",
       "Recurrent Acute Lymphoblastic Leukemia"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2019-08-02",
+     "act": "2026-11-17",
+     "interv": [
+      {
+       "n": "Blinatumomab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Laboratory Biomarker Analysis",
+       "t": "OTHER"
+      },
+      {
+       "n": "Pembrolizumab",
+       "t": "BIOLOGICAL"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1222,6 +3037,38 @@
      "condiciones": [
       "Chronic Lymphocytic Leukemia",
       "Hypogammaglobulinemia"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-10-05",
+     "act": "2026-11-02",
+     "interv": [
+      {
+       "n": "Panzyga",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Placebo",
+       "t": "OTHER"
+      }
+     ],
+     "paises": [
+      "Czechia",
+      "Denmark",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Israel",
+      "Italy",
+      "Poland",
+      "Russia",
+      "Spain",
+      "Turkey (Türkiye)",
+      "United States"
      ]
     },
     {
@@ -1238,6 +3085,33 @@
      ],
      "condiciones": [
       "GIST and CML"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2013-03-26",
+     "act": "2026-10-29",
+     "interv": [
+      {
+       "n": "imatinib mesylate",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "China",
+      "Finland",
+      "France",
+      "Hong Kong",
+      "Romania",
+      "Singapore",
+      "Switzerland",
+      "Thailand",
+      "Turkey (Türkiye)",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -1254,6 +3128,24 @@
      ],
      "condiciones": [
       "Acute Lymphoblastic Leukemia"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2",
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2021-07-07",
+     "act": "2026-10-29",
+     "interv": [
+      {
+       "n": "Calaspargase pegol (S95015)",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1273,6 +3165,31 @@
      "condiciones": [
       "Chronic Lymphocytic Leukemia (CLL)",
       "Small Lymphocytic Lymphoma (SLL)"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-11-08",
+     "act": "2026-10-21",
+     "interv": [
+      {
+       "n": "Venetoclax",
+       "t": "DRUG"
+      },
+      {
+       "n": "Ibrutinib",
+       "t": "DRUG"
+      },
+      {
+       "n": "Obinutuzumab",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Japan"
      ]
     },
     {
@@ -1291,6 +3208,33 @@
      ],
      "condiciones": [
       "Acute Myeloid Leukemia"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2024-08-13",
+     "act": "2026-10-19",
+     "interv": [
+      {
+       "n": "SAR443579",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "venetoclax",
+       "t": "DRUG"
+      },
+      {
+       "n": "azacitidine",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "United States"
      ]
     },
     {
@@ -1309,6 +3253,31 @@
      ],
      "condiciones": [
       "Myeloid Neoplasm"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2023-01-17",
+     "act": "2026-12-02",
+     "interv": [
+      {
+       "n": "CPX-351",
+       "t": "DRUG"
+      },
+      {
+       "n": "MHA",
+       "t": "DRUG"
+      },
+      {
+       "n": "Allogeneic Hematopoietic Stem Cell Transplantation",
+       "t": "PROCEDURE"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1325,6 +3294,32 @@
      ],
      "condiciones": [
       "Acute Myeloid Leukemia (AML)"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2024-12-04",
+     "act": "2026-10-13",
+     "interv": [
+      {
+       "n": "Luveltamab tazevibulin",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Austria",
+      "Canada",
+      "Denmark",
+      "France",
+      "Germany",
+      "Italy",
+      "Netherlands",
+      "Spain",
+      "United States"
      ]
     },
     {
@@ -1343,6 +3338,31 @@
      ],
      "condiciones": [
       "Chronic Lymphocytic Leukemia"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2018-11-12",
+     "act": "2026-10-07",
+     "interv": [
+      {
+       "n": "Bendamustine",
+       "t": "DRUG"
+      },
+      {
+       "n": "Venetoclax",
+       "t": "DRUG"
+      },
+      {
+       "n": "Rituximab",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     }
    ]
@@ -1370,6 +3390,40 @@
       "Renal Cell Carcinoma",
       "Melanoma",
       "Solid Tumor"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-06-11",
+     "act": "2026-12-07",
+     "interv": [
+      {
+       "n": "Phase Ib ARRY-614 + nivolumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Phase Ib ARRY-614 + nivolumab+ipilimumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Phase II ARRY-614 + nivolumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Phase II ARRY-614 + nivolumab+ipilimumab (melanoma)",
+       "t": "DRUG"
+      },
+      {
+       "n": "Phase II ARRY-614 + nivolumab+ipilimumab (RCC)",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1388,6 +3442,39 @@
      ],
      "condiciones": [
       "Melanoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-05-03",
+     "act": "2026-12-07",
+     "interv": [
+      {
+       "n": "Pembrolizumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Pembrolizumab/Quavonlimab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Lenvatinib",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "France",
+      "Israel",
+      "Italy",
+      "South Africa",
+      "Spain",
+      "Switzerland",
+      "United States"
      ]
     },
     {
@@ -1407,6 +3494,27 @@
       "Advanced Solid Tumors",
       "NSCLC",
       "Bladder Cancer"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2019-11-15",
+     "act": "2026-12-03",
+     "interv": [
+      {
+       "n": "Continue PD-1/PD-L1 Inhibitors treatment",
+       "t": "DRUG"
+      },
+      {
+       "n": "Discontinue PD-1/PD-L1-1 inhibitor",
+       "t": "OTHER"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1424,6 +3532,27 @@
      ],
      "condiciones": [
       "Mucosal Melanoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2017-09-12",
+     "act": "2026-12-01",
+     "interv": [
+      {
+       "n": "Ipilimumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Nivolumab",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1442,6 +3571,27 @@
      "condiciones": [
       "Melanoma Stage III",
       "Melanoma Stage IV"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2020-06-12",
+     "act": "2026-10-20",
+     "interv": [
+      {
+       "n": "Dostarlimab (TSR-042) (singly)",
+       "t": "DRUG"
+      },
+      {
+       "n": "Dostarlimab (TSR-042) and TSR-022 (combination)",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1461,6 +3611,28 @@
       "Cutaneous Melanoma",
       "Relapsed/Refractory, Locally Advanced Unresectable Melanoma (Stage IIIB, IIIC, or IIID)",
       "Metastatic Cutaneous Melanoma (Stage IV)"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2025-07-25",
+     "act": "2026-09-30",
+     "interv": [
+      {
+       "n": "Acasunlimab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Pembrolizumab",
+       "t": "BIOLOGICAL"
+      }
+     ],
+     "paises": [
+      "Puerto Rico",
+      "United States"
      ]
     },
     {
@@ -1481,6 +3653,39 @@
       "Clinical Stage III Cutaneous Melanoma AJCC v8",
       "Clinical Stage IV Cutaneous Melanoma AJCC v8",
       "Metastatic Melanoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2023-05-09",
+     "act": "2026-09-16",
+     "interv": [
+      {
+       "n": "Rigosertib",
+       "t": "DRUG"
+      },
+      {
+       "n": "Pembrolizumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Magnetic Resonance Imaging",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Biospecimen Collection",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Biopsy",
+       "t": "PROCEDURE"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1497,6 +3702,26 @@
      ],
      "condiciones": [
       "Advanced Melanoma"
+     ],
+     "acr": "ATLAS-IT-05",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-11-05",
+     "act": "2026-09-10",
+     "interv": [
+      {
+       "n": "LTX-315 in combination with pembrolizumab",
+       "t": "COMBINATION_PRODUCT"
+      }
+     ],
+     "paises": [
+      "France",
+      "Norway",
+      "Spain",
+      "United States"
      ]
     },
     {
@@ -1514,6 +3739,31 @@
      "condiciones": [
       "Ocular Melanoma",
       "Uveal Melanoma"
+     ],
+     "acr": "FOCUS",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2016-02-01",
+     "act": "2026-09-10",
+     "interv": [
+      {
+       "n": "Melphalan/HDS",
+       "t": "COMBINATION_PRODUCT"
+      }
+     ],
+     "paises": [
+      "Austria",
+      "Belgium",
+      "France",
+      "Germany",
+      "Italy",
+      "Spain",
+      "Switzerland",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -1531,6 +3781,28 @@
      ],
      "condiciones": [
       "Metastatic Melanoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2010-02",
+     "act": "2026-09-10",
+     "interv": [
+      {
+       "n": "Cisplatin",
+       "t": "DRUG"
+      },
+      {
+       "n": "ALT-801",
+       "t": "BIOLOGICAL"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1550,6 +3822,44 @@
      "condiciones": [
       "Clinical Stage IV Cutaneous Melanoma AJCC v8",
       "Metastatic Melanoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2021-08-19",
+     "act": "2026-11-18",
+     "interv": [
+      {
+       "n": "Biopsy Procedure",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Computed Tomography",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Dabrafenib Mesylate",
+       "t": "DRUG"
+      },
+      {
+       "n": "Echocardiography Test",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Magnetic Resonance Imaging",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Multigated Acquisition Scan",
+       "t": "PROCEDURE"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1568,6 +3878,31 @@
      ],
      "condiciones": [
       "Melanoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2019-03-29",
+     "act": "2026-08-31",
+     "interv": [
+      {
+       "n": "Relatlimab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Nivolumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Relatlimab + Nivolumab",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     }
    ]
@@ -1593,6 +3928,28 @@
      "condiciones": [
       "Obesity",
       "Overweight"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-09-13",
+     "act": "2026-12-11",
+     "interv": [
+      {
+       "n": "Orforglipron",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Puerto Rico",
+      "United States"
      ]
     },
     {
@@ -1612,6 +3969,32 @@
       "Obesity",
       "Overweight",
       "Osteo Arthritis Knee"
+     ],
+     "acr": "TRIUMPH-4",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-08-01",
+     "act": "2026-12-09",
+     "interv": [
+      {
+       "n": "Retatrutide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Canada",
+      "Mexico",
+      "Spain",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -1630,6 +4013,28 @@
      "condiciones": [
       "Psoriatic Arthritis",
       "Obesity"
+     ],
+     "acr": "TOGETHER-PsA",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-09-24",
+     "act": "2026-12-08",
+     "interv": [
+      {
+       "n": "Ixekizumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Tirzepatide",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Puerto Rico",
+      "United States"
      ]
     },
     {
@@ -1647,6 +4052,29 @@
      ],
      "condiciones": [
       "Obesity"
+     ],
+     "acr": "ZUPREME",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-12-09",
+     "act": "2026-12-08",
+     "interv": [
+      {
+       "n": "Petrelintide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Poland",
+      "Romania",
+      "United States"
      ]
     },
     {
@@ -1664,6 +4092,29 @@
      ],
      "condiciones": [
       "Obesity"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-12-09",
+     "act": "2026-12-07",
+     "interv": [
+      {
+       "n": "PF-07976016",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "Poland",
+      "United States"
      ]
     },
     {
@@ -1683,6 +4134,31 @@
      "condiciones": [
       "Overweight and Obesity",
       "Healthy"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-06-24",
+     "act": "2026-12-02",
+     "interv": [
+      {
+       "n": "NG101",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "Semaglutide Injectable Product",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1700,6 +4176,28 @@
      ],
      "condiciones": [
       "Obesity and Overweight"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-04-01",
+     "act": "2026-11-25",
+     "interv": [
+      {
+       "n": "(Part C) MET097",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "(Part C) Placebo",
+       "t": "BIOLOGICAL"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1716,6 +4214,23 @@
      ],
      "condiciones": [
       "Polycystic Ovary Syndrome"
+     ],
+     "acr": "RING-PCOS",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-09-03",
+     "act": "2026-11-24",
+     "interv": [
+      {
+       "n": "Etonogestrel/ethinyl estradiol vaginal ring",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1733,6 +4248,27 @@
      ],
      "condiciones": [
       "Obesity-Related Malignant Neoplasm"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-03-05",
+     "act": "2026-11-19",
+     "interv": [
+      {
+       "n": "Survey Administration",
+       "t": "OTHER"
+      },
+      {
+       "n": "Telephone-Based Intervention",
+       "t": "BEHAVIORAL"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1750,6 +4286,35 @@
      ],
      "condiciones": [
       "Obesity"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2021-03-04",
+     "act": "2026-12-10",
+     "interv": [
+      {
+       "n": "Liraglutide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "India",
+      "Israel",
+      "Malaysia",
+      "Mexico",
+      "Portugal",
+      "Russia",
+      "Switzerland",
+      "United States"
      ]
     },
     {
@@ -1768,6 +4333,36 @@
      "condiciones": [
       "Obesity",
       "Genetic Obesity"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-04-26",
+     "act": "2026-11-12",
+     "interv": [
+      {
+       "n": "Setmelanotide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "France",
+      "Germany",
+      "Greece",
+      "Israel",
+      "Netherlands",
+      "Puerto Rico",
+      "Spain",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -1787,6 +4382,31 @@
       "Overweight or Obesity",
       "CKD",
       "Type 2 Diabetes"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-07-20",
+     "act": "2026-11-09",
+     "interv": [
+      {
+       "n": "Retatrutide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "Italy",
+      "Spain",
+      "United Kingdom",
+      "United States"
      ]
     }
    ]
@@ -1813,6 +4433,27 @@
       "Metabolic Disturbance",
       "Schizophrenia",
       "Type 2 Diabetes"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-09-01",
+     "act": "2026-12-04",
+     "interv": [
+      {
+       "n": "Semaglutide, 1.34 mg/mL",
+       "t": "DRUG"
+      },
+      {
+       "n": "Semaglutide-placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Denmark"
      ]
     },
     {
@@ -1831,6 +4472,27 @@
      "condiciones": [
       "Diabetes Mellitus, Type 2",
       "Diastolic Dysfunction"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2018-05-01",
+     "act": "2026-12-03",
+     "interv": [
+      {
+       "n": "LCZ 696",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1848,6 +4510,37 @@
      ],
      "condiciones": [
       "Type 2 Diabetes"
+     ],
+     "acr": "SURPASS-EARLY",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2022-08-01",
+     "act": "2026-11-12",
+     "interv": [
+      {
+       "n": "Tirzepatide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Antihyperglycemic medication",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Canada",
+      "Germany",
+      "Israel",
+      "Italy",
+      "Mexico",
+      "Puerto Rico",
+      "Romania",
+      "Slovakia",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -1867,6 +4560,31 @@
       "Overweight or Obesity",
       "CKD",
       "Type 2 Diabetes"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-07-20",
+     "act": "2026-11-09",
+     "interv": [
+      {
+       "n": "Retatrutide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "Italy",
+      "Spain",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -1884,6 +4602,42 @@
      ],
      "condiciones": [
       "Heart Failure With Preserved Ejection Fraction (HFpEF) and Diabetes Mellitus, Type 2"
+     ],
+     "acr": "STEP HFpEF DM",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-06-15",
+     "act": "2026-11-02",
+     "interv": [
+      {
+       "n": "Semaglutide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo (Semaglutide)",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Austria",
+      "Canada",
+      "Czechia",
+      "Germany",
+      "Hungary",
+      "India",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Netherlands",
+      "Poland",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -1904,6 +4658,31 @@
       "Overweight",
       "Obese",
       "Type 1 Diabetes Mellitus"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-11-27",
+     "act": "2026-10-28",
+     "interv": [
+      {
+       "n": "CT-868",
+       "t": "DRUG"
+      },
+      {
+       "n": "CT-868 Pen Injector",
+       "t": "DEVICE"
+      },
+      {
+       "n": "CT-868 Pen Injector, Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -1921,6 +4700,32 @@
      ],
      "condiciones": [
       "Type 2 Diabetes"
+     ],
+     "acr": "ACHIEVE-2",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-01-10",
+     "act": "2026-10-16",
+     "interv": [
+      {
+       "n": "Orforglipron",
+       "t": "DRUG"
+      },
+      {
+       "n": "Dapagliflozin",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "China",
+      "Germany",
+      "Mexico",
+      "Poland",
+      "Taiwan",
+      "United States"
      ]
     },
     {
@@ -1941,6 +4746,31 @@
       "Diabetes Mellitus, Type 2",
       "Diabetes",
       "Type2diabetes"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-07-31",
+     "act": "2026-10-05",
+     "interv": [
+      {
+       "n": "Fuling Yunhua Granules",
+       "t": "DRUG"
+      },
+      {
+       "n": "Dihuang Baoyuan Granules",
+       "t": "DRUG"
+      },
+      {
+       "n": "Fuling Yunhua Granules matched placebo/Dihuang Baoyuan Granules matched placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "China"
      ]
     },
     {
@@ -1958,6 +4788,32 @@
      ],
      "condiciones": [
       "Type 2 Diabetes"
+     ],
+     "acr": "ACHIEVE-5",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-11-10",
+     "act": "2026-10-01",
+     "interv": [
+      {
+       "n": "Orforglipron",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Brazil",
+      "China",
+      "Japan",
+      "Puerto Rico",
+      "Romania",
+      "United States"
      ]
     },
     {
@@ -1975,6 +4831,27 @@
      ],
      "condiciones": [
       "Diabetes Mellitus, Type 2"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-04-18",
+     "act": "2026-09-28",
+     "interv": [
+      {
+       "n": "Insulin Lispro-aabc",
+       "t": "DRUG"
+      },
+      {
+       "n": "Insulin Glargine",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "India"
      ]
     },
     {
@@ -1992,6 +4869,32 @@
      ],
      "condiciones": [
       "Type 2 Diabetes"
+     ],
+     "acr": "ACHIEVE-3",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-09-22",
+     "act": "2026-09-15",
+     "interv": [
+      {
+       "n": "Orforglipron",
+       "t": "DRUG"
+      },
+      {
+       "n": "Semaglutide",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "China",
+      "Japan",
+      "Mexico",
+      "Puerto Rico",
+      "United States"
      ]
     },
     {
@@ -2011,6 +4914,35 @@
      "condiciones": [
       "NASH - Nonalcoholic Steatohepatitis",
       "Diabetes Mellitus, Type 2"
+     ],
+     "acr": "LEGEND",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-06-29",
+     "act": "2026-09-09",
+     "interv": [
+      {
+       "n": "Lanifibranor",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "Empagliflozin",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "France",
+      "Netherlands",
+      "United Kingdom",
+      "United States"
      ]
     }
    ]
@@ -2035,6 +4967,37 @@
      ],
      "condiciones": [
       "Agitation in Patients With Dementia of the Alzheimer's Type"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2018-03-27",
+     "act": "2026-12-14",
+     "interv": [
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "AVP-786",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Bulgaria",
+      "Czechia",
+      "France",
+      "Hungary",
+      "Italy",
+      "Poland",
+      "South Africa",
+      "Spain",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -2053,6 +5016,27 @@
      "condiciones": [
       "Mild Cognitive Impairment",
       "Alzheimer Disease"
+     ],
+     "acr": "STAND",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-09-06",
+     "act": "2026-11-20",
+     "interv": [
+      {
+       "n": "Spironolactone",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2070,6 +5054,33 @@
      ],
      "condiciones": [
       "Mild Cognitive Impairment"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2019-12-24",
+     "act": "2026-11-20",
+     "interv": [
+      {
+       "n": "T-817MA",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Czechia",
+      "Germany",
+      "Hungary",
+      "Ireland",
+      "Netherlands",
+      "Spain",
+      "United Kingdom"
      ]
     },
     {
@@ -2088,6 +5099,31 @@
      ],
      "condiciones": [
       "Mild to Moderate Alzheimer's Disease"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2019-04-01",
+     "act": "2026-11-19",
+     "interv": [
+      {
+       "n": "AR1001 10mg",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "AR1001 30mg",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2107,6 +5143,36 @@
       "Alzheimer Disease",
       "Cognitive Dysfunction",
       "Dementia"
+     ],
+     "acr": "Autonomy",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2021-01-06",
+     "act": "2026-11-05",
+     "interv": [
+      {
+       "n": "JNJ-63733657",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Belgium",
+      "Canada",
+      "France",
+      "Japan",
+      "Netherlands",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -2123,6 +5189,23 @@
      ],
      "condiciones": [
       "Amyloid Cardiomyopathy"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2018-08-08",
+     "act": "2026-11-23",
+     "interv": [
+      {
+       "n": "Acoramidis",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2140,6 +5223,27 @@
      ],
      "condiciones": [
       "Mild Cognitive Impairment"
+     ],
+     "acr": "MIND",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2017-02-22",
+     "act": "2026-09-17",
+     "interv": [
+      {
+       "n": "Nicotine Transdermal Patch",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo Patch",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2157,6 +5261,29 @@
      ],
      "condiciones": [
       "Alzheimer's Disease"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2",
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2022-06-15",
+     "act": "2026-09-09",
+     "interv": [
+      {
+       "n": "Piromelatine 20 mg",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "United States"
      ]
     },
     {
@@ -2176,6 +5303,28 @@
       "Agitation in Patients With Dementia of the Alzheimer's Type",
       "Alzheimer Disease",
       "Agitation"
+     ],
+     "acr": "ADVANCE-2",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-09-06",
+     "act": "2026-08-13",
+     "interv": [
+      {
+       "n": "AXS-05",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Puerto Rico",
+      "United States"
      ]
     },
     {
@@ -2193,6 +5342,27 @@
      ],
      "condiciones": [
       "Alzheimer's Disease"
+     ],
+     "acr": "AD",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2017-01",
+     "act": "2026-07-23",
+     "interv": [
+      {
+       "n": "Placebo Capsule(s) Once a Day by Mouth",
+       "t": "DRUG"
+      },
+      {
+       "n": "Nilotinib Capsule(s) Once a Day by Mouth",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2211,6 +5381,24 @@
       "Amyotrophic Lateral Sclerosis",
       "Alzheimer Disease",
       "Mild Cognitive Impairment"
+     ],
+     "acr": "NADALS",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-12-05",
+     "act": "2026-06-30",
+     "interv": [
+      {
+       "n": "Baricitinib",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2230,6 +5418,34 @@
       "Alzheimer Disease",
       "Dementia",
       "Brain Diseases"
+     ],
+     "acr": "MINDFuL",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-02-28",
+     "act": "2026-06-29",
+     "interv": [
+      {
+       "n": "XPro1595",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Canada",
+      "Czechia",
+      "France",
+      "Germany",
+      "Poland",
+      "Spain",
+      "United Kingdom"
      ]
     }
    ]
@@ -2255,6 +5471,39 @@
      ],
      "condiciones": [
       "Melanoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-05-03",
+     "act": "2026-12-07",
+     "interv": [
+      {
+       "n": "Pembrolizumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Pembrolizumab/Quavonlimab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Lenvatinib",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "France",
+      "Israel",
+      "Italy",
+      "South Africa",
+      "Spain",
+      "Switzerland",
+      "United States"
      ]
     },
     {
@@ -2273,6 +5522,67 @@
      ],
      "condiciones": [
       "Bladder Cancer"
+     ],
+     "acr": "KEYNOTE-B15",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2021-04-21",
+     "act": "2026-12-01",
+     "interv": [
+      {
+       "n": "Pembrolizumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Enfortumab vedotin (EV)",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "RC + PLND",
+       "t": "PROCEDURE"
+      },
+      {
+       "n": "Gemcitabine",
+       "t": "DRUG"
+      },
+      {
+       "n": "Cisplatin",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Bulgaria",
+      "Canada",
+      "China",
+      "Colombia",
+      "Croatia",
+      "Czechia",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Malaysia",
+      "Philippines",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Russia",
+      "Singapore",
+      "South Africa",
+      "South Korea",
+      "Spain",
+      "Taiwan",
+      "Ukraine",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -2292,6 +5602,32 @@
      "condiciones": [
       "Parkinson Disease",
       "Dyskinesia, Medication-Induced"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-11-02",
+     "act": "2026-12-01",
+     "interv": [
+      {
+       "n": "CPL500036 - low dose",
+       "t": "DRUG"
+      },
+      {
+       "n": "CPL500036 - high dose",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Poland",
+      "Ukraine"
      ]
     },
     {
@@ -2308,6 +5644,24 @@
      ],
      "condiciones": [
       "Soft Tissue Sarcoma"
+     ],
+     "acr": "NEXIS",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2017-06-21",
+     "act": "2026-11-05",
+     "interv": [
+      {
+       "n": "Combination Radiation, Immunotherapy, Surgery",
+       "t": "COMBINATION_PRODUCT"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2326,6 +5680,37 @@
      ],
      "condiciones": [
       "Carcinoma, Non-Small-Cell Lung"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-01-07",
+     "act": "2026-10-29",
+     "interv": [
+      {
+       "n": "Pembrolizumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "MK-4830",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "MK-0482",
+       "t": "BIOLOGICAL"
+      }
+     ],
+     "paises": [
+      "Hungary",
+      "Israel",
+      "Italy",
+      "Poland",
+      "South Korea",
+      "Spain",
+      "United States"
      ]
     },
     {
@@ -2343,6 +5728,27 @@
      ],
      "condiciones": [
       "Parkinson Disease"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-11-25",
+     "act": "2026-10-07",
+     "interv": [
+      {
+       "n": "WD-1603 Carbidopa-Levodopa Extended-Release Tablets",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "China"
      ]
     },
     {
@@ -2363,6 +5769,57 @@
       "Uterine Cervical Neoplasms",
       "Endometrial Neoplasms",
       "Squamous Cell Carcinoma of Head and Neck"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-09-16",
+     "act": "2026-09-28",
+     "interv": [
+      {
+       "n": "Pembrolizumab/Vibostolimab Co-Formulation",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Pembrolizumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Lenvatinib",
+       "t": "DRUG"
+      },
+      {
+       "n": "5-Fluorouracil",
+       "t": "DRUG"
+      },
+      {
+       "n": "Cisplatin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Paclitaxel",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "Chile",
+      "Colombia",
+      "France",
+      "Germany",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Netherlands",
+      "Poland",
+      "South Korea",
+      "Spain",
+      "Taiwan",
+      "Turkey (Türkiye)",
+      "United States"
      ]
     },
     {
@@ -2380,6 +5837,23 @@
      "condiciones": [
       "Parkinson Disease",
       "Cognitive Impairment"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-07-18",
+     "act": "2026-09-23",
+     "interv": [
+      {
+       "n": "Istradefylline medication",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2398,6 +5872,23 @@
       "Parkinson Disease",
       "Depression",
       "Anxiety"
+     ],
+     "acr": "PDP1",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-08-15",
+     "act": "2026-09-03",
+     "interv": [
+      {
+       "n": "Psilocybin therapy",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2416,6 +5907,65 @@
      ],
      "condiciones": [
       "Carcinoma, Hepatocellular"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2020-05-22",
+     "act": "2026-09-03",
+     "interv": [
+      {
+       "n": "Lenvatinib",
+       "t": "DRUG"
+      },
+      {
+       "n": "Pembrolizumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Oral Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "IV Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "TACE",
+       "t": "PROCEDURE"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Brazil",
+      "Chile",
+      "China",
+      "Colombia",
+      "Denmark",
+      "France",
+      "Germany",
+      "Hong Kong",
+      "Hungary",
+      "Ireland",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Netherlands",
+      "New Zealand",
+      "Norway",
+      "Portugal",
+      "Puerto Rico",
+      "South Korea",
+      "Spain",
+      "Taiwan",
+      "Thailand",
+      "Turkey (Türkiye)",
+      "Ukraine",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -2433,6 +5983,27 @@
      ],
      "condiciones": [
       "Parkinson's Disease"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-11-09",
+     "act": "2026-09-02",
+     "interv": [
+      {
+       "n": "Mesenchymal Stem Cells",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2451,6 +6022,50 @@
      ],
      "condiciones": [
       "Hodgkin Lymphoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-10-18",
+     "act": "2026-09-01",
+     "interv": [
+      {
+       "n": "favezelimab/pembrolizumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "bendamustine",
+       "t": "DRUG"
+      },
+      {
+       "n": "gemcitabine",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Belgium",
+      "Brazil",
+      "Canada",
+      "Chile",
+      "China",
+      "Czechia",
+      "France",
+      "Germany",
+      "Israel",
+      "Mexico",
+      "Poland",
+      "South Korea",
+      "Spain",
+      "Sweden",
+      "Switzerland",
+      "Turkey (Türkiye)",
+      "United Kingdom",
+      "United States"
      ]
     }
    ]
@@ -2475,6 +6090,38 @@
      ],
      "condiciones": [
       "Heart Failure"
+     ],
+     "acr": "NATRIX-BNP",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2024-04-11",
+     "act": "2026-11-19",
+     "interv": [
+      {
+       "n": "REGN5381",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "Bulgaria",
+      "Czechia",
+      "Georgia",
+      "Greece",
+      "Moldova",
+      "Poland",
+      "Romania",
+      "South Africa",
+      "South Korea",
+      "Spain",
+      "United States"
      ]
     },
     {
@@ -2493,6 +6140,27 @@
      "condiciones": [
       "Heart Disease End Stage",
       "Heart Failure，Congestive"
+     ],
+     "acr": "OPSTAHT",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2018-07-11",
+     "act": "2026-11-10",
+     "interv": [
+      {
+       "n": "Kcentra",
+       "t": "DRUG"
+      },
+      {
+       "n": "Frozen Plasma Product, Human",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2510,6 +6178,42 @@
      ],
      "condiciones": [
       "Heart Failure With Preserved Ejection Fraction (HFpEF) and Diabetes Mellitus, Type 2"
+     ],
+     "acr": "STEP HFpEF DM",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-06-15",
+     "act": "2026-11-02",
+     "interv": [
+      {
+       "n": "Semaglutide",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo (Semaglutide)",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Austria",
+      "Canada",
+      "Czechia",
+      "Germany",
+      "Hungary",
+      "India",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Netherlands",
+      "Poland",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -2528,6 +6232,40 @@
      "condiciones": [
       "Pulmonary Hypertension (World Health Organization Group 2)",
       "Heart Failure"
+     ],
+     "acr": "Re-PHIRE",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-04-24",
+     "act": "2026-10-27",
+     "interv": [
+      {
+       "n": "AZD3427",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Austria",
+      "Canada",
+      "China",
+      "Czechia",
+      "Denmark",
+      "Germany",
+      "Italy",
+      "Japan",
+      "Netherlands",
+      "Poland",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -2546,6 +6284,39 @@
      ],
      "condiciones": [
       "Heart Failure"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-05-27",
+     "act": "2026-10-27",
+     "interv": [
+      {
+       "n": "LCZ 696",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "Para-aminohippurate",
+       "t": "DRUG"
+      },
+      {
+       "n": "Iohexol",
+       "t": "DRUG"
+      },
+      {
+       "n": "Aprepitant",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2564,6 +6335,27 @@
      "condiciones": [
       "HIV/AIDS",
       "Heart Failure With Preserved Ejection Fraction"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-09-11",
+     "act": "2026-10-09",
+     "interv": [
+      {
+       "n": "Sacubitril-Valsartan 49-51Mg Oral Tablet",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo oral tablet",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2581,6 +6373,27 @@
      ],
      "condiciones": [
       "Heart Failure"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-06-30",
+     "act": "2026-09-29",
+     "interv": [
+      {
+       "n": "REGN5381",
+       "t": "DRUG"
+      },
+      {
+       "n": "Matching Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Moldova"
      ]
     },
     {
@@ -2599,6 +6412,42 @@
      ],
      "condiciones": [
       "Hypertension, Pulmonary"
+     ],
+     "acr": "CADENCE",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-12-29",
+     "act": "2026-09-23",
+     "interv": [
+      {
+       "n": "Sotatercept 0.3 mg/kg",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "Sotatercept 0.3 mg/kg escalating to 0.7 mg/kg",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "Canada",
+      "France",
+      "Germany",
+      "Israel",
+      "Italy",
+      "Mexico",
+      "Poland",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -2616,6 +6465,28 @@
      ],
      "condiciones": [
       "Heart Failure"
+     ],
+     "acr": "Re-Prosper HF",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2",
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-06-09",
+     "act": "2026-09-14",
+     "interv": [
+      {
+       "n": "probenecid",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2634,6 +6505,34 @@
      "condiciones": [
       "Myocardial Infarction, Acute",
       "Heart Failure, Left Sided"
+     ],
+     "acr": "HF-REVERT",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-07-11",
+     "act": "2026-08-26",
+     "interv": [
+      {
+       "n": "CDR132L",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo to CDR132L",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Czechia",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Netherlands",
+      "Poland",
+      "Spain",
+      "United Kingdom"
      ]
     },
     {
@@ -2652,6 +6551,39 @@
      ],
      "condiciones": [
       "Heart Failure"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2019-11-01",
+     "act": "2026-08-11",
+     "interv": [
+      {
+       "n": "LCZ 696",
+       "t": "DRUG"
+      },
+      {
+       "n": "Icatibant",
+       "t": "DRUG"
+      },
+      {
+       "n": "placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "Para-aminohippurate",
+       "t": "DRUG"
+      },
+      {
+       "n": "Iohexol",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2672,6 +6604,31 @@
       "Pediatric Heart Transplantation",
       "Immunosuppression",
       "Chronic Kidney Diseases"
+     ],
+     "acr": "TEAMMATE",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2018-01-29",
+     "act": "2026-07-31",
+     "interv": [
+      {
+       "n": "Everolimus",
+       "t": "DRUG"
+      },
+      {
+       "n": "Tacrolimus",
+       "t": "DRUG"
+      },
+      {
+       "n": "Mycophenolate Mofetil",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     }
    ]
@@ -2696,6 +6653,27 @@
      ],
      "condiciones": [
       "Uncontrolled Hypertension"
+     ],
+     "acr": "NATRIX-SBP",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2025-04-16",
+     "act": "2026-12-14",
+     "interv": [
+      {
+       "n": "REGN5381",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United Kingdom"
      ]
     },
     {
@@ -2714,6 +6692,27 @@
      "condiciones": [
       "Postpartum Preeclampsia",
       "Hypertension in Pregnancy"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2022-06-20",
+     "act": "2026-12-10",
+     "interv": [
+      {
+       "n": "Labetalol Oral Tablet",
+       "t": "DRUG"
+      },
+      {
+       "n": "NIFEdipine ER",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2732,6 +6731,31 @@
      "condiciones": [
       "Ocular Hypertension",
       "Glaucoma"
+     ],
+     "acr": "SPORTII",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2015-10-28",
+     "act": "2026-12-07",
+     "interv": [
+      {
+       "n": "Preserved Bimatoprost 0.01%",
+       "t": "DRUG"
+      },
+      {
+       "n": "Tafluprost Unit Dose Preservative Free 15microgram/ml",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Austria",
+      "Belgium",
+      "Italy",
+      "Switzerland",
+      "United Kingdom"
      ]
     },
     {
@@ -2749,6 +6773,27 @@
      ],
      "condiciones": [
       "Normal Tension Glaucoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-06-13",
+     "act": "2026-11-24",
+     "interv": [
+      {
+       "n": "Netarsudil",
+       "t": "DRUG"
+      },
+      {
+       "n": "Brimonidine",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2766,6 +6811,38 @@
      "condiciones": [
       "Open-Angle Glaucoma",
       "Ocular Hypertension"
+     ],
+     "acr": "TRITON",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2019-02-28",
+     "act": "2026-11-13",
+     "interv": [
+      {
+       "n": "Bimatoprost (SR)",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Bulgaria",
+      "Czechia",
+      "Denmark",
+      "Germany",
+      "Hungary",
+      "Ireland",
+      "Italy",
+      "New Zealand",
+      "Poland",
+      "Russia",
+      "South Africa",
+      "Sweden",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -2783,6 +6860,48 @@
      ],
      "condiciones": [
       "Chronic Kidney Diseases"
+     ],
+     "acr": "Clarion-CKD",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2021-11-05",
+     "act": "2026-11-04",
+     "interv": [
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "KBP-5074",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Bosnia and Herzegovina",
+      "Bulgaria",
+      "Canada",
+      "China",
+      "Croatia",
+      "Czechia",
+      "Georgia",
+      "Germany",
+      "Hong Kong",
+      "Hungary",
+      "Israel",
+      "Latvia",
+      "Lithuania",
+      "Malaysia",
+      "Poland",
+      "Serbia",
+      "South Africa",
+      "South Korea",
+      "Spain",
+      "Taiwan",
+      "United States"
      ]
     },
     {
@@ -2801,6 +6920,40 @@
      "condiciones": [
       "Pulmonary Hypertension (World Health Organization Group 2)",
       "Heart Failure"
+     ],
+     "acr": "Re-PHIRE",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-04-24",
+     "act": "2026-10-27",
+     "interv": [
+      {
+       "n": "AZD3427",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Austria",
+      "Canada",
+      "China",
+      "Czechia",
+      "Denmark",
+      "Germany",
+      "Italy",
+      "Japan",
+      "Netherlands",
+      "Poland",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -2819,6 +6972,57 @@
      ],
      "condiciones": [
       "Liver Cirrhosis"
+     ],
+     "acr": "ZEAL",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2022-10-31",
+     "act": "2026-09-25",
+     "interv": [
+      {
+       "n": "Part A: Placebo (matching zibotentan capsule & matching dapagliflozin tablet)",
+       "t": "DRUG"
+      },
+      {
+       "n": "Part A: zibotentan (dose B) + dapagliflozin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Part B: Placebo (matching zibotentan capsule & matching dapagliflozin tablet)",
+       "t": "DRUG"
+      },
+      {
+       "n": "Part B: placebo (matching zibotentan capsule) + dapagliflozin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Part B: zibotentan (dose A) + dapagliflozin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Part B: zibotentan (dose B) + dapagliflozin",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Austria",
+      "Belgium",
+      "China",
+      "Czechia",
+      "Denmark",
+      "France",
+      "Germany",
+      "Netherlands",
+      "Romania",
+      "Spain",
+      "Switzerland",
+      "Taiwan",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -2837,6 +7041,24 @@
       "Acute Kidney Injury",
       "Cirrhosis",
       "Portal Hypertension"
+     ],
+     "acr": "NEPH-ROSIS",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2",
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2024-02-01",
+     "act": "2026-09-24",
+     "interv": [
+      {
+       "n": "MAP-Target Algorithm",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2855,6 +7077,42 @@
      ],
      "condiciones": [
       "Hypertension, Pulmonary"
+     ],
+     "acr": "CADENCE",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-12-29",
+     "act": "2026-09-23",
+     "interv": [
+      {
+       "n": "Sotatercept 0.3 mg/kg",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "Sotatercept 0.3 mg/kg escalating to 0.7 mg/kg",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "Canada",
+      "France",
+      "Germany",
+      "Israel",
+      "Italy",
+      "Mexico",
+      "Poland",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -2874,6 +7132,27 @@
       "Metabolic Syndrome",
       "Hypertension",
       "Overweight and Obesity"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-12-01",
+     "act": "2026-09-15",
+     "interv": [
+      {
+       "n": "Eplerenone",
+       "t": "DRUG"
+      },
+      {
+       "n": "Chlorthalidone with potassium chloride",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2893,6 +7172,31 @@
      "condiciones": [
       "Open Angle Glaucoma",
       "Ocular Hypertension"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-03-16",
+     "act": "2026-09-03",
+     "interv": [
+      {
+       "n": "OTX-TIC low dose Travoprost Intracameral Implant",
+       "t": "DRUG"
+      },
+      {
+       "n": "OTX-TIC high dose Travoprost Intracameral Implant",
+       "t": "DRUG"
+      },
+      {
+       "n": "Durysta, Bimatoprost Intracameral Implant 10 µg",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     }
    ]
@@ -2918,6 +7222,28 @@
      "condiciones": [
       "Psoriatic Arthritis",
       "Obesity"
+     ],
+     "acr": "TOGETHER-PsA",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-09-24",
+     "act": "2026-12-08",
+     "interv": [
+      {
+       "n": "Ixekizumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Tirzepatide",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Puerto Rico",
+      "United States"
      ]
     },
     {
@@ -2936,6 +7262,31 @@
      ],
      "condiciones": [
       "Nail Psoriasis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2025-09-10",
+     "act": "2026-12-03",
+     "interv": [
+      {
+       "n": "Methotrexate",
+       "t": "DRUG"
+      },
+      {
+       "n": "Triamcinolone Acetonide 10mg/mL",
+       "t": "DRUG"
+      },
+      {
+       "n": "Saline",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -2952,6 +7303,31 @@
      ],
      "condiciones": [
       "Psoriasis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2019-12-20",
+     "act": "2026-11-20",
+     "interv": [
+      {
+       "n": "Apremilast",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "Canada",
+      "Czechia",
+      "France",
+      "Israel",
+      "Italy",
+      "Russia",
+      "Spain",
+      "United States"
      ]
     },
     {
@@ -2969,6 +7345,29 @@
      ],
      "condiciones": [
       "Psoriasis"
+     ],
+     "acr": "Serenity PsO",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2022-11-17",
+     "act": "2026-11-19",
+     "interv": [
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "VTX958",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "Poland",
+      "United States"
      ]
     },
     {
@@ -2987,6 +7386,23 @@
       "Psoriasis",
       "Plaque Psoriasis",
       "Psoriasis Vulgaris"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-12-14",
+     "act": "2026-11-17",
+     "interv": [
+      {
+       "n": "Hypericin",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3004,6 +7420,23 @@
      "condiciones": [
       "Generalized Pustular Psoriasis",
       "Erythrodermic Psoriasis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-03-19",
+     "act": "2026-11-04",
+     "interv": [
+      {
+       "n": "TAK-279",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Japan"
      ]
     },
     {
@@ -3020,6 +7453,23 @@
      ],
      "condiciones": [
       "Psoriasis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-02-07",
+     "act": "2026-10-30",
+     "interv": [
+      {
+       "n": "Secukinumab Auto-Injector",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3038,6 +7488,38 @@
      ],
      "condiciones": [
       "Arthritis, Psoriatic"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-12-13",
+     "act": "2026-09-10",
+     "interv": [
+      {
+       "n": "Sonelokimab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "Adalimumab",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Bulgaria",
+      "Czechia",
+      "Estonia",
+      "Germany",
+      "Hungary",
+      "Poland",
+      "Spain",
+      "United States"
      ]
     },
     {
@@ -3054,6 +7536,25 @@
      ],
      "condiciones": [
       "Chronic Plaque Psoriasis"
+     ],
+     "acr": "DERMIS-OLE",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-02-12",
+     "act": "2026-09-09",
+     "interv": [
+      {
+       "n": "Topical roflumilast",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "Dominican Republic",
+      "United States"
      ]
     },
     {
@@ -3072,6 +7573,31 @@
      ],
      "condiciones": [
       "Plaque Psoriasis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-02-07",
+     "act": "2026-08-26",
+     "interv": [
+      {
+       "n": "roflumilast cream 0.3%",
+       "t": "DRUG"
+      },
+      {
+       "n": "Zoryve",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3089,6 +7615,33 @@
      ],
      "condiciones": [
       "Plaque Psoriasis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-10-25",
+     "act": "2026-08-18",
+     "interv": [
+      {
+       "n": "LY4100511",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "Czechia",
+      "Germany",
+      "Hungary",
+      "Japan",
+      "Poland",
+      "United States"
      ]
     },
     {
@@ -3106,6 +7659,25 @@
      "condiciones": [
       "Psoriasis",
       "Plaque Psoriasis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-03-01",
+     "act": "2026-08-07",
+     "interv": [
+      {
+       "n": "ARQ-151 cream 0.3%",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "Dominican Republic",
+      "United States"
      ]
     }
    ]
@@ -3131,6 +7703,27 @@
      "condiciones": [
       "Sjogren's Syndrome",
       "Keratoconjunctivitis Sicca"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-11-17",
+     "act": "2026-12-03",
+     "interv": [
+      {
+       "n": "Levocarnitine",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3147,6 +7740,23 @@
      ],
      "condiciones": [
       "Rheumatoid Arthritis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2025-03-19",
+     "act": "2026-11-27",
+     "interv": [
+      {
+       "n": "LY3541860",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3165,6 +7775,40 @@
      ],
      "condiciones": [
       "Sjogren's Syndrome"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-09-21",
+     "act": "2026-11-05",
+     "interv": [
+      {
+       "n": "Placebo",
+       "t": "OTHER"
+      },
+      {
+       "n": "Nipocalimab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Standard of Care Treatment",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "France",
+      "Germany",
+      "Italy",
+      "Japan",
+      "Netherlands",
+      "Poland",
+      "Portugal",
+      "Spain",
+      "Taiwan",
+      "United States"
      ]
     },
     {
@@ -3183,6 +7827,38 @@
      ],
      "condiciones": [
       "Rheumatoid Arthritis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-02-01",
+     "act": "2026-09-28",
+     "interv": [
+      {
+       "n": "ATI-450 50 mg oral tablet BID",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo oral tablet",
+       "t": "DRUG"
+      },
+      {
+       "n": "Methotrexate",
+       "t": "DRUG"
+      },
+      {
+       "n": "ATI-450 20 mg oral tablet BID",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Bulgaria",
+      "Czechia",
+      "Poland",
+      "United States"
      ]
     },
     {
@@ -3199,6 +7875,23 @@
      ],
      "condiciones": [
       "Rheumatoid Arthritis (RA)"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2017-07-20",
+     "act": "2026-08-11",
+     "interv": [
+      {
+       "n": "Acthar",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3216,6 +7909,58 @@
      ],
      "condiciones": [
       "Rheumatoid Arthritis"
+     ],
+     "acr": "FINCH 4",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2017-02-28",
+     "act": "2026-07-27",
+     "interv": [
+      {
+       "n": "Filgotinib",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo to match filgotinib",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Belgium",
+      "Bulgaria",
+      "Canada",
+      "Chile",
+      "Czechia",
+      "France",
+      "Germany",
+      "Hong Kong",
+      "Hungary",
+      "India",
+      "Ireland",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Malaysia",
+      "Mexico",
+      "New Zealand",
+      "Poland",
+      "Romania",
+      "Russia",
+      "Serbia",
+      "Slovakia",
+      "South Africa",
+      "South Korea",
+      "Spain",
+      "Taiwan",
+      "Thailand",
+      "Ukraine",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3234,6 +7979,31 @@
      ],
      "condiciones": [
       "Rheumatoid Arthritis"
+     ],
+     "acr": "CONTROL-RA",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2023-07-25",
+     "act": "2026-07-20",
+     "interv": [
+      {
+       "n": "Placebo for VIB4920",
+       "t": "DRUG"
+      },
+      {
+       "n": "VIB4920 with TNFi",
+       "t": "DRUG"
+      },
+      {
+       "n": "VIB4920 without TNFi",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3251,6 +8021,27 @@
      ],
      "condiciones": [
       "Rheumatoid Arthritis"
+     ],
+     "acr": "RA-BRANCH",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-02-14",
+     "act": "2026-07-10",
+     "interv": [
+      {
+       "n": "Baricitinib",
+       "t": "DRUG"
+      },
+      {
+       "n": "TNF Inhibitor",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3268,6 +8059,50 @@
      ],
      "condiciones": [
       "Rheumatoid Arthritis"
+     ],
+     "acr": "RA-BRIDGE",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2019-04-25",
+     "act": "2026-06-24",
+     "interv": [
+      {
+       "n": "Baricitinib",
+       "t": "DRUG"
+      },
+      {
+       "n": "TNF Inhibitor",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Austria",
+      "Belgium",
+      "Czechia",
+      "Denmark",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Israel",
+      "Italy",
+      "Lithuania",
+      "Netherlands",
+      "Poland",
+      "Puerto Rico",
+      "Romania",
+      "Russia",
+      "Slovakia",
+      "South Africa",
+      "Spain",
+      "Switzerland",
+      "Turkey (Türkiye)",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3285,6 +8120,49 @@
      ],
      "condiciones": [
       "Sjögren Syndrome"
+     ],
+     "acr": "TWINSS",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2019-10-01",
+     "act": "2026-05-18",
+     "interv": [
+      {
+       "n": "CFZ533",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "OTHER"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Austria",
+      "Brazil",
+      "Canada",
+      "Chile",
+      "Colombia",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Netherlands",
+      "Portugal",
+      "Romania",
+      "Russia",
+      "South Korea",
+      "Sweden",
+      "Turkey (Türkiye)",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3304,6 +8182,31 @@
      "condiciones": [
       "Rheumatoid Arthritis",
       "Cardiovascular Diseases"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2018-09-22",
+     "act": "2026-05-14",
+     "interv": [
+      {
+       "n": "celecoxib 200mg capsule",
+       "t": "DRUG"
+      },
+      {
+       "n": "naproxen sodium 550mg tablet",
+       "t": "DRUG"
+      },
+      {
+       "n": "Aspirin 81mg tablet",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3321,6 +8224,27 @@
      ],
      "condiciones": [
       "Rheumatoid Arthritis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-08-09",
+     "act": "2026-04-08",
+     "interv": [
+      {
+       "n": "2-HOBA",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "OTHER"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     }
    ]
@@ -3345,6 +8269,39 @@
      ],
      "condiciones": [
       "Ulcerative Colitis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2023-04-28",
+     "act": "2026-11-24",
+     "interv": [
+      {
+       "n": "Efavaleukin alfa",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Bulgaria",
+      "Denmark",
+      "Germany",
+      "Hungary",
+      "Japan",
+      "Mexico",
+      "Poland",
+      "Romania",
+      "South Korea",
+      "Switzerland",
+      "Turkey (Türkiye)",
+      "United States"
      ]
     },
     {
@@ -3362,6 +8319,35 @@
      ],
      "condiciones": [
       "Colitis, Ulcerative"
+     ],
+     "acr": "UNIFI Jr",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-03-17",
+     "act": "2026-10-20",
+     "interv": [
+      {
+       "n": "Ustekinumab Dose Based on BSA and Body Weight",
+       "t": "DRUG"
+      },
+      {
+       "n": "Matching Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "Germany",
+      "Hungary",
+      "Israel",
+      "Japan",
+      "Poland",
+      "Russia",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3379,6 +8365,53 @@
      ],
      "condiciones": [
       "Ulcerative Colitis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-01-25",
+     "act": "2026-09-10",
+     "interv": [
+      {
+       "n": "ABX464",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Belgium",
+      "Bosnia and Herzegovina",
+      "Brazil",
+      "Bulgaria",
+      "Canada",
+      "Croatia",
+      "Czechia",
+      "France",
+      "Germany",
+      "Hungary",
+      "India",
+      "Ireland",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Lithuania",
+      "Mexico",
+      "New Zealand",
+      "Poland",
+      "Romania",
+      "Serbia",
+      "Slovakia",
+      "Spain",
+      "Ukraine",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3396,6 +8429,50 @@
      ],
      "condiciones": [
       "Ulcerative Colitis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-11-16",
+     "act": "2026-09-10",
+     "interv": [
+      {
+       "n": "ABX464",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Austria",
+      "Belgium",
+      "Bulgaria",
+      "Canada",
+      "China",
+      "Czechia",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "India",
+      "Italy",
+      "Netherlands",
+      "Poland",
+      "Portugal",
+      "South Korea",
+      "Spain",
+      "Switzerland",
+      "Turkey (Türkiye)",
+      "Ukraine",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3412,6 +8489,40 @@
      ],
      "condiciones": [
       "Crohn's Disease (CD)"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2016-05-18",
+     "act": "2026-08-13",
+     "interv": [
+      {
+       "n": "ABT-494",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "Canada",
+      "Czechia",
+      "Denmark",
+      "France",
+      "Germany",
+      "Hungary",
+      "Israel",
+      "Italy",
+      "Netherlands",
+      "New Zealand",
+      "Norway",
+      "Poland",
+      "Romania",
+      "Slovakia",
+      "Spain",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3430,6 +8541,28 @@
      "condiciones": [
       "Perianal Fistula",
       "Crohn's Disease"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2023-08-28",
+     "act": "2026-08-11",
+     "interv": [
+      {
+       "n": "ExoFlo",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Local injection of normal saline",
+       "t": "OTHER"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3448,6 +8581,53 @@
      ],
      "condiciones": [
       "Ulcerative Proctitis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-12-10",
+     "act": "2026-08-06",
+     "interv": [
+      {
+       "n": "Twice daily 90 mg hydrocortisone acetate suppository administered with Sephure applicator",
+       "t": "COMBINATION_PRODUCT"
+      },
+      {
+       "n": "Once daily 90 mg hydrocortisone acetate or placebo suppository administered with Sephure applicator",
+       "t": "COMBINATION_PRODUCT"
+      },
+      {
+       "n": "Twice daily placebo suppository administered with Sephure applicator",
+       "t": "COMBINATION_PRODUCT"
+      }
+     ],
+     "paises": [
+      "Bulgaria",
+      "China",
+      "Denmark",
+      "France",
+      "Georgia",
+      "Germany",
+      "India",
+      "Italy",
+      "Jordan",
+      "Lebanon",
+      "Libya",
+      "Moldova",
+      "Philippines",
+      "Poland",
+      "Romania",
+      "Russia",
+      "Saudi Arabia",
+      "South Africa",
+      "Spain",
+      "Turkey (Türkiye)",
+      "Ukraine",
+      "United States",
+      "Vietnam"
      ]
     },
     {
@@ -3465,6 +8645,35 @@
      ],
      "condiciones": [
       "Crohn Disease"
+     ],
+     "acr": "UNITI Jr",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-04-06",
+     "act": "2026-07-30",
+     "interv": [
+      {
+       "n": "Ustekinumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "Germany",
+      "Hungary",
+      "Israel",
+      "Japan",
+      "Poland",
+      "Russia",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3482,6 +8691,27 @@
      ],
      "condiciones": [
       "Crohn's Disease"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2010-08",
+     "act": "2026-07-07",
+     "interv": [
+      {
+       "n": "Human Placenta-Derived Cells PDA001 Intravenous Infusion",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Vehicle Control",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3499,6 +8729,68 @@
      ],
      "condiciones": [
       "Crohn's Disease"
+     ],
+     "acr": "CULTIVATE",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2",
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2020-01-06",
+     "act": "2026-07-01",
+     "interv": [
+      {
+       "n": "Etrasimod",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Austria",
+      "Belarus",
+      "Belgium",
+      "Bulgaria",
+      "Canada",
+      "Chile",
+      "Colombia",
+      "Croatia",
+      "Czechia",
+      "Denmark",
+      "Egypt",
+      "France",
+      "Georgia",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "India",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Lebanon",
+      "Lithuania",
+      "Malaysia",
+      "Mexico",
+      "Moldova",
+      "Netherlands",
+      "Poland",
+      "Romania",
+      "Russia",
+      "Serbia",
+      "Slovakia",
+      "South Africa",
+      "South Korea",
+      "Spain",
+      "Switzerland",
+      "Turkey (Türkiye)",
+      "Ukraine",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3518,6 +8810,52 @@
      "condiciones": [
       "Crohn's Disease",
       "IBD"
+     ],
+     "acr": "INTREPID",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2",
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2018-12-07",
+     "act": "2026-06-23",
+     "interv": [
+      {
+       "n": "Brazikumab low dose",
+       "t": "DRUG"
+      },
+      {
+       "n": "Brazikumab high dose",
+       "t": "DRUG"
+      },
+      {
+       "n": "Humira®",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "Czechia",
+      "Germany",
+      "Hungary",
+      "India",
+      "Israel",
+      "Italy",
+      "Poland",
+      "Russia",
+      "Slovakia",
+      "South Africa",
+      "South Korea",
+      "Spain",
+      "Taiwan",
+      "Ukraine",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3536,6 +8874,45 @@
      "condiciones": [
       "Ulcerative Colitis",
       "IBD"
+     ],
+     "acr": "Expedition",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2018-08-07",
+     "act": "2026-06-23",
+     "interv": [
+      {
+       "n": "Brazikumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "Czechia",
+      "Germany",
+      "Hungary",
+      "India",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Poland",
+      "Puerto Rico",
+      "Russia",
+      "Slovakia",
+      "South Africa",
+      "South Korea",
+      "Spain",
+      "Taiwan",
+      "Ukraine",
+      "United Kingdom",
+      "United States"
      ]
     }
    ]
@@ -3560,7 +8937,26 @@
      ],
      "condiciones": [
       "Allergic Asthma"
-     ]
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2008-12-31",
+     "act": "2026-12-14",
+     "interv": [
+      {
+       "n": "Lebrikizumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": []
     },
     {
      "nct": "NCT02099656",
@@ -3578,6 +8974,39 @@
      ],
      "condiciones": [
       "Asthma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2014-11-06",
+     "act": "2026-11-27",
+     "interv": [
+      {
+       "n": "Lebrikizumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "Inhaled corticposteroids (ICS)",
+       "t": "DRUG"
+      },
+      {
+       "n": "Second Asthma Controller Medication",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "France",
+      "Sweden",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3596,6 +9025,23 @@
       "Nasal Polyps",
       "Asthma, Aspirin-Induced",
       "Aspirin-Exacerbated Respiratory Disease"
+     ],
+     "acr": "MARINER",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2023-08-01",
+     "act": "2026-11-13",
+     "interv": [
+      {
+       "n": "Dupilumab",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3613,6 +9059,41 @@
      ],
      "condiciones": [
       "Asthma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2014-02-21",
+     "act": "2026-11-10",
+     "interv": [
+      {
+       "n": "Lebrikizumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Belgium",
+      "Czechia",
+      "Denmark",
+      "France",
+      "Mexico",
+      "Netherlands",
+      "New Zealand",
+      "Poland",
+      "Puerto Rico",
+      "Slovakia",
+      "Slovenia",
+      "Spain",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3630,6 +9111,34 @@
      ],
      "condiciones": [
       "Asthma"
+     ],
+     "acr": "PERFORM",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2024-04-16",
+     "act": "2026-10-06",
+     "interv": [
+      {
+       "n": "Fluticasone furoate/umeclidinium bromide/vilanterol trifenatate",
+       "t": "DRUG"
+      },
+      {
+       "n": "Inhaled corticosteroids/long-acting beta-2 agonists",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Canada",
+      "China",
+      "Japan",
+      "South Korea",
+      "Taiwan",
+      "United States"
      ]
     },
     {
@@ -3647,6 +9156,39 @@
      ],
      "condiciones": [
       "Asthma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-05-31",
+     "act": "2026-10-06",
+     "interv": [
+      {
+       "n": "Salbutamol HFA-134a",
+       "t": "DRUG"
+      },
+      {
+       "n": "Salbutamol HFA-152a",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Canada",
+      "France",
+      "Greece",
+      "Italy",
+      "Panama",
+      "Philippines",
+      "Poland",
+      "Spain",
+      "Thailand",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3665,6 +9207,34 @@
      "condiciones": [
       "Asthma",
       "Chronic Obstructive Pulmonary Disease"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2022-06-27",
+     "act": "2026-09-14",
+     "interv": [
+      {
+       "n": "ARO-MUC5AC",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "New Zealand",
+      "Poland",
+      "South Korea",
+      "Spain",
+      "Thailand",
+      "United Kingdom"
      ]
     },
     {
@@ -3682,6 +9252,24 @@
      "condiciones": [
       "Asthma",
       "Genotype"
+     ],
+     "acr": "DHEA",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-03-03",
+     "act": "2026-09-02",
+     "interv": [
+      {
+       "n": "Slow Release DHEA",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3700,6 +9288,31 @@
      ],
      "condiciones": [
       "Asthma"
+     ],
+     "acr": "MITCHELL",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2025-02-10",
+     "act": "2026-08-27",
+     "interv": [
+      {
+       "n": "Intervention: AS MDI",
+       "t": "COMBINATION_PRODUCT"
+      },
+      {
+       "n": "Intervention: Ventolin Evohaler",
+       "t": "COMBINATION_PRODUCT"
+      },
+      {
+       "n": "Intervention: Placebo matching AS MDI",
+       "t": "COMBINATION_PRODUCT"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3717,6 +9330,27 @@
      ],
      "condiciones": [
       "Asthma"
+     ],
+     "acr": "FORTUNE",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2017-10-09",
+     "act": "2026-08-10",
+     "interv": [
+      {
+       "n": "Foster 100/6µg NEXThaler",
+       "t": "DRUG"
+      },
+      {
+       "n": "Foster 100/6µg pMDI",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "China"
      ]
     },
     {
@@ -3734,6 +9368,52 @@
      ],
      "condiciones": [
       "Asthma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2013-07-25",
+     "act": "2026-07-17",
+     "interv": [
+      {
+       "n": "Lebrikizumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Belgium",
+      "Canada",
+      "Chile",
+      "Colombia",
+      "Czechia",
+      "France",
+      "Hungary",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Mexico",
+      "New Zealand",
+      "Poland",
+      "Romania",
+      "Russia",
+      "Serbia",
+      "Slovakia",
+      "South Africa",
+      "South Korea",
+      "Spain",
+      "Turkey (Türkiye)",
+      "Ukraine",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3752,6 +9432,41 @@
      ],
      "condiciones": [
       "Asthma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2014-06-07",
+     "act": "2026-07-17",
+     "interv": [
+      {
+       "n": "Lebrikizumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Montelukast",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "OTHER"
+      }
+     ],
+     "paises": [
+      "Brazil",
+      "Bulgaria",
+      "Canada",
+      "Czechia",
+      "New Zealand",
+      "Poland",
+      "Romania",
+      "Russia",
+      "South Africa",
+      "United Kingdom",
+      "United States"
      ]
     }
    ]
@@ -3776,6 +9491,27 @@
      ],
      "condiciones": [
       "COPD"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2019-01-24",
+     "act": "2026-12-14",
+     "interv": [
+      {
+       "n": "Umeclidinium / Vilanterol Dry Powder Inhaler",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3794,6 +9530,35 @@
      ],
      "condiciones": [
       "Chronic Obstructive Pulmonary Disease"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2025-10-06",
+     "act": "2026-12-08",
+     "interv": [
+      {
+       "n": "Ensifentrine 3 mg",
+       "t": "DRUG"
+      },
+      {
+       "n": "Glycopyrrolate 42.5 mcg",
+       "t": "DRUG"
+      },
+      {
+       "n": "Ensifentrine 1.5 mg",
+       "t": "DRUG"
+      },
+      {
+       "n": "Ensifentrine 3 mg (marketed formulation)",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3811,6 +9576,56 @@
      ],
      "condiciones": [
       "Chronic Obstructive Pulmonary Disease"
+     ],
+     "acr": "RESOLUTE",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2019-08-26",
+     "act": "2026-11-20",
+     "interv": [
+      {
+       "n": "Benralizumab",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Placebo",
+       "t": "BIOLOGICAL"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Austria",
+      "Belgium",
+      "Brazil",
+      "Bulgaria",
+      "Canada",
+      "Chile",
+      "China",
+      "Colombia",
+      "Czechia",
+      "Denmark",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "India",
+      "Italy",
+      "Japan",
+      "Mexico",
+      "Netherlands",
+      "New Zealand",
+      "Philippines",
+      "Poland",
+      "South Korea",
+      "Spain",
+      "Sweden",
+      "Turkey (Türkiye)",
+      "United Kingdom",
+      "United States",
+      "Vietnam"
      ]
     },
     {
@@ -3829,6 +9644,52 @@
      ],
      "condiciones": [
       "Pulmonary Disease, Chronic Obstructive"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2008-04-15",
+     "act": "2026-10-29",
+     "interv": [
+      {
+       "n": "FDC tiotropium / salmeterol",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "Salmeterol",
+       "t": "DRUG"
+      },
+      {
+       "n": "Tiotropium (Spiriva®)",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Austria",
+      "Belgium",
+      "Canada",
+      "Denmark",
+      "Estonia",
+      "Finland",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Italy",
+      "Latvia",
+      "Lithuania",
+      "Netherlands",
+      "Slovakia",
+      "South Korea",
+      "Sweden",
+      "United States"
      ]
     },
     {
@@ -3846,6 +9707,62 @@
      ],
      "condiciones": [
       "Chronic Obstructive Pulmonary Disease (COPD)"
+     ],
+     "acr": "ARNASA",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2022-12-29",
+     "act": "2026-11-24",
+     "interv": [
+      {
+       "n": "Astegolimab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Austria",
+      "Belgium",
+      "Brazil",
+      "Bulgaria",
+      "Canada",
+      "Chile",
+      "China",
+      "Czechia",
+      "Denmark",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "India",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Kenya",
+      "Latvia",
+      "Netherlands",
+      "New Zealand",
+      "Philippines",
+      "Poland",
+      "Puerto Rico",
+      "South Africa",
+      "South Korea",
+      "Spain",
+      "Sweden",
+      "Switzerland",
+      "Taiwan",
+      "Thailand",
+      "Turkey (Türkiye)",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3863,6 +9780,50 @@
      ],
      "condiciones": [
       "Chronic Obstructive Pulmonary Disease"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-10-05",
+     "act": "2026-10-16",
+     "interv": [
+      {
+       "n": "Astegolimab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Belgium",
+      "Bulgaria",
+      "Canada",
+      "Chile",
+      "Czechia",
+      "Denmark",
+      "France",
+      "Germany",
+      "Hong Kong",
+      "Israel",
+      "Mexico",
+      "Netherlands",
+      "New Zealand",
+      "Peru",
+      "Poland",
+      "Romania",
+      "South Africa",
+      "South Korea",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3880,6 +9841,47 @@
      ],
      "condiciones": [
       "Chronic Obstructive Pulmonary Disease"
+     ],
+     "acr": "AERIFY-1",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-12-16",
+     "act": "2026-10-15",
+     "interv": [
+      {
+       "n": "Itepekimab SAR440340",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Bulgaria",
+      "Chile",
+      "China",
+      "Czechia",
+      "Georgia",
+      "Greece",
+      "Hungary",
+      "India",
+      "Israel",
+      "Italy",
+      "Mauritius",
+      "Mexico",
+      "Poland",
+      "Romania",
+      "Russia",
+      "Slovakia",
+      "Taiwan",
+      "Ukraine",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3898,6 +9900,27 @@
      "condiciones": [
       "COPD",
       "Acute Respiratory Failure"
+     ],
+     "acr": "RARICO",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-11-01",
+     "act": "2026-10-14",
+     "interv": [
+      {
+       "n": "Revefenacin Inhalation Solution [Yupelri]",
+       "t": "DRUG"
+      },
+      {
+       "n": "Ipratropium Bromide",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -3915,6 +9938,55 @@
      ],
      "condiciones": [
       "Chronic Obstructive Pulmonary Disease"
+     ],
+     "acr": "AERIFY-2",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-02-12",
+     "act": "2026-10-09",
+     "interv": [
+      {
+       "n": "Itepekimab SAR440340",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Brazil",
+      "Bulgaria",
+      "Canada",
+      "Chile",
+      "Czechia",
+      "Denmark",
+      "Estonia",
+      "France",
+      "Georgia",
+      "Germany",
+      "Hungary",
+      "India",
+      "Israel",
+      "Japan",
+      "Latvia",
+      "Lithuania",
+      "Mexico",
+      "Netherlands",
+      "Norway",
+      "Poland",
+      "Portugal",
+      "Puerto Rico",
+      "South Africa",
+      "South Korea",
+      "Spain",
+      "Turkey (Türkiye)",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -3933,6 +10005,34 @@
      "condiciones": [
       "Asthma",
       "Chronic Obstructive Pulmonary Disease"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2022-06-27",
+     "act": "2026-09-14",
+     "interv": [
+      {
+       "n": "ARO-MUC5AC",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "New Zealand",
+      "Poland",
+      "South Korea",
+      "Spain",
+      "Thailand",
+      "United Kingdom"
      ]
     },
     {
@@ -3950,6 +10050,35 @@
      ],
      "condiciones": [
       "Chronic Obstructive Pulmonary Disease"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2015-09-17",
+     "act": "2026-09-10",
+     "interv": [
+      {
+       "n": "Lebrikizumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Bulgaria",
+      "Canada",
+      "Denmark",
+      "Hungary",
+      "Mexico",
+      "Poland",
+      "Russia",
+      "United States"
      ]
     },
     {
@@ -3966,6 +10095,29 @@
      ],
      "condiciones": [
       "Chronic Obstructive Pulmonary Disease"
+     ],
+     "acr": "AERIFY-3",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-05-19",
+     "act": "2026-08-31",
+     "interv": [
+      {
+       "n": "Itepekimab SAR440340",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "Brazil",
+      "Denmark",
+      "Germany",
+      "Netherlands",
+      "United Kingdom",
+      "United States"
      ]
     }
    ]
@@ -3989,6 +10141,26 @@
      ],
      "condiciones": [
       "Tuberous Sclerosis Complex Associated Neuropsychiatric Disease"
+     ],
+     "acr": "EpiCom",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-06-29",
+     "act": "2026-12-14",
+     "interv": [
+      {
+       "n": "Cannabidiol Oral Solution [Epidiolex]",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "Poland",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -4006,6 +10178,27 @@
      ],
      "condiciones": [
       "Multiple Sclerosis Fatigue"
+     ],
+     "acr": "INKLING-MS",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-01-25",
+     "act": "2026-12-11",
+     "interv": [
+      {
+       "n": "Ketamine",
+       "t": "DRUG"
+      },
+      {
+       "n": "Midazolam",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4023,6 +10216,33 @@
      ],
      "condiciones": [
       "Multiple Sclerosis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2024-03-19",
+     "act": "2026-11-12",
+     "interv": [
+      {
+       "n": "LY3541860",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "France",
+      "Italy",
+      "Latvia",
+      "Poland",
+      "Slovakia",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -4040,6 +10260,28 @@
      ],
      "condiciones": [
       "Multiple Sclerosis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-03-12",
+     "act": "2026-10-15",
+     "interv": [
+      {
+       "n": "[F-18]PBR06",
+       "t": "DRUG"
+      },
+      {
+       "n": "[C-11]Methylreboxetine",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4058,6 +10300,25 @@
       "Tumor",
       "Tumor, Solid",
       "Metastasis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-03-10",
+     "act": "2026-10-28",
+     "interv": [
+      {
+       "n": "nab-sirolimus",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Puerto Rico",
+      "South Korea",
+      "United States"
      ]
     },
     {
@@ -4074,6 +10335,48 @@
      ],
      "condiciones": [
       "Multiple Sclerosis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2018-07-12",
+     "act": "2026-09-25",
+     "interv": [
+      {
+       "n": "Ocrelizumab",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Belgium",
+      "Brazil",
+      "Bulgaria",
+      "Canada",
+      "Croatia",
+      "Czechia",
+      "Denmark",
+      "Estonia",
+      "Finland",
+      "France",
+      "Hungary",
+      "Ireland",
+      "Italy",
+      "Kuwait",
+      "Mexico",
+      "Netherlands",
+      "Norway",
+      "Poland",
+      "Portugal",
+      "Slovakia",
+      "Slovenia",
+      "Spain",
+      "Sweden",
+      "Turkey (Türkiye)",
+      "United Kingdom"
      ]
     },
     {
@@ -4093,6 +10396,50 @@
      "condiciones": [
       "Relapsing Multiple Sclerosis",
       "Primary Progressive Multiple Sclerosis"
+     ],
+     "acr": "Ocarina II",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-05-03",
+     "act": "2026-08-11",
+     "interv": [
+      {
+       "n": "Ocrelizumab IV",
+       "t": "DRUG"
+      },
+      {
+       "n": "Ocrelizumab SC",
+       "t": "DRUG"
+      },
+      {
+       "n": "Methylprednisolone IV",
+       "t": "DRUG"
+      },
+      {
+       "n": "Diphenhydramine IV",
+       "t": "DRUG"
+      },
+      {
+       "n": "Dexamethasone given orally",
+       "t": "DRUG"
+      },
+      {
+       "n": "Desloratadine given orally",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Brazil",
+      "Czechia",
+      "Italy",
+      "New Zealand",
+      "Poland",
+      "Spain",
+      "Turkey (Türkiye)",
+      "United States"
      ]
     },
     {
@@ -4110,6 +10457,36 @@
      ],
      "condiciones": [
       "Multiple Sclerosis, Relapsing-Remitting"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2019-09-19",
+     "act": "2026-08-05",
+     "interv": [
+      {
+       "n": "GA Depot",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "OTHER"
+      }
+     ],
+     "paises": [
+      "Belarus",
+      "Bosnia and Herzegovina",
+      "Bulgaria",
+      "Estonia",
+      "Georgia",
+      "Israel",
+      "Moldova",
+      "Russia",
+      "Ukraine",
+      "United States"
      ]
     },
     {
@@ -4127,6 +10504,23 @@
      "condiciones": [
       "Multiple Sclerosis",
       "Multiple Sclerosis, Relapsing-Remitting"
+     ],
+     "acr": "CLOCK-MS",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2019-10-28",
+     "act": "2026-07-28",
+     "interv": [
+      {
+       "n": "Cladribine",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4145,6 +10539,52 @@
      ],
      "condiciones": [
       "Multiple Sclerosis"
+     ],
+     "acr": "GAVOTTE",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2020-12-03",
+     "act": "2026-07-24",
+     "interv": [
+      {
+       "n": "Ocrelizumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Antihistamine",
+       "t": "DRUG"
+      },
+      {
+       "n": "Methylprednisolone",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Belgium",
+      "Brazil",
+      "Bulgaria",
+      "Canada",
+      "Denmark",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Italy",
+      "Mexico",
+      "Peru",
+      "Poland",
+      "Portugal",
+      "Russia",
+      "Spain",
+      "Switzerland",
+      "Turkey (Türkiye)",
+      "Ukraine",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -4163,6 +10603,59 @@
      ],
      "condiciones": [
       "Relapsing-remitting Multiple Sclerosis"
+     ],
+     "acr": "Operetta 2",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2022-05-19",
+     "act": "2026-07-15",
+     "interv": [
+      {
+       "n": "Ocrelizumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Ocrelizumab Placebo",
+       "t": "OTHER"
+      },
+      {
+       "n": "Fingolimod",
+       "t": "DRUG"
+      },
+      {
+       "n": "Fingolimod Placebo",
+       "t": "OTHER"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Austria",
+      "Belgium",
+      "Brazil",
+      "Canada",
+      "Estonia",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "India",
+      "Italy",
+      "Latvia",
+      "Mexico",
+      "Morocco",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Serbia",
+      "Spain",
+      "Switzerland",
+      "Ukraine",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -4183,6 +10676,42 @@
       "Spasticity",
       "Cerebrovascular Accident",
       "Multiple Sclerosis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2",
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2021-11-02",
+     "act": "2026-05-27",
+     "interv": [
+      {
+       "n": "Phase 2; Low Dose MYOBLOC (10,000 Units)",
+       "t": "DRUG"
+      },
+      {
+       "n": "Phase 2; High Dose MYOBLOC (20,000 Units)",
+       "t": "DRUG"
+      },
+      {
+       "n": "Phase 2; Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "Phase 3; MYOBLOC",
+       "t": "DRUG"
+      },
+      {
+       "n": "Phase 3; Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Hungary",
+      "Poland",
+      "United States"
      ]
     }
    ]
@@ -4207,6 +10736,27 @@
      ],
      "condiciones": [
       "ALS (Amyotrophic Lateral Sclerosis)"
+     ],
+     "acr": "Tregs in ALS",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2019-08-14",
+     "act": "2026-10-28",
+     "interv": [
+      {
+       "n": "Monthly autologous Treg cells infusions + 3 times per week Interleukin-2 injections",
+       "t": "BIOLOGICAL"
+      },
+      {
+       "n": "Monthly placebo infusions + 3 times per week placebo injections",
+       "t": "OTHER"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4225,6 +10775,35 @@
      ],
      "condiciones": [
       "Amyotrophic Lateral Sclerosis ALS"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-06-12",
+     "act": "2026-10-27",
+     "interv": [
+      {
+       "n": "Astaxanthin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Protandim",
+       "t": "DRUG"
+      },
+      {
+       "n": "Melatonin",
+       "t": "DRUG"
+      },
+      {
+       "n": "MitoQ",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4242,6 +10821,32 @@
      ],
      "condiciones": [
       "Amyotrophic Lateral Sclerosis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-09-02",
+     "act": "2026-12-02",
+     "interv": [
+      {
+       "n": "AP-101",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "Canada",
+      "Germany",
+      "South Korea",
+      "Sweden",
+      "United States"
      ]
     },
     {
@@ -4260,6 +10865,27 @@
      "condiciones": [
       "Amyotrophic Lateral Sclerosis",
       "ALS"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-12-23",
+     "act": "2026-09-29",
+     "interv": [
+      {
+       "n": "LAM-002A",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "OTHER"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4277,6 +10903,25 @@
      "condiciones": [
       "Amyotrophic Lateral Sclerosis",
       "Frontotemporal Dementia"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2022-12-14",
+     "act": "2026-09-09",
+     "interv": [
+      {
+       "n": "WVE-004 10 mg Q12W",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Netherlands",
+      "United Kingdom"
      ]
     },
     {
@@ -4295,6 +10940,24 @@
       "Amyotrophic Lateral Sclerosis",
       "Alzheimer Disease",
       "Mild Cognitive Impairment"
+     ],
+     "acr": "NADALS",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-12-05",
+     "act": "2026-06-30",
+     "interv": [
+      {
+       "n": "Baricitinib",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4312,6 +10975,28 @@
      ],
      "condiciones": [
       "Amyotrophic Lateral Sclerosis"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2",
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-05-24",
+     "act": "2026-11-18",
+     "interv": [
+      {
+       "n": "DNL343",
+       "t": "DRUG"
+      },
+      {
+       "n": "Matching Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     }
    ]
@@ -4335,6 +11020,24 @@
      ],
      "condiciones": [
       "Muscular Dystrophy, Duchenne"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2022-08-08",
+     "act": "2026-12-01",
+     "interv": [
+      {
+       "n": "PF-06939926",
+       "t": "GENETIC"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "United States"
      ]
     },
     {
@@ -4351,6 +11054,23 @@
      ],
      "condiciones": [
       "Duchenne Muscular Dystrophy"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2023-03-13",
+     "act": "2026-11-12",
+     "interv": [
+      {
+       "n": "fordadistrogene movaparvovec",
+       "t": "BIOLOGICAL"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4367,6 +11087,24 @@
      ],
      "condiciones": [
       "Duchenne Muscular Dystrophy"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2",
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-12-14",
+     "act": "2026-10-27",
+     "interv": [
+      {
+       "n": "Tadalafil",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4383,6 +11121,24 @@
      ],
      "condiciones": [
       "Duchenne Muscular Dystrophy"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2010-11-22",
+     "act": "2026-10-08",
+     "interv": [
+      {
+       "n": "Ataluren",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "United States"
      ]
     },
     {
@@ -4400,6 +11156,28 @@
      ],
      "condiciones": [
       "Becker Muscular Dystrophy"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-07-07",
+     "act": "2026-09-15",
+     "interv": [
+      {
+       "n": "Vamorolone",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Italy",
+      "United States"
      ]
     },
     {
@@ -4418,6 +11196,31 @@
      ],
      "condiciones": [
       "Duchenne Muscular Dystrophy (DMD)"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-07-30",
+     "act": "2026-03-13",
+     "interv": [
+      {
+       "n": "Prednisone",
+       "t": "DRUG"
+      },
+      {
+       "n": "Exercise Training on standard steroid regimen",
+       "t": "BEHAVIORAL"
+      },
+      {
+       "n": "Exercise training on twice-weekly steroids",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4437,6 +11240,44 @@
       "Muscular Dystrophy, Duchenne",
       "Muscular Dystrophies",
       "Muscular Disorders, Atrophic"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2017-07-06",
+     "act": "2026-03-10",
+     "interv": [
+      {
+       "n": "Ataluren",
+       "t": "DRUG"
+      },
+      {
+       "n": "PLACEBO",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Brazil",
+      "Bulgaria",
+      "Canada",
+      "China",
+      "Hong Kong",
+      "India",
+      "Japan",
+      "Malaysia",
+      "Mexico",
+      "Poland",
+      "Puerto Rico",
+      "Russia",
+      "South Korea",
+      "Taiwan",
+      "Thailand",
+      "Turkey (Türkiye)",
+      "United States"
      ]
     },
     {
@@ -4455,6 +11296,27 @@
      "condiciones": [
       "Duchenne Muscular Dystrophy Cardiomyopathy",
       "Cardiomyopathy, Dilated"
+     ],
+     "acr": "DMD",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-10-19",
+     "act": "2026-03-17",
+     "interv": [
+      {
+       "n": "Ifetroban",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     }
    ]
@@ -4478,7 +11340,22 @@
      ],
      "condiciones": [
       "Von Willebrand Disease"
-     ]
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2008-07-08",
+     "act": "2026-09-30",
+     "interv": [
+      {
+       "n": "Alphanate SD/HT",
+       "t": "BIOLOGICAL"
+      }
+     ],
+     "paises": []
     },
     {
      "nct": "NCT03938792",
@@ -4495,6 +11372,42 @@
      "condiciones": [
       "Hemophilia A",
       "Hemophilia B"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-03-09",
+     "act": "2026-08-14",
+     "interv": [
+      {
+       "n": "PF-06741086",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Bulgaria",
+      "Canada",
+      "China",
+      "Croatia",
+      "France",
+      "Hong Kong",
+      "India",
+      "Italy",
+      "Japan",
+      "Mexico",
+      "Oman",
+      "Russia",
+      "Saudi Arabia",
+      "Serbia",
+      "South Africa",
+      "South Korea",
+      "Spain",
+      "Taiwan",
+      "Turkey (Türkiye)",
+      "United States"
      ]
     },
     {
@@ -4511,6 +11424,25 @@
      ],
      "condiciones": [
       "Hemophilia B"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2021-12-06",
+     "act": "2026-07-31",
+     "interv": [
+      {
+       "n": "verbrinacogene setparvovec",
+       "t": "GENETIC"
+      }
+     ],
+     "paises": [
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -4527,6 +11459,28 @@
      ],
      "condiciones": [
       "Hemophilia"
+     ],
+     "acr": "SCOPE HIM",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2024-06-07",
+     "act": "2026-07-31",
+     "interv": [
+      {
+       "n": "Coagulation Factor VIIa (Recombinant)",
+       "t": "BIOLOGICAL"
+      }
+     ],
+     "paises": [
+      "Malaysia",
+      "Mexico",
+      "South Africa",
+      "Thailand",
+      "Turkey (Türkiye)",
+      "United States"
      ]
     },
     {
@@ -4544,6 +11498,27 @@
      ],
      "condiciones": [
       "Valvular Heart Surgery"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2023-10-25",
+     "act": "2026-06-24",
+     "interv": [
+      {
+       "n": "Prothrombin Complex Concentrate, Human",
+       "t": "DRUG"
+      },
+      {
+       "n": "Fresh Frozen Plasma",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "China"
      ]
     }
    ]
@@ -4568,6 +11543,36 @@
      "condiciones": [
       "Episodic Migraine",
       "Chronic Migraine"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-02-19",
+     "act": "2026-12-14",
+     "interv": [
+      {
+       "n": "Atogepant 60 mg",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "Czechia",
+      "Denmark",
+      "France",
+      "Germany",
+      "Hungary",
+      "Italy",
+      "Netherlands",
+      "Poland",
+      "South Korea",
+      "Spain",
+      "Taiwan",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -4586,6 +11591,31 @@
      ],
      "condiciones": [
       "Migraine"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2025-08-13",
+     "act": "2026-11-05",
+     "interv": [
+      {
+       "n": "K-645 100 mg",
+       "t": "DRUG"
+      },
+      {
+       "n": "K-645 10 mg",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4604,6 +11634,47 @@
      ],
      "condiciones": [
       "Migraine"
+     ],
+     "acr": "OASIS(CM)",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2019-09-05",
+     "act": "2026-10-28",
+     "interv": [
+      {
+       "n": "Erenumab Dose 1",
+       "t": "DRUG"
+      },
+      {
+       "n": "Erenumab Dose 2",
+       "t": "DRUG"
+      },
+      {
+       "n": "Erenumab Dose 3",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "OTHER"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "Canada",
+      "Colombia",
+      "Finland",
+      "Germany",
+      "Hungary",
+      "Italy",
+      "Japan",
+      "Poland",
+      "Puerto Rico",
+      "Russia",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -4621,6 +11692,27 @@
      ],
      "condiciones": [
       "Migraine"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-05-15",
+     "act": "2026-09-03",
+     "interv": [
+      {
+       "n": "Rimegepant",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "China"
      ]
     },
     {
@@ -4638,6 +11730,41 @@
      ],
      "condiciones": [
       "Migraine"
+     ],
+     "acr": "PIONEER-PEDS1",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2020-06-15",
+     "act": "2026-09-02",
+     "interv": [
+      {
+       "n": "Lasmiditan",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "Canada",
+      "France",
+      "Germany",
+      "India",
+      "Italy",
+      "Japan",
+      "Mexico",
+      "Netherlands",
+      "Puerto Rico",
+      "Romania",
+      "Russia",
+      "Spain",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -4656,6 +11783,39 @@
      ],
      "condiciones": [
       "Migraine"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2025-03-11",
+     "act": "2026-11-16",
+     "interv": [
+      {
+       "n": "Elismetrep (K-304) 2 mg",
+       "t": "DRUG"
+      },
+      {
+       "n": "Elismetrep (K-304) 5 mg",
+       "t": "DRUG"
+      },
+      {
+       "n": "Elismetrep (K-304) 10 mg",
+       "t": "DRUG"
+      },
+      {
+       "n": "Elismetrep (K-304) 20 mg",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4672,6 +11832,31 @@
      ],
      "condiciones": [
       "Migraine"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-09-16",
+     "act": "2026-07-24",
+     "interv": [
+      {
+       "n": "Fremanezumab",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "Finland",
+      "Germany",
+      "Israel",
+      "Italy",
+      "Netherlands",
+      "Poland",
+      "Spain",
+      "United States"
      ]
     },
     {
@@ -4690,6 +11875,46 @@
      ],
      "condiciones": [
       "Migraine"
+     ],
+     "acr": "ATO-TOPIRAMATE",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-10-07",
+     "act": "2026-07-02",
+     "interv": [
+      {
+       "n": "Atogepant",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo for Atogepant",
+       "t": "DRUG"
+      },
+      {
+       "n": "Topiramate",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo for Topiramate",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Austria",
+      "Belgium",
+      "Canada",
+      "Czechia",
+      "France",
+      "Germany",
+      "Hungary",
+      "Israel",
+      "Italy",
+      "Poland",
+      "Portugal",
+      "United Kingdom"
      ]
     },
     {
@@ -4706,6 +11931,37 @@
      ],
      "condiciones": [
       "Migraine"
+     ],
+     "acr": "PIONEER-PEDS2",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2020-06-30",
+     "act": "2026-06-25",
+     "interv": [
+      {
+       "n": "Lasmiditan",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Belgium",
+      "Canada",
+      "France",
+      "Germany",
+      "India",
+      "Italy",
+      "Japan",
+      "Mexico",
+      "Netherlands",
+      "Puerto Rico",
+      "Romania",
+      "Russia",
+      "Spain",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -4722,6 +11978,23 @@
      ],
      "condiciones": [
       "Chronic Migraine"
+     ],
+     "acr": "ATO-BOTOX",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-03-22",
+     "act": "2026-06-16",
+     "interv": [
+      {
+       "n": "Atogepant",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4739,6 +12012,27 @@
      ],
      "condiciones": [
       "Migraine"
+     ],
+     "acr": "JPN PIVOTAL",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2023-07-12",
+     "act": "2026-06-11",
+     "interv": [
+      {
+       "n": "Atogepant",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo for Atogepant",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Japan"
      ]
     },
     {
@@ -4756,6 +12050,40 @@
      ],
      "condiciones": [
       "Migraine"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-11-07",
+     "act": "2026-05-22",
+     "interv": [
+      {
+       "n": "Rimegepant",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Austria",
+      "Belgium",
+      "Canada",
+      "Denmark",
+      "Finland",
+      "Germany",
+      "Italy",
+      "Mexico",
+      "Poland",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "United States"
      ]
     }
    ]
@@ -4779,6 +12107,23 @@
      ],
      "condiciones": [
       "SCN8A Developmental and Epileptic Encephalopathy Syndrome"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2022-07-12",
+     "act": "2026-12-14",
+     "interv": [
+      {
+       "n": "NBI-921352",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4795,6 +12140,24 @@
      ],
      "condiciones": [
       "Epilepsy"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-11-08",
+     "act": "2026-10-20",
+     "interv": [
+      {
+       "n": "Diazepam Nasal Spray [Valtoco]",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4813,6 +12176,23 @@
       "Autism Spectrum Disorder",
       "EEG With Periodic Abnormalities",
       "Epilepsy"
+     ],
+     "acr": "tPBM",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-07-01",
+     "act": "2026-09-22",
+     "interv": [
+      {
+       "n": "noninvasively delivered near infra-red (NIR) light - transcranial Photobiomodulation (tPBM)",
+       "t": "DEVICE"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4830,6 +12210,38 @@
      ],
      "condiciones": [
       "Primary Generalized Epilepsy"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2018-10-03",
+     "act": "2026-07-02",
+     "interv": [
+      {
+       "n": "Cenobamate",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Bulgaria",
+      "Czechia",
+      "Georgia",
+      "Germany",
+      "Hungary",
+      "Poland",
+      "Slovakia",
+      "South Korea",
+      "Spain",
+      "Ukraine",
+      "United States"
      ]
     },
     {
@@ -4846,6 +12258,23 @@
      ],
      "condiciones": [
       "Epilepsy; Seizure"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-09-02",
+     "act": "2026-06-09",
+     "interv": [
+      {
+       "n": "Oral 2-Deoxy-D-Glucose (2DG)",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4863,6 +12292,42 @@
      "condiciones": [
       "Dravet Syndrome (DS)",
       "Lennox Gastaut Syndrome (LGS)"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2022-03-04",
+     "act": "2026-09-04",
+     "interv": [
+      {
+       "n": "Soticlestat",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Belgium",
+      "Brazil",
+      "Canada",
+      "China",
+      "France",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "Italy",
+      "Japan",
+      "Latvia",
+      "Mexico",
+      "Netherlands",
+      "Poland",
+      "Russia",
+      "Serbia",
+      "Spain",
+      "Ukraine",
+      "United States"
      ]
     },
     {
@@ -4882,6 +12347,36 @@
       "Mitochondrial Diseases",
       "Drug Resistant Epilepsy",
       "Leigh Disease"
+     ],
+     "acr": "MIT-E",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2",
+      "PHASE3"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2020-09-28",
+     "act": "2026-03-31",
+     "interv": [
+      {
+       "n": "Vatiquinone",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "OTHER"
+      }
+     ],
+     "paises": [
+      "Canada",
+      "France",
+      "Italy",
+      "Japan",
+      "Poland",
+      "Spain",
+      "Sweden",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -4900,6 +12395,30 @@
       "Epilepsy",
       "Dravet Syndrome (DS)",
       "Lennox-Gastaut Syndrome (LGS)"
+     ],
+     "acr": "Endymion 1",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2018-07-19",
+     "act": "2026-09-04",
+     "interv": [
+      {
+       "n": "Soticlestat",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Australia",
+      "Canada",
+      "China",
+      "Israel",
+      "Poland",
+      "Portugal",
+      "Spain",
+      "United States"
      ]
     },
     {
@@ -4917,6 +12436,27 @@
      "condiciones": [
       "Epileptic Encephalopathy",
       "Continuous Spike and Wave During Sleep"
+     ],
+     "acr": "Steamboat 2",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2022-06-07",
+     "act": "2026-02-13",
+     "interv": [
+      {
+       "n": "NBI-827104",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Denmark",
+      "Spain",
+      "Switzerland",
+      "United Kingdom",
+      "United States"
      ]
     },
     {
@@ -4936,6 +12476,27 @@
       "Head and Neck Cancer",
       "Head and Neck Squamous Cell Carcinoma",
       "Head and Neck Carcinoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-04-07",
+     "act": "2026-02-12",
+     "interv": [
+      {
+       "n": "Pembrolizumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Tadalafil",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
      ]
     },
     {
@@ -4952,6 +12513,29 @@
      ],
      "condiciones": [
       "Inherited Mitochondrial Disease"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2022-06-22",
+     "act": "2025-12-22",
+     "interv": [
+      {
+       "n": "Vatiquinone",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "France",
+      "Italy",
+      "Japan",
+      "Poland",
+      "Spain",
+      "United Kingdom",
+      "United States"
      ]
     }
    ]
