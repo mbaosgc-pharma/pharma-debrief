@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T21:15+00:00",
+ "actualizado": "2026-12-15T21:23+00:00",
  "pharma": [
   {
    "nombre": "Eli Lilly",
@@ -130,7 +130,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 181.16,
-   "min": 177.33,
+   "min": 177.3,
    "serie": [
     188.46,
     183.92,
@@ -332,7 +332,7 @@
    "logo": "argenx",
    "producto": "Vyvgart (FcRn)",
    "fecha": "2026-12-15",
-   "apertura": 1138.93,
+   "apertura": 1138.26,
    "cierre": 1127.05,
    "prev": 1125.22,
    "moneda": "USD",
@@ -401,7 +401,7 @@
    "logo": "genmab",
    "producto": "Epkinly, royalties de Darzalex",
    "fecha": "2026-12-15",
-   "apertura": 54.07,
+   "apertura": 54.01,
    "cierre": 53.23,
    "prev": 52.9,
    "moneda": "USD",
@@ -579,7 +579,7 @@
    "url": "https://finviz.com/news/425729/belite-bio-announces-extension-of-fda-review-timeline-for-tinlarebant-nda",
    "importancia": "Sería el primer tratamiento aprobado para la enfermedad de Stargardt tipo 1. La FDA amplió la revisión 3 meses (antes, 12 de febrero).",
    "fecha": "2026-12-15",
-   "apertura": 129.5,
+   "apertura": 130.0,
    "cierre": 130.42,
    "prev": 128.87,
    "moneda": "USD",
@@ -709,7 +709,7 @@
    "url": "https://finviz.com/news/428061/gossamer-bio-announces-fda-filing-acceptance-of-new-drug-application-for-seralutinib-for-the-treatment-of-pulmonary-arterial-hypertension",
    "importancia": "Inhibidor inhalado para la hipertensión arterial pulmonar que busca revertir el remodelado vascular; la aceptación desbloqueó 125 M$ de financiación.",
    "fecha": "2026-12-15",
-   "apertura": 7.82,
+   "apertura": 7.83,
    "cierre": 8.68,
    "prev": 7.83,
    "moneda": "USD",
