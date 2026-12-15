@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-14",
+ "actualizado": "2026-12-15",
  "explicadores": [
   {
    "id": "mfn",
@@ -141,6 +141,11 @@
    "resumen": "Grandes fármacos pierden su patente y llegan genéricos y biosimilares que hunden sus ventas.",
    "que": "Cuando un medicamento pierde la protección de patentes y datos, entran genéricos o biosimilares y sus ventas caen con rapidez. Entre 2026 y 2032 coinciden los vencimientos de muchos de los fármacos más vendidos.",
    "estado": [
+    [
+     "Pfizer cifra en unos 5.000 M$ el impacto de las patentes en 2027 y 7.500 M$ en 2028, y prevé menos ingresos el año que viene.",
+     "StockAnalysis",
+     "https://stockanalysis.com/news/pfizer-2027-guidance-sales-decline-patent-losses/"
+    ],
     [
      "Unos 99.000 millones de dólares en ventas mundiales en riesgo solo en 2028 (Evaluate).",
      "BioPharma Dive",

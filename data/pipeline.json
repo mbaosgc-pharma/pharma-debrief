@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-15",
  "periodo": "2026/2027",
  "trimestres": [
   "T4 2026",
@@ -108,6 +108,22 @@
    "ema_est": "T2 2028",
    "url": "https://www.biopharmawatch.com/blog/pdufa-dates-2027",
    "grupos": []
+  },
+  {
+   "farmaco": "Mivocabtagene autoleucel (miv-cel, KYV-101)",
+   "compania": "Kyverna Therapeutics",
+   "area": "Neurología (autoinmune)",
+   "indicacion": "Síndrome de la persona rígida",
+   "por_que": "Sería la primera CAR-T aprobada para una enfermedad autoinmune",
+   "pdufa": "2027-06-15",
+   "estado": "PDUFA (revisión prioritaria)",
+   "ema_estado": "Sin solicitud en la UE anunciada",
+   "ema_est": "T3 2028",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3421575/0/en/kyverna-therapeutics-announces-fda-acceptance-and-priority-review-of-bla-for-miv-cel-in-stiff-person-syndrome.html",
+   "grupos": [
+    "inmunologia",
+    "terapia-genica"
+   ]
   },
   {
    "farmaco": "Zasocitinib (TAK-279)",
