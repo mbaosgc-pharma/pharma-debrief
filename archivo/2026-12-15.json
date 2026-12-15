@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-15",
  "etiqueta": "Martes 15 de diciembre de 2026",
- "tipo": "Edición diaria · actualizada a las 17:12",
- "actualizado": "17:12",
+ "tipo": "Edición diaria · actualizada a las 21:10",
+ "actualizado": "21:10",
  "resumen": [
   {
    "t": "AstraZeneca compra Rhythm Pharmaceuticals por 128 $ por acción (unos 10.100 millones) más un CVR de hasta 14 $: entra en obesidad rara con Imcivree",
@@ -53,6 +53,124 @@
   }
  ],
  "actualidad": [
+  {
+   "id": "u21a",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "areas": [],
+   "titulo": "El Parlamento Europeo pide una ley de enfermedades raras con compra conjunta y reembolso coordinado de medicamentos huérfanos",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-15",
+   "url": "https://diariofarma.com/2026/12/15/el-parlamento-europeo-avanza-en-compra-conjunta-y-reembolso-coordinado-en-ee-rr",
+   "puntos": [
+    "Informe de iniciativa legislativa (ponente Nicolás González Casares) aprobado por 541 votos a favor, 44 en contra y 61 abstenciones",
+    "Propone compra conjunta voluntaria de huérfanos, proyectos comunes de precio y reembolso y explorar un reembolso coordinado en la UE",
+    "Centros de excelencia europeos y diagnóstico en menos de un año; la Comisión tiene tres meses para responder"
+   ],
+   "porque": "Abre la puerta a negociaciones de precio de huérfanos a escala europea, con más poder de compra de los Estados.",
+   "alerta": false,
+   "cierre": false,
+   "confirmacion": "confirmado",
+   "enlaces": [],
+   "keywords": [
+    "Parlamento Europeo",
+    "Enfermedades raras",
+    "Medicamentos huérfanos",
+    "Compra conjunta",
+    "Market Access"
+   ]
+  },
+  {
+   "id": "u21b",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [],
+   "titulo": "Efpia rechaza la restricción universal de PFAS que plantea Europa y alerta de riesgos para medicamentos esenciales",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-15",
+   "url": "https://diariofarma.com/2026/12/15/la-efpia-rechaza-el-enfoque-de-europa-sobre-pfas-y-alerta-de-riesgos-a-farmacos-esenciales",
+   "puntos": [
+    "Responde a la opinión de la ECHA del 14 de diciembre sobre la restricción de PFAS",
+    "Unas 48.000 autorizaciones en el mundo podrían verse afectadas, más de 650 de la lista de medicamentos esenciales de la OMS",
+    "Pide reconocer el medicamento como sector crítico, excepciones basadas en la evidencia y que participen la EMA y las agencias nacionales"
+   ],
+   "porque": "Reformular un medicamento lleva años de pruebas: la industria advierte de desabastecimientos y deslocalización de la producción fuera de la UE.",
+   "alerta": false,
+   "cierre": false,
+   "confirmacion": "confirmado",
+   "enlaces": [],
+   "keywords": [
+    "Efpia",
+    "PFAS",
+    "ECHA",
+    "Suministro",
+    "Regulación UE"
+   ]
+  },
+  {
+   "id": "u21c",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [
+    "oncologia"
+   ],
+   "titulo": "Erasca licencia el inhibidor de PRMT5 ERAS-182 de la china Apeiron por 250 M$ iniciales y hasta 270 M$ en hitos",
+   "medio": "Pharmaceutical Executive",
+   "fecha": "2026-12-15",
+   "url": "https://www.pharmexec.com/view/astrazeneca-acquires-rhythm-erasca-licenses-prmt5-inhibitor-pfizer-second-field-option-novavax-",
+   "puntos": [
+    "Derechos mundiales de ERAS-182 (GTA182), oral, cooperativo con MTA y que penetra en el sistema nervioso central",
+    "80 M$ en efectivo y 170 M$ en acciones de Erasca; hitos de hasta 270 M$ y royalties de un dígito medio",
+    "Más de 200 pacientes tratados; diana: tumores sólidos con deleción de MTAP (unos 100.000 pacientes en EE. UU.)"
+   ],
+   "porque": "Otra licencia de un activo oncológico procedente de China, tendencia que sigue pese al debate sobre BIOSECURE.",
+   "alerta": false,
+   "cierre": false,
+   "confirmacion": "confirmado",
+   "enlaces": [
+    {
+     "t": "Endpoints: Erasca licencia el fármaco de China y capta 400 M$",
+     "url": "https://endpoints.news/erasca-licenses-prmt5-drug-from-china-raises-400m/"
+    }
+   ],
+   "keywords": [
+    "Erasca",
+    "Apeiron",
+    "PRMT5",
+    "China",
+    "Licencias",
+    "Oncología"
+   ]
+  },
+  {
+   "id": "u21d",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [],
+   "titulo": "AseBio: las biotecnológicas con capacidad industrial producen 8.658 millones en España y plantean cinco retos para escalar",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-15",
+   "url": "https://diariofarma.com/2026/12/15/la-industria-biotecnologica-aborda-cinco-retos-para-escalar-su-peso-productivo-en-espana",
+   "puntos": [
+    "55 compañías con 67 plantas (50 industriales y 17 semiindustriales); producción de 8.658 M€ en 2024 (+9,8 %)",
+    "Impacto económico de 7.067 M€ (0,44 % del PIB) y unos 95.000 empleos",
+    "Retos: regulación, financiación, infraestructura de escalado, talento especializado y acceso al mercado"
+   ],
+   "alerta": false,
+   "cierre": false,
+   "confirmacion": "confirmado",
+   "enlaces": [],
+   "keywords": [
+    "AseBio",
+    "Biotecnología",
+    "Producción industrial",
+    "España"
+   ]
+  },
   {
    "id": "t1",
    "ambito": "internacional",
@@ -863,6 +981,37 @@
  ],
  "aprobaciones": [
   {
+   "titulo": "La FDA aprueba Galleri de GRAIL, la primera prueba en sangre para detectar múltiples cánceres, en mayores de 50 años",
+   "medio": "OncoDaily",
+   "fecha": "2026-12-15",
+   "tema": "regulacion",
+   "areas": [
+    "oncologia"
+   ],
+   "url": "https://oncodaily.com/fda-approvals/galleri-grail-654063",
+   "puntos": [
+    "Aprobación previa a la comercialización (PMA) para adultos de 50 años o más sin sospecha de cáncer; detecta unos 100 tipos y subtipos",
+    "PATHFINDER 2 (unos 35.000 adultos): sensibilidad a 12 meses del 35 %, especificidad del 99,85 % y valor predictivo positivo del 77 %",
+    "No ha demostrado reducir la mortalidad por cáncer; GRAIL baja el precio de autopago de 949 a 799 $"
+   ],
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "enlaces": [
+    {
+     "t": "Pharmacy Times",
+     "url": "https://www.pharmacytimes.com/view/fda-approves-galleri-as-first-multicancer-detection-blood-test"
+    }
+   ],
+   "keywords": [
+    "GRAIL",
+    "Galleri",
+    "FDA",
+    "Detección precoz",
+    "Biopsia líquida",
+    "Oncología"
+   ]
+  },
+  {
    "titulo": "La FDA aprueba FoundationOne CDx como diagnóstico complementario de Ibtrozi (taletrectinib) en cáncer de pulmón ROS1+",
    "medio": "Pharma Journalist",
    "fecha": "2026-12-15",
@@ -951,21 +1100,21 @@
     "producto": "Obesidad y diabetes",
     "fecha": "2026-12-15",
     "apertura": 1366.59,
-    "cierre": 1355.27,
+    "cierre": 1347.82,
     "prev": 1363.35,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 1371.0,
-    "min": 1347.82,
+    "min": 1341.49,
     "serie": [
      1407.69,
      1369.98,
      1374.86,
      1363.35,
-     1355.27
+     1347.82
     ],
-    "var": -0.59
+    "var": -1.14
    },
    {
     "nombre": "Johnson & Johnson",
@@ -974,21 +1123,21 @@
     "producto": "Oncología e inmunología",
     "fecha": "2026-12-15",
     "apertura": 260.0,
-    "cierre": 255.09,
+    "cierre": 256.42,
     "prev": 259.54,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 260.0,
-    "min": 254.98,
+    "min": 254.6,
     "serie": [
      266.58,
      257.19,
      258.48,
      259.54,
-     255.09
+     256.42
     ],
-    "var": -1.71
+    "var": -1.2
    },
    {
     "nombre": "AbbVie",
@@ -997,21 +1146,21 @@
     "producto": "Skyrizi, Rinvoq",
     "fecha": "2026-12-15",
     "apertura": 287.63,
-    "cierre": 283.15,
+    "cierre": 281.6,
     "prev": 286.58,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 289.0,
-    "min": 283.03,
+    "min": 278.69,
     "serie": [
      291.54,
      293.04,
      290.78,
      286.58,
-     283.15
+     281.6
     ],
-    "var": -1.2
+    "var": -1.74
    },
    {
     "nombre": "Roche",
@@ -1021,10 +1170,10 @@
     "bolsa": "SIX Swiss",
     "fecha": "2026-12-15",
     "apertura": 385.5,
-    "cierre": 386.2,
+    "cierre": 388.4,
     "prev": 387.7,
     "moneda": "CHF",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 390.0,
     "min": 384.5,
@@ -1033,9 +1182,9 @@
      394.5,
      393.0,
      387.7,
-     386.2
+     388.4
     ],
-    "var": -0.39
+    "var": 0.18
    },
    {
     "nombre": "Merck & Co.",
@@ -1044,7 +1193,7 @@
     "producto": "Keytruda",
     "fecha": "2026-12-15",
     "apertura": 137.53,
-    "cierre": 135.35,
+    "cierre": 136.06,
     "prev": 138.99,
     "moneda": "USD",
     "estado": "en sesión",
@@ -1056,9 +1205,9 @@
      139.48,
      139.17,
      138.99,
-     135.35
+     136.06
     ],
-    "var": -2.62
+    "var": -2.11
    },
    {
     "nombre": "AstraZeneca",
@@ -1067,21 +1216,21 @@
     "producto": "Oncología, ADC",
     "fecha": "2026-12-15",
     "apertura": 181.16,
-    "cierre": 179.36,
+    "cierre": 178.67,
     "prev": 180.5,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 181.16,
-    "min": 178.81,
+    "min": 178.1,
     "serie": [
      188.46,
      183.92,
      184.69,
      180.5,
-     179.36
+     178.67
     ],
-    "var": -0.63
+    "var": -1.01
    },
    {
     "nombre": "Novartis",
@@ -1090,21 +1239,21 @@
     "producto": "Radioligandos",
     "fecha": "2026-12-15",
     "apertura": 149.91,
-    "cierre": 149.17,
+    "cierre": 150.0,
     "prev": 149.52,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
-    "max": 150.15,
+    "max": 150.27,
     "min": 148.96,
     "serie": [
      156.54,
      152.09,
      151.71,
      149.52,
-     149.17
+     150.01
     ],
-    "var": -0.23
+    "var": 0.32
    },
    {
     "nombre": "Novo Nordisk",
@@ -1113,21 +1262,21 @@
     "producto": "Semaglutida, CagriSema",
     "fecha": "2026-12-15",
     "apertura": 39.5,
-    "cierre": 39.33,
+    "cierre": 40.01,
     "prev": 39.51,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
-    "max": 39.53,
+    "max": 40.03,
     "min": 39.12,
     "serie": [
      41.51,
      40.57,
      40.67,
      39.51,
-     39.33
+     40.01
     ],
-    "var": -0.46
+    "var": 1.27
    },
    {
     "nombre": "Pfizer",
@@ -1136,21 +1285,21 @@
     "producto": "Oncología, vacunas",
     "fecha": "2026-12-15",
     "apertura": 27.29,
-    "cierre": 26.82,
+    "cierre": 26.61,
     "prev": 27.96,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 27.77,
-    "min": 26.68,
+    "min": 26.56,
     "serie": [
      28.37,
      28.05,
      27.82,
      27.96,
-     26.82
+     26.6
     ],
-    "var": -4.08
+    "var": -4.83
    },
    {
     "nombre": "Sanofi",
@@ -1159,21 +1308,21 @@
     "producto": "Dupixent",
     "fecha": "2026-12-15",
     "apertura": 53.08,
-    "cierre": 52.84,
+    "cierre": 53.08,
     "prev": 52.92,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
-    "max": 53.08,
-    "min": 52.81,
+    "max": 53.17,
+    "min": 52.78,
     "serie": [
      53.97,
      52.22,
      52.83,
      52.92,
-     52.84
+     53.08
     ],
-    "var": -0.15
+    "var": 0.3
    }
   ],
   "biotech": [
@@ -1184,21 +1333,21 @@
     "producto": "MariTide (obesidad)",
     "fecha": "2026-12-15",
     "apertura": 475.73,
-    "cierre": 468.04,
+    "cierre": 465.3,
     "prev": 474.83,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 475.73,
-    "min": 467.55,
+    "min": 464.32,
     "serie": [
      481.92,
      471.67,
      472.32,
      474.83,
-     468.04
+     465.3
     ],
-    "var": -1.43
+    "var": -2.01
    },
    {
     "nombre": "Gilead",
@@ -1207,21 +1356,21 @@
     "producto": "Lenacapavir, anito-cel",
     "fecha": "2026-12-15",
     "apertura": 159.75,
-    "cierre": 156.26,
+    "cierre": 155.36,
     "prev": 159.62,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 160.01,
-    "min": 155.64,
+    "min": 155.31,
     "serie": [
      171.57,
      169.39,
      166.23,
      159.62,
-     156.26
+     155.36
     ],
-    "var": -2.1
+    "var": -2.67
    },
    {
     "nombre": "Vertex",
@@ -1230,7 +1379,7 @@
     "producto": "Dolor no opioide, renal",
     "fecha": "2026-12-15",
     "apertura": 532.04,
-    "cierre": 526.03,
+    "cierre": 525.88,
     "prev": 529.5,
     "moneda": "USD",
     "estado": "en sesión",
@@ -1242,9 +1391,9 @@
      524.58,
      521.38,
      529.5,
-     526.03
+     525.88
     ],
-    "var": -0.66
+    "var": -0.68
    },
    {
     "nombre": "Regeneron",
@@ -1253,21 +1402,21 @@
     "producto": "Dupixent, oncología",
     "fecha": "2026-12-15",
     "apertura": 1044.0,
-    "cierre": 1024.08,
+    "cierre": 1012.41,
     "prev": 1034.47,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 1044.37,
-    "min": 1022.06,
+    "min": 1009.23,
     "serie": [
      1052.01,
      1035.6,
      1041.1,
      1034.47,
-     1024.08
+     1012.41
     ],
-    "var": -1.0
+    "var": -2.13
    },
    {
     "nombre": "argenx",
@@ -1276,21 +1425,21 @@
     "producto": "Vyvgart (FcRn)",
     "fecha": "2026-12-15",
     "apertura": 1138.26,
-    "cierre": 1128.11,
+    "cierre": 1131.76,
     "prev": 1125.22,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
-    "max": 1138.26,
+    "max": 1141.37,
     "min": 1115.2,
     "serie": [
      1191.43,
      1145.47,
      1143.43,
      1125.22,
-     1128.11
+     1131.76
     ],
-    "var": 0.26
+    "var": 0.58
    },
    {
     "nombre": "Moderna",
@@ -1299,21 +1448,21 @@
     "producto": "Vacunas de ARNm",
     "fecha": "2026-12-15",
     "apertura": 231.32,
-    "cierre": 223.02,
+    "cierre": 219.06,
     "prev": 227.18,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 233.43,
-    "min": 219.4,
+    "min": 218.34,
     "serie": [
      250.36,
      238.7,
      235.11,
      227.18,
-     223.02
+     219.06
     ],
-    "var": -1.83
+    "var": -3.57
    },
    {
     "nombre": "BeOne Medicines",
@@ -1322,21 +1471,21 @@
     "producto": "Brukinsa (zanubrutinib)",
     "fecha": "2026-12-15",
     "apertura": 444.91,
-    "cierre": 439.81,
+    "cierre": 433.6,
     "prev": 443.76,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 444.91,
-    "min": 437.47,
+    "min": 433.46,
     "serie": [
      449.35,
      439.79,
      445.8,
      443.76,
-     439.81
+     433.6
     ],
-    "var": -0.89
+    "var": -2.29
    },
    {
     "nombre": "Genmab",
@@ -1345,21 +1494,21 @@
     "producto": "Epkinly, royalties de Darzalex",
     "fecha": "2026-12-15",
     "apertura": 54.01,
-    "cierre": 53.35,
+    "cierre": 53.53,
     "prev": 52.9,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 54.23,
-    "min": 53.13,
+    "min": 53.05,
     "serie": [
      57.23,
      56.31,
      55.74,
      52.9,
-     53.35
+     53.53
     ],
-    "var": 0.85
+    "var": 1.19
    },
    {
     "nombre": "Alnylam",
@@ -1368,7 +1517,7 @@
     "producto": "Amvuttra (ARNi)",
     "fecha": "2026-12-15",
     "apertura": 169.33,
-    "cierre": 165.23,
+    "cierre": 168.16,
     "prev": 168.07,
     "moneda": "USD",
     "estado": "en sesión",
@@ -1380,9 +1529,9 @@
      173.52,
      170.96,
      168.07,
-     165.23
+     168.15
     ],
-    "var": -1.69
+    "var": 0.05
    },
    {
     "nombre": "Incyte",
@@ -1391,21 +1540,21 @@
     "producto": "Jakafi, Opzelura",
     "fecha": "2026-12-15",
     "apertura": 122.98,
-    "cierre": 119.55,
+    "cierre": 118.64,
     "prev": 123.46,
     "moneda": "USD",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
     "max": 122.99,
-    "min": 119.26,
+    "min": 117.0,
     "serie": [
      118.8,
      116.45,
      116.58,
      123.46,
-     119.54
+     118.64
     ],
-    "var": -3.17
+    "var": -3.9
    }
   ],
   "otros": [],
@@ -1432,6 +1581,59 @@
  },
  "ensayos": {
   "resultados": [
+   {
+    "area": "Oncología",
+    "titulo": "MagnetisMM-32: Elrexfio de Pfizer reduce un 59 % el riesgo de progresión en mieloma múltiple en recaída frente al tratamiento estándar",
+    "fase": "Fase 3",
+    "medio": "Pfizer (nota de prensa)",
+    "fecha": "2026-12-15",
+    "areas": [
+     "oncologia"
+    ],
+    "url": "https://finance.yahoo.com/healthcare/articles/pfizer-elrexfio-meets-primary-endpoint-133000638.html",
+    "puntos": [
+     "Elranatamab en monoterapia frente a EloPd, PVd o Kd tras 1–4 líneas (263 frente a 260 pacientes); presentado en ASH y en NEJM",
+     "SLP: HR 0,41; a 12 meses, 74,1 % frente a 48,3 %; respuesta completa o mejor, 42,6 % frente a 7,7 %",
+     "Infecciones de grado 3/4, 26,7 % frente a 18,1 %; síndrome de liberación de citocinas en el 69,8 %, sin grado 4/5"
+    ],
+    "significa": "Refuerza el paso de Elrexfio a líneas más tempranas, clave para un Pfizer que busca crecimiento ante el patent cliff.",
+    "alerta": false,
+    "cierre": false,
+    "enlaces": [],
+    "keywords": [
+     "Pfizer",
+     "Elrexfio",
+     "Elranatamab",
+     "Mieloma múltiple",
+     "Biespecíficos",
+     "ASH"
+    ]
+   },
+   {
+    "area": "Hematología",
+    "titulo": "APOLLO: bitopertina de Disc Medicine cumple sus dos objetivos principales en protoporfiria eritropoyética",
+    "fase": "Fase 3",
+    "medio": "Investing.com (Yahoo Finance)",
+    "fecha": "2026-12-15",
+    "areas": [],
+    "url": "https://finance.yahoo.com/markets/stocks/articles/disc-medicine-stock-rises-bitopertin-171228796.html",
+    "puntos": [
+     "Inhibidor oral de GlyT1: reduce de forma significativa la protoporfirina IX y aumenta el tiempo de exposición a la luz",
+     "Todos los objetivos secundarios significativos y sin nuevas señales de seguridad; presentado en ASH y en NEJM",
+     "Disc volverá a presentar la solicitud a la FDA antes de fin de año, con decisión prevista hacia mediados de 2027; la acción sube un 2,6 %"
+    ],
+    "significa": "Respalda la nueva solicitud de bitopertina ante la FDA, la primera opción oral dirigida para esta porfiria rara.",
+    "alerta": false,
+    "cierre": false,
+    "enlaces": [],
+    "keywords": [
+     "Disc Medicine",
+     "Bitopertina",
+     "Protoporfiria eritropoyética",
+     "Enfermedades raras",
+     "ASH"
+    ]
+   },
    {
     "area": "Inmunología",
     "titulo": "ATLAS-UC: tulisokibart de Merck logra la remisión clínica en colitis ulcerosa en inducción y mantenimiento",
