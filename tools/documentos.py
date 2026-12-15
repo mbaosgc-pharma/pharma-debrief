@@ -188,7 +188,9 @@ def ema_docs(p):
                         fecha = datetime.datetime.strptime(dd, "%d/%m/%Y").date().isoformat()
                     except ValueError:
                         fecha = None
-                scope = re.sub(r"\s*(SmPC|Annex|PL|Labelling).*$", "", clean(scope))[:600]
+                scope = re.sub(r"\bPage \d+\s*/\s*\d+\s*", "", clean(scope))
+                scope = re.split(r"\s(?:As (?:a )?consequence|The (?:Package Leaflet|RMP)|Sections? \d\.\d)", scope)[0]
+                scope = re.sub(r"\s*(SmPC|Annex|PL|Labelling).*$", "", scope)[:600]
                 if fecha and not any(x["f"] == fecha and x["txt"][:60] == scope[:60] for x in c["ext"]):
                     c["ext"].append({"f": fecha, "txt": scope})
         time.sleep(0.6)

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-15T12:11:55+00:00 -->
+<!-- build-stamp 2026-12-15T12:12:56+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -2222,6 +2222,7 @@ const fkey=p=>{const r=p&&p.us&&p.us.ref;if(r)return String(r).replace(/\s/g,'')
 const fshard=k=>{let n=0;for(const c of k)n+=c.codePointAt(0);return n%32};
 function fichaOf(p){const k=fkey(p);if(!k)return null;const n=fshard(k);if(FICH[n])return FICH[n][k]||null;
   if(!FICHP[n])FICHP[n]=fetch((CFG.archivo?'':(CFG.base||''))+'data/fichas/'+n+'.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(j=>{FICH[n]=j||{};if(route==='farmaco')render()});return null}
+const hlClean=t=>{t=String(t||'').replace(/\bPage \d+\s*\/\s*\d+\s*/g,'').split(/\s(?:As (?:a )?consequence|The (?:Package Leaflet|RMP)|Sections? \d\.\d|In addition,? the MAH)/)[0].trim();return t.length>420?t.slice(0,418).replace(/\s\S*$/,'')+'…':t};
 const pdfQ=(h,hl)=>{const u=url(h);if(!u||!hl||!/\.pdf$/i.test(h))return u;const w=String(hl).replace(/[^\w\s-]/g,' ').split(/\s+/).filter(x=>x.length>3).slice(0,5).join(' ');return u+'#search=%22'+encodeURIComponent(w)+'%22'};
 function fxEvents(p,nm){const E=[],t0=iso(today()),add=(f,t,s,k,u,x)=>{if(f)E.push(Object.assign({f:String(f),t,s:s||'',k:k||(String(f)>t0.slice(0,String(f).length)?'fut':'ok'),u:u||''},x||{}))};const F=p?fichaOf(p):null,FD=(F&&F.fda)||[],FE=(F&&F.ema)||{};
   const bio=p&&p.us&&/^BLA/.test(p.us.ref||'');
@@ -2285,7 +2286,7 @@ V.farmaco=()=>{pcLoad();const p=fxProd(),nm=(p&&pcNm(p))||(fxSel&&fxSel.n)||'';
   let s=backBtn()+`<div class="coh">${co?coLogo(co.split(/\s*[;/]\s*/)[0],'m'):''}<div><h1>${esc(nm)}</h1><span>${esc([(p&&p.a)||(fxSel&&fxSel.a)||'',co].filter(Boolean).join(' · '))}</span></div></div>`;
   if(p)s+=`<div class="chips wrap">${pcInd(p)?`<span class="chip0">${esc(pcInd(p))}</span>`:''}${est?`<span class="pcb ${ec}">${est}</span>`:''}${pcSales(p)?`<span class="chip0">${pcSales(p).toLocaleString('es-ES',{useGrouping:'always'})} M$ en 2025</span>`:''}${co?`<button type="button" class="chip0 lnk" data-co="${esc(co.split(/\s*[;/]\s*/)[0])}">Ficha de ${esc(coShort(coBase(co.split(/\s*[;/]\s*/)[0])))}</button>`:''}</div>`;
   const fRow=e=>{const u=url(e.u),hd=u?`<a href="${u}" target="_blank" rel="noopener">${esc(e.t)}<em>↗</em></a>`:esc(e.t);
-    return `<div class="fti ${e.k}"><b>${pcD(e.f)}</b><i></i><div><span>${hd}</span><small>${esc(e.s)}</small>${e.hl?`<p class="fhl"><mark>${esc(e.hl)}</mark></p>`:''}${(e.docs||[]).length?`<div class="fdoc">${e.docs.map(([n,h])=>`<a href="${pdfQ(h,e.hl)}" target="_blank" rel="noopener">${/\.pdf$/i.test(h)?'<b>PDF</b>':''}${esc(n)}</a>`).join('')}</div>`:''}</div></div>`};
+    return `<div class="fti ${e.k}"><b>${pcD(e.f)}</b><i></i><div><span>${hd}</span><small>${esc(e.s)}</small>${e.hl&&hlClean(e.hl)?`<p class="fhl"><mark>${esc(hlClean(e.hl))}</mark></p>`:''}${(e.docs||[]).length?`<div class="fdoc">${e.docs.map(([n,h])=>`<a href="${pdfQ(h,e.hl)}" target="_blank" rel="noopener">${/\.pdf$/i.test(h)?'<b>PDF</b>':''}${esc(n)}</a>`).join('')}</div>`:''}</div></div>`};
   const IND=E.filter(e=>e.k==='ind'),keep=new Set(IND.slice(-6)),old=IND.filter(e=>!keep.has(e)),EV=E.filter(e=>!old.includes(e));
   s+=`<h2>Línea de tiempo</h2><p class="sub">Cada punto enlaza a su documento; en las ampliaciones, la indicación nueva aparece resaltada.${p&&fkey(p)&&!FICH[fshard(fkey(p))]?' <span class="ld">Cargando documentos…</span>':''}</p><div class="ftl">${old.length?`<details class="fmore"><summary>Ver ${old.length} ampliaciones anteriores</summary>${old.map(fRow).join('')}</details>`:''}${EV.map(fRow).join('')}<div class="fti seg"><b>Seguim.</b><i></i><div><span>BIFIMED, precio y condiciones</span><small><a href="${esc(bifUrl(nm,'nombre'))}" target="_blank" rel="noopener">Consultar la financiación en BIFIMED</a></small></div></div></div>`;
   if(p&&p.us&&p.us.ind)s+=`<p class="pcnote"><b>Nuevas indicaciones.</b> La FDA ha aprobado ${p.us.ind} ${p.us.ind===1?'ampliación':'ampliaciones'} de eficacia desde la primera autorización${(p.us.indl||[]).length?'; arriba, las más recientes':''}.</p>`;
@@ -3003,7 +3004,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-15T12:11:55+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-15T12:12:56+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
