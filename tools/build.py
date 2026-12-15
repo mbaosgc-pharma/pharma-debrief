@@ -205,6 +205,8 @@ radar["tecnologias"].sort(key=lambda t: -t["n"])
 
 def page(github):
     out = tpl.replace("/*EDICION*/null", js(ed)).replace("/*PIPELINE*/null", js(pipe))
+    mf = root / "data" / "mercados.json"
+    out = out.replace("/*MKT*/null", js(json.loads(mf.read_text(encoding="utf-8")) if mf.exists() else None))
     out = out.replace("/*CATALIZADORES*/null", js(cat)).replace("/*PATENTES*/null", js(pat))
     out = out.replace("/*ACUERDOS*/null", js(mna)).replace("/*RADAR*/null", js(radar))
     out = out.replace("/*CONGRESOS*/null", js(cong))

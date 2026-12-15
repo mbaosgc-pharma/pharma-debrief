@@ -488,7 +488,9 @@
     13.25,
     13.11
    ],
-   "var": -1.06
+   "var": -1.06,
+   "url": "https://ir.mineralystx.com/news-events/press-releases/detail/93/mineralys-therapeutics-announces-fda-acceptance-of-nda-for",
+   "importancia": "Inhibidor de la aldosterona sintasa: un mecanismo nuevo para la hipertensión no controlada o resistente, que afecta a millones de pacientes. Es su primer producto."
   },
   {
    "nombre": "Dyne Therapeutics",
@@ -512,7 +514,9 @@
     18.78,
     18.58
    ],
-   "var": -1.06
+   "var": -1.06,
+   "url": "https://investors.dyne-tx.com/node/12531/pdf",
+   "importancia": "Revisión prioritaria para aprobación acelerada en Duchenne con omisión del exón 51; Dyne prevé lanzarlo en EE. UU. en el primer trimestre de 2027."
   },
   {
    "nombre": "Praxis Precision Medicines",
@@ -536,7 +540,9 @@
     385.18,
     363.1
    ],
-   "var": -5.73
+   "var": -5.73,
+   "url": "https://investors.praxismedicines.com/news-releases/news-release-details/praxis-precision-medicines-announces-fda-acceptance-new-drug",
+   "importancia": "Primer fármaco desarrollado específicamente para el temblor esencial (unos 7 millones de pacientes en EE. UU.); designación de terapia innovadora y sin comité asesor previsto."
   },
   {
    "nombre": "Intellia Therapeutics",
@@ -560,7 +566,9 @@
     9.95,
     9.18
    ],
-   "var": -7.74
+   "var": -7.74,
+   "url": "https://finviz.com/news/389506/intellia-therapeutics-announces-fda-acceptance-of-biologics",
+   "importancia": "Sería la primera terapia de edición génica CRISPR in vivo aprobada: una sola dosis para el angioedema hereditario."
   },
   {
    "nombre": "Belite Bio",
@@ -584,7 +592,9 @@
     128.49,
     128.87
    ],
-   "var": 0.3
+   "var": 0.3,
+   "url": "https://finviz.com/news/425729/belite-bio-announces-extension-of-fda-review-timeline-for-tinlarebant-nda",
+   "importancia": "Sería el primer tratamiento aprobado para la enfermedad de Stargardt tipo 1. La FDA amplió la revisión 3 meses (antes, 12 de febrero)."
   },
   {
    "nombre": "IDEAYA Biosciences",
@@ -608,7 +618,9 @@
     27.07,
     26.92
    ],
-   "var": -0.55
+   "var": -0.55,
+   "url": "https://media.ideayabio.com/2026-11-30-IDEAYA-Biosciences-Announces-FDA-Acceptance-of-New-Drug-Application-for-Darovasertib-in-Combination-with-Crizotinib-for-Patients-with-Metastatic-Uveal-Melanoma",
+   "importancia": "Primera solicitud de IDEAYA, con revisión prioritaria: combinación oral para el melanoma uveal metastásico, un tumor sin tratamientos eficaces."
   },
   {
    "nombre": "Disc Medicine",
@@ -632,7 +644,9 @@
     82.68,
     81.96
    ],
-   "var": -0.87
+   "var": -0.87,
+   "url": "https://www.targetedonc.com/view/ash-2026-late-breaking-abstracts-phase-3-results",
+   "importancia": "Fase 3 en protoporfiria eritropoyética presentada como late-breaker en el ASH; base para la solicitud de aprobación."
   },
   {
    "nombre": "Denali Therapeutics",
@@ -656,7 +670,9 @@
     22.76,
     23.42
    ],
-   "var": 2.9
+   "var": 2.9,
+   "url": "https://www.biospace.com/drug-development/denali-details-plans-to-file-for-sanfilippo-approval-in-2027-after-positive-pivotal-readout",
+   "importancia": "Ensayo pivotal positivo en Sanfilippo A (más del 90 % de reducción del heparán sulfato cerebral); prevé pedir la aprobación acelerada en 2027."
   },
   {
    "nombre": "Xenon Pharmaceuticals",
@@ -680,7 +696,9 @@
     41.32,
     41.5
    ],
-   "var": 0.44
+   "var": 0.44,
+   "url": "https://finviz.com/news/428771/xenon-announces-fda-acceptance-of-new-drug-application-for-azetukalner-as-a-treatment-for-focal-seizures",
+   "importancia": "Abridor de canales Kv7 para crisis focales, en una toma diaria y sin titulación; sería el primer producto comercial de Xenon."
   },
   {
    "nombre": "Gossamer Bio",
@@ -704,7 +722,9 @@
     8.53,
     7.83
    ],
-   "var": -8.21
+   "var": -8.21,
+   "url": "https://finviz.com/news/428061/gossamer-bio-announces-fda-filing-acceptance-of-new-drug-application-for-seralutinib-for-the-treatment-of-pulmonary-arterial-hypertension",
+   "importancia": "Inhibidor inhalado para la hipertensión arterial pulmonar que busca revertir el remodelado vascular; la aceptación desbloqueó 125 M$ de financiación."
   }
  ]
 }

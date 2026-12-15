@@ -73,7 +73,7 @@ for grupo in ["pharma", "biotech", "radar"]:
             except Exception as e:  # noqa: BLE001
                 print(f"{c['ticker']}: {fn.__name__} falló ({e})")
         row = {"nombre": c["nombre"], "ticker": c["ticker"], "logo": c.get("logo", ""), "producto": c.get("producto", "")}
-        for k in ("cat", "bolsa"):
+        for k in ("cat", "bolsa", "url", "importancia"):
             if c.get(k):
                 row[k] = c[k]
         if d:
