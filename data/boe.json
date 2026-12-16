@@ -1,7 +1,58 @@
 {
- "actualizado": "2026-12-16T06:24Z",
+ "actualizado": "2026-12-16T11:28Z",
  "fuente": "BOE · API de datos abiertos (sumario)",
  "dias": [
+  {
+   "fecha": "2026-12-16",
+   "total": 160,
+   "items": [
+    {
+     "id": "BOE-B-2026-41174",
+     "titulo": "Anuncio de formalización de contratos de: Intendente de Ferrol. Objeto: Suministro, en función de las necesidades, de material médico de reposición para el mantenimiento de los equipos electromédicos ubicados en los buques y dependencias apoyados por la Farmacia de Buques y Dependencias de la Armada en Ferrol. Expediente: 2026/AR42U/00003624E.",
+     "departamento": "MINISTERIO DE DEFENSA",
+     "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+     "epigrafe": "",
+     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41174",
+     "url_pdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41174.pdf"
+    },
+    {
+     "id": "BOE-B-2026-41203",
+     "titulo": "Anuncio de licitación de: Dirección del Instituto Nacional de Gestión Sanitaria (INGESA). Objeto: Aseguramiento de la responsabilidad patrimonial y civil en el ámbito del Instituto Nacional de Gestión Sanitaria. Expediente: PA 2026/107.",
+     "departamento": "MINISTERIO DE SANIDAD",
+     "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+     "epigrafe": "",
+     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41203",
+     "url_pdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41203.pdf"
+    },
+    {
+     "id": "BOE-B-2026-41204",
+     "titulo": "Anuncio de formalización de contratos de: Secretaría General de la Agencia Española de Medicamentos y Productos Sanitarios. Objeto: Servicio de producción, montaje y mantenimiento de Escape Room educativa para la sensibilización sobre resistencia antimicrobiana a nivel europeo para la Agencia Española de Medicamentos y Productos Sanitarios (AEMPS). Expediente: 2026/22602/008.",
+     "departamento": "MINISTERIO DE SANIDAD",
+     "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+     "epigrafe": "",
+     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41204",
+     "url_pdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41204.pdf"
+    },
+    {
+     "id": "BOE-B-2026-41205",
+     "titulo": "Anuncio de formalización de contratos de: Dirección del Instituto Nacional de Gestión Sanitaria (INGESA). Objeto: Acuerdo Marco para el suministro, respetuoso con el medio ambiente, de equipos de equipos de tomografía computarizada (TC) y su mantenimiento, para varias comunidades autónomas, centros del Instituto Nacional de Gestión Sanitaria (INGESA) en Ceuta y Melilla y organismos de la Administración del Estado. Expediente: AM 2026/015.",
+     "departamento": "MINISTERIO DE SANIDAD",
+     "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+     "epigrafe": "",
+     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41205",
+     "url_pdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41205.pdf"
+    },
+    {
+     "id": "BOE-B-2026-41206",
+     "titulo": "Anuncio de licitación de: Gerencia de Atención Sanitaria de Melilla - Instituto Nacional de Gestión Sanitaria. Objeto: Servicio de transporte sanitario aéreo para pacientes de la Gerencia de Atención Sanitaria en Melilla dependiente del Instituto Nacional de Gestión Sanitaria - INGESA. Expediente: P.A. 2025-015-GME.",
+     "departamento": "MINISTERIO DE SANIDAD",
+     "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+     "epigrafe": "",
+     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41206",
+     "url_pdf": "https://www.boe.es/boe/dias/2026/12/16/pdfs/BOE-B-2026-41206.pdf"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-15",
    "total": 317,
