@@ -1,0 +1,1509 @@
+{
+ "fecha": "2026-12-17",
+ "etiqueta": "Jueves 17 de diciembre de 2026",
+ "tipo": "Edición diaria",
+ "actualizado": "13:16",
+ "resumen": [
+  {
+   "t": "La vacuna de ARNm de Merck y Moderna (intismeran con Keytruda) supera el umbral de eficacia en un análisis interino de fase 2 en cáncer de vejiga; Moderna se dispara en el premercado",
+   "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
+   "alerta": true
+  },
+  {
+   "t": "La EMA nomina a María Jesús Lamas, directora de la AEMPS, como su próxima directora ejecutiva: relevaría a Emer Cooke en mayo de 2027",
+   "url": "https://diariofarma.com/2026/12/16/maria-jesus-lamas-nominada-para-dirigir-la-ema-tras-el-voto-de-su-consejo-extraordinario",
+   "alerta": true
+  },
+  {
+   "t": "La Comisión Europea autoriza Foundayo (orforglipron) de Lilly, la píldora GLP-1 diaria para obesidad y diabetes tipo 2",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stocks-fall-1-181931169.html",
+   "alerta": false
+  },
+  {
+   "t": "Harmony Biosciences compra Neurelis y su espray nasal Valtoco para la epilepsia por 585 M$ iniciales y hasta 550 M$ en hitos",
+   "url": "https://www.fiercepharma.com/pharma/harmony-biosciences-strikes-11b-deal-neurelis-adding-commercial-epilepsy-drug-valtoco",
+   "alerta": false
+  },
+  {
+   "t": "Xenon sube un 20 % con el éxito de azetukalner en fase 3 de depresión mayor; Annexon se hunde un 44 % al fallar ARCHER II en atrofia geográfica",
+   "url": "https://www.globenewswire.com/news-release/2026/12/16/3422469/33485/en/xenon-announces-positive-topline-data-from-phase-3-x-nova2-trial-of-azetukalner-in-major-depressive-disorder.html",
+   "alerta": false
+  }
+ ],
+ "cifras": [
+  {
+   "v": "210",
+   "u": "pacientes",
+   "t": "Cohorte aleatorizada de INTerpath-005 (intismeran + Keytruda frente a Keytruda) en cáncer urotelial resecado"
+  },
+  {
+   "v": "−3,94",
+   "u": "puntos HAMD-17",
+   "t": "Mejora de azetukalner frente a placebo a 6 semanas en depresión mayor (X-NOVA2)"
+  },
+  {
+   "v": "88",
+   "u": "%",
+   "t": "Pacientes con hiperinsulinismo tumoral que respondieron a ersodetug de Rezolute (14 de 16)"
+  },
+  {
+   "v": "−44,4",
+   "u": "%",
+   "t": "Caída de Annexon tras no alcanzar el umbral a 15 meses en ARCHER II"
+  }
+ ],
+ "actualidad": [
+  {
+   "id": "j1",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [],
+   "titulo": "El consejo de la EMA nomina a María Jesús Lamas (AEMPS) como próxima directora ejecutiva de la agencia",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-16",
+   "url": "https://diariofarma.com/2026/12/16/maria-jesus-lamas-nominada-para-dirigir-la-ema-tras-el-voto-de-su-consejo-extraordinario",
+   "puntos": [
+    "Elegida en un consejo extraordinario por mayoría de dos tercios; dirige la AEMPS desde 2018",
+    "Debe comparecer ante la comisión SANT del Parlamento Europeo en enero; después llega el nombramiento formal",
+    "Tomaría posesión en mayo de 2027 y sustituiría a Emer Cooke, cuyo mandato acaba el 30 de abril"
+   ],
+   "porque": "Una española al frente del regulador europeo en plena aplicación de la reforma farmacéutica: cambio de liderazgo también en la AEMPS.",
+   "alerta": true,
+   "confirmacion": "confirmado",
+   "enlaces": [
+    {
+     "t": "Respaldos institucionales y del sector (Diariofarma)",
+     "url": "https://diariofarma.com/2026/12/16/respaldos-institucionales-y-del-sector-farmaceutico-tras-la-nominacion-de-lamas"
+    }
+   ],
+   "keywords": [
+    "EMA",
+    "AEMPS",
+    "María Jesús Lamas",
+    "Emer Cooke",
+    "Regulación"
+   ]
+  },
+  {
+   "id": "j2",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "areas": [],
+   "titulo": "Farmaindustria propone una compra pública de medicamentos que valore la innovación y no solo el precio",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-17",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261217/farmaindustria-propone-una-compra-publica-de-medicamentos-que-valore-la-innovacion-garantice-el-acceso-los-pacientes-contribuya-sostenibilidad/368696_0.html",
+   "puntos": [
+    "Documento con recomendaciones sobre procedimientos de compra, terapias avanzadas y criterios ESG",
+    "Pide valorar innovación, calidad, seguridad de suministro y planificación anticipada, no solo el precio",
+    "Terapias avanzadas: licitaciones flexibles y coordinadas, con facturación ligada a pago por resultados"
+   ],
+   "porque": "Afecta a cómo se adjudican los concursos hospitalarios y a la presión sobre precios en las licitaciones.",
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Farmaindustria",
+    "Compra pública",
+    "Licitaciones",
+    "Terapias avanzadas",
+    "Market Access"
+   ]
+  },
+  {
+   "id": "j3",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "seguridad",
+   "areas": [
+    "oncologia"
+   ],
+   "titulo": "Problemas de suministro: la AEMPS registra falta de Kisqali 200 mg y autoriza unidades por comercialización excepcional",
+   "medio": "AEMPS (CIMA)",
+   "fecha": "2026-12-14",
+   "url": "https://cima.aemps.es/cima/publico/listadesabastecimiento.html",
+   "puntos": [
+    "Kisqali (ribociclib) 200 mg, 21 comprimidos: desde el 14 de diciembre, fin previsto el 3 de enero de 2027",
+    "La AEMPS ha autorizado unidades por comercialización excepcional",
+    "Mismo día: faltas temporales de Avtozma (tocilizumab), Retacrit, plerixafor y aciclovir IV, con alternativas"
+   ],
+   "confirmacion": "confirmado",
+   "keywords": [
+    "AEMPS",
+    "Problemas de suministro",
+    "Kisqali",
+    "Novartis",
+    "Cáncer de mama"
+   ]
+  },
+  {
+   "id": "j4",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [],
+   "titulo": "Efpia pide quitar la restricción geográfica a los laboratorios de ensayos en la reforma de MDR e IVDR",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-17",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261217/la-industria-farmaceutica-europea-urge-eliminar-trabas-geograficas-burocracia-en-los-productos-in-vitro/368673_0.html",
+   "puntos": [
+    "Ante los trílogos, pide suprimir la exigencia de que los laboratorios de pruebas de ensayos estén establecidos en la UE",
+    "Reclama simplificar los estudios combinados de medicamento y producto sanitario y reforzar el papel de la EMA",
+    "El Parlamento aprobó la simplificación de productos sanitarios por 492 votos a favor; la reforma farmacéutica entra en vigor el 23 de diciembre"
+   ],
+   "confirmacion": "confirmado",
+   "enlaces": [
+    {
+     "t": "Diariofarma",
+     "url": "https://diariofarma.com/2026/12/16/la-efpia-pide-quitar-la-restriccion-geografica-a-laboratorios-en-ensayos-de-mdr-e-ivdr"
+    }
+   ],
+   "keywords": [
+    "Efpia",
+    "MDR",
+    "IVDR",
+    "Productos sanitarios",
+    "Ensayos clínicos"
+   ]
+  },
+  {
+   "id": "j5",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "areas": [
+    "oncologia",
+    "terapia-genica"
+   ],
+   "titulo": "Dos años de evaluación clínica conjunta (JCA): la industria pide corregir el reglamento ETS antes de 2028",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-16",
+   "url": "https://diariofarma.com/2026/12/16/dos-anos-de-jca-valoracion-critica-de-la-industria-que-pide-correcciones-antes-de-2028",
+   "puntos": [
+    "Seis informes publicados y 22 evaluaciones en curso (tres de productos sanitarios) desde enero de 2025",
+    "Efpia y Eucope la ven más restrictiva que los procesos nacionales y con requisitos acumulativos",
+    "Solo 16 plazas de consulta científica conjunta frente a 35 evaluaciones previstas en 2027"
+   ],
+   "porque": "La JCA condiciona los expedientes de oncología y terapias avanzadas en todos los países de la UE.",
+   "keywords": [
+    "JCA",
+    "Reglamento ETS",
+    "HTA",
+    "Efpia",
+    "Market Access"
+   ]
+  },
+  {
+   "id": "j6",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "areas": [],
+   "titulo": "Aelmhu pide a España liderar el futuro reglamento europeo de enfermedades raras: el SNS financia el 64 % de los huérfanos",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-16",
+   "url": "https://diariofarma.com/2026/12/16/aelmhu-valora-el-voto-europeo-sobre-enfermedades-raras-y-pide-liderazgo-a-espana",
+   "puntos": [
+    "Tribuna de su presidenta, Beatriz Perales, tras el voto del Parlamento Europeo (541 a favor)",
+    "105 de los 164 huérfanos autorizados en la UE tenían financiación del SNS a 31 de agosto de 2026",
+    "España autorizó 216 ensayos en enfermedades raras en 2025, cerca del 22 % del total"
+   ],
+   "keywords": [
+    "Aelmhu",
+    "Medicamentos huérfanos",
+    "Enfermedades raras",
+    "Financiación",
+    "Market Access"
+   ]
+  },
+  {
+   "id": "j7",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [
+    "oncologia"
+   ],
+   "titulo": "Telix vuelve a presentar a la FDA su agente PET Zircaix para el cáncer renal tras la carta de rechazo de 2025",
+   "medio": "OncoDaily",
+   "fecha": "2026-12-17",
+   "url": "https://oncodaily.com/genitourinary-oncology/telix-kidney-pet-655069",
+   "puntos": [
+    "Nueva solicitud (BLA) de TLX250-Px (girentuximab marcado con circonio-89) para carcinoma renal de células claras",
+    "La FDA emitió una CRL en agosto de 2025 por problemas de fabricación (CMC)",
+    "ZIRCON (fase 3, 284 pacientes): sensibilidad del 85,5 % y especificidad del 87 %; decisión en 2027"
+   ],
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Telix",
+    "FDA",
+    "Radiofármacos",
+    "Cáncer renal",
+    "Zircaix"
+   ]
+  },
+  {
+   "id": "j8",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [
+    "oncologia"
+   ],
+   "titulo": "La FDA respalda una fase 3 confirmatoria de bexmarilimab (Faron) en síndromes mielodisplásicos en recaída",
+   "medio": "Faron (nota de prensa, Yahoo Finance)",
+   "fecha": "2026-12-17",
+   "url": "https://finance.yahoo.com/healthcare/articles/faron-announces-outcome-positive-interaction-072000466.html",
+   "puntos": [
+    "En la reunión tipo D, la FDA considera que los datos de supervivencia global de BEXMAB apoyan una fase 3",
+    "Supervivencia global como objetivo principal frente a placebo, ambos con un hipometilante",
+    "La prioridad sigue siendo BEXERA (fase 2b, unos 90 pacientes) en SMD de alto riesgo en primera línea"
+   ],
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Faron",
+    "FDA",
+    "Bexmarilimab",
+    "Síndromes mielodisplásicos",
+    "Hematología"
+   ]
+  },
+  {
+   "id": "j9",
+   "ambito": "ccaa",
+   "tipo": "noticia",
+   "areas": [],
+   "titulo": "Extremadura se consolida como la comunidad con más gasto sanitario por habitante: 2.576 euros",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-16",
+   "url": "https://www.redaccionmedica.com/autonomias/20261216/extremadura-se-afianza-como-la-comunidad-que-invierte-mas-dinero-en-sanidad-por-habitante-es-una-prioridad-absoluta/368610_0.html",
+   "puntos": [
+    "Unos 400 euros más que la media del SNS (2.148), según el informe de la FADSP; era undécima en 2023",
+    "El presupuesto de 2027 dedica más de 3.500 millones a Salud y Dependencia, casi el 40 % del total"
+   ],
+   "keywords": [
+    "Extremadura",
+    "Gasto sanitario",
+    "Presupuestos",
+    "FADSP",
+    "CCAA"
+   ]
+  },
+  {
+   "id": "j10",
+   "ambito": "ccaa",
+   "tipo": "noticia",
+   "areas": [],
+   "titulo": "Las farmacias de Aragón piden ayudas para sostener las boticas rurales: 22 cierres desde 2020",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-16",
+   "url": "https://diariofarma.com/2026/12/16/la-farmacias-de-aragon-reclaman-medidas-para-sostener-las-boticas-rurales",
+   "puntos": [
+    "Los colegios de Huesca, Teruel y Zaragoza se reúnen con el consejero Ángel Sanz; 210 de 713 farmacias están en municipios de menos de 1.500 habitantes",
+    "Proponen ayudas a farmacias de viabilidad comprometida, relevo generacional y sustituir el cupón precinto por un registro digital"
+   ],
+   "keywords": [
+    "Aragón",
+    "Farmacia rural",
+    "Oficinas de farmacia",
+    "Cupón precinto",
+    "CCAA"
+   ]
+  },
+  {
+   "id": "j11",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [],
+   "titulo": "Sanidad publica una guía para no medicalizar el sufrimiento emocional y advierte de los límites de los fármacos",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-16",
+   "url": "https://diariofarma.com/2026/12/16/sanidad-publica-una-guia-sobre-sufrimiento-emocional-y-limites-de-los-farmacos",
+   "puntos": [
+    "Guía «Conversaciones de no tratamiento», del Comisionado de Salud Mental con las CCAA",
+    "Alerta del riesgo de tratamientos farmacológicos innecesarios (prevención cuaternaria) y forma a atención primaria"
+   ],
+   "keywords": [
+    "Ministerio de Sanidad",
+    "Salud mental",
+    "Psicofármacos",
+    "Prevención cuaternaria"
+   ]
+  }
+ ],
+ "pildora": {
+  "numero": 9,
+  "tema": "Publicidad",
+  "ambito": "estatal",
+  "pregunta": "¿Anunciar un servicio sanitario puede ser, en realidad, publicidad de un producto o de un medicamento?",
+  "bloques": [
+   {
+    "t": "El caso",
+    "x": "Una cadena de clínicas promocionó con personajes famosos la 'ortodoncia invisible'. El Colegio de Odontólogos de Cataluña sostuvo que era publicidad de un producto sanitario (los alineadores) y que debía cumplir sus reglas, más estrictas."
+   },
+   {
+    "t": "Qué dice el tribunal",
+    "x": "La Audiencia Provincial de Barcelona (sentencia de 24 de julio de 2024) entendió que se anunciaban los centros y el servicio, y que las menciones a los alineadores eran genéricas. Admitió que la calificación cambiaría si aparecieran elementos propios de un producto concreto. El Tribunal Supremo ha admitido el recurso de casación (auto de 25 de febrero de 2026) y aún no ha resuelto."
+   },
+   {
+    "t": "La regla",
+    "x": "Mientras decide el Supremo, el criterio orientativo es mirar si el producto es condición necesaria para prestar el servicio anunciado y si el destinatario puede identificarlo: cuanto más identificable, más cerca está de la publicidad del producto."
+   },
+   {
+    "t": "Para la industria",
+    "x": "Afecta a las campañas sobre tratamientos o 'soluciones' y a la comunicación de hospitales que ofrecen terapias avanzadas propias bajo la exención hospitalaria (Real Decreto 477/2014): anunciar el servicio puede tener el efecto de promocionar el medicamento."
+   },
+   {
+    "t": "Concepto clave: publicidad indirecta",
+    "x": "Promoción de un servicio que, en la práctica, impulsa la demanda del producto o la tecnología que lo hace posible; se analiza separando el servicio del producto que lo sustenta."
+   },
+   {
+    "t": "Glosario",
+    "x": "Recurso de casación: recurso ante el Tribunal Supremo para fijar doctrina; su admisión no anticipa el fallo. Exención hospitalaria: régimen que permite a un hospital fabricar y usar, sin fabricación industrial, medicamentos de terapia avanzada para sus pacientes."
+   }
+  ],
+  "regla": "Si el anuncio de un servicio permite identificar el producto que lo hace posible, puede quedar sujeto a las reglas de publicidad de ese producto.",
+  "fuente": "Faus Moliner, cápsula nº 273 (Anna Gerbolés)",
+  "url": "https://faus-moliner.com/publicidad-de-servicios-sanitarios-o-publicidad-de-productos/",
+  "publicadas": [
+   "1. Transparencia y sanciones (STS 1198/2026).",
+   "2. IA en la publicidad de medicamentos (art. 50.4 del Reglamento de IA).",
+   "3. Respuestas vinculantes en licitaciones (Resolución 399/2026 del Tribunal Català de Contractes del Sector Públic).",
+   "4. Continuidad forzosa y revisión de precios (STS 573/2026).",
+   "5. Publicidad comparativa y estudios observacionales (Jurado de Autocontrol, Wegovy frente a tirzepatida).",
+   "6. Marcas e importación paralela (Sentencia 63/2026 del Tribunal de Marcas de la UE de Alicante).",
+   "7. Conflictos de interés de expertos (TGUE, asunto T-455/24, Ocaliva).",
+   "8. Indicios de defecto y acción directa contra la aseguradora (SSTS 678/2026 y 771/2026).",
+   "9. Publicidad de servicios frente a publicidad de productos (SAP Barcelona de 24 de julio de 2024; casación admitida por el TS)."
+  ]
+ },
+ "aprobaciones": [
+  {
+   "titulo": "La Comisión Europea autoriza Foundayo (orforglipron) de Lilly, píldora GLP-1 diaria para obesidad y diabetes tipo 2",
+   "medio": "Yahoo Finance (GuruFocus)",
+   "fecha": "2026-12-16",
+   "tema": "regulacion",
+   "areas": [
+    "obesidad"
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stocks-fall-1-181931169.html",
+   "puntos": [
+    "Primera toma oral diaria de un agonista GLP-1 no peptídico para control de peso y diabetes tipo 2 en adultos",
+    "ATTAIN-1: pérdida media de 12,4 kg a 72 semanas con la dosis más alta entre quienes siguieron el tratamiento",
+    "La acción de Lilly cedió un 1,2 % al cierre; en Reino Unido se espera un precio privado de 100–120 libras al mes"
+   ],
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Eli Lilly",
+    "Foundayo",
+    "Orforglipron",
+    "Comisión Europea",
+    "Obesidad"
+   ]
+  },
+  {
+   "titulo": "La Comisión Europea aprueba Cosentyx (secukinumab) de Novartis en adolescentes con hidradenitis supurativa",
+   "medio": "Novartis (nota de prensa)",
+   "fecha": "2026-12-17",
+   "tema": "regulacion",
+   "areas": [
+    "inmunologia"
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423239/0/en/novartis-receives-european-commission-approval-for-cosentyx-in-adolescents-aged-12-with-hidradenitis-suppurativa-hs.html",
+   "puntos": [
+    "Desde 12 años con enfermedad moderada a grave y respuesta insuficiente a la terapia sistémica convencional",
+    "Primer inhibidor de IL-17 aprobado en Europa para adolescentes con HS; décima indicación de Cosentyx en la UE"
+   ],
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "keywords": [
+    "Novartis",
+    "Cosentyx",
+    "Secukinumab",
+    "Hidradenitis supurativa",
+    "Comisión Europea"
+   ]
+  }
+ ],
+ "ensayos": {
+  "resultados": [
+   {
+    "area": "Oncología",
+    "titulo": "INTerpath-005: la vacuna de ARNm intismeran con Keytruda supera el umbral de eficacia interino en cáncer urotelial músculo-invasivo",
+    "fase": "Fase 2",
+    "medio": "STAT",
+    "fecha": "2026-12-17",
+    "areas": [
+     "oncologia"
+    ],
+    "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
+    "puntos": [
+     "Merck y Moderna; 210 pacientes resecados de alto riesgo, aleatorizados 1:1 a intismeran + pembrolizumab o placebo + pembrolizumab",
+     "La supervivencia libre de enfermedad alcanzó el umbral predefinido en un análisis interino, sin contraste formal; no hay cifras de HR",
+     "Seguridad coherente con estudios previos; el ensayo sigue hasta el análisis final"
+    ],
+    "significa": "Primer tumor tras el melanoma con datos aleatorizados de la vacuna personalizada: amplía el programa INTerpath.",
+    "nct": "NCT06305767",
+    "alerta": true,
+    "keywords": [
+     "Moderna",
+     "Merck & Co.",
+     "Intismeran",
+     "Keytruda",
+     "Vacunas de ARNm",
+     "Cáncer de vejiga"
+    ]
+   },
+   {
+    "area": "Psiquiatría",
+    "titulo": "X-NOVA2: azetukalner de Xenon cumple su objetivo en depresión mayor y la acción sube un 20 %",
+    "fase": "Fase 3",
+    "medio": "Xenon (nota de prensa)",
+    "fecha": "2026-12-16",
+    "areas": [],
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3422469/33485/en/xenon-announces-positive-topline-data-from-phase-3-x-nova2-trial-of-azetukalner-in-major-depressive-disorder.html",
+    "puntos": [
+     "Abridor de canales Kv7, 20 mg al día; 357 pacientes frente a placebo",
+     "HAMD-17 a 6 semanas: −12,28 frente a −8,33 (diferencia −3,94; p<0,001); también mejora la anhedonia",
+     "Abandonos por efectos adversos del 19,8 % frente al 1,7 % (mareo 24,9 %); reunión con la FDA en el T1 2027"
+    ],
+    "significa": "Mecanismo nuevo en depresión, pero la tolerabilidad pesará tras la pausa de reclutamiento de septiembre.",
+    "nct": "NCT06775379",
+    "alerta": false,
+    "keywords": [
+     "Xenon",
+     "Azetukalner",
+     "Depresión mayor",
+     "Kv7",
+     "Psiquiatría"
+    ]
+   },
+   {
+    "area": "Inmunología",
+    "titulo": "Step-Up HS: Rinvoq de AbbVie mejora la hidradenitis supurativa tras fracaso de biológicos",
+    "fase": "Fase 3",
+    "medio": "Ad-hoc-news (vía Pharmabiz)",
+    "fecha": "2026-12-16",
+    "areas": [
+     "inmunologia"
+    ],
+    "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/abbvie-stock-rinvoq-succeeds-in-late-stage-skin-trial/70682273",
+    "puntos": [
+     "Upadacitinib 30 mg frente a placebo en 1.329 pacientes de 12 años o más con respuesta inadecuada a biológicos",
+     "HiSCR50 a 16 semanas: 48,9 % frente a 27,7 % (p<0,001); cumple los secundarios clave, incluido el dolor",
+     "Acontecimientos adversos graves del 3,6 % frente al 3,8 %; más datos en 2027 para la solicitud"
+    ],
+    "significa": "Abre a Rinvoq una indicación oral en HS, donde compiten Cosentyx y Bimzelx.",
+    "alerta": false,
+    "keywords": [
+     "AbbVie",
+     "Rinvoq",
+     "Upadacitinib",
+     "Hidradenitis supurativa",
+     "Inmunología"
+    ]
+   },
+   {
+    "area": "Cardiovascular",
+    "titulo": "CORALreef Combination: enlicitide oral de Merck con rosuvastatina supera a cada fármaco por separado en colesterol LDL",
+    "fase": "Fase 3",
+    "medio": "Pharmacy Times",
+    "fecha": "2026-12-16",
+    "areas": [],
+    "url": "https://www.pharmacytimes.com/view/enlicitide-plus-rosuvastatin-beats-either-drug-alone-in-phase-3",
+    "puntos": [
+     "996 pacientes sin tratamiento hipolipemiante previo y LDL ≥100 mg/dL",
+     "Reducción de LDL a 8 semanas significativa frente a cada monoterapia y placebo con todas las dosis de rosuvastatina (sin cifras aún)",
+     "Sin nuevas señales de seguridad; Merck prepara una combinación a dosis fija"
+    ],
+    "significa": "Refuerza la estrategia de Merck de un PCSK9 oral de primera línea combinado con estatinas.",
+    "nct": "NCT07216482",
+    "alerta": false,
+    "keywords": [
+     "Merck & Co.",
+     "Enlicitide",
+     "PCSK9",
+     "Colesterol",
+     "Cardiovascular"
+    ]
+   },
+   {
+    "area": "Endocrinología",
+    "titulo": "upLIFT: ersodetug de Rezolute logra respuesta en el 88 % de los pacientes con hiperinsulinismo tumoral",
+    "fase": "Fase 3",
+    "medio": "Rezolute (nota de prensa)",
+    "fecha": "2026-12-16",
+    "areas": [],
+    "url": "https://www.globenewswire.com/news-release/2026/12/16/3423123/0/en/rezolute-announces-positive-results-for-the-fully-analyzed-primary-efficacy-endpoint-from-its-completed-phase-3-uplift-study-of-ersodetug-in-tumor-hyperinsulinism.html",
+    "puntos": [
+     "Anticuerpo alostérico del receptor de insulina; estudio de un solo brazo con 16 pacientes",
+     "14 de 16 redujeron al menos un 50 % la glucosa intravenosa (umbral: 9; p<0,0001) y la retiraron por completo",
+     "Solo efectos leves relacionados; BLA previsto en el segundo semestre de 2027"
+    ],
+    "alerta": false,
+    "keywords": [
+     "Rezolute",
+     "Ersodetug",
+     "Hiperinsulinismo",
+     "Enfermedades raras"
+    ]
+   },
+   {
+    "area": "Oftalmología",
+    "titulo": "ARCHER II: vonaprument de Annexon no alcanza el umbral a 15 meses en atrofia geográfica y la acción cae un 44 %",
+    "fase": "Fase 3",
+    "medio": "Kalkine",
+    "fecha": "2026-12-17",
+    "areas": [],
+    "url": "https://kalkine.com/news/healthcare/annexon-nasdaqannx-tumbles-as-archer-ii-misses-month-15-mark-in-geographic-atrophy",
+    "puntos": [
+     "Inhibidor de C1q frente a simulación en 659 pacientes con atrofia geográfica",
+     "No alcanza el umbral del objetivo principal a 15 meses; el estudio sigue hasta los 24 meses (datos en 2027)",
+     "Annexon cerró a 1,54 $ (−44,4 %) y los analistas recortan precios objetivo"
+    ],
+    "alerta": false,
+    "keywords": [
+     "Annexon",
+     "Vonaprument",
+     "Atrofia geográfica",
+     "Oftalmología"
+    ]
+   },
+   {
+    "area": "Inmunología",
+    "titulo": "Remibrutinib (Rhapsido) de Novartis mejora el picor y los habones en adolescentes con urticaria crónica espontánea",
+    "fase": "Fase 3",
+    "medio": "Novartis (nota de prensa)",
+    "fecha": "2026-12-17",
+    "areas": [
+     "inmunologia"
+    ],
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423243/0/en/novartis-rhapsido-remibrutinib-phase-iii-trial-shows-clinically-meaningful-symptom-improvement-in-adolescents-with-chronic-spontaneous-urticaria-csu.html",
+    "puntos": [
+     "Inhibidor oral de BTK frente a placebo durante 24 semanas en pacientes de 12 a 17 años",
+     "Mejoras clínicamente relevantes, sin potencia para significación estadística (diseño pactado con las agencias)",
+     "Novartis pedirá ampliar la indicación a menores"
+    ],
+    "nct": "NCT05677451",
+    "alerta": false,
+    "keywords": [
+     "Novartis",
+     "Remibrutinib",
+     "Rhapsido",
+     "Urticaria crónica",
+     "BTK"
+    ]
+   },
+   {
+    "area": "Inmunología",
+    "titulo": "VIBRANT (The Lancet Respiratory Medicine): verekitug de Upstream Bio reduce los pólipos nasales con una dosis cada 12 semanas",
+    "fase": "Fase 2",
+    "medio": "Upstream Bio (nota de prensa)",
+    "fecha": "2026-12-17",
+    "areas": [
+     "inmunologia"
+    ],
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423394/0/en/the-lancet-respiratory-medicine-publishes-positive-results-from-phase-2-vibrant-trial-evaluating-verekitug-in-chronic-rhinosinusitis-with-nasal-polyps.html",
+    "puntos": [
+     "Anticuerpo frente al receptor de TSLP, 100 mg subcutáneo cada 12 semanas",
+     "Puntuación de pólipos −1,77 frente a placebo a 24 semanas (p<0,0001); 76 % menos cirugía o corticoides sistémicos",
+     "Fases 3 en poliposis nasal y asma grave previstas"
+    ],
+    "nct": "NCT06164704",
+    "alerta": false,
+    "keywords": [
+     "Upstream Bio",
+     "Verekitug",
+     "TSLP",
+     "Poliposis nasal",
+     "Asma"
+    ]
+   }
+  ],
+  "nuevos": [
+   {
+    "modalidad": "Péptido estabilizado (Helicon)",
+    "titulo": "Zolucatetide · Parabilis Medicines · tumores desmoides",
+    "fase": "Fase 3",
+    "promotor": "Parabilis Medicines",
+    "areas": [
+     "oncologia"
+    ],
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423380/0/en/parabilis-medicines-initiates-global-phase-3-pedestal-registrational-trial-of-zolucatetide-in-desmoid-tumors.html",
+    "puntos": [
+     "PEDESTAL: unos 148 pacientes aleatorizados 1:1 frente a placebo; objetivo principal, supervivencia libre de progresión",
+     "Primer inhibidor directo de la interacción beta-catenina:TCF; 72 % de respuestas en fase 1/2"
+    ],
+    "keywords": [
+     "Parabilis Medicines",
+     "Zolucatetide",
+     "Tumores desmoides",
+     "Beta-catenina"
+    ]
+   },
+   {
+    "modalidad": "Terapia génica (AAV8)",
+    "titulo": "OPGx-LCA5 · Opus Genetics · distrofia retiniana hereditaria por LCA5",
+    "fase": "Fase 3",
+    "promotor": "Opus Genetics",
+    "areas": [
+     "terapia-genica"
+    ],
+    "url": "https://ir.opusgtx.com/press-releases/detail/558/opus-genetics-announces-first-participant-dosed-in-registrational-phase-3-trial-of-opgx-lca5-for-lca5-associated-inherited-retinal-disease",
+    "puntos": [
+     "Primer paciente tratado en el estudio registral: 8 participantes con ambos ojos tratados y 6 meses de historia natural como control",
+     "Objetivo: mejora media ≥7 dB de sensibilidad retiniana a 6 meses; datos antes de fin de 2027"
+    ],
+    "keywords": [
+     "Opus Genetics",
+     "Terapia génica",
+     "Distrofia retiniana",
+     "LCA5"
+    ]
+   },
+   {
+    "modalidad": "Inhibidor de CDK7 + ADC",
+    "titulo": "Mocaciclib (Q901) con Trodelvy · Qurient · cáncer de mama triple negativo",
+    "fase": "Fase 2",
+    "promotor": "Hospital Severance de la Universidad Yonsei (con Qurient)",
+    "areas": [
+     "oncologia"
+    ],
+    "url": "https://www.financialcontent.com/article/bizwire-2026-12-16-qurient-announces-first-patient-dosed-in-phase-2-trial-of-mocaciclib-q901-in-combination-with-trodelvy-for-triple-negative-breast-cancer",
+    "puntos": [
+     "Hasta 48 pacientes con al menos dos líneas previas en seis centros de Corea del Sur",
+     "Objetivo principal: tasa de respuesta; combina inhibición de CDK7 con sacituzumab govitecán"
+    ],
+    "nct": "NCT07788222",
+    "keywords": [
+     "Qurient",
+     "Mocaciclib",
+     "Trodelvy",
+     "Cáncer de mama triple negativo",
+     "ADC"
+    ]
+   }
+  ]
+ },
+ "global": [
+  {
+   "titulo": "Las bolsas europeas rebotan antes del BCE: el Euro Stoxx 50 recupera los 6.000 puntos y Sanofi cae un 1,3 %",
+   "region": "Europa",
+   "impacto": "medio",
+   "categoria": "Mercados",
+   "medio": "Estrategias de Inversión",
+   "fecha": "2026-12-17",
+   "url": "https://www.estrategiasdeinversion.com/analisis/bolsa-y-mercados/informes/bolsas-europeas-apertura-de-los-mercados-hoy-17-n-979679",
+   "puntos": [
+    "Apertura: DAX +1,1 %, Euro Stoxx 50 +0,94 % (6.004), Ibex +0,66 %, CAC +0,44 %",
+    "Tirones de los semiconductores (Infineon +4,4 %, ASML +3,3 %); Sanofi, entre los peores"
+   ],
+   "efecto": "La rotación hacia tecnología resta flujo a las farmacéuticas defensivas europeas en la víspera de la subida de tipos.",
+   "keywords": [
+    "Bolsas europeas",
+    "Euro Stoxx 50",
+    "Sanofi",
+    "BCE"
+   ]
+  },
+  {
+   "titulo": "El BCE decide hoy y el mercado da por hecha una subida de tipos al 2,75 %, la tercera del año",
+   "region": "Europa",
+   "impacto": "alto",
+   "categoria": "Macro y tipos",
+   "medio": "Infobae (EFE)",
+   "fecha": "2026-12-16",
+   "url": "https://www.infobae.com/espana/2026/12/16/el-bce-subira-los-tipos-de-interes-en-diciembre-hasta-el-275-y-las-hipotecas-volveran-a-encarecerse-antes-de-acabar-el-ano/",
+   "puntos": [
+    "El mercado descuenta un 99 % de probabilidad de +25 puntos básicos, tras las subidas de junio y septiembre",
+    "Cerca del 50 % de probabilidad de otra subida en marzo de 2027; el paro de la eurozona sube al 6,6 %"
+   ],
+   "efecto": "Tipos más altos encarecen la financiación de biotech y operaciones de M&A y presionan las valoraciones de crecimiento.",
+   "keywords": [
+    "BCE",
+    "Tipos de interés",
+    "Lagarde",
+    "Macro"
+   ]
+  },
+  {
+   "titulo": "Wall Street sube un 1,17 % arrastrado por los chips: Micron se dispara un 7,9 % tras un acuerdo de 8.500 millones con Apple",
+   "region": "EE. UU.",
+   "impacto": "medio",
+   "categoria": "Mercados",
+   "medio": "CEO Economy y Eurasia Business News",
+   "fecha": "2026-12-16",
+   "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-16",
+   "puntos": [
+    "S&P 500 6.974 (+1,17 %), Nasdaq +1,48 %, semiconductores +6 %; el bono a 10 años sube al 4,90 %",
+    "Apple y Micron acuerdan fabricar chips de memoria en EE. UU.; Lilly cede un 1,2 % y Pfizer vuelve a caer"
+   ],
+   "efecto": "El rebote es tecnológico: la salud queda rezagada y un bono al 4,9 % sigue penalizando a las biotech sin beneficios.",
+   "enlaces": [
+    {
+     "t": "Eurasia Business News",
+     "url": "https://eurasiabusinessnews.com/2026/12/17/stock-market-at-close-december-16-2026-nasdaq-jumps-1-5-as-micron-apple-deal-sparks-tech-rebound/"
+    }
+   ],
+   "keywords": [
+    "Wall Street",
+    "S&P 500",
+    "Micron",
+    "Apple",
+    "Bonos"
+   ]
+  },
+  {
+   "titulo": "El Brent sube casi un 2 %, hasta 87,8 dólares, por nuevos ataques a petroleros",
+   "region": "Global",
+   "impacto": "medio",
+   "categoria": "Geopolítica",
+   "medio": "The Objective",
+   "fecha": "2026-12-17",
+   "url": "https://theobjective.com/economia/2026-12-17/ibex-35-subida-apertura-espera-bce/",
+   "puntos": [
+    "Brent +1,9 % (87,8 $) y WTI +2 % (79,9 $); el Brent ya cerró el miércoles con +3,6 %",
+    "Euro en 1,0685 dólares y bono español a 10 años en el 3,69 %"
+   ],
+   "efecto": "Encarece energía, transporte y materias primas químicas de la fabricación farmacéutica y alimenta la inflación que empuja los tipos.",
+   "keywords": [
+    "Petróleo",
+    "Brent",
+    "Ormuz",
+    "Geopolítica"
+   ]
+  },
+  {
+   "titulo": "El Ibex 35 abre al alza a la espera del BCE y FCC vende el 51 % de Aqualia a IFM por unos 2.900 millones",
+   "region": "España",
+   "impacto": "bajo",
+   "categoria": "España",
+   "medio": "The Objective",
+   "fecha": "2026-12-17",
+   "url": "https://theobjective.com/economia/2026-12-17/ibex-35-subida-apertura-espera-bce/",
+   "puntos": [
+    "Ibex +0,6 % hasta 18.757 puntos, con ACS (+3,3 %) y Merlin (+2,7 %) al frente",
+    "FCC acuerda vender su 51 % de Aqualia a un fondo de IFM Investors"
+   ],
+   "efecto": "Contexto de financiación y apetito inversor en España que también marca a Grifols, Rovi o Almirall.",
+   "keywords": [
+    "Ibex 35",
+    "FCC",
+    "Aqualia",
+    "Bolsa española"
+   ]
+  }
+ ],
+ "catalizadores": [],
+ "acuerdos": [
+  {
+   "fecha": "2026-12-16",
+   "tipo": "Adquisición",
+   "comprador": "Harmony Biosciences",
+   "objetivo": "Neurelis",
+   "titulo": "Harmony Biosciences compra Neurelis y su espray nasal Valtoco para la epilepsia por hasta unos 1.100 M$",
+   "importe": "585 M$ en efectivo + hasta 550 M$ en hitos comerciales",
+   "valor_musd": 1135,
+   "area": "Neurología",
+   "areas": [],
+   "puntos": [
+    "Valtoco (diazepam intranasal) para crisis agrupadas facturó 272 M$ en los nueve primeros meses de 2026",
+    "Incluye dos programas en fase 1 (NRL-1004 y NRL-1049)"
+   ],
+   "url": "https://www.fiercepharma.com/pharma/harmony-biosciences-strikes-11b-deal-neurelis-adding-commercial-epilepsy-drug-valtoco",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "estado": "Pendiente",
+   "activos": [
+    {
+     "nombre": "Valtoco (diazepam intranasal)",
+     "area": "Neurología (crisis epilépticas agrupadas)",
+     "fase": "Comercializado"
+    },
+    {
+     "nombre": "NRL-1004",
+     "area": "Neurología",
+     "fase": "Fase 1"
+    },
+    {
+     "nombre": "NRL-1049",
+     "area": "Neurología",
+     "fase": "Fase 1"
+    }
+   ],
+   "keywords": [
+    "Harmony Biosciences",
+    "Neurelis",
+    "Valtoco",
+    "Epilepsia",
+    "M&A"
+   ]
+  }
+ ],
+ "calendario": [
+  {
+   "fecha": "2026-12-17",
+   "t": "Decisión de tipos del BCE (14:15 h) y del Banco de Inglaterra: el mercado espera subidas de 25 puntos básicos",
+   "ambito": "europeo",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-bounce-eyes-central-004224633.html"
+  },
+  {
+   "fecha": "2026-12-17",
+   "t": "Resultados de Accenture y Micron",
+   "ambito": "internacional",
+   "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+  },
+  {
+   "fecha": "2026-12-18",
+   "t": "Plazo para que EE. UU. publique la lista BIOSECURE de biotech chinas de riesgo",
+   "ambito": "internacional"
+  },
+  {
+   "fecha": "2026-12-18",
+   "t": "Decisión del Banco de Japón y vencimiento trimestral de derivados en EE. UU.",
+   "ambito": "internacional"
+  },
+  {
+   "fecha": "2026-12-18",
+   "t": "Fecha PDUFA de CAM2029 (octreotida de liberación prolongada, Camurus) en acromegalia",
+   "ambito": "internacional"
+  },
+  {
+   "fecha": "2026-12-19",
+   "t": "Fecha PDUFA de imlifidasa (Hansa Biopharma) en trasplante renal",
+   "ambito": "internacional"
+  },
+  {
+   "fecha": "2026-12-21",
+   "t": "Novo Nordisk lanza la Wegovy oral en Dinamarca (Suecia, el 24)",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2026-12-23",
+   "t": "Constitución de las Cortes y primeras disposiciones de la reforma farmacéutica",
+   "ambito": "estatal",
+   "url": "https://gacetamedica.com/politica/calendario-nombramiento-nuevo-ministro-sanidad-29n/"
+  },
+  {
+   "fecha": "2026-12-23",
+   "t": "Entra en vigor la nueva legislación farmacéutica europea (Reglamento 2026/2648 y Directiva)",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2026-12-23",
+   "t": "Fecha PDUFA de anito-cel (Gilead y Arcellx) en mieloma múltiple",
+   "ambito": "internacional",
+   "url": "https://healthcarequant.com/news/gilead-kite-anito-cel-immagine-1-18-month-myeloma-ash-2026/"
+  },
+  {
+   "fecha": "2027-01",
+   "t": "Lanzamiento en EE. UU. del Ozempic oral de 25 mg",
+   "ambito": "internacional",
+   "aprox": true
+  },
+  {
+   "fecha": "2027-01-01",
+   "t": "Portugal sube un 2,3 % el precio de los medicamentos de hasta 5 €",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2027-01-11",
+   "t": "J.P. Morgan Healthcare Conference (San Francisco)",
+   "ambito": "internacional"
+  },
+  {
+   "fecha": "2027-01-18",
+   "t": "Cierra la convocatoria de datos de la Comisión sobre el Reglamento ETS",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2027-01-19",
+   "t": "Próxima reunión del Comité de Medicamentos de Uso Humano de la AEMPS",
+   "ambito": "estatal"
+  },
+  {
+   "fecha": "2027-01-23",
+   "t": "Examen de Formación Sanitaria Especializada (FIR y resto de titulaciones)",
+   "ambito": "estatal"
+  },
+  {
+   "fecha": "2027-01-25",
+   "t": "Reunión de enero del CHMP (25-28)",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2027-01-27",
+   "t": "Próxima decisión de tipos de la Reserva Federal",
+   "ambito": "internacional"
+  },
+  {
+   "fecha": "2027-01-27",
+   "t": "Teva presenta sus resultados de 2026",
+   "ambito": "internacional"
+  },
+  {
+   "fecha": "2027-01-28",
+   "t": "Sanofi presenta sus resultados de 2026",
+   "ambito": "internacional"
+  },
+  {
+   "fecha": "2027-01-31",
+   "t": "Cierre de la consulta sobre el bono transferible de exclusividad (antimicrobianos)",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2027-02-03",
+   "t": "Novartis presenta sus resultados de 2026",
+   "ambito": "internacional"
+  },
+  {
+   "fecha": "2027-03",
+   "t": "Primeras unidades de protonterapia del SNS: Fuenlabrada y Santiago (T1 2027)",
+   "ambito": "estatal",
+   "aprox": true
+  },
+  {
+   "fecha": "2027-03",
+   "aprox": true,
+   "t": "Directrices orientativas de la Comisión sobre el modelo de suscripción para antimicrobianos (tras consulta escrita a principios de 2027)",
+   "ambito": "europeo",
+   "url": "https://diariofarma.com/2026/12/14/espana-perfila-el-modelo-de-suscripcion-para-la-financiacion-de-antimicrobianos-europeo"
+  },
+  {
+   "fecha": "2027-03-03",
+   "t": "Nuevo plazo para la especialidad de Infecciosas",
+   "ambito": "estatal"
+  },
+  {
+   "fecha": "2027-03-17",
+   "t": "Nueva fecha PDUFA de relacorilant (Corcept) en síndrome de Cushing",
+   "ambito": "internacional",
+   "url": "https://healthcarequant.com/news/corcept-relacorilant-fda-review-extended-march-2027/"
+  },
+  {
+   "fecha": "2027-03-19",
+   "t": "Vence la prórroga presupuestaria del Gobierno federal de EE. UU.",
+   "ambito": "internacional",
+   "url": "https://healthcarequant.com/news/congress-stopgap-funding-bill-health-package-december-2026/"
+  },
+  {
+   "fecha": "2027-06",
+   "t": "Notificación anticipada y planes antidesabastecimiento (reforma UE)",
+   "ambito": "europeo",
+   "aprox": true
+  },
+  {
+   "fecha": "2027-07-31",
+   "t": "Fin del plazo de transposición de la directiva de aguas residuales (responsabilidad ampliada del productor)",
+   "ambito": "europeo"
+  },
+  {
+   "fecha": "2028-12",
+   "t": "Aplicación general de la reforma farmacéutica europea",
+   "ambito": "europeo",
+   "aprox": true
+  },
+  {
+   "fecha": "2027-01",
+   "aprox": true,
+   "t": "Comparecencia de María Jesús Lamas ante la comisión SANT del Parlamento Europeo antes de su nombramiento al frente de la EMA",
+   "ambito": "europeo",
+   "url": "https://diariofarma.com/2026/12/16/maria-jesus-lamas-nominada-para-dirigir-la-ema-tras-el-voto-de-su-consejo-extraordinario"
+  }
+ ],
+ "fuentes": "Edición de rescate publicada en la actualización de las 13:00: la de apertura no se ejecutó (y no hubo edición el 16 de diciembre), por eso recoge lo publicado desde la tarde del 15. Fuentes revisadas: Redacción Médica y Diariofarma (artículos), STAT, Reuters (Yahoo), OncoDaily, Fierce Pharma, GlobeNewswire y Business Wire (notas de Xenon, Rezolute, Novartis, Upstream Bio, Parabilis, Elion, Qurient), Opus Genetics, Pharmacy Times, Kalkine, Ad-hoc-news, Yahoo Finance, StockAnalysis, TradingKey, Infobae, The Objective, Estrategias de Inversión, CEO Economy, Eurasia Business News, data/boe.json (sin disposiciones relevantes el 16 y el 17) y data/suministro.json. No accesibles por lectura directa (permiso no concedido): portadas de Redacción Médica, Diariofarma, Gaceta Médica, ConSalud, Infosalus, Farmaindustria, AEMPS, FDA, EMA, Fierce, Endpoints y BioPharma Dive; se cubrieron por búsqueda. La píldora se mantiene de la edición anterior (Faus Moliner no accesible).",
+ "mercados": {
+  "resumen": "Cierre del miércoles 16 (EE. UU.), con la salud rezagada frente al rebote tecnológico. Peor: Pfizer (−4,1 %), que sigue castigada por su previsión de 2027 y el recorte de precio objetivo de Goldman Sachs (de 28 a 24 $); le siguen Sanofi (−2,1 %), AstraZeneca (−2,1 %) y Genmab (−1,9 %). Mejor: Alnylam (+2,3 %), BeOne (+2,3 %) y AbbVie (+1,4 %). Lilly cede un 1,2 % pese a la autorización europea de Foundayo. Hoy Moderna llega a subir hasta un 40 % en el premercado por los datos de su vacuna oncológica en vejiga.",
+  "sesion_us": "2026-12-16",
+  "sesion_eu": "2026-12-16",
+  "nota": "Cotizaciones de cierre del 16 de diciembre (Roche, en sesión del 17), de Yahoo Finance con retraso. La app las actualiza durante la sesión.",
+  "pharma": [
+   {
+    "nombre": "Eli Lilly",
+    "ticker": "LLY",
+    "logo": "lilly",
+    "producto": "Obesidad y diabetes",
+    "fecha": "2026-12-16",
+    "apertura": 1332.13,
+    "cierre": 1331.11,
+    "prev": 1347.48,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 1341.06,
+    "min": 1320.0,
+    "serie": [
+     1369.98,
+     1374.86,
+     1363.35,
+     1347.48,
+     1331.11
+    ],
+    "var": -1.21
+   },
+   {
+    "nombre": "Johnson & Johnson",
+    "ticker": "JNJ",
+    "logo": "jnj",
+    "producto": "Oncología e inmunología",
+    "fecha": "2026-12-16",
+    "apertura": 253.03,
+    "cierre": 253.5,
+    "prev": 255.67,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 256.48,
+    "min": 251.34,
+    "serie": [
+     257.19,
+     258.48,
+     259.54,
+     255.67,
+     253.5
+    ],
+    "var": -0.85
+   },
+   {
+    "nombre": "AbbVie",
+    "ticker": "ABBV",
+    "logo": "abbvie",
+    "producto": "Skyrizi, Rinvoq",
+    "fecha": "2026-12-16",
+    "apertura": 277.3,
+    "cierre": 284.5,
+    "prev": 280.53,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 287.42,
+    "min": 275.78,
+    "serie": [
+     293.04,
+     290.78,
+     286.58,
+     280.53,
+     284.5
+    ],
+    "var": 1.42
+   },
+   {
+    "nombre": "Roche",
+    "ticker": "ROP",
+    "logo": "roche",
+    "producto": "Oncología y diagnóstico",
+    "bolsa": "SIX Swiss",
+    "fecha": "2026-12-17",
+    "apertura": 387.0,
+    "cierre": 389.5,
+    "prev": 388.6,
+    "moneda": "CHF",
+    "estado": "en sesión",
+    "fuente": "Yahoo Finance",
+    "max": 389.7,
+    "min": 386.2,
+    "serie": [
+     393.0,
+     387.7,
+     388.4,
+     388.6,
+     389.5
+    ],
+    "var": 0.23
+   },
+   {
+    "nombre": "Merck & Co.",
+    "ticker": "MRK",
+    "logo": "merck",
+    "producto": "Keytruda",
+    "fecha": "2026-12-16",
+    "apertura": 134.61,
+    "cierre": 134.27,
+    "prev": 135.94,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 135.81,
+    "min": 133.81,
+    "serie": [
+     139.48,
+     139.17,
+     138.99,
+     135.94,
+     134.27
+    ],
+    "var": -1.23
+   },
+   {
+    "nombre": "AstraZeneca",
+    "ticker": "AZN",
+    "logo": "astrazeneca",
+    "producto": "Oncología, ADC",
+    "fecha": "2026-12-16",
+    "apertura": 174.45,
+    "cierre": 173.58,
+    "prev": 177.31,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 175.19,
+    "min": 173.35,
+    "serie": [
+     183.92,
+     184.69,
+     180.5,
+     177.31,
+     173.58
+    ],
+    "var": -2.1
+   },
+   {
+    "nombre": "Novartis",
+    "ticker": "NVS",
+    "logo": "novartis",
+    "producto": "Radioligandos",
+    "fecha": "2026-12-16",
+    "apertura": 147.34,
+    "cierre": 148.38,
+    "prev": 149.45,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 149.46,
+    "min": 147.24,
+    "serie": [
+     152.09,
+     151.71,
+     149.52,
+     149.45,
+     148.38
+    ],
+    "var": -0.72
+   },
+   {
+    "nombre": "Novo Nordisk",
+    "ticker": "NVO",
+    "logo": "novo",
+    "producto": "Semaglutida, CagriSema",
+    "fecha": "2026-12-16",
+    "apertura": 39.49,
+    "cierre": 39.61,
+    "prev": 39.89,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 39.93,
+    "min": 39.42,
+    "serie": [
+     40.57,
+     40.67,
+     39.51,
+     39.89,
+     39.61
+    ],
+    "var": -0.7
+   },
+   {
+    "nombre": "Pfizer",
+    "ticker": "PFE",
+    "logo": "pfizer",
+    "producto": "Oncología, vacunas",
+    "fecha": "2026-12-16",
+    "apertura": 26.02,
+    "cierre": 25.5,
+    "prev": 26.59,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 26.21,
+    "min": 25.42,
+    "serie": [
+     28.05,
+     27.82,
+     27.96,
+     26.59,
+     25.5
+    ],
+    "var": -4.1
+   },
+   {
+    "nombre": "Sanofi",
+    "ticker": "SNY",
+    "logo": "sanofi",
+    "producto": "Dupixent",
+    "fecha": "2026-12-16",
+    "apertura": 52.29,
+    "cierre": 51.84,
+    "prev": 52.96,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 52.32,
+    "min": 51.71,
+    "serie": [
+     52.22,
+     52.83,
+     52.92,
+     52.96,
+     51.84
+    ],
+    "var": -2.11
+   }
+  ],
+  "biotech": [
+   {
+    "nombre": "Amgen",
+    "ticker": "AMGN",
+    "logo": "amgen",
+    "producto": "MariTide (obesidad)",
+    "fecha": "2026-12-16",
+    "apertura": 461.05,
+    "cierre": 466.91,
+    "prev": 464.08,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 471.83,
+    "min": 459.44,
+    "serie": [
+     471.67,
+     472.32,
+     474.83,
+     464.08,
+     466.91
+    ],
+    "var": 0.61
+   },
+   {
+    "nombre": "Gilead",
+    "ticker": "GILD",
+    "logo": "gilead",
+    "producto": "Lenacapavir, anito-cel",
+    "fecha": "2026-12-16",
+    "apertura": 152.86,
+    "cierre": 155.24,
+    "prev": 154.43,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 156.26,
+    "min": 151.1,
+    "serie": [
+     169.39,
+     166.23,
+     159.62,
+     154.43,
+     155.24
+    ],
+    "var": 0.52
+   },
+   {
+    "nombre": "Vertex",
+    "ticker": "VRTX",
+    "logo": "vertex",
+    "producto": "Dolor no opioide, renal",
+    "fecha": "2026-12-16",
+    "apertura": 514.02,
+    "cierre": 516.94,
+    "prev": 519.85,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 525.43,
+    "min": 512.69,
+    "serie": [
+     524.58,
+     521.38,
+     529.5,
+     519.85,
+     516.94
+    ],
+    "var": -0.56
+   },
+   {
+    "nombre": "Regeneron",
+    "ticker": "REGN",
+    "logo": "regeneron",
+    "producto": "Dupixent, oncología",
+    "fecha": "2026-12-16",
+    "apertura": 1002.28,
+    "cierre": 1022.52,
+    "prev": 1010.46,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 1032.0,
+    "min": 997.47,
+    "serie": [
+     1035.6,
+     1041.1,
+     1034.47,
+     1010.46,
+     1022.52
+    ],
+    "var": 1.19
+   },
+   {
+    "nombre": "argenx",
+    "ticker": "ARGX",
+    "logo": "argenx",
+    "producto": "Vyvgart (FcRn)",
+    "fecha": "2026-12-16",
+    "apertura": 1137.73,
+    "cierre": 1132.99,
+    "prev": 1127.05,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 1147.29,
+    "min": 1127.06,
+    "serie": [
+     1145.47,
+     1143.43,
+     1125.22,
+     1127.05,
+     1132.99
+    ],
+    "var": 0.53
+   },
+   {
+    "nombre": "Moderna",
+    "ticker": "MRNA",
+    "logo": "moderna",
+    "producto": "Vacunas de ARNm",
+    "fecha": "2026-12-16",
+    "apertura": 218.87,
+    "cierre": 220.83,
+    "prev": 218.63,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 221.55,
+    "min": 208.51,
+    "serie": [
+     238.7,
+     235.11,
+     227.18,
+     218.63,
+     220.83
+    ],
+    "var": 1.01
+   },
+   {
+    "nombre": "BeOne Medicines",
+    "ticker": "ONC",
+    "logo": "beone",
+    "producto": "Brukinsa (zanubrutinib)",
+    "fecha": "2026-12-16",
+    "apertura": 436.56,
+    "cierre": 443.56,
+    "prev": 433.74,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 448.14,
+    "min": 436.56,
+    "serie": [
+     439.79,
+     445.8,
+     443.76,
+     433.74,
+     443.56
+    ],
+    "var": 2.26
+   },
+   {
+    "nombre": "Genmab",
+    "ticker": "GMAB",
+    "logo": "genmab",
+    "producto": "Epkinly, royalties de Darzalex",
+    "fecha": "2026-12-16",
+    "apertura": 52.24,
+    "cierre": 52.2,
+    "prev": 53.23,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 53.08,
+    "min": 52.12,
+    "serie": [
+     56.31,
+     55.74,
+     52.9,
+     53.23,
+     52.2
+    ],
+    "var": -1.93
+   },
+   {
+    "nombre": "Alnylam",
+    "ticker": "ALNY",
+    "logo": "alnylam",
+    "producto": "Amvuttra (ARNi)",
+    "fecha": "2026-12-16",
+    "apertura": 165.42,
+    "cierre": 170.12,
+    "prev": 166.35,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 170.9,
+    "min": 164.41,
+    "serie": [
+     173.52,
+     170.96,
+     168.07,
+     166.35,
+     170.12
+    ],
+    "var": 2.27
+   },
+   {
+    "nombre": "Incyte",
+    "ticker": "INCY",
+    "logo": "incyte",
+    "producto": "Jakafi, Opzelura",
+    "fecha": "2026-12-16",
+    "apertura": 116.38,
+    "cierre": 116.28,
+    "prev": 117.5,
+    "moneda": "USD",
+    "estado": "cerrado",
+    "fuente": "Yahoo Finance",
+    "max": 119.27,
+    "min": 115.61,
+    "serie": [
+     116.45,
+     116.58,
+     123.46,
+     117.5,
+     116.28
+    ],
+    "var": -1.04
+   }
+  ],
+  "otros": [],
+  "notas": [
+   {
+    "titulo": "Moderna sube hasta un 40 % en el premercado por la vacuna con Merck en cáncer de vejiga",
+    "medio": "MLQ.ai",
+    "url": "https://mlq.ai/news/moderna-surges-40-premarket-as-individualized-merck-cancer-vaccine-shows-early-bladder-cancer-signal/",
+    "texto": "El análisis interino de INTerpath-005 cumple el umbral de eficacia; Merck sube más de un 6 % antes de la apertura."
+   },
+   {
+    "titulo": "Pfizer cae un 3,7 % el miércoles; Goldman Sachs baja su precio objetivo a 24 $",
+    "medio": "TradingKey",
+    "url": "https://www.tradingkey.com/news/market-movers/262351651-market-movers-pfe-20261216",
+    "texto": "La guía de 2027 (BPA de 2,70–2,90 $) queda bajo el consenso; las patentes restarán 5.000 M$ en 2027 y otros 7.500 M$ en 2028."
+   },
+   {
+    "titulo": "Lilly cede un 1,5 % pese a la autorización europea de Foundayo",
+    "medio": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/eli-lilly-stocks-fall-1-181931169.html",
+    "texto": "La Comisión Europea aprueba la píldora GLP-1 para obesidad y diabetes tipo 2."
+   }
+  ]
+ }
+}

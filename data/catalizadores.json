@@ -1,39 +1,6 @@
 {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-17",
  "eventos": [
-  {
-   "fecha": "2026-12-12",
-   "fin": "2026-12-15",
-   "tipo": "Congreso",
-   "t": "Congreso de la ASH (hematología), Nueva Orleans",
-   "url": "https://www.prnewswire.com/news-releases/abbvie-showcases-leadership-in-hematology-at-ash-2026-with-new-data-across-its-next-generation-blood-cancer-portfolio-302959116.html"
-  },
-  {
-   "fecha": "2026-12-15",
-   "tipo": "Congreso",
-   "t": "Sesión de late-breakers del ASH: CELESTIMO, MagnetisMM-32, HIBISCUS y APOLLO",
-   "url": "https://onlineprogram.hematology.org/session-details.aspx?sid=119600"
-  },
-  {
-   "fecha": "2026-12-15",
-   "fin": null,
-   "tipo": "Lectura",
-   "t": "Etavopivat · fase 3 en drepanocitosis (ASH)",
-   "compania": "Novo Nordisk",
-   "ticker": "NVO",
-   "url": "https://stocktwits.com/news-articles/markets/equity/sellas-second-leukemia-bet-pfizer-2027-outlook-biotech-watchlist-2-fda-deadlines/cN5vg6bR9CT",
-   "alerta": false
-  },
-  {
-   "fecha": "2026-12-15",
-   "fin": null,
-   "tipo": "Lectura",
-   "t": "Keyzelody (KSI-101) · resultados principales de la fase 3 PEAK en edema macular inflamatorio",
-   "compania": "Kodiak Sciences",
-   "ticker": "KOD",
-   "url": "https://www.prnewswire.com/news-releases/kodiak-sciences-to-present-topline-results-on-december-15-2026-from-peak-pivotal-phase-3-study-of-keyzelody-ksi-101-in-patients-with-macular-edema-secondary-to-inflammation-mesi-302966979.html",
-   "alerta": false
-  },
   {
    "fecha": "2026-12-17",
    "tipo": "PDUFA",

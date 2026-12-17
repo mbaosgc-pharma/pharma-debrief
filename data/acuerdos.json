@@ -1,8 +1,51 @@
 {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-17",
  "desde": "2026-01-01",
  "criterio": "Compras de al menos 500 M$ y licencias de al menos 1.000 M$ (pago inicial más hitos), más compras sin importe revelado de grandes farmacéuticas. Biofarmacia: sin tecnología médica, diagnóstico ni CDMO.",
  "acuerdos": [
+  {
+   "fecha": "2026-12-16",
+   "tipo": "Adquisición",
+   "comprador": "Harmony Biosciences",
+   "objetivo": "Neurelis",
+   "titulo": "Harmony Biosciences compra Neurelis y su espray nasal Valtoco para la epilepsia por hasta unos 1.100 M$",
+   "importe": "585 M$ en efectivo + hasta 550 M$ en hitos comerciales",
+   "valor_musd": 1135,
+   "area": "Neurología",
+   "areas": [],
+   "puntos": [
+    "Valtoco (diazepam intranasal) para crisis agrupadas facturó 272 M$ en los nueve primeros meses de 2026",
+    "Incluye dos programas en fase 1 (NRL-1004 y NRL-1049)"
+   ],
+   "url": "https://www.fiercepharma.com/pharma/harmony-biosciences-strikes-11b-deal-neurelis-adding-commercial-epilepsy-drug-valtoco",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "estado": "Pendiente",
+   "activos": [
+    {
+     "nombre": "Valtoco (diazepam intranasal)",
+     "area": "Neurología (crisis epilépticas agrupadas)",
+     "fase": "Comercializado"
+    },
+    {
+     "nombre": "NRL-1004",
+     "area": "Neurología",
+     "fase": "Fase 1"
+    },
+    {
+     "nombre": "NRL-1049",
+     "area": "Neurología",
+     "fase": "Fase 1"
+    }
+   ],
+   "keywords": [
+    "Harmony Biosciences",
+    "Neurelis",
+    "Valtoco",
+    "Epilepsia",
+    "M&A"
+   ]
+  },
   {
    "fecha": "2026-12-15",
    "tipo": "Adquisición",
