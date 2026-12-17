@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-17T06:26Z",
+ "actualizado": "2026-12-17T11:20Z",
  "fuente": "AEMPS · CIMA (problemas de suministro)",
- "activos": 929,
+ "activos": 928,
  "items": [
   {
    "cn": "625525",
@@ -2476,14 +2476,6 @@
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
-   "cn": "750976",
-   "nombre": "EPANUTIN 100 mg CAPSULAS DURAS , 100 cápsulas",
-   "inicio": "2026-10-19",
-   "fin_previsto": "2026-12-17",
-   "tipo": 5,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
    "cn": "717546",
    "nombre": "ESTRADOT 50 microgramos/24 HORAS, PARCHE TRANSDERMICO , 8 parches",
    "inicio": "2026-10-19",
@@ -3200,6 +3192,14 @@
    "nombre": "ETORICOXIB VIATRIS 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 28 comprimidos (monododis) (Blister PVDC/PVC/Aluminio)",
    "inicio": "2026-09-15",
    "fin_previsto": "2027-01-21",
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "602392",
+   "nombre": "FOLINATO CALCICO ALTAN 50 mg POLVO PARA SOLUCION INYECTABLE EFG 25 viales",
+   "inicio": "2026-09-15",
+   "fin_previsto": null,
    "tipo": 5,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   }

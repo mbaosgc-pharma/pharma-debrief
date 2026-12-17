@@ -1,7 +1,49 @@
 {
- "actualizado": "2026-12-17T06:26Z",
+ "actualizado": "2026-12-17T11:20Z",
  "fuente": "BOE · API de datos abiertos (sumario)",
  "dias": [
+  {
+   "fecha": "2026-12-17",
+   "total": 232,
+   "items": [
+    {
+     "id": "BOE-B-2026-41287",
+     "titulo": "Anuncio de formalización de contratos de: Intendente de Ferrol. Objeto: ENM Medicamentos y otros productos sanitarios farmacia 2027 (período 1DIC26 al 23MAY27). Expediente: 2026/AR42U/00003243E.",
+     "departamento": "MINISTERIO DE DEFENSA",
+     "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+     "epigrafe": "",
+     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41287",
+     "url_pdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-B-2026-41287.pdf"
+    },
+    {
+     "id": "BOE-B-2026-41295",
+     "titulo": "Anuncio de formalización de contratos de: Intendente de Ferrol. Objeto: JASANFER Farmacia Dependencias de la Armada en Ferrol. Contrato Derivado Adquisicion medicamentos , productos sanitarios y productos para la higiene y cuidado personal . Tramitacion anticipada 2027. Expediente: 2026/AR42U/00003341E.",
+     "departamento": "MINISTERIO DE DEFENSA",
+     "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+     "epigrafe": "",
+     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41295",
+     "url_pdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-B-2026-41295.pdf"
+    },
+    {
+     "id": "BOE-B-2026-41363",
+     "titulo": "Anuncio de formalización de contratos de: Gerencia de Atención Sanitaria del Instituto Nacional de Gestión Sanitaria en Ceuta. Objeto: Suministro de equipos médicos para el Hospital Universitario de Ceuta. Expediente: PASA/2025/033/GCE.",
+     "departamento": "MINISTERIO DE SANIDAD",
+     "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+     "epigrafe": "",
+     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41363",
+     "url_pdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-B-2026-41363.pdf"
+    },
+    {
+     "id": "BOE-B-2026-41364",
+     "titulo": "Anuncio de formalización de contratos de: Gerencia de Atención Sanitaria del Instituto Nacional de Gestión Sanitaria en Ceuta. Objeto: Suministro de reactivos para la secuenciación de virus influenza A/B, destinados al proyecto Relecov 2.0 del Ingesa en Ceuta. Expediente: PASA/2025/057/GCE.",
+     "departamento": "MINISTERIO DE SANIDAD",
+     "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+     "epigrafe": "",
+     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41364",
+     "url_pdf": "https://www.boe.es/boe/dias/2026/12/17/pdfs/BOE-B-2026-41364.pdf"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-16",
    "total": 160,
