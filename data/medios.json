@@ -1,0 +1,11 @@
+{
+ "_nota": "Fuentes que revisan las tareas de Noticias (docs y prompts). La app las cuenta como «fuentes monitorizadas».",
+ "fuentes": [
+  {"n": "Redacción Médica", "d": "redaccionmedica.com"}, {"n": "Diariofarma", "d": "diariofarma.com"}, {"n": "Gaceta Médica", "d": "gacetamedica.com"},
+  {"n": "Diario Médico", "d": "diariomedico.com"}, {"n": "Médicos y Pacientes", "d": "medicosypacientes.com"}, {"n": "Infosalus", "d": "infosalus.com"},
+  {"n": "El Global", "d": "elglobal.es"}, {"n": "ConSalud", "d": "consalud.es"}, {"n": "AEMPS", "d": "aemps.gob.es"}, {"n": "Farmaindustria", "d": "farmaindustria.es"},
+  {"n": "PR Noticias", "d": "prnoticias.com"}, {"n": "BOE", "d": "boe.es"}, {"n": "Comisión Europea y DOUE", "d": "ec.europa.eu"}, {"n": "Faus Moliner", "d": "faus-moliner.com"},
+  {"n": "FDA", "d": "fda.gov"}, {"n": "EMA", "d": "ema.europa.eu"}, {"n": "Fierce Pharma", "d": "fiercepharma.com"}, {"n": "Fierce Biotech", "d": "fiercebiotech.com"},
+  {"n": "Endpoints News", "d": "endpts.com"}, {"n": "BioPharma Dive", "d": "biopharmadive.com"}
+ ]
+}
