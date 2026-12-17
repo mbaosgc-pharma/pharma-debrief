@@ -77,7 +77,9 @@
     "AEMPS",
     "Plazos de evaluación",
     "Legislación farmacéutica"
-   ]
+   ],
+   "titular": "Lamas quiere más diálogo temprano con la industria para acortar la evaluación en la EMA",
+   "subtitulo": "Antes de asumir el cargo comparecerá ante la Comisión de Salud Pública del Parlamento Europeo, previsiblemente a mediados de enero."
   },
   {
    "id": "c2",
@@ -103,7 +105,9 @@
     "Inteligencia artificial",
     "HTA",
     "Market Access"
-   ]
+   ],
+   "titular": "Irlanda fija reglas para usar IA en los expedientes de evaluación de tecnologías",
+   "subtitulo": "El NCPE exige declarar la herramienta, su versión y el uso que se le ha dado, entre otros cinco criterios."
   },
   {
    "id": "c3",
@@ -127,7 +131,9 @@
     "AEMPS",
     "Enalapril",
     "Hipertensión"
-   ]
+   ],
+   "titular": "Enalapril Pensa 5 mg faltará casi seis meses",
+   "subtitulo": "Es uno de los antihipertensivos más prescritos; la AEMPS registra el problema de suministro desde el 14 de diciembre."
   },
   {
    "id": "c4",
@@ -155,7 +161,9 @@
     "SIRPα",
     "Francia",
     "Oncología"
-   ]
+   ],
+   "titular": "Boehringer deja el anti-SIRPα de OSE Immunotherapeutics",
+   "subtitulo": "Abandona el último programa de la alianza de 2018; en marzo ya había renunciado a la indicación en MASH."
   },
   {
    "id": "c5",
@@ -181,7 +189,9 @@
     "Biespecíficos",
     "Financiación",
     "Johnson & Johnson"
-   ]
+   ],
+   "titular": "Airfield Bio capta 285 M$ para un biespecífico en EPOC",
+   "subtitulo": "La serie A, liderada por RA Capital y Forbion con participación del brazo inversor de J&J, financia su anti-TSLP/IL-33."
   },
   {
    "id": "c6",
@@ -204,7 +214,9 @@
     "Facme",
     "Sociedades científicas",
     "Calidad asistencial"
-   ]
+   ],
+   "titular": "Andrés Íñiguez, nuevo presidente de Facme",
+   "subtitulo": "La federación de sociedades científicas fija la calidad asistencial como prioridad para 2027."
   },
   {
    "id": "u21a",
@@ -229,7 +241,9 @@
     "Desinversión",
     "Medicamentos maduros",
     "Francia"
-   ]
+   ],
+   "titular": "Sanofi traspasa 20 marcas maduras y tres plantas a Cheplapharm",
+   "subtitulo": "La operación, valorada en 3.000 M€ con inventarios, le da una participación del 26,4 % en el comprador."
   },
   {
    "id": "u21b",
@@ -257,7 +271,9 @@
     "AEMPS",
     "Daraxonrasib",
     "Market Access"
-   ]
+   ],
+   "titular": "La evaluación clínica conjunta europea se adapta a la revisión por fases",
+   "subtitulo": "El grupo de coordinación HTA aprobó la de daraxonrasib en cáncer de páncreas, la primera que sigue el calendario escalonado de la EMA."
   },
   {
    "id": "u21c",
@@ -284,7 +300,9 @@
     "Ensayos clínicos",
     "Oncología",
     "SNS"
-   ]
+   ],
+   "titular": "PharmaMar usará datos de hospitales del SNS para predecir la progresión tumoral",
+   "subtitulo": "El proyecto UNIQO aplica IA a datos de vida real de 11 tipos de tumor a través del registro de SAVANA."
   },
   {
    "id": "j12",
@@ -319,7 +337,10 @@
     "Zynyz",
     "Scemblix",
     "Eurneffy"
-   ]
+   ],
+   "titular": "Última CIPM del año: financiación para Eurneffy y Zynyz y nueva indicación de Scemblix",
+   "subtitulo": "Con esta reunión, 2026 se cierra con 45 fármacos y 42 indicaciones con precio y financiación propuestos.",
+   "prioridad": "alta"
   },
   {
    "id": "j13",
@@ -342,7 +363,9 @@
     "Industria farmacéutica",
     "Cifra de negocios",
     "España"
-   ]
+   ],
+   "titular": "La cifra de negocios de la industria farmacéutica baja un 2,4 % en octubre",
+   "subtitulo": "El índice del INE se sitúa en 137,2 frente a 140,6 un año antes, aunque rebota un 7,8 % respecto a septiembre."
   },
   {
    "id": "j14",
@@ -367,7 +390,9 @@
     "Aranceles",
     "Protección de datos",
     "Comisión Europea"
-   ]
+   ],
+   "titular": "El acuerdo UE-India elimina aranceles a los medicamentos europeos",
+   "subtitulo": "Efpia lo celebra y pide abrir ya la negociación sobre protección de datos regulatorios."
   },
   {
    "id": "j15",
@@ -390,7 +415,9 @@
     "Biosimilares",
     "Sustitución",
     "Market Access"
-   ]
+   ],
+   "titular": "BioSim, contra la sustitución automática de biosimilares en la farmacia",
+   "subtitulo": "Su comisión ética distingue entre sustituir sin el prescriptor y el cambio terapéutico decidido por el médico."
   },
   {
    "id": "j1",
@@ -422,7 +449,10 @@
     "María Jesús Lamas",
     "Emer Cooke",
     "Regulación"
-   ]
+   ],
+   "titular": "María Jesús Lamas dirigirá la EMA",
+   "subtitulo": "El consejo de administración la eligió por mayoría de dos tercios; dirige la AEMPS desde 2018.",
+   "prioridad": "alta"
   },
   {
    "id": "j2",
@@ -447,7 +477,9 @@
     "Licitaciones",
     "Terapias avanzadas",
     "Market Access"
-   ]
+   ],
+   "titular": "Farmaindustria quiere que la compra pública valore la innovación, no solo el precio",
+   "subtitulo": "Propone cambios en los procedimientos de compra, criterios para terapias avanzadas y requisitos ESG."
   },
   {
    "id": "j3",
@@ -473,7 +505,9 @@
     "Kisqali",
     "Novartis",
     "Cáncer de mama"
-   ]
+   ],
+   "titular": "Kisqali 200 mg, en falta hasta el 3 de enero",
+   "subtitulo": "La AEMPS autoriza unidades de comercialización excepcional para cubrir el desabastecimiento de ribociclib."
   },
   {
    "id": "j4",
@@ -503,7 +537,9 @@
     "IVDR",
     "Productos sanitarios",
     "Ensayos clínicos"
-   ]
+   ],
+   "titular": "Efpia pide suprimir la restricción geográfica a los laboratorios de ensayo en la reforma de MDR e IVDR",
+   "subtitulo": "Ante los trílogos, reclama que no se exija que esos laboratorios estén establecidos en la UE."
   },
   {
    "id": "j5",
@@ -530,7 +566,9 @@
     "HTA",
     "Efpia",
     "Market Access"
-   ]
+   ],
+   "titular": "Dos años de evaluación clínica conjunta: la industria pide cambios antes de 2028",
+   "subtitulo": "Hay seis informes publicados y 22 evaluaciones en curso desde enero de 2025."
   },
   {
    "id": "j6",
@@ -553,7 +591,9 @@
     "Enfermedades raras",
     "Financiación",
     "Market Access"
-   ]
+   ],
+   "titular": "Aelmhu pide a España liderar el reglamento europeo de enfermedades raras",
+   "subtitulo": "El SNS financia el 64 % de los medicamentos huérfanos autorizados, según la asociación."
   },
   {
    "id": "j7",
@@ -579,7 +619,9 @@
     "Radiofármacos",
     "Cáncer renal",
     "Zircaix"
-   ]
+   ],
+   "titular": "Telix vuelve a solicitar a la FDA la aprobación de Zircaix",
+   "subtitulo": "Es su agente PET para el carcinoma renal de células claras, rechazado con una carta de respuesta completa en 2025."
   },
   {
    "id": "j8",
@@ -605,7 +647,9 @@
     "Bexmarilimab",
     "Síndromes mielodisplásicos",
     "Hematología"
-   ]
+   ],
+   "titular": "La FDA da luz verde a una fase 3 confirmatoria de bexmarilimab",
+   "subtitulo": "Faron recibió el respaldo en una reunión tipo D para el ensayo en síndromes mielodisplásicos en recaída."
   },
   {
    "id": "j9",
@@ -626,7 +670,9 @@
     "Presupuestos",
     "FADSP",
     "CCAA"
-   ]
+   ],
+   "titular": "Extremadura, la comunidad con más gasto sanitario por habitante",
+   "subtitulo": "Dedica 2.576 euros, unos 400 más que la media del SNS, según la FADSP; en 2023 era undécima."
   },
   {
    "id": "j10",
@@ -647,7 +693,9 @@
     "Oficinas de farmacia",
     "Cupón precinto",
     "CCAA"
-   ]
+   ],
+   "titular": "Las farmacias de Aragón piden ayudas para sostener las boticas rurales",
+   "subtitulo": "Desde 2020 han cerrado 22; 210 de las 713 de la comunidad están en municipios de menos de 1.500 habitantes."
   },
   {
    "id": "j11",
@@ -668,7 +716,9 @@
     "Salud mental",
     "Psicofármacos",
     "Prevención cuaternaria"
-   ]
+   ],
+   "titular": "Sanidad publica una guía para no medicalizar el sufrimiento emocional",
+   "subtitulo": "El documento del Comisionado de Salud Mental advierte de los límites de los fármacos ante el malestar emocional."
   }
  ],
  "pildora": {

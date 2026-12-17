@@ -207,6 +207,9 @@ def page(github):
     out = tpl.replace("/*EDICION*/null", js(ed)).replace("/*PIPELINE*/null", js(pipe))
     rf = root / "data" / "resultados.json"
     out = out.replace("/*RESULTADOS*/null", js(json.loads(rf.read_text(encoding="utf-8")) if rf.exists() else None))
+    out = out.replace("/*MEDIOS*/null", js(_load("medios.json", {"fuentes": []})))
+    fv = root / "icons" / "medios" / "index.json"
+    out = out.replace("/*FAVI*/null", js(json.loads(fv.read_text(encoding="utf-8")) if fv.exists() else {}))
     mf = root / "data" / "mercados.json"
     out = out.replace("/*MKT*/null", js(json.loads(mf.read_text(encoding="utf-8")) if mf.exists() else None))
     out = out.replace("/*CATALIZADORES*/null", js(cat)).replace("/*PATENTES*/null", js(pat))

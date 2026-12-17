@@ -1310,6 +1310,77 @@ html{background:var(--bg)}
 .mvl{font-weight:700;font-size:15.5px;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;min-width:72px}.mvl.nd{font-weight:500;font-size:12.5px;color:var(--mut)}
 .mxs{grid-column:1/-1;font-size:12px;color:var(--mut);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mxs b{color:var(--ink)}
 @media(max-width:400px){.mrw{grid-template-columns:minmax(0,1fr) 16px minmax(0,1fr) auto;gap:4px 6px;padding:10px 10px}.mx1 .lg.mx{width:74px}.mx1 .lg.mx img{max-width:74px!important}.mvl{font-size:14.5px;min-width:64px}}
+
+/* ===== Noticias · refinamiento editorial ===== */
+.tn{font-variant-numeric:tabular-nums}
+.nhd{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 2px}.nhd h1{margin:0}
+.nha{display:flex;align-items:center;gap:4px}
+.nib{width:40px;height:40px;border:0;background:transparent;color:var(--ink);border-radius:50%;display:grid;place-items:center;cursor:pointer}
+.nib svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}.nib[aria-expanded=true]{background:var(--chip)}
+.nfb{border:1px solid var(--line);background:var(--sf);color:var(--ink);font:600 14px Inter,sans-serif;border-radius:999px;padding:8px 15px;min-height:38px;cursor:pointer}
+.nsr{margin:8px 0 4px}.nsr input{width:100%;box-sizing:border-box;border:1px solid var(--line);background:var(--sf);color:var(--ink);border-radius:12px;padding:11px 13px;font:16px Inter,sans-serif;outline:none}
+.nsr input:focus{border-color:var(--ac)}
+.ncov{margin:6px 0 4px;font-size:13px;color:var(--mut)}.ncov summary{cursor:pointer;list-style:none;padding:4px 0}.ncov summary::-webkit-details-marker{display:none}
+.ncov summary::after{content:'';display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:0 0 3px 8px;transition:transform .18s}.ncov[open] summary::after{transform:rotate(-135deg);margin-bottom:-1px}
+.ncl{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0}.ncl span{display:inline-flex;align-items:center;gap:6px;color:var(--ink)}
+.ncn{line-height:1.5;margin:6px 0 4px}.ncn b{color:var(--ink);font-weight:600}
+.nact{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:8px 0 2px;font-size:13px;color:var(--mut)}
+.nact>button:not(.lnk){display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--sf);color:var(--ink);border-radius:999px;padding:5px 10px;font:500 13px Inter,sans-serif;cursor:pointer}.nact i{font-style:normal;color:var(--mut)}
+.nday{margin:22px 0 0}
+.ndh{display:flex;align-items:center;gap:12px;padding:0 2px 10px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.ndh b{font-size:36px;font-weight:300;line-height:1;letter-spacing:-.02em;color:var(--ink);min-width:34px}
+.ndh span{display:flex;flex-direction:column}.ndh em{font-style:normal;font-weight:600;font-size:14.5px;color:var(--ink)}.ndh em::first-letter{text-transform:uppercase}.ndh small{font-size:12.5px;color:var(--mut)}
+.nsf{background:var(--sf);border:1px solid var(--line);border-radius:14px}
+.nwi{padding:15px 16px 9px}.nwi+.nwi{border-top:1px solid var(--line)}
+.nkk{display:flex;align-items:center;gap:7px;margin:0 0 5px;font-size:12.5px;font-weight:600;letter-spacing:.01em;color:var(--mut)}
+.nur{width:7px;height:7px;border-radius:50%;background:var(--ac);flex:none}
+.nwi h3{margin:0;font-size:17px;line-height:1.32;font-weight:600;letter-spacing:-.005em}
+.nwi.hi h3{font-size:20.5px;line-height:1.25;letter-spacing:-.012em}
+.nwi h3 a{color:var(--ink);text-decoration:none}.nwi h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.nsu{margin:6px 0 0;font-size:14.5px;line-height:1.47;color:var(--mut);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.nft{display:flex;align-items:center;gap:7px;margin-top:6px;font-size:12.5px;color:var(--mut);min-height:40px}
+.nft>span:not(.nfv){flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nfv{display:inline-flex}.nfv .fav+.fav{margin-left:-4px;box-shadow:0 0 0 1.5px var(--sf)}
+.fav{width:14px;height:14px;border-radius:3px;flex:none;object-fit:contain;background:#fff;vertical-align:middle}
+.fav.fm{display:inline-grid;place-items:center;font:700 9px/1 Inter,sans-serif;font-style:normal;color:var(--mut);background:var(--chip)}
+.nsv{margin-left:auto;width:40px;height:40px;margin-right:-10px;border:0;background:transparent;color:var(--mut);display:grid;place-items:center;cursor:pointer;border-radius:50%}
+.nsv svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;transition:fill .18s,color .18s}
+.nsv[aria-pressed=true]{color:var(--ink)}.nsv[aria-pressed=true] svg{fill:currentColor}
+.nsv.pop svg{animation:npop .22s ease}@keyframes npop{40%{transform:scale(1.22)}100%{transform:none}}
+.sk{display:block;background:var(--line);border-radius:6px;margin:0 0 8px;animation:nsk 1.1s ease-in-out infinite alternate}@keyframes nsk{to{opacity:.45}}
+.ndh .sk{margin:0}
+.nds h2::before,.nfs h2::before{display:none!important}.nds h2,.nfs h2{display:block}
+.nfs .nfh{display:flex;align-items:center;gap:8px;margin:4px 0 6px}.nfs h2{flex:1;margin:0;font-size:21px;outline:none}
+.nfc{width:40px;height:40px;border:0;background:transparent;color:var(--mut);cursor:pointer;margin-right:-8px}
+.nfs section{padding:12px 0 6px;border-top:1px solid var(--line)}.nfs section:first-child{border-top:0}
+.nfs h4,.nds h4{margin:0 0 6px;font-size:12px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--mut)}
+.nseg{display:grid;grid-template-columns:repeat(4,1fr);background:var(--chip);border-radius:10px;padding:3px;gap:2px}
+.nseg button{border:0;background:transparent;color:var(--ink);font:500 13px Inter,sans-serif;padding:8px 4px;border-radius:8px;cursor:pointer;min-height:36px;transition:background .18s}
+.nseg button[aria-checked=true]{background:var(--sf);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.nfl{list-style:none;margin:0;padding:0}
+.nfl button{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;border:0;background:transparent;color:var(--ink);font:15px Inter,sans-serif;text-align:left;padding:0 2px;cursor:pointer}
+.nfl li+li button{border-top:1px solid var(--line)}
+.nfl button span:first-child{flex:1}.nfl button .tn{color:var(--mut);font-size:13.5px}
+.nfl i{width:18px;height:18px;border:1.5px solid var(--line);border-radius:5px;flex:none;transition:background .15s,border-color .15s;display:grid;place-items:center}
+.nfl [aria-pressed=true] i{background:var(--ink);border-color:var(--ink)}.nfl [aria-pressed=true] i::after{content:'';width:5px;height:9px;border:solid var(--sf);border-width:0 2px 2px 0;transform:translate(0,-1px) rotate(45deg)}
+.nfl [aria-pressed=true] span:first-child{font-weight:600}
+.nfm{margin:4px 0 0;font-size:14px}
+.nfa{position:sticky;bottom:calc(-24px - env(safe-area-inset-bottom,0px));background:var(--sf);margin:8px calc(-1 * max(5vw,18px)) 0;padding:12px max(5vw,18px) calc(14px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+.nfa .btn{width:100%;background:var(--ink);color:var(--sf);font-size:15.5px;min-height:46px}
+.nds{padding-top:10px}.nds .nkk{margin-top:6px}.nds h2{margin:2px 40px 6px 0;font-size:23px;line-height:1.24;letter-spacing:-.015em;outline:none}
+.ndsub{margin:0 0 10px;font-size:16px;line-height:1.5;color:var(--mut)}
+.ndm{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--mut);margin:0 0 10px}
+.nda{display:flex;gap:8px;margin:0 0 6px}.nda button{display:inline-flex;align-items:center;gap:6px;width:auto;height:auto;margin:0;border:1px solid var(--line);border-radius:999px;padding:7px 13px;background:var(--sf);color:var(--ink);font:500 13.5px Inter,sans-serif;cursor:pointer}
+.nda svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}.nda .nsv[aria-pressed=true] svg{fill:currentColor}
+.nds section{padding:14px 0 2px;border-top:1px solid var(--line);margin-top:12px}
+.nds section p,.nds section li{font-size:15.5px;line-height:1.56}.nds section p{margin:0}.nds section ul{margin:0;padding-left:18px}.nds section li+li{margin-top:5px}
+.nint p{border-left:2px solid var(--line);padding-left:12px;color:var(--ink)}.nint h4 small{text-transform:none;letter-spacing:0;font-weight:400;margin-left:6px}
+.nds .nsl{list-style:none;padding:0}.nsl li{display:flex;gap:10px;align-items:flex-start;padding:6px 0}.nsl li .fav{margin-top:4px}.nsl small{display:block;color:var(--mut);font-size:12.5px;margin-top:1px}
+.nsl a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.ngp{margin-top:8px}.ngp summary{cursor:pointer;font-size:14px;color:var(--mut);padding:6px 0}
+@media (min-width:900px){body.shside .sheet{left:auto;top:0;bottom:0;width:440px;max-height:none;height:100%;transform:translateX(105%)}body.shside.shopen .sheet{transform:none}
+ body.shside .shb{border-radius:0;min-height:100%;box-sizing:border-box;box-shadow:-6px 0 24px rgba(0,0,0,.1)}body.shside .shg{display:none}}
+@media (prefers-reduced-motion:reduce){.nsv.pop svg,.sk{animation:none}.ncov summary::after,.nseg button,.nfl i{transition:none}}
 </style>
 <style>
 /* ===== Clinical Terminal · Ensayos clínicos (diciembre de 2026) =====
@@ -1592,6 +1663,8 @@ const MKT0=/*MKT*/null;
 const PIPE=/*PIPELINE*/null;
 const CAT=/*CATALIZADORES*/null;
 const RES=/*RESULTADOS*/null;
+const MEDIOS=/*MEDIOS*/null;
+const FAVI=/*FAVI*/null;
 const PAT=/*PATENTES*/null;
 const MNA=/*ACUERDOS*/null;
 const RADAR=/*RADAR*/null;
@@ -1685,7 +1758,7 @@ const IC={
 const MENU=[
  ['Inversión',[['catalizadores','Catalizadores'],['mna','M&A y licencias']]],
  ['Industria',[['pipeline','Pipeline'],['patentes','Patent Cliff'],['ensayos','Ensayos clínicos'],['acceso','Market Access España'],['regulacion','Regulación'],['vigilancia','Seguridad y tecnología']]],
- ['Herramientas',[['cartera','Mi cartera'],['archivo','Ediciones anteriores']]],
+ ['Herramientas',[['guardadas','Guardadas'],['cartera','Mi cartera'],['archivo','Ediciones anteriores']]],
  ['Ajustes',[['yo','Mi perfil'],['avisos','Notificaciones'],['alertas','Mis alertas'],['como','Cómo trabajamos']]]
 ];
 const TITLES=Object.assign({compania:'Compañía',farmaco:'Línea de tiempo',buscar:'Buscar',hoy:'Hoy',noticias:'Noticias',global:'Global',mercados:'Mercados',compet:'Inteligencia competitiva',temas:'Temas clave'},Object.fromEntries(MENU.flatMap(g=>g[1])));
@@ -2140,18 +2213,150 @@ V.hoy=()=>{
   if(data.pildora)s+=`<h2>Píldora jurídica</h2>`+pilBlock();
   return s;
 };
-let ntema='todos',nq='';
+/* ---------- Noticias: lista editorial cronológica, filtro único, detalle y Guardadas ---------- */
+let ntema='todos',nq='',nsrch=false;
 const TEMAS=[['todos','Todos'],['acceso','Market Access'],['regulacion','Regulación'],['seguridad','Seguridad'],['corporativo','Corporativo']];
 const AMBS=[['todo','Todos'],['ccaa','Autonómico'],['estatal','Nacional'],['europeo','Europeo'],['internacional','Internacional']];
-function nlist(){const A=data.actualidad||[],terms=norm(nq).trim().split(/\s+/).filter(Boolean);
-  const f=sortRel(A.filter(n=>terrOk(n)&&(amb==='todo'||n.ambito===amb)&&(ntema==='todos'||n.tema===ntema)&&(!terms.length||terms.every(t=>hay(n).includes(t)))),'actualidad');
-  return `<p class="note" style="margin:2px 0 6px">${f.length} de ${A.length} noticias${GEN()?'':', primero las de tu perfil'}.</p>`+(f.length?f.map(item).join(''):'<p class="empty">Ninguna noticia con estos filtros.</p>')}
-V.noticias=()=>{const A=data.actualidad||[],cA=k=>A.filter(n=>k==='todo'||n.ambito===k).length,cT=k=>A.filter(n=>(amb==='todo'||n.ambito===amb)&&(k==='todos'||n.tema===k)).length,nA=(amb!=='todo')+(ntema!=='todos')+!!nq.trim();
-  let s=head('noticias')+`<div class="fb"><button type="button" class="fbtn" data-fopen="news" aria-expanded="${fopen==='news'}">${SLD}<span>Filtrar</span>${nA?`<em>${nA}</em>`:''}</button>${nA&&fopen!=='news'?`<button type="button" class="lnk" data-nclr>Quitar filtros</button>`:''}</div>`;
-  if(fopen==='news')s+=`<div class="fpanel"><b>Buscar por palabras:</b><input id="nq" class="gq" type="search" placeholder="Ej.: AEMPS, biosimilares, Madrid" value="${esc(nq)}" autocomplete="off" enterkeyhint="search">
-    <b>Ámbito:</b><div class="chips wrap" style="padding-bottom:8px">${AMBS.map(([k,t])=>`<button type="button" data-amb="${k}" aria-pressed="${amb===k}">${t}<em>${cA(k)}</em></button>`).join('')}</div>
-    <b>Tema:</b><div class="chips wrap" style="padding-bottom:8px">${TEMAS.filter(([k])=>k==='todos'||cT(k)).map(([k,t])=>`<button type="button" data-ntema="${k}" aria-pressed="${ntema===k}">${t}<em>${cT(k)}</em></button>`).join('')}</div>${nA?`<p style="margin:0 0 10px"><button type="button" class="lnk" data-nclr>Quitar filtros</button></p>`:''}</div>`;
-  return s+terrBar()+`<div id="nlist">${nlist()}</div>`};
+const NCAT={acceso:'Market Access',regulacion:'Regulación',seguridad:'Seguridad',corporativo:'Corporativo'};
+const ncat=n=>NCAT[n.tema]||(n.tipo==='norma'?'Normativa':n.tipo==='jurisprudencia'?'Jurisprudencia':'Sistema sanitario');
+const ngeo=n=>{const a=AMB[n.ambito]||'';return n.ambito==='ccaa'&&n.region?String(n.region):a};
+const NPER=[['hoy','Edición'],['7','7 días'],['30','30 días'],['todo','Todo']];
+const NF0=()=>({per:'hoy',cat:[],src:[],geo:[],co:[],med:[],org:[],area:[]});
+let NF=NF0(),NFD=null,NFX={};
+const NORG=[['AEMPS',/\baemps\b|agencia espanola de medicamentos/],['EMA',/\bema\b|agencia europea del medicamento|\bchmp\b|\bprac\b/],['FDA',/\bfda\b/],['Comisión Europea',/comision europea|\bbruselas\b/],['Parlamento Europeo',/parlamento europeo|eurocamara/],['Consejo de la UE',/consejo de la ue|trilogo/],
+  ['Ministerio de Sanidad',/ministerio de sanidad|\bsanidad publica\b|\bmonica garcia\b|comisionado de salud mental/],['CIPM',/\bcipm\b|comision interministerial de precios/],['Consejo Interterritorial',/interterritorial|\bcisns\b/],['BOE',/\bboe\b/],['INE',/\bine\b/],['CNMC',/\bcnmc\b/],
+  ['NICE',/\bnice\b/],['HAS',/haute autorite|\bhas\b \(francia\)/],['G-BA / IQWiG',/\bg-ba\b|\biqwig\b/],['NCPE',/\bncpe\b/],['HTACG / JCA',/\bhtacg\b|\bjca\b|evaluacion clinica conjunta/],['OMS',/\boms\b|organizacion mundial de la salud/],['Farmaindustria',/farmaindustria/],['Efpia',/\befpia\b/]];
+const ntxt=n=>n._nt||(n._nt=norm([n.titular,n.titulo,n.subtitulo,(n.puntos||[]).join(' '),(n.hechos||[]).join(' '),(n.keywords||[]).join(' '),n.compania,n.medio].filter(Boolean).join(' · ')));
+const nwb=s=>{try{return new RegExp('(^|[^a-z0-9])'+rxq(s)+'(?![a-z0-9])')}catch(_){return null}};
+let NCOX=null,NMEDX=null;
+function nCoIdx(){if(NCOX)return NCOX;if(!CO){coLoad();return null}
+  return NCOX=Object.values(CO.companias||{}).map(c=>[c.nombre,[c.nombre].concat(c.alias||[]).map(norm).filter(a=>a.length>2&&!NCSTOP.has(a)&&!/^(bio|pharma|therapeutics|ag|inc)$/.test(a)).map(nwb).filter(Boolean)]).filter(x=>x[1].length)}
+function nMedIdx(){if(NMEDX)return NMEDX;const m=new Map();
+  ((PIPE&&PIPE.farmacos)||[]).forEach(f=>{const b=String(f.farmaco||'').split(/[(,]/)[0].trim();if(b.length>3)m.set(norm(b),b)});
+  if(PC&&PC.productos)PC.productos.forEach(p=>{if(p.n&&p.n.length>4&&!m.has(norm(p.n)))m.set(norm(p.n),p.n);const a=String(p.a||'').split(/[;,]/)[0].trim();if(a.length>6&&!/\s/.test(a)&&!m.has(norm(a)))m.set(norm(a),a.charAt(0).toUpperCase()+a.slice(1).toLowerCase())});else pcLoad();
+  const X=[...m].filter(([k])=>!NMSTOP.has(k)).map(([k,v])=>[v,nwb(k)]).filter(x=>x[1]);if(PC)NMEDX=X;return X}
+const NMSTOP=new Set(['cambia','focus','prevail','simple','ideal','control','nexus','advance','vision','victoza x','relief','balance','select','prime','unity','alli','zero','ninguno','nuevo','nueva','total','plan','mundo','salud','senado','forte','vital','marca','ensayo','europa','orphan','sequel','respira','sanidad','madrid','junta','grupo','mayor','datos','china','india','reino','union','espana','fase','nivel','alcohol','oxygen','oxigeno','water','glucose','glucosa','sodium']);
+const NCSTOP=new Set(['sun','catalyst','summit','relay','beam','fate','arcus','disc','apollo','atlas','vir','scholar','verve','nuvation']);
+/* facetas reales de cada pieza; se calculan una vez y se guardan en el objeto */
+function nfac(n){const V0=(!!CO)+''+(!!PC);if(n._fc&&n._fc.v===V0)return n._fc;const t=ntxt(n),C=nCoIdx(),M=nMedIdx();
+  const area=new Set((n.areas||[]).map(a=>{const A=(AREAS||[]).find(x=>x.id===a||(x.tags||[]).includes(a));return A?A.n:null}).filter(Boolean));
+  (AREAS||[]).forEach(A=>{if(A.g==='esp'&&A.rx&&!area.size){try{if(new RegExp(A.rx).test(t))area.add(A.n)}catch(_){}}});
+  const tr=new Set((n.ambito==='ccaa'||n.ambito==='estatal')?['ES']:[]);Object.entries(TRX).forEach(([k,r])=>{if(r.test(t))tr.add(k)});const geo=[n.ambito?'a:'+n.ambito:null].concat([...tr].map(k=>'t:'+k)).filter(Boolean);
+  return n._fc={v:V0,cat:[ncat(n)],src:nsrcs(n).map(s=>s.m),geo,
+    co:C?C.filter(([,R])=>R.some(r=>r.test(t))).map(x=>x[0]):[],med:[...new Set(M.filter(([,r])=>r.test(t)).map(x=>x[0]))].slice(0,6),
+    org:NORG.filter(([,r])=>r.test(t)).map(x=>x[0]),area:[...area]}}
+const NGEOL=k=>k.startsWith('a:')?AMB[k.slice(2)]||k.slice(2):(TERR[k.slice(2)]||{}).n||k.slice(2);
+/* fuentes de la pieza: la principal y las agrupadas (mismo hecho en otros medios) */
+const mbase=m=>String(m||'').replace(/\s*\(.*$/,'').trim();
+const hostOf=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(_){return ''}};
+function nsrcs(n){if(n._src)return n._src;const L=[{m:mbase(n.medio)||hostOf(n.url),u:n.url,t:n.titulo,h:n.hora}];
+  (Array.isArray(n.fuentes)?n.fuentes:[]).forEach(f=>{if(f&&f.url&&!L.some(x=>x.u===f.url))L.push({m:mbase(f.medio)||hostOf(f.url),u:f.url,t:f.titulo,h:f.hora})});return n._src=L}
+function favi(u,m){const h=hostOf(u),F=FAVI||{};let k=h;while(k&&!F[k]&&k.split('.').length>2)k=k.split('.').slice(1).join('.');
+  const g=esc((m||h||'?').charAt(0).toUpperCase());
+  return F[k]?`<img class="fav" src="${esc((CFG.archivo?'':(CFG.base||''))+'icons/medios/'+F[k])}" alt="" width="14" height="14" loading="lazy" data-g="${g}">`:`<i class="fav fm" aria-hidden="true">${g}</i>`}
+document.addEventListener('error',e=>{const t=e.target;if(t&&t.tagName==='IMG'&&t.classList.contains('fav')){const i=document.createElement('i');i.className='fav fm';i.setAttribute('aria-hidden','true');i.textContent=t.dataset.g||'·';t.replaceWith(i)}},true);
+/* guardadas y leídas: solo en este dispositivo */
+const NK=n=>n.url||n.id||n.titulo;
+let SAVED=(()=>{try{return JSON.parse(localStorage.getItem('pd-guardadas')||'[]')}catch(_){return []}})();
+const isSaved=n=>SAVED.some(s=>NK(s)===NK(n));
+function toggleSave(n){const k=NK(n);if(isSaved(n))SAVED=SAVED.filter(s=>NK(s)!==k);else{const c={};Object.keys(n).forEach(x=>{if(!/^_(nt|fc|src)$/.test(x))c[x]=n[x]});c._g=new Date().toISOString();SAVED.unshift(c)}
+  try{localStorage.setItem('pd-guardadas',JSON.stringify(SAVED.slice(0,300)))}catch(_){}return isSaved(n)}
+let READ=null;const readSet=()=>{if(READ)return READ;let a=null;try{a=JSON.parse(localStorage.getItem('pd-leidas')||'null')}catch(_){}READ=new Set(a||[]);
+  if(!a){(data.actualidad||[]).forEach(n=>READ.add(NK(n)));readSave()}return READ};
+const readSave=()=>{try{localStorage.setItem('pd-leidas',JSON.stringify([...READ].slice(-1500)))}catch(_){}};
+const unread=n=>!readSet().has(NK(n));
+const ICBM='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/></svg>';
+/* conjunto de piezas por periodo: la última edición ya está; el resto se carga del archivo */
+let NARCH=null,NARCHP=null;
+function nArch(){if(NARCH||NARCHP)return NARCHP;if(!CFG.archivo){NARCH=[];return NARCHP=Promise.resolve()}
+  NARCHP=fetch('archivo/ediciones.json',{cache:'no-store'}).then(r=>r.json()).then(idx=>{const ds=Object.keys(idx).filter(d=>!idx[d].html&&d!==data.fecha).sort().reverse().slice(0,60);
+    return Promise.all(ds.map(d=>fetch('archivo/'+d+'.json').then(r=>r.ok?r.json():null).catch(()=>null)))}).then(E=>{NARCH=[];(E||[]).filter(Boolean).forEach(e=>(e.actualidad||[]).forEach(n=>NARCH.push(Object.assign({_f:e.fecha},n))))})
+    .catch(()=>{NARCH=[]}).then(()=>{if(route==='noticias'){const y=scrollY;render().then(()=>scrollTo(0,y))}});return NARCHP}
+const dshift=(d,k)=>{const x=new Date(d+'T12:00:00');x.setDate(x.getDate()-k);return iso(x)};
+function npool(per){const T0=data.fecha,cur=(data.actualidad||[]).map(n=>Object.assign({_f:T0},n));if(per==='hoy')return cur;
+  const m=new Map();cur.forEach(n=>m.set(NK(n),n));(NARCH||[]).forEach(n=>{const k=NK(n),t=norm(n.titulo);if(!m.has(k)&&![...m.values()].some(x=>norm(x.titulo)===t))m.set(k,n)});
+  const lim=per==='todo'?'0000':dshift(T0,(+per)-1);return [...m.values()].filter(n=>String(n._f||'')>=lim)}
+const nfacKeys=['cat','src','geo','co','med','org','area'];
+const nActive=f=>nfacKeys.reduce((s,k)=>s+f[k].length,0)+(f.per!=='hoy');
+function nmatch(n,f,terms){const F=nfac(n);if(!nfacKeys.every(k=>!f[k].length||f[k].some(v=>F[k].includes(v))))return false;
+  if(terms.length){const t=ntxt(n);if(!terms.every(x=>t.includes(x)))return false}return true}
+const ndate=n=>/^\d{4}-\d{2}-\d{2}$/.test(n.fecha||'')?n.fecha:(n._f||data.fecha);
+const npri=n=>n.prioridad==='alta';
+let NLIST=[];
+function nrow(n){const i=NLIST.push(n)-1,S=nsrcs(n),sv=isSaved(n),ur=unread(n),sum=n.subtitulo||(n.puntos||[])[0]||'';
+  return `<article class="nwi${npri(n)?' hi':''}">`+
+   `<p class="nkk">${ur?'<i class="nur" title="Sin leer"></i>':''}${esc(ncat(n))}${ngeo(n)?` · ${esc(ngeo(n))}`:''}</p>`+
+   `<h3><a href="#n" data-nopen="${i}">${esc(n.titular||n.titulo)}</a></h3>`+(sum?`<p class="nsu">${esc(sum)}</p>`:'')+
+   `<div class="nft">${S.length>1?`<span class="nfv">${S.slice(0,3).map(s=>favi(s.u,s.m)).join('')}</span><span>${S.length} medios</span>`:`${favi(n.url,S[0].m)}<span>${esc(S[0].m)}${n.hora?` · <span class="tn">${esc(n.hora)}</span>`:''}</span>`}`+
+   `<button type="button" class="nsv" data-nsave="${i}" aria-pressed="${sv}" aria-label="${sv?'Quitar de Guardadas':'Guardar'}">${ICBM}</button></div></article>`}
+const WD=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+function nday(d,L){const x=new Date(d+'T12:00:00'),t=iso(new Date()),y=dshift(t,1),rel=d===t?'Hoy':d===y?'Ayer':'';
+  const o=L.slice().sort((a,b)=>npri(b)-npri(a)||String(b.hora||'').localeCompare(String(a.hora||''))||0);
+  return `<section class="nday"><header class="ndh"><b class="tn">${x.getDate()}</b><span><em>${rel?rel+' · ':''}${WD[x.getDay()]}</em><small>${MESL[x.getMonth()]} ${x.getFullYear()}</small></span></header><div class="nsf">${o.map(nrow).join('')}</div></section>`}
+function nGroups(L){const G=new Map();L.forEach(n=>{const d=ndate(n);if(!G.has(d))G.set(d,[]);G.get(d).push(n)});return [...G].sort((a,b)=>b[0].localeCompare(a[0])).map(([d,l])=>nday(d,l)).join('')}
+const nskel=()=>`<section class="nday"><header class="ndh"><b class="sk" style="width:34px;height:34px"></b><span><em class="sk" style="width:90px;height:12px"></em><small class="sk" style="width:70px;height:10px;margin-top:6px"></small></span></header><div class="nsf">${[0,1,2].map(()=>`<div class="nwi"><p class="sk" style="width:38%;height:10px"></p><p class="sk" style="width:92%;height:16px"></p><p class="sk" style="width:70%;height:16px"></p><p class="sk" style="width:30%;height:10px"></p></div>`).join('')}</div></section>`;
+function nlist(){NLIST.length=0;const wait=NF.per!=='hoy'&&!NARCH;if(wait){nArch();return nskel()+nskel()}
+  const terms=norm(nq).trim().split(/\s+/).filter(Boolean),L=npool(NF.per).filter(n=>nmatch(n,NF,terms));
+  return L.length?nGroups(L):`<p class="empty">${terms.length||nActive(NF)?'Ninguna noticia con estos criterios.':'Sin noticias en este periodo.'}</p>`}
+function nCover(){const A=data.actualidad||[],M=(MEDIOS&&MEDIOS.fuentes)||[],act=data.actualizado?`Actualizado a las <span class="tn">${esc(data.actualizado)}</span>`:'Edición del '+fmtd(data.fecha);
+  return `<details class="ncov"><summary>${act} · <span class="tn">${A.length}</span> noticias${M.length?` · <span class="tn">${M.length}</span> fuentes monitorizadas`:''}</summary>`+
+   (M.length?`<p class="ncl">${M.map(m=>`<span>${favi('https://'+m.d,m.n)}${esc(m.n)}</span>`).join('')}</p>`:'')+(data.fuentes?`<p class="ncn"><b>Fuentes revisadas en esta edición.</b> ${esc(data.fuentes)}</p>`:'')+`</details>`}
+function nActiveLine(){const f=NF,parts=[];if(f.per!=='hoy')parts.push(['per','',(NPER.find(p=>p[0]===f.per)||[])[1]]);
+  nfacKeys.forEach(k=>f[k].forEach(v=>parts.push([k,v,k==='geo'?NGEOL(v):v])));if(!parts.length)return '';
+  return `<p class="nact"><span>Filtrado por</span>${parts.map(([k,v,t])=>`<button type="button" data-nrm="${esc(k)}" data-nv="${esc(v)}" aria-label="Quitar ${esc(t)}">${esc(t)}<i aria-hidden="true">×</i></button>`).join('')}<button type="button" class="lnk" data-nclr>Quitar todo</button></p>`}
+V.noticias=()=>{const n=nActive(NF);
+  return `<div class="nhd"><h1>Noticias</h1><div class="nha"><button type="button" class="nib" data-nsrch aria-expanded="${nsrch}" aria-label="Buscar en noticias"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button><button type="button" class="nfb" data-nfil aria-haspopup="dialog">Filtrar${n?` <span class="tn">(${n})</span>`:''}</button></div></div>`+
+   (nsrch||nq?`<div class="nsr"><input id="nq" type="search" placeholder="Buscar en las noticias" value="${esc(nq)}" autocomplete="off" enterkeyhint="search" aria-label="Buscar en las noticias"></div>`:'')+
+   nCover()+nActiveLine()+`<div id="nlist">${nlist()}</div>`};
+V.guardadas=()=>{NLIST.length=0;const L=SAVED.slice();
+  return `<div class="nhd"><h1>Guardadas</h1></div><p class="sub">Las piezas que guardas se quedan en este dispositivo, también cuando salen de la edición del día.</p>`+(L.length?`<div id="nlist">${nGroups(L)}</div>`:'<p class="empty">Aún no has guardado ninguna noticia. Toca el marcador de una pieza para guardarla aquí.</p>')};
+/* hoja de filtros: borrador NFD, recuentos sobre todo el periodo elegido */
+function nfOpts(k,P){const c=new Map();P.forEach(n=>nfac(n)[k].forEach(v=>c.set(v,(c.get(v)||0)+1)));NFD[k].forEach(v=>{if(!c.has(v))c.set(v,0)});
+  return [...c].sort((a,b)=>b[1]-a[1]||String(a[0]).localeCompare(String(b[0]),'es'))}
+const NFL={cat:'Categorías',src:'Fuentes',geo:'Ámbito geográfico',co:'Compañías',med:'Medicamentos',org:'Organismos',area:'Áreas terapéuticas'};
+function nfSheet(){const P=NFD.per==='hoy'||NARCH?npool(NFD.per):null,terms=norm(nq).trim().split(/\s+/).filter(Boolean);
+  const tot=P?P.filter(n=>nmatch(n,NFD,terms)).length:null;
+  let s=`<div class="shb nfs" role="dialog" aria-modal="true" aria-label="Filtrar noticias"><div class="shg"></div><div class="nfh"><h2>Filtrar</h2><button type="button" class="lnk" data-nfreset>Restablecer</button><button type="button" class="nfc" data-shx aria-label="Cerrar"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div><div class="nfbody">`;
+  s+=`<section><h4>Periodo</h4><div class="nseg" role="radiogroup" aria-label="Periodo">${NPER.map(([k,t])=>`<button type="button" role="radio" data-nfper="${k}" aria-checked="${NFD.per===k}">${t}</button>`).join('')}</div></section>`;
+  if(!P)s+=`<p class="note">Cargando el archivo para contar las noticias del periodo…</p>`;
+  else nfacKeys.forEach(k=>{const O=nfOpts(k,P);if(!O.length)return;const all=NFX[k],sh=all?O:O.slice(0,6);
+    s+=`<section><h4>${NFL[k]}</h4><ul class="nfl">${sh.map(([v,c])=>{const on=NFD[k].includes(v);return `<li><button type="button" data-nft="${k}" data-nv="${esc(v)}" aria-pressed="${on}"><span>${esc(k==='geo'?NGEOL(v):v)}</span><span class="tn">${c}</span><i aria-hidden="true"></i></button></li>`}).join('')}</ul>${O.length>6?`<button type="button" class="lnk nfm" data-nfx="${k}">${all?'Ver menos':`Ver ${O.length} opciones`}</button>`:''}</section>`});
+  s+=`</div><div class="nfa"><button type="button" class="btn" data-nfapply>${tot==null?'Aplicar':tot?`Ver ${tot} noticia${tot>1?'s':''}`:'Sin resultados'}</button></div></div>`;return s}
+function nfOpen(){NFD=JSON.parse(JSON.stringify(NF));NFX={};nfDraw(true);const w=[];if(!NARCH)w.push(nArch());if(!CO)w.push(coLoad());if(!PC)w.push(pcLoad());if(w.length)Promise.all(w.map(p=>Promise.resolve(p).catch(()=>{}))).then(()=>{if(NFD&&document.body.classList.contains('shopen'))nfDraw()})}
+function nfDraw(first){const el=$('#sheet'),y=el.scrollTop;el.innerHTML=nfSheet();if(!first)el.scrollTop=y;else el.scrollTop=0;
+  if(first){document.body.classList.add('shopen','shside');const h=el.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}}}
+/* detalle de una pieza */
+function nDetail(n){const S=nsrcs(n),H=Array.isArray(n.hechos)&&n.hechos.length?n.hechos:(n.puntos||[]),imp=n.implicaciones||n.porque||'',sid=SHR.push(n)-1,sv=isSaved(n),cf=conf(n);
+  readSet().add(NK(n));readSave();
+  let s=`<div class="shb nds" role="dialog" aria-modal="true" aria-label="${esc(n.titular||n.titulo)}"><div class="shg"></div><button type="button" class="dx" data-shx aria-label="Cerrar"><svg class="i" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>`+
+   `<p class="nkk">${esc(ncat(n))}${ngeo(n)?` · ${esc(ngeo(n))}`:''}</p><h2>${esc(n.titular||n.titulo)}</h2>${n.subtitulo?`<p class="ndsub">${esc(n.subtitulo)}</p>`:''}`+
+   `<p class="ndm">${favi(n.url,S[0].m)}<span>${esc(n.medio||S[0].m)} · ${fmtd(ndate(n))}${n.hora?` · <span class="tn">${esc(n.hora)}</span>`:''}${cf?` · ${cf}`:''}</span></p>`+
+   `<div class="nda"><button type="button" class="nsv" data-nsave="d" aria-pressed="${sv}">${ICBM}<span>${sv?'Guardada':'Guardar'}</span></button><button type="button" class="nsh" data-share="${sid}">${ICSH}<span>Compartir</span></button></div>`;
+  if(n.contexto)s+=`<section><h4>Contexto</h4><p>${esc(n.contexto)}</p></section>`;
+  if(H.length)s+=`<section><h4>Qué ha sucedido</h4><ul>${H.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></section>`;
+  if(imp)s+=`<section class="nint"><h4>Implicaciones <small>Análisis de la redacción</small></h4><p>${esc(imp)}</p></section>`;
+  s+=`<section><h4>Fuentes originales</h4><ul class="nsl"><li>${favi(S[0].u,S[0].m)}<span>${link(n.titulo,n.url)}<small>${esc(n.medio||S[0].m)}${n.titular&&n.titular!==n.titulo?' · titular original':''}</small></span></li></ul>`;
+  if(S.length>1)s+=`<details class="ngp"><summary>Publicado también en ${S.length-1} medio${S.length>2?'s':''}</summary><ul class="nsl">${S.slice(1).map(x=>`<li>${favi(x.u,x.m)}<span>${link(x.t||x.m,x.u)}<small>${esc(x.m)}${x.h?` · <span class="tn">${esc(x.h)}</span>`:''}</small></span></li>`).join('')}</ul></details>`;
+  if(Array.isArray(n.enlaces)&&n.enlaces.length)s+=`<details class="ngp"><summary>Documentos relacionados (${n.enlaces.length})</summary><ul class="nsl">${n.enlaces.map(x=>`<li><span>${link(x.t||x.titulo||x.url,x.url)}</span></li>`).join('')}</ul></details>`;
+  return s+`</section></div>`}
+let NDET=null;
+function nOpen(n){NDET=n;$('#sheet').innerHTML=nDetail(n);document.body.classList.add('shopen','shside');const h=$('#sheet h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true})}
+  document.querySelectorAll(`[data-nopen]`).forEach(a=>{if(NLIST[+a.dataset.nopen]===n){const d=a.closest('.nwi').querySelector('.nur');if(d)d.remove()}})}
+function nClick(e){
+  const o=e.target.closest('[data-nopen]');if(o){e.preventDefault();const n=NLIST[+o.dataset.nopen];if(n)nOpen(n);return true}
+  const sv=e.target.closest('[data-nsave]');if(sv){const n=sv.dataset.nsave==='d'?NDET:NLIST[+sv.dataset.nsave];if(!n)return true;const on=toggleSave(n);
+    document.querySelectorAll('[data-nsave]').forEach(b=>{const m=b.dataset.nsave==='d'?NDET:NLIST[+b.dataset.nsave];if(m&&NK(m)===NK(n)){b.setAttribute('aria-pressed',String(on));b.setAttribute('aria-label',on?'Quitar de Guardadas':'Guardar');const t=b.querySelector('span');if(t)t.textContent=on?'Guardada':'Guardar';b.classList.remove('pop');void b.offsetWidth;b.classList.add('pop')}});
+    toast(on?'Guardada en «Guardadas»':'Quitada de «Guardadas»');if(route==='guardadas'&&!on&&sv.dataset.nsave!=='d'){const y=scrollY;render().then(()=>scrollTo(0,y))}return true}
+  if(e.target.closest('[data-nsrch]')){nsrch=!nsrch;if(!nsrch)nq='';render().then(()=>{const i=$('#nq');if(i)i.focus()});return true}
+  if(e.target.closest('[data-nfil]')){nfOpen();return true}
+  const p=e.target.closest('[data-nfper]');if(p){NFD.per=p.dataset.nfper;nfacKeys.forEach(k=>NFD[k]=[]);nfDraw();return true}
+  const t=e.target.closest('[data-nft]');if(t){const k=t.dataset.nft,v=t.dataset.nv,a=NFD[k];NFD[k]=a.includes(v)?a.filter(x=>x!==v):a.concat(v);nfDraw();return true}
+  const x=e.target.closest('[data-nfx]');if(x){NFX[x.dataset.nfx]=!NFX[x.dataset.nfx];nfDraw();return true}
+  if(e.target.closest('[data-nfreset]')){NFD=NF0();nfDraw();return true}
+  if(e.target.closest('[data-nfapply]')){NF=NFD;NFD=null;closeSheet();render().then(()=>{const l=$('#nlist');if(l&&l.getBoundingClientRect().top<0)l.scrollIntoView({block:'start'})});return true}
+  const r=e.target.closest('[data-nrm]');if(r){const k=r.dataset.nrm;if(k==='per')NF.per='hoy';else NF[k]=NF[k].filter(v=>v!==r.dataset.nv);render();return true}
+  if(e.target.closest('[data-nclr]')){NF=NF0();nq='';nsrch=false;render();return true}
+  return false}
 let cmo=0,CALEV={},POPK=null,popT=null;
 const CTY={CIPM:['CIPM (España)','ty-c'],PDUFA:['Decisión FDA','ty-p'],CHMP:['CHMP (EMA)','ty-c'],Congreso:['Congreso','ty-g'],Lectura:['Lectura de datos','ty-l'],Resultados:['Resultados','ty-r']};
 const cty=t=>CTY[t]||[t||'Evento','ty-x'];
@@ -3186,7 +3391,7 @@ function mk(){const o=mk0();o.rows=o.ph.concat(o.bt);o.M=Object.assign({},o.M,{r
 let SHEET=null;
 function findRow(t){const {ph,bt,M}=mk();return ph.concat(bt,M.radar||[]).find(r=>r.ticker===t)}
 function openSheet(t){const r=findRow(t);if(!r)return;SHEET={t,hist:{},met:null,err:null};drawSheet();document.body.classList.add('shopen')}
-function closeSheet(){SHEET=null;document.body.classList.remove('shopen');$('#sheet').innerHTML=''}
+function closeSheet(){SHEET=null;NFD=null;NDET=null;document.body.classList.remove('shopen','shside');$('#sheet').innerHTML=''}
 function drawSheet(){const el=$('#sheet');if(!SHEET){el.innerHTML='';return}const r=findRow(SHEET.t)||{};
   const v=nb(r.var),cur=r.moneda||'USD',has=nb(r.cierre)!=null,fo=has&&nb(r.apertura)?(r.cierre-r.apertura)/r.apertura*100:null;
   const q=String(r.r52||'').split('–');
@@ -3436,6 +3641,7 @@ async function render(){
 }
 function go(r){r=alias(r);if(r!=='yo'){FD=null;msOpen=false}route=valid(r)?r:'hoy';setHash(route);closeMenu();render();scrollTo(0,0)}
 document.addEventListener('click',e=>{
+  if(route==='noticias'||route==='guardadas'||document.body.classList.contains('shside')){if(nClick(e))return}
   {const cb=e.target.closest('[data-co]');if(cb){e.preventDefault();popClose();coAll=false;openCo(cb.dataset.co);return}
    if(e.target.closest('[data-goback]')){e.preventDefault();navBack();return}
    const fb=e.target.closest('[data-fx]');if(fb){e.preventDefault();popClose();openFx({i:+fb.dataset.fx});return}

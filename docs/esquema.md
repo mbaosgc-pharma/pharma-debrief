@@ -32,7 +32,17 @@ Reglas generales
       "porque": "Opcional: impacto para un laboratorio, una frase.",
       "alerta": false,
       "cierre": false,                                 // true si la añade la actualización de cierre
-      "enlaces": [ {"t": "Otra fuente", "url": "https://…"} ]
+      "enlaces": [ {"t": "Otra fuente", "url": "https://…"} ],
+      // campos editoriales (desde el 18-12-2026; la vista Noticias los usa si existen):
+      "titular": "Titular propio de la redacción: el hecho, en ≤ 14 palabras, sin adjetivos",  // "titulo" se queda con el original del medio
+      "subtitulo": "Una o dos frases: qué cambia y para quién. Solo hechos.",
+      "hora": "09:42",                                 // hora de publicación en la fuente (Madrid), si consta; si no, omítela
+      "contexto": "Opcional: 1–2 frases de antecedentes comprobables.",
+      "hechos": ["Qué ha sucedido, frase 1", "…"],     // opcional; si falta, la app usa "puntos"
+      "implicaciones": "Opcional, solo si una fuente lo respalda: interpretación, separada de los hechos.",
+      "prioridad": "alta",                             // solo 1–2 piezas por edición con prioridad editorial real; si no, omítelo
+      "fuentes": [ {"medio": "Redacción Médica", "url": "https://…", "titulo": "Titular en ese medio", "hora": "10:05"} ]
+                                                       // el MISMO hecho publicado por otros medios: agrúpalo aquí en vez de crear otra pieza
     }
   ],
   "pildora": {                                         // jurisprudencia didáctica (Faus Moliner u otra fuente jurídica)
@@ -176,3 +186,16 @@ Campos y ficheros añadidos (diciembre de 2026)
 - `tools/ctgov.py` guarda, además de los campos de siempre, los códigos originales de la API para la terminal: `acr` (acrónimo), `tipo` (StudyType), `ph` (fases), `st` (estado), `inicio`, `act` (última actualización), `interv` (`[{n, t}]`, nombre y tipo de intervención) y `paises`.
 - El nombre breve de cada estudio sale de los datos estructurados (fármacos o biológicos registrados; si no hay, título en español de `data/ensayos_es.json`, las intervenciones registradas o el título original abreviado). El título original se conserva siempre en la ficha. No se generan textos: lo que no figura en el registro aparece como «No consta». La primera publicación de resultados y la última actualización se muestran por separado, y la publicación de resultados no se presenta como eficacia.
 - «Destacados de la edición» (`ensayos.resultados` y `ensayos.nuevos` de la edición) sigue en la misma sección, en la pestaña «Edición de hoy».
+
+## Noticias: campos editoriales (desde el 18 de diciembre de 2026)
+Obligatorio en cada edición (apertura, actualizaciones, cierre y resúmenes) para TODAS las piezas nuevas de `actualidad`; la vista Noticias es ahora una lista editorial y depende de ellos:
+- `titular`: titular propio, factual, ≤ 14 palabras, sin adjetivos ni signos de exclamación. `titulo` conserva SIEMPRE el titular original del medio (traducido si está en inglés): la app lo muestra en el detalle como «titular original».
+- `subtitulo`: 1–2 frases (≤ 35 palabras) con lo que cambia y para quién. Solo hechos verificados en la fuente.
+- `hora`: hora de publicación en la fuente, en hora de Madrid ("HH:MM"), solo si la fuente la muestra. Si no consta, omite el campo; nunca la inventes.
+- `hechos` (opcional): 2–4 frases de «qué ha sucedido»; si no lo pones, la app usa `puntos`.
+- `contexto` (opcional): antecedentes comprobables en 1–2 frases.
+- `implicaciones` (opcional): interpretación, solo si una fuente o un dato la respalda. La app la rotula como «Análisis de la redacción», separada de los hechos. Si no hay base, omítela (no rellenes).
+- `prioridad: "alta"`: como mucho 1–2 piezas por edición con prioridad editorial real (la app les da un titular mayor). No la uses por defecto; `alerta` sigue con su propio criterio para avisos.
+- `fuentes`: cuando el MISMO hecho lo publiquen varios medios, crea UNA sola pieza (la fuente principal en `url`/`medio`) y añade los demás aquí con `medio`, `url`, `titulo` y `hora` si consta. La app muestra «N medios» y el detalle los agrupa. No dupliques piezas por medio.
+- Medios monitorizados: `data/medios.json` (la app los muestra en la línea de cobertura). Si se añade una fuente habitual nueva, añádela ahí. Los favicons los descarga el workflow `favicons.yml` (lunes) a `icons/medios/`.
+- `tools/validate.py` comprueba el formato de `hora`, `prioridad`, `hechos` y `fuentes`, y que `titular` no supere 18 palabras.

@@ -46,6 +46,21 @@ def validate(d, kind="edicion"):
                 errs.append(f"actualidad[{i}]: ambito debe ser uno de {sorted(AMBITOS)}")
             if sec == "global" and n.get("impacto") not in {"alto", "medio", "bajo"}:
                 errs.append(f"global[{i}]: impacto debe ser alto, medio o bajo")
+            if sec == "actualidad":
+                w = f"actualidad[{i}]"
+                if n.get("hora") and not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", str(n["hora"])):
+                    errs.append(f"{w}: hora debe ser HH:MM (hora de publicación, Madrid)")
+                if n.get("prioridad") not in (None, "alta"):
+                    errs.append(f"{w}: prioridad solo admite \"alta\"")
+                for k in ["titular", "subtitulo", "contexto", "implicaciones"]:
+                    if k in n and not isinstance(n[k], str):
+                        errs.append(f"{w}: {k} debe ser texto")
+                if n.get("titular") and len(str(n["titular"]).split()) > 18:
+                    errs.append(f"{w}: titular supera 18 palabras; acórtalo")
+                if "hechos" in n and (not isinstance(n["hechos"], list) or not 1 <= len(n["hechos"]) <= 5):
+                    errs.append(f"{w}: hechos debe ser una lista de 1–5 frases")
+                for j, f in enumerate(n.get("fuentes") or []):
+                    _req(f, ["medio", "url"], f"{w}.fuentes[{j}]", errs); _url(f.get("url"), f"{w}.fuentes[{j}]", errs)
     if str(d.get("fecha", "")) >= "2026-12-08":
         def _pts(n, where):
             p = n.get("puntos")
