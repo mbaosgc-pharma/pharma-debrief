@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-17T23:26:22+00:00 -->
+<!-- build-stamp 2026-12-17T23:46:32+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -2250,7 +2250,7 @@ const NCAT={acceso:'Market Access',regulacion:'Regulación',seguridad:'Seguridad
 const ncat=n=>NCAT[n.tema]||(n.tipo==='norma'?'Normativa':n.tipo==='jurisprudencia'?'Jurisprudencia':'Sistema sanitario');
 const ngeo=n=>{const a=AMB[n.ambito]||'';return n.ambito==='ccaa'&&n.region?String(n.region):a};
 const NPER=[['hoy','Edición'],['7','7 días'],['30','30 días'],['todo','Todo']];
-const NF0=()=>({per:'hoy',cat:[],src:[],geo:[],co:[],med:[],org:[],area:[]});
+const NF0=()=>({per:'hoy',cat:[],geo:[],org:[]});
 let NF=NF0(),NFD=null,NFX={};
 const NORG=[['AEMPS',/\baemps\b|agencia espanola de medicamentos/],['EMA',/\bema\b|agencia europea del medicamento|\bchmp\b|\bprac\b/],['FDA',/\bfda\b/],['Comisión Europea',/comision europea|\bbruselas\b/],['Parlamento Europeo',/parlamento europeo|eurocamara/],['Consejo de la UE',/consejo de la ue|trilogo/],
   ['Ministerio de Sanidad',/ministerio de sanidad|\bsanidad publica\b|\bmonica garcia\b|comisionado de salud mental/],['CIPM',/\bcipm\b|comision interministerial de precios/],['Consejo Interterritorial',/interterritorial|\bcisns\b/],['BOE',/\bboe\b/],['INE',/\bine\b/],['CNMC',/\bcnmc\b/],
@@ -2270,7 +2270,7 @@ const NCSTOP=new Set(['sun','catalyst','summit','relay','beam','fate','arcus','d
 function nfac(n){const V0=(!!CO)+''+(!!PC);if(n._fc&&n._fc.v===V0)return n._fc;const t=ntxt(n),C=nCoIdx(),M=nMedIdx();
   const area=new Set((n.areas||[]).map(a=>{const A=(AREAS||[]).find(x=>x.id===a||(x.tags||[]).includes(a));return A?A.n:null}).filter(Boolean));
   (AREAS||[]).forEach(A=>{if(A.g==='esp'&&A.rx&&!area.size){try{if(new RegExp(A.rx).test(t))area.add(A.n)}catch(_){}}});
-  const tr=new Set((n.ambito==='ccaa'||n.ambito==='estatal')?['ES']:[]);Object.entries(TRX).forEach(([k,r])=>{if(r.test(t))tr.add(k)});const geo=[n.ambito?'a:'+n.ambito:null].concat([...tr].map(k=>'t:'+k)).filter(Boolean);
+  const geo=n.ambito&&AMB[n.ambito]?['a:'+n.ambito]:[];
   return n._fc={v:V0,cat:[ncat(n)],src:nsrcs(n).map(s=>s.m),geo,
     co:C?C.filter(([,R])=>R.some(r=>r.test(t))).map(x=>x[0]):[],med:[...new Set(M.filter(([,r])=>r.test(t)).map(x=>x[0]))].slice(0,6),
     org:NORG.filter(([,r])=>r.test(t)).map(x=>x[0]),area:[...area]}}
@@ -2305,7 +2305,7 @@ const dshift=(d,k)=>{const x=new Date(d+'T12:00:00');x.setDate(x.getDate()-k);re
 function npool(per){const T0=data.fecha,cur=(data.actualidad||[]).map(n=>Object.assign({_f:T0},n));if(per==='hoy')return cur;
   const m=new Map();cur.forEach(n=>m.set(NK(n),n));(NARCH||[]).forEach(n=>{const k=NK(n),t=norm(n.titulo);if(!m.has(k)&&![...m.values()].some(x=>norm(x.titulo)===t))m.set(k,n)});
   const lim=per==='todo'?'0000':dshift(T0,(+per)-1);return [...m.values()].filter(n=>String(n._f||'')>=lim)}
-const nfacKeys=['cat','src','geo','co','med','org','area'];
+const nfacKeys=['cat','geo','org'];
 const nActive=f=>nfacKeys.reduce((s,k)=>s+f[k].length,0)+(f.per!=='hoy');
 function nmatch(n,f,terms){const F=nfac(n);if(!nfacKeys.every(k=>!f[k].length||f[k].some(v=>F[k].includes(v))))return false;
   if(terms.length){const t=ntxt(n);if(!terms.every(x=>t.includes(x)))return false}return true}
@@ -2341,6 +2341,7 @@ V.guardadas=()=>{NLIST.length=0;const L=SAVED.slice();
   return `<div class="nhd"><h1>Guardadas</h1></div><p class="sub">Las piezas que guardas se quedan en este dispositivo, también cuando salen de la edición del día.</p>`+(L.length?`<div id="nlist">${nGroups(L)}</div>`:'<p class="empty">Aún no has guardado ninguna noticia. Toca el marcador de una pieza para guardarla aquí.</p>')};
 /* hoja de filtros: borrador NFD, recuentos sobre todo el periodo elegido */
 function nfOpts(k,P){const c=new Map();P.forEach(n=>nfac(n)[k].forEach(v=>c.set(v,(c.get(v)||0)+1)));NFD[k].forEach(v=>{if(!c.has(v))c.set(v,0)});
+  if(k==='geo'){const O=['a:ccaa','a:estatal','a:europeo','a:internacional'];return [...c].sort((a,b)=>O.indexOf(a[0])-O.indexOf(b[0]))}
   return [...c].sort((a,b)=>b[1]-a[1]||String(a[0]).localeCompare(String(b[0]),'es'))}
 const NFL={cat:'Categorías',src:'Fuentes',geo:'Ámbito geográfico',co:'Compañías',med:'Medicamentos',org:'Organismos',area:'Áreas terapéuticas'};
 function nfSheet(){const P=NFD.per==='hoy'||NARCH?npool(NFD.per):null,terms=norm(nq).trim().split(/\s+/).filter(Boolean);
@@ -3848,7 +3849,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-17T23:26:22+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-17T23:46:32+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
