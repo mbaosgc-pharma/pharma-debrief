@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T21:43+00:00",
+ "actualizado": "2026-12-17T07:58+00:00",
  "pharma": [
   {
    "nombre": "Eli Lilly",
@@ -7,7 +7,7 @@
    "logo": "lilly",
    "producto": "Obesidad y diabetes",
    "fecha": "2026-12-16",
-   "apertura": 1332.12,
+   "apertura": 1332.13,
    "cierre": 1331.11,
    "prev": 1347.48,
    "moneda": "USD",
@@ -153,7 +153,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 149.46,
-   "min": 147.25,
+   "min": 147.24,
    "serie": [
     152.09,
     151.71,
@@ -175,7 +175,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 39.92,
+   "max": 39.93,
    "min": 39.42,
    "serie": [
     40.57,
@@ -198,7 +198,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 26.2,
+   "max": 26.21,
    "min": 25.42,
    "serie": [
     28.05,
@@ -263,7 +263,7 @@
    "logo": "gilead",
    "producto": "Lenacapavir, anito-cel",
    "fecha": "2026-12-16",
-   "apertura": 152.23,
+   "apertura": 152.86,
    "cierre": 155.24,
    "prev": 154.43,
    "moneda": "USD",
@@ -293,7 +293,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 525.43,
-   "min": 512.81,
+   "min": 512.69,
    "serie": [
     524.58,
     521.38,
@@ -361,7 +361,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 221.5,
+   "max": 221.55,
    "min": 208.51,
    "serie": [
     238.7,
@@ -384,7 +384,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 448.11,
+   "max": 448.14,
    "min": 436.56,
    "serie": [
     439.79,
@@ -533,7 +533,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 364.87,
+   "max": 366.0,
    "min": 322.12,
    "serie": [
     368.11,
@@ -585,7 +585,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 131.39,
+   "max": 131.46,
    "min": 127.81,
    "serie": [
     128.62,
