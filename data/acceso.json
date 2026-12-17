@@ -1,7 +1,38 @@
 {
- "actualizado": "2026-12-17T08:37+01:00",
+ "actualizado": "2026-12-17T14:35+01:00",
  "cipm": {
   "docs": [
+   {
+    "tipo": "nota",
+    "titulo": "Nota informativa CIPM Diciembre 2026",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Diciembre_2026.pdf",
+    "mes": "2026-12",
+    "pdf": "pdf/cipm/Nota_informativa_CIPM_Diciembre_2026.pdf",
+    "paginas": 2,
+    "fecha": "2026-12-16",
+    "nuevos": [
+     {
+      "nombre": "Eurneffy",
+      "principio": "epinefrina",
+      "indicacion": "pulverizador nasal: Tratamiento de emergencia de las reacciones alérgicas (anafilaxia) causadas por picaduras o mordeduras de insectos, alimentos, medicamentos y otros alérgenos, así como anafilaxia idiopática o inducida por el ejercicio. El tratamiento está indicado para adultos y niños de 4 años o más con un peso corporal de 15 kg o más.",
+      "huerfano": false
+     },
+     {
+      "nombre": "Zynyz",
+      "principio": "retifanlimab",
+      "indicacion": "Tratamiento, en combinación con carboplatino y paclitaxel, de primera línea en pacientes adultos con carcinoma de células escamosas del canal anal (CCECA) metastásico o localmente recurrente e inoperable. La nueva indicación del medicamento ya financiado para el que la CIPM ha propuesto la financiación en esta reunión es:",
+      "huerfano": true
+     },
+     {
+      "nombre": "Scemblix",
+      "principio": "asciminib",
+      "indicacion": "Tratamiento de pacientes adultos con leucemia mieloide crónica en fase crónica con cromosoma Filadelfia positivo.",
+      "huerfano": false
+     }
+    ],
+    "indicaciones": [],
+    "v": 2
+   },
    {
     "tipo": "nota",
     "titulo": "Nota informativa CIPM Noviembre 2026",
@@ -554,12 +585,6 @@
     "titulo": "Acuerdos CIPM 264",
     "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/ACUERDOS_CIPM_264.pdf",
     "n": 264
-   },
-   {
-    "tipo": "nota",
-    "titulo": "Nota informativa CIPM Noviembre 2025",
-    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/NOTAINFORMATIVACIPM_NOVIEMBRE2025.pdf",
-    "mes": "2025-11"
    }
   ],
   "fuente": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/home.htm",
