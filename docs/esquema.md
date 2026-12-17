@@ -76,10 +76,14 @@ Reglas generales
     "nuevos":     [ {"modalidad": "Edición génica", "titulo": "Candidato · promotor · indicación", "fase": "Fase 1",
                      "promotor": "…", "url": "https://…", "puntos": ["Diseño del estudio", "Por qué es novedoso"], "nct": "NCT01234567"} ]
   },
-  "global": [                                          // pestaña Global: contexto mundial que afecta a las farmacéuticas y a la inversión (8–14 piezas)
-    {"titulo": "…", "region": "EE. UU.", "impacto": "alto", "categoria": "Macro y tipos", "medio": "Reuters", "fecha": "2026-12-08", "url": "https://…",
-     "puntos": ["Qué ha pasado", "Dato clave"], "efecto": "Cómo afecta a la inversión en farmacéuticas (una frase).", "enlaces": [], "keywords": ["Fed", "Macro"]}
-  ],                                                   // categoria: Macro y tipos | Mercados | Empresas | Política EE. UU. | Política de precios | Comercio y aranceles | China y Asia | Geopolítica | España | Tecnología y ciberseguridad
+  "global": [                                          // pestaña Global: actualidad general, económica, política, empresarial, científica y tecnológica (véase «Global» al final)
+    {"titulo": "Titular original del medio (traducido)", "titular": "Titular propio, factual, ≤ 14 palabras", "subtitulo": "1–2 frases con lo que ha pasado",
+     "categoria": "Economía", "ambito": "europeo", "paises": ["Alemania"], "region": "Europa", "impacto": "medio", "tipo_contenido": "noticia",
+     "medio": "Financial Times", "fecha": "2026-12-08", "hora": "09:40", "url": "https://…", "evento": "g-1a2b3c4d5e",
+     "puntos": ["Qué ha pasado", "Dato clave"], "efecto": "Opcional: implicación concreta para el sector, solo si existe.",
+     "fuentes": [ {"medio": "BCE", "url": "https://…", "titulo": "…"} ], "enlaces": [], "keywords": ["BCE", "Tipos"]}
+  ],                                                   // categoria: Economía | Mercados | Geopolítica | Empresas | Tecnología | Energía y materias primas | Comercio y logística | Política y sociedad | Salud y ciencia
+                                                       // ambito: ccaa | estatal | europeo | internacional (según dónde ocurre el hecho, no la nacionalidad del medio)
                                                        // SOLO noticias nuevas desde la edición anterior: nunca repitas piezas ya publicadas (tools/build.py retira las de URL o titular repetidos); la app las ordena de la más reciente a la más antigua
   "catalizadores": [                                   // eventos NUEVOS que mueven cotizaciones (se acumulan en data/catalizadores.json)
     {"fecha": "2027-01-15", "fin": null, "tipo": "PDUFA", "t": "Fármaco · indicación", "compania": "…", "ticker": "…", "url": "https://…", "alerta": false}
@@ -199,3 +203,19 @@ Obligatorio en cada edición (apertura, actualizaciones, cierre y resúmenes) pa
 - `fuentes`: cuando el MISMO hecho lo publiquen varios medios, crea UNA sola pieza (la fuente principal en `url`/`medio`) y añade los demás aquí con `medio`, `url`, `titulo` y `hora` si consta. La app muestra «N medios» y el detalle los agrupa. No dupliques piezas por medio.
 - Medios monitorizados: `data/medios.json` (la app los muestra en la línea de cobertura). Si se añade una fuente habitual nueva, añádela ahí. Los favicons los descarga el workflow `favicons.yml` (lunes) a `icons/medios/`.
 - `tools/validate.py` comprueba el formato de `hora`, `prioridad`, `hechos` y `fuentes`, y que `titular` no supere 18 palabras.
+
+## Global: fuentes, cobertura y clasificación (desde el 18 de diciembre de 2026)
+Global es actualidad general, económica, financiera, política, empresarial, científica y tecnológica: la visión amplia del entorno del profesional farmacéutico. NO exige conexión con el sector farmacéutico y NO duplica Noticias, Mercados, Catalizadores ni Ensayos (nada de aprobaciones, ensayos, precios de medicamentos o regulación farmacéutica: eso va en sus secciones).
+- Recopilación: el workflow `global.yml` lee cada hora los RSS oficiales verificados de `data/fuentes_global.json` (77 fuentes registradas; estado real en `data/global_estado.json`). Para cada edición o actualización, lee `data/global_candidatas.json`: los acontecimientos de las últimas 30 h aún no publicados, con titular, medio, enlace, otras publicaciones del mismo hecho y una preclasificación orientativa. Usa WebSearch/WebFetch solo para completar o verificar (fuente primaria, datos), no como mecanismo principal. Si un medio es de pago, usa solo titular, entradilla y enlace: no eludas muros de pago.
+- Volumen: tope orientativo de 20–25 piezas al día entre apertura, actualizaciones y cierre (no un mínimo). Esta regla sustituye a cualquier cifra anterior de piezas de Global (p. ej. «8–14» o «6»). Selecciona por importancia general, alcance económico, novedad y utilidad profesional; la puntuación de las candidatas solo resume señales (nº de fuentes independientes, prioridad, fuente institucional), no es la relevancia.
+- Cobertura geográfica: incluye Asia-Pacífico, América Latina, Oriente Medio y África cuando haya hechos relevantes; evita que todo sea EE. UU. y Europa.
+- `categoria`: una de las nueve visibles, decidida por el contenido real (no por el medio). Subcategorías internas opcionales en `subcategorias` (p. ej. "inflacion", "aranceles", "ia"): no se muestran.
+- `ambito`: ccaa | estatal | europeo | internacional, por el ámbito real del hecho (un periódico español sobre China = internacional). `paises`: países o regiones afectados (se muestran en la pieza).
+- `impacto` (escala de relevancia existente): alto | medio | bajo, por la importancia general del acontecimiento para un profesional. No la fuerces hacia lo farmacéutico.
+- `efecto`: solo si existe una implicación sectorial concreta (costes industriales, financiación, inversión, suministro, comercio, productividad, digitalización, empleo, gasto público, competitividad, innovación). Si no la hay, omítelo. Sin causalidad no demostrada ni cotizaciones inventadas; la app añade sola la cotización de las compañías cotizadas que sigue cuando aparecen en la pieza.
+- `tipo_contenido`: noticia | análisis | opinión | informe | dato oficial. Diferencia expresamente los análisis, estudios y opiniones de las noticias factuales.
+- `evento`: copia el identificador de `global_candidatas.json` (estable y compartido con Noticias si el mismo hecho aparece allí). Una pieza por acontecimiento: las demás publicaciones van en `fuentes`. No cuentes como independientes las reproducciones de una misma agencia. Distingue una actualización material (nueva pieza o pieza actualizada con el dato nuevo) de una simple republicación (se ignora). No fusiones hechos distintos por compartir tema o entidades.
+- Cuando varios medios informen de una decisión oficial, enlaza también la fuente primaria (BCE, Fed, Comisión, BOE, INE…) en `fuentes` si está disponible.
+- `titular`, `subtitulo` y `hora`: mismas reglas que en Noticias (titular propio; `titulo` conserva el original).
+- Auditoría: si corriges la preclasificación de una candidata (categoría o ámbito claramente erróneos) o su agrupación (dos hechos distintos agrupados, o el mismo hecho separado), añade una línea a `data/global_auditoria.json` → `registros`: {"fecha": "AAAA-MM-DDTHH:MM", "tipo": "clasificacion" | "deduplicacion", "evento": "g-…", "detalle": "…"}. Cuenta para las métricas de calidad.
+- Métricas: el recopilador escribe cada hora el agregado en Google Sheets (pestañas «Global · cobertura» y «Global · fuentes»). No toques la pestaña «Registros».

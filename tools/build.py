@@ -208,6 +208,12 @@ def page(github):
     rf = root / "data" / "resultados.json"
     out = out.replace("/*RESULTADOS*/null", js(json.loads(rf.read_text(encoding="utf-8")) if rf.exists() else None))
     out = out.replace("/*MEDIOS*/null", js(_load("medios.json", {"fuentes": []})))
+    ge, gr = _load("global_estado.json", {}), _load("fuentes_global.json", {"fuentes": []})
+    gest = None
+    if ge.get("resumen"):
+        ops = [{"n": f["nombre"], "d": f["dominio"].split("/")[0]} for f in gr["fuentes"] if str((ge.get("fuentes", {}).get(f["id"]) or {}).get("estado", "")).startswith("Operativa")]
+        gest = {"resumen": ge["resumen"], "actualizado": ge.get("actualizado"), "ventana": 72, "operativas": ops}
+    out = out.replace("/*GESTADO*/null", js(gest))
     fv = root / "icons" / "medios" / "index.json"
     out = out.replace("/*FAVI*/null", js(json.loads(fv.read_text(encoding="utf-8")) if fv.exists() else {}))
     mf = root / "data" / "mercados.json"

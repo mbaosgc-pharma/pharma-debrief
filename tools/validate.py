@@ -2,6 +2,7 @@
 """Comprueba que una edición (o data/pipeline.json) sigue el formato de docs/esquema.md.
 Uso: python3 tools/validate.py <edicion.json> [--pipeline]"""
 import json, re, sys
+G9 = ["Economía", "Mercados", "Geopolítica", "Empresas", "Tecnología", "Energía y materias primas", "Comercio y logística", "Política y sociedad", "Salud y ciencia"]
 
 URL = re.compile(r"^https?://\S+$")
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -46,6 +47,16 @@ def validate(d, kind="edicion"):
                 errs.append(f"actualidad[{i}]: ambito debe ser uno de {sorted(AMBITOS)}")
             if sec == "global" and n.get("impacto") not in {"alto", "medio", "bajo"}:
                 errs.append(f"global[{i}]: impacto debe ser alto, medio o bajo")
+            if sec == "global" and str(d.get("fecha", "")) >= "2026-12-18":
+                w = f"global[{i}]"
+                if n.get("categoria") not in G9:
+                    errs.append(f"{w}: categoria debe ser una de {G9}")
+                if n.get("ambito") not in AMBITOS:
+                    errs.append(f"{w}: ambito debe ser uno de {sorted(AMBITOS)}")
+                if n.get("tipo_contenido") and n["tipo_contenido"] not in {"noticia", "análisis", "opinión", "informe", "dato oficial"}:
+                    errs.append(f"{w}: tipo_contenido no válido")
+                for j, f in enumerate(n.get("fuentes") or []):
+                    _req(f, ["medio", "url"], f"{w}.fuentes[{j}]", errs); _url(f.get("url"), f"{w}.fuentes[{j}]", errs)
             if sec == "actualidad":
                 w = f"actualidad[{i}]"
                 if n.get("hora") and not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", str(n["hora"])):
