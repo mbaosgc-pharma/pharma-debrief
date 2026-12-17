@@ -388,7 +388,28 @@ def main():
     feed = {"actualizado": NOW.isoformat(timespec="minutes"), "ventana_horas": VENTANA_H, "edicion_referencia": ed_f,
             "nota": "Candidatas para Global recopiladas por RSS oficial. Solo titular, entradilla corta y enlace al original. 'evento' agrupa la misma noticia; la redacción decide la selección, la categoría final y la agrupación entre idiomas.",
             "acontecimientos": len({p["evento"] for p in todas}), "piezas": sorted(todas, key=lambda p: p["fecha"], reverse=True)}
-    (D / "global_feed.json").write_text(json.dumps(feed, ensure_ascii=False, indent=0), encoding="utf-8")
+    (D / "global_feed.json").write_text(json.dumps(feed, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")  # estado de trabajo: se guarda en la caché de Actions, no en git
+    # candidatas para la redacción: un registro por acontecimiento de las últimas 30 h, ordenado por señales objetivas
+    pr = {f["id"]: f for f in reg["fuentes"]}
+    byev = {}
+    for p in todas:
+        byev.setdefault(p["evento"], []).append(p)
+    lim30 = NOW - dt.timedelta(hours=30)
+    C = []
+    for eid, L in byev.items():
+        if all(q["estado"] != "candidata" for q in L) or max(pdate(q["fecha"]) for q in L) < lim30:
+            continue
+        L.sort(key=lambda q: (pr[q["fuente"]]["prioridad"], q["fecha"]))
+        h = L[0]
+        inst = any(pr[q["fuente"]]["tipo"] == "Institucional" for q in L)
+        score = 3 * h.get("fuentes_independientes", 1) + {1: 2, 2: 1, 3: 0}.get(pr[h["fuente"]]["prioridad"], 0) + (2 if inst else 0) + (1 if h["pre_categorias"] else 0)
+        C.append({"evento": eid, "puntuacion": score, "titulo": h["titulo"], "resumen": h["resumen"][:220], "url": h["url"], "medio": h["medio"], "fecha": h["fecha"],
+                  "pre_categoria": (h["pre_categorias"] or [None])[0], "pre_ambito": h["pre_ambito"], "paises": h["paises"], "analisis": h["analisis"],
+                  "otras": [{"medio": q["medio"], "url": q["url"], "titulo": q["titulo"], "idioma": q["idioma"]} for q in L[1:6]], "fuentes_independientes": h.get("fuentes_independientes", 1)})
+    C.sort(key=lambda c: (c["puntuacion"], c["fecha"]), reverse=True)
+    (D / "global_candidatas.json").write_text(json.dumps({"actualizado": NOW.isoformat(timespec="minutes"), "total_acontecimientos": len(C),
+        "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
+        "candidatas": C[:200]}, ensure_ascii=False, indent=0), encoding="utf-8")
     keep = [x for x in desc.get("piezas", []) if (pdate(x["fecha"]) or NOW) >= NOW - dt.timedelta(days=3)] + descartes
     (D / "global_descartes.json").write_text(json.dumps({"actualizado": NOW.isoformat(timespec="minutes"), "nota": "Publicaciones excluidas automáticamente y motivo (últimos 3 días). Las candidatas que la redacción no selecciona quedan en global_feed.json con estado 'candidata'.",
                                                          "piezas": keep[-1500:]}, ensure_ascii=False, indent=0), encoding="utf-8")
@@ -423,7 +444,7 @@ def main():
             r = sorted(d["retraso_min"])
             d["retraso_mediano_min"] = r[len(r) // 2]
             d["retraso_min"] = r[-200:]
-    (D / "global_estado.json").write_text(json.dumps(est, ensure_ascii=False, indent=1), encoding="utf-8")
+    (D / "global_estado.json").write_text(json.dumps(est, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     R = est["resumen"]
     print(f"fuentes: {R['operativas']} operativas de {R['candidatas']} · {R['con_incidencias']} con incidencias · {R['pendientes']} pendientes · {R['requieren_licencia']} con licencia")
     print(f"hoy: {R['descubiertas_hoy']} descubiertas · {R['recopiladas_hoy']} recopiladas · {R['descartadas_hoy']} descartadas · {R['eventos_unicos_hoy']} acontecimientos · {R['duplicidades_hoy']} duplicidades")

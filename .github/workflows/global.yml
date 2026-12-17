@@ -5,6 +5,7 @@ on:
     - cron: "17 * * * *"
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: global-rss
   cancel-in-progress: false
@@ -14,13 +15,23 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      # las piezas de las últimas 72 h (estado de trabajo, ~3 MB) viven en la caché, no en el repositorio
+      - uses: actions/cache/restore@v4
+        with:
+          path: data/global_feed.json
+          key: global-feed-${{ github.run_id }}
+          restore-keys: global-feed-
       - name: Leer RSS oficiales de las fuentes de Global
         run: python3 -u tools/global_rss.py
+      - uses: actions/cache/save@v4
+        with:
+          path: data/global_feed.json
+          key: global-feed-${{ github.run_id }}
       - name: Guardar
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
-          git add data/global_feed.json data/global_estado.json data/global_descartes.json
+          git add data/global_estado.json data/global_descartes.json data/global_candidatas.json
           git diff --cached --quiet && exit 0
           git commit -q -m "Global: recopilación $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 7; done
