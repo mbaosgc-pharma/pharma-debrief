@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T07:58+00:00",
+ "actualizado": "2026-12-17T08:51+00:00",
  "pharma": [
   {
    "nombre": "Eli Lilly",
@@ -76,23 +76,23 @@
    "logo": "roche",
    "producto": "Oncología y diagnóstico",
    "bolsa": "SIX Swiss",
-   "fecha": "2026-12-16",
-   "apertura": 386.1,
-   "cierre": 388.6,
-   "prev": 388.4,
+   "fecha": "2026-12-17",
+   "apertura": 387.0,
+   "cierre": 388.5,
+   "prev": 388.6,
    "moneda": "CHF",
-   "estado": "cerrado",
+   "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "max": 390.3,
-   "min": 386.0,
+   "max": 388.6,
+   "min": 386.2,
    "serie": [
-    394.5,
     393.0,
     387.7,
     388.4,
-    388.6
+    388.6,
+    388.5
    ],
-   "var": 0.05
+   "var": -0.03
   },
   {
    "nombre": "Merck & Co.",
