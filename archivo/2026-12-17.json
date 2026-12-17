@@ -1,11 +1,11 @@
 {
  "fecha": "2026-12-17",
  "etiqueta": "Jueves 17 de diciembre de 2026",
- "tipo": "Edición diaria · actualizada a las 21:08",
- "actualizado": "21:08",
+ "tipo": "Edición diaria · actualizada al cierre",
+ "actualizado": "22:43",
  "resumen": [
   {
-   "t": "La vacuna de ARNm de Merck y Moderna (intismeran con Keytruda) supera el umbral de eficacia en un análisis interino de fase 2 en cáncer de vejiga; Moderna se dispara en el premercado",
+   "t": "La vacuna de ARNm de Merck y Moderna (intismeran con Keytruda) supera el umbral de eficacia en un análisis interino de fase 2 en cáncer de vejiga; Moderna cierra con un alza del 9,6 % y Merck del 2,7 %",
    "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
    "alerta": true
   },
@@ -53,6 +53,159 @@
   }
  ],
  "actualidad": [
+  {
+   "id": "c1",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [],
+   "titulo": "Lamas, futura directora de la EMA: «La interacción precoz con la industria es esencial para acortar la evaluación»",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-17",
+   "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261217/lamas-futura-directora-de-la-ema-la-interaccion-precoz-con-industria-es-esencial-para-que-el-tiempo-evaluacion-sea-mas-corto/368773_0.html",
+   "puntos": [
+    "Antes de asumir el cargo comparecerá ante la Comisión de Salud Pública del Parlamento Europeo, previsiblemente a mediados de enero",
+    "Prioridades: nueva legislación farmacéutica, Ley de Medicamentos Críticos y problemas de suministro",
+    "La evaluación dura casi 400 días de media y casi la mitad son paradas de reloj: defiende el asesoramiento previo a la solicitud"
+   ],
+   "porque": "Anticipa una EMA más abierta al diálogo temprano con los laboratorios para recortar plazos de autorización.",
+   "confirmacion": "confirmado",
+   "cierre": true,
+   "keywords": [
+    "María Jesús Lamas",
+    "EMA",
+    "AEMPS",
+    "Plazos de evaluación",
+    "Legislación farmacéutica"
+   ]
+  },
+  {
+   "id": "c2",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "areas": [],
+   "titulo": "El NCPE de Irlanda fija cinco criterios obligatorios para usar IA en los expedientes de evaluación de tecnologías sanitarias",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-17",
+   "url": "https://diariofarma.com/2026/12/17/el-ncpe-irlandes-fija-cinco-criterios-para-usar-ia-en-expedientes-de-evaluacion-sanitaria",
+   "puntos": [
+    "Transparencia: declarar la herramienta de IA, su versión y para qué se ha usado",
+    "Validación humana por expertos capaces de detectar errores, con el proceso detallado en el dosier",
+    "El solicitante responde del contenido y debe cumplir el Reglamento europeo de IA (2024/1689)"
+   ],
+   "porque": "Primeras reglas explícitas de una agencia HTA europea para dosieres elaborados con IA: un precedente para otras agencias.",
+   "confirmacion": "confirmado",
+   "cierre": true,
+   "keywords": [
+    "NCPE",
+    "Irlanda",
+    "Inteligencia artificial",
+    "HTA",
+    "Market Access"
+   ]
+  },
+  {
+   "id": "c3",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "seguridad",
+   "areas": [],
+   "titulo": "Problemas de suministro: la AEMPS prevé casi seis meses sin Enalapril Pensa 5 mg, uno de los antihipertensivos más usados",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-16",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261216/sanidad-anuncia-meses-de-desabastecimiento-para-uno-los-tratamientos-mas-usados-en-hipertension/368487_0.html",
+   "puntos": [
+    "Enalapril Pensa 5 mg, 60 comprimidos (Towa Pharmaceutical): falta desde el 14 de diciembre",
+    "Restablecimiento previsto el 31 de mayo",
+    "Hay otros medicamentos con el mismo principio activo y vía: el tratamiento está garantizado"
+   ],
+   "confirmacion": "confirmado",
+   "cierre": true,
+   "keywords": [
+    "Problemas de suministro",
+    "AEMPS",
+    "Enalapril",
+    "Hipertensión"
+   ]
+  },
+  {
+   "id": "c4",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [
+    "oncologia"
+   ],
+   "titulo": "Boehringer Ingelheim abandona BI 770371, el anti-SIRPα de OSE Immunotherapeutics que ya había fracasado en MASH",
+   "medio": "Fierce Biotech",
+   "fecha": "2026-12-17",
+   "url": "https://www.fiercebiotech.com/biotech/boehringer-walks-away-ose-partnered-cancer-drug-had-already-failed-mash",
+   "puntos": [
+    "Boehringer deja por completo el programa de la alianza con OSE iniciada en 2018; en marzo ya había renunciado a MASH tras una fase 2 fallida",
+    "OSE tenía 11,1 M€ en caja a finales de junio y financiación hasta mediados de marzo de 2027",
+    "Esa fecha coincide con la revisión de futilidad de la fase 3 de Tedopi"
+   ],
+   "porque": "Golpe para la biotech francesa, que depende ahora de sus activos en fase avanzada y de nueva financiación.",
+   "confirmacion": "confirmado",
+   "cierre": true,
+   "keywords": [
+    "Boehringer Ingelheim",
+    "OSE Immunotherapeutics",
+    "SIRPα",
+    "Francia",
+    "Oncología"
+   ]
+  },
+  {
+   "id": "c5",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [],
+   "titulo": "Airfield Bio, respaldada por J&J, levanta 285 M$ en serie A para su biespecífico anti-TSLP/IL-33 en EPOC",
+   "medio": "Fierce Biotech",
+   "fecha": "2026-12-17",
+   "url": "https://www.fiercebiotech.com/biotech/airfield-bio-lands-285m-series-pursuit-early-stage-copd-bispecific",
+   "puntos": [
+    "Ronda liderada por RA Capital y Forbion, con JJDC (capital riesgo de J&J)",
+    "AB-6725, licenciado a Newsoara Biopharma en septiembre: fase 1 hasta 2027 y después fase 2b",
+    "Dirige la compañía Chip Baird, ex 2seventy bio"
+   ],
+   "porque": "Otra gran ronda en EPOC, el área en la que GSK acaba de pagar hasta 1.400 M$ por Clement Therapeutics.",
+   "confirmacion": "confirmado",
+   "cierre": true,
+   "keywords": [
+    "Airfield Bio",
+    "EPOC",
+    "Biespecíficos",
+    "Financiación",
+    "Johnson & Johnson"
+   ]
+  },
+  {
+   "id": "c6",
+   "ambito": "estatal",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [],
+   "titulo": "Facme elige presidente al cardiólogo Andrés Íñiguez y prioriza la calidad asistencial para 2027",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-17",
+   "url": "https://diariofarma.com/2026/12/17/facme-nombra-presidente-a-andres-iniguez-y-prioriza-calidad-asistencial-y-perspectiva-del-paciente-para-2027",
+   "puntos": [
+    "La federación agrupa 46 sociedades científicas y más de 134.000 especialistas",
+    "Marina Varela (Sedar), vicepresidenta; Cristina Avendaño (Sefc) pasa a presidenta saliente",
+    "Plan 2027: proyecto «veinte ochenta» y un Observatorio de Calidad Asistencial"
+   ],
+   "confirmacion": "confirmado",
+   "cierre": true,
+   "keywords": [
+    "Facme",
+    "Sociedades científicas",
+    "Calidad asistencial"
+   ]
+  },
   {
    "id": "u21a",
    "ambito": "internacional",
@@ -1208,6 +1361,13 @@
    "aprox": true
   },
   {
+   "fecha": "2027-01",
+   "aprox": true,
+   "t": "Comparecencia de María Jesús Lamas ante la comisión SANT del Parlamento Europeo antes de su nombramiento al frente de la EMA",
+   "ambito": "europeo",
+   "url": "https://diariofarma.com/2026/12/16/maria-jesus-lamas-nominada-para-dirigir-la-ema-tras-el-voto-de-su-consejo-extraordinario"
+  },
+  {
    "fecha": "2027-01-01",
    "t": "Portugal sube un 2,3 % el precio de los medicamentos de hasta 5 €",
    "ambito": "europeo"
@@ -1216,6 +1376,13 @@
    "fecha": "2027-01-11",
    "t": "J.P. Morgan Healthcare Conference (San Francisco)",
    "ambito": "internacional"
+  },
+  {
+   "fecha": "2027-01-15",
+   "aprox": true,
+   "t": "Comparecencia de María Jesús Lamas ante la Comisión de Salud Pública del Parlamento Europeo (fecha aproximada, mediados de enero)",
+   "ambito": "europeo",
+   "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261217/lamas-futura-directora-de-la-ema-la-interaccion-precoz-con-industria-es-esencial-para-que-el-tiempo-evaluacion-sea-mas-corto/368773_0.html"
   },
   {
    "fecha": "2027-01-18",
@@ -1308,21 +1475,14 @@
    "t": "Aplicación general de la reforma farmacéutica europea",
    "ambito": "europeo",
    "aprox": true
-  },
-  {
-   "fecha": "2027-01",
-   "aprox": true,
-   "t": "Comparecencia de María Jesús Lamas ante la comisión SANT del Parlamento Europeo antes de su nombramiento al frente de la EMA",
-   "ambito": "europeo",
-   "url": "https://diariofarma.com/2026/12/16/maria-jesus-lamas-nominada-para-dirigir-la-ema-tras-el-voto-de-su-consejo-extraordinario"
   }
  ],
- "fuentes": "Edición de rescate publicada en la actualización de las 13:00: la de apertura no se ejecutó (y no hubo edición el 16 de diciembre), por eso recoge lo publicado desde la tarde del 15. Fuentes revisadas: Redacción Médica y Diariofarma (artículos), STAT, Reuters (Yahoo), OncoDaily, Fierce Pharma, GlobeNewswire y Business Wire (notas de Xenon, Rezolute, Novartis, Upstream Bio, Parabilis, Elion, Qurient), Opus Genetics, Pharmacy Times, Kalkine, Ad-hoc-news, Yahoo Finance, StockAnalysis, TradingKey, Infobae, The Objective, Estrategias de Inversión, CEO Economy, Eurasia Business News, data/boe.json (sin disposiciones relevantes el 16 y el 17) y data/suministro.json. No accesibles por lectura directa (permiso no concedido): portadas de Redacción Médica, Diariofarma, Gaceta Médica, ConSalud, Infosalus, Farmaindustria, AEMPS, FDA, EMA, Fierce, Endpoints y BioPharma Dive; se cubrieron por búsqueda. La píldora se mantiene de la edición anterior (Faus Moliner no accesible). Actualización de las 17:15: Diariofarma y Redacción Médica (artículos), BCE, Yahoo Finance, Kalkine; portadas de Fierce, Endpoints, BioPharma Dive, FDA y EMA no accesibles (búsquedas por WebSearch).",
+ "fuentes": "Edición de rescate publicada en la actualización de las 13:00: la de apertura no se ejecutó (y no hubo edición el 16 de diciembre), por eso recoge lo publicado desde la tarde del 15. Actualizada al cierre (22:00) con Redacción Médica, Diariofarma, Fierce Biotech y Yahoo Finance. Las portadas de Diariofarma, Redacción Médica, Gaceta Médica, ConSalud, El Global, Infosalus, Fierce Pharma, BioPharma Dive, Endpoints, FDA y EMA no se pudieron leer directamente: se buscaron sus artículos con WebSearch. Fuentes revisadas: Redacción Médica y Diariofarma (artículos), STAT, Reuters (Yahoo), OncoDaily, Fierce Pharma, GlobeNewswire y Business Wire (notas de Xenon, Rezolute, Novartis, Upstream Bio, Parabilis, Elion, Qurient), Opus Genetics, Pharmacy Times, Kalkine, Ad-hoc-news, Yahoo Finance, StockAnalysis, TradingKey, Infobae, The Objective, Estrategias de Inversión, CEO Economy, Eurasia Business News, data/boe.json (sin disposiciones relevantes el 16 y el 17) y data/suministro.json. No accesibles por lectura directa (permiso no concedido): portadas de Redacción Médica, Diariofarma, Gaceta Médica, ConSalud, Infosalus, Farmaindustria, AEMPS, FDA, EMA, Fierce, Endpoints y BioPharma Dive; se cubrieron por búsqueda. La píldora se mantiene de la edición anterior (Faus Moliner no accesible). Actualización de las 17:15: Diariofarma y Redacción Médica (artículos), BCE, Yahoo Finance, Kalkine; portadas de Fierce, Endpoints, BioPharma Dive, FDA y EMA no accesibles (búsquedas por WebSearch).",
  "mercados": {
-  "resumen": "Cierre del miércoles 16 (EE. UU.), con la salud rezagada frente al rebote tecnológico. Peor: Pfizer (−4,1 %), que sigue castigada por su previsión de 2027 y el recorte de precio objetivo de Goldman Sachs (de 28 a 24 $); le siguen Sanofi (−2,1 %), AstraZeneca (−2,1 %) y Genmab (−1,9 %). Mejor: Alnylam (+2,3 %), BeOne (+2,3 %) y AbbVie (+1,4 %). Lilly cede un 1,2 % pese a la autorización europea de Foundayo. Hoy Moderna llega a subir hasta un 40 % en el premercado por los datos de su vacuna oncológica en vejiga.",
-  "sesion_us": "2026-12-16",
-  "sesion_eu": "2026-12-16",
-  "nota": "Cotizaciones de cierre del 16 de diciembre (Roche, en sesión del 17), de Yahoo Finance con retraso. La app las actualiza durante la sesión.",
+  "resumen": "Cierre del jueves 17 con la salud en positivo, en un día de fuerte rebote tecnológico en Wall Street. Mejor: Moderna (+9,6 %), que llegó a subir hasta un 40 % en el premercado por los datos interinos de su vacuna oncológica con Merck en vejiga, aunque recortó en la sesión. En pharma lidera Merck (+2,7 %), seguida de Pfizer (+2,0 %), que rebota tras dos días de caídas, y Roche (+1,6 %). Peor: Eli Lilly (−0,5 %), Gilead (−0,4 %), J&J y Sanofi (−0,2 %).",
+  "sesion_us": "2026-12-17",
+  "sesion_eu": "2026-12-17",
+  "nota": "Cotizaciones de cierre del 17 de diciembre de Yahoo Finance, con retraso. La app las actualiza durante la sesión.",
   "pharma": [
    {
     "nombre": "Eli Lilly",
@@ -1331,21 +1491,21 @@
     "producto": "Obesidad y diabetes",
     "fecha": "2026-12-17",
     "apertura": 1320.0,
-    "cierre": 1323.36,
+    "cierre": 1325.0,
     "prev": 1331.11,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 1330.0,
-    "min": 1315.3,
+    "max": 1331.47,
+    "min": 1315.25,
     "serie": [
      1374.86,
      1363.35,
      1347.48,
      1331.11,
-     1323.36
+     1325.0
     ],
-    "var": -0.58
+    "var": -0.46
    },
    {
     "nombre": "Johnson & Johnson",
@@ -1354,21 +1514,21 @@
     "producto": "Oncología e inmunología",
     "fecha": "2026-12-17",
     "apertura": 252.52,
-    "cierre": 251.58,
+    "cierre": 252.92,
     "prev": 253.5,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 252.69,
+    "max": 253.29,
     "min": 249.91,
     "serie": [
      258.48,
      259.54,
      255.67,
      253.5,
-     251.58
+     252.92
     ],
-    "var": -0.76
+    "var": -0.23
    },
    {
     "nombre": "AbbVie",
@@ -1377,21 +1537,21 @@
     "producto": "Skyrizi, Rinvoq",
     "fecha": "2026-12-17",
     "apertura": 283.67,
-    "cierre": 283.45,
+    "cierre": 284.88,
     "prev": 284.5,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 285.45,
+    "max": 285.57,
     "min": 279.9,
     "serie": [
      290.78,
      286.58,
      280.53,
      284.5,
-     283.45
+     284.88
     ],
-    "var": -0.37
+    "var": 0.13
    },
    {
     "nombre": "Roche",
@@ -1424,10 +1584,10 @@
     "producto": "Keytruda",
     "fecha": "2026-12-17",
     "apertura": 137.55,
-    "cierre": 137.1,
+    "cierre": 137.89,
     "prev": 134.27,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 139.61,
     "min": 135.99,
@@ -1436,9 +1596,9 @@
      138.99,
      135.94,
      134.27,
-     137.1
+     137.89
     ],
-    "var": 2.11
+    "var": 2.7
    },
    {
     "nombre": "AstraZeneca",
@@ -1447,21 +1607,21 @@
     "producto": "Oncología, ADC",
     "fecha": "2026-12-17",
     "apertura": 172.72,
-    "cierre": 175.35,
+    "cierre": 175.7,
     "prev": 173.58,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 175.79,
+    "max": 176.22,
     "min": 172.34,
     "serie": [
      184.69,
      180.5,
      177.31,
      173.58,
-     175.35
+     175.7
     ],
-    "var": 1.02
+    "var": 1.22
    },
    {
     "nombre": "Novartis",
@@ -1470,21 +1630,21 @@
     "producto": "Radioligandos",
     "fecha": "2026-12-17",
     "apertura": 148.03,
-    "cierre": 149.15,
+    "cierre": 149.7,
     "prev": 148.38,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 149.39,
+    "max": 149.8,
     "min": 147.62,
     "serie": [
      151.71,
      149.52,
      149.45,
      148.38,
-     149.15
+     149.7
     ],
-    "var": 0.52
+    "var": 0.89
    },
    {
     "nombre": "Novo Nordisk",
@@ -1493,21 +1653,21 @@
     "producto": "Semaglutida, CagriSema",
     "fecha": "2026-12-17",
     "apertura": 39.74,
-    "cierre": 40.08,
+    "cierre": 40.21,
     "prev": 39.61,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 40.17,
+    "max": 40.35,
     "min": 39.53,
     "serie": [
      40.67,
      39.51,
      39.89,
      39.61,
-     40.08
+     40.21
     ],
-    "var": 1.19
+    "var": 1.51
    },
    {
     "nombre": "Pfizer",
@@ -1516,21 +1676,21 @@
     "producto": "Oncología, vacunas",
     "fecha": "2026-12-17",
     "apertura": 25.53,
-    "cierre": 25.89,
+    "cierre": 26.01,
     "prev": 25.5,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 25.92,
+    "max": 26.02,
     "min": 25.46,
     "serie": [
      27.82,
      27.96,
      26.59,
      25.5,
-     25.89
+     26.01
     ],
-    "var": 1.53
+    "var": 2.0
    },
    {
     "nombre": "Sanofi",
@@ -1539,21 +1699,21 @@
     "producto": "Dupixent",
     "fecha": "2026-12-17",
     "apertura": 51.56,
-    "cierre": 51.55,
+    "cierre": 51.72,
     "prev": 51.84,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 51.72,
+    "max": 51.8,
     "min": 51.39,
     "serie": [
      52.83,
      52.92,
      52.96,
      51.84,
-     51.56
+     51.72
     ],
-    "var": -0.56
+    "var": -0.23
    }
   ],
   "biotech": [
@@ -1564,10 +1724,10 @@
     "producto": "MariTide (obesidad)",
     "fecha": "2026-12-17",
     "apertura": 464.99,
-    "cierre": 469.5,
+    "cierre": 471.95,
     "prev": 466.91,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 474.39,
     "min": 463.29,
@@ -1576,9 +1736,9 @@
      474.83,
      464.08,
      466.91,
-     469.5
+     471.95
     ],
-    "var": 0.55
+    "var": 1.08
    },
    {
     "nombre": "Gilead",
@@ -1587,10 +1747,10 @@
     "producto": "Lenacapavir, anito-cel",
     "fecha": "2026-12-17",
     "apertura": 154.7,
-    "cierre": 153.58,
+    "cierre": 154.56,
     "prev": 155.24,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 155.35,
     "min": 152.98,
@@ -1599,9 +1759,9 @@
      159.62,
      154.43,
      155.24,
-     153.58
+     154.56
     ],
-    "var": -1.07
+    "var": -0.44
    },
    {
     "nombre": "Vertex",
@@ -1610,21 +1770,21 @@
     "producto": "Dolor no opioide, renal",
     "fecha": "2026-12-17",
     "apertura": 515.71,
-    "cierre": 522.17,
+    "cierre": 528.35,
     "prev": 516.94,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 525.32,
+    "max": 529.73,
     "min": 512.55,
     "serie": [
      521.38,
      529.5,
      519.85,
      516.94,
-     522.17
+     528.35
     ],
-    "var": 1.01
+    "var": 2.21
    },
    {
     "nombre": "Regeneron",
@@ -1632,22 +1792,22 @@
     "logo": "regeneron",
     "producto": "Dupixent, oncología",
     "fecha": "2026-12-17",
-    "apertura": 1027.0,
-    "cierre": 1022.69,
+    "apertura": 1017.55,
+    "cierre": 1023.72,
     "prev": 1022.52,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 1037.85,
-    "min": 1020.86,
+    "min": 1020.21,
     "serie": [
      1041.1,
      1034.47,
      1010.46,
      1022.52,
-     1022.69
+     1023.72
     ],
-    "var": 0.02
+    "var": 0.12
    },
    {
     "nombre": "argenx",
@@ -1656,21 +1816,21 @@
     "producto": "Vyvgart (FcRn)",
     "fecha": "2026-12-17",
     "apertura": 1139.19,
-    "cierre": 1139.82,
+    "cierre": 1141.08,
     "prev": 1132.99,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 1142.05,
+    "max": 1145.85,
     "min": 1127.92,
     "serie": [
      1143.43,
      1125.22,
      1127.05,
      1132.99,
-     1139.81
+     1141.08
     ],
-    "var": 0.6
+    "var": 0.71
    },
    {
     "nombre": "Moderna",
@@ -1679,21 +1839,21 @@
     "producto": "Vacunas de ARNm",
     "fecha": "2026-12-17",
     "apertura": 261.98,
-    "cierre": 250.39,
+    "cierre": 242.05,
     "prev": 220.83,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 282.47,
-    "min": 241.57,
+    "min": 239.25,
     "serie": [
      235.11,
      227.18,
      218.63,
      220.83,
-     250.39
+     242.05
     ],
-    "var": 13.39
+    "var": 9.61
    },
    {
     "nombre": "BeOne Medicines",
@@ -1702,21 +1862,21 @@
     "producto": "Brukinsa (zanubrutinib)",
     "fecha": "2026-12-17",
     "apertura": 446.62,
-    "cierre": 443.6,
+    "cierre": 444.58,
     "prev": 443.56,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 447.18,
+    "max": 447.35,
     "min": 442.29,
     "serie": [
      445.8,
      443.76,
      433.74,
      443.56,
-     443.6
+     444.58
     ],
-    "var": 0.01
+    "var": 0.23
    },
    {
     "nombre": "Genmab",
@@ -1725,21 +1885,21 @@
     "producto": "Epkinly, royalties de Darzalex",
     "fecha": "2026-12-17",
     "apertura": 51.96,
-    "cierre": 52.95,
+    "cierre": 53.03,
     "prev": 52.2,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 53.04,
+    "max": 53.29,
     "min": 51.52,
     "serie": [
      55.74,
      52.9,
      53.23,
      52.2,
-     52.94
+     53.03
     ],
-    "var": 1.44
+    "var": 1.59
    },
    {
     "nombre": "Alnylam",
@@ -1748,10 +1908,10 @@
     "producto": "Amvuttra (ARNi)",
     "fecha": "2026-12-17",
     "apertura": 171.66,
-    "cierre": 170.57,
+    "cierre": 171.22,
     "prev": 170.12,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 173.84,
     "min": 168.75,
@@ -1760,9 +1920,9 @@
      168.07,
      166.35,
      170.12,
-     170.57
+     171.22
     ],
-    "var": 0.26
+    "var": 0.65
    },
    {
     "nombre": "Incyte",
@@ -1771,10 +1931,10 @@
     "producto": "Jakafi, Opzelura",
     "fecha": "2026-12-17",
     "apertura": 116.25,
-    "cierre": 118.05,
+    "cierre": 118.36,
     "prev": 116.28,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 118.9,
     "min": 115.16,
@@ -1783,24 +1943,24 @@
      123.46,
      117.5,
      116.28,
-     118.05
+     118.36
     ],
-    "var": 1.52
+    "var": 1.79
    }
   ],
   "otros": [],
   "notas": [
    {
+    "titulo": "Moderna cierra con +9,6 % y Merck con +2,7 % por la vacuna intismeran en cáncer de vejiga",
+    "medio": "Yahoo Finance (GuruFocus)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/moderna-stocks-soar-12-25-185853168.html",
+    "texto": "El análisis interino del ensayo de 210 pacientes cumplió el umbral de supervivencia libre de enfermedad, sin cifras de eficacia publicadas; Moderna recortó parte de la subida del premercado."
+   },
+   {
     "titulo": "Moderna sube hasta un 40 % en el premercado por la vacuna con Merck en cáncer de vejiga",
     "medio": "MLQ.ai",
     "url": "https://mlq.ai/news/moderna-surges-40-premarket-as-individualized-merck-cancer-vaccine-shows-early-bladder-cancer-signal/",
     "texto": "El análisis interino de INTerpath-005 cumple el umbral de eficacia; Merck sube más de un 6 % antes de la apertura."
-   },
-   {
-    "titulo": "Pfizer cae un 3,7 % el miércoles; Goldman Sachs baja su precio objetivo a 24 $",
-    "medio": "TradingKey",
-    "url": "https://www.tradingkey.com/news/market-movers/262351651-market-movers-pfe-20261216",
-    "texto": "La guía de 2027 (BPA de 2,70–2,90 $) queda bajo el consenso; las patentes restarán 5.000 M$ en 2027 y otros 7.500 M$ en 2028."
    },
    {
     "titulo": "Lilly cede un 1,5 % pese a la autorización europea de Foundayo",
@@ -1809,5 +1969,23 @@
     "texto": "La Comisión Europea aprueba la píldora GLP-1 para obesidad y diabetes tipo 2."
    }
   ]
- }
+ },
+ "manana": [
+  {
+   "tipo": "BIOSECURE",
+   "t": "Plazo para que EE. UU. publique la lista de biotech chinas de riesgo"
+  },
+  {
+   "tipo": "PDUFA (FDA)",
+   "t": "Decisión sobre CAM2029 (octreotida de liberación prolongada, Camurus) en acromegalia"
+  },
+  {
+   "tipo": "Mercados",
+   "t": "Decisión del Banco de Japón y vencimiento trimestral de derivados en EE. UU."
+  },
+  {
+   "tipo": "PDUFA (FDA)",
+   "t": "Sábado 19: imlifidasa (Hansa Biopharma) en trasplante renal"
+  }
+ ]
 }
