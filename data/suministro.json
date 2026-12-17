@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T16:17Z",
+ "actualizado": "2026-12-17T06:26Z",
  "fuente": "AEMPS · CIMA (problemas de suministro)",
  "activos": 929,
  "items": [
@@ -447,7 +447,7 @@
    "cn": "698276",
    "nombre": "MEMANTINA MYLAN 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 56 comprimidos",
    "inicio": "2026-12-08",
-   "fin_previsto": "2026-12-16",
+   "fin_previsto": null,
    "tipo": 5,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -1604,14 +1604,6 @@
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
-   "cn": "652160",
-   "nombre": "TARCEVA 100 mg COMPRIMIDOS RECUBIERTOS CON PELICULA, 30 comprimidos",
-   "inicio": "2026-11-12",
-   "fin_previsto": "2026-12-31",
-   "tipo": 5,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
    "cn": "674878",
    "nombre": "OPENVAS PLUS 40 mg/12,5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA , 28 comprimidos",
    "inicio": "2026-11-11",
@@ -1794,14 +1786,6 @@
    "fin_previsto": null,
    "tipo": 5,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
-   "cn": "703483",
-   "nombre": "SIMBRINZA 10mg/ml + 2mg/ml colirio en suspension Frasco de 8 ml que contiene 5 ml de suspensión",
-   "inicio": "2026-11-05",
-   "fin_previsto": "2026-12-17",
-   "tipo": 3,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "729916",
@@ -2271,7 +2255,7 @@
    "cn": "727689",
    "nombre": "BENDAMUSTINA HIKMA 2,5 MG/ML POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 5 viales de 25 mg",
    "inicio": "2026-10-26",
-   "fin_previsto": "2026-12-16",
+   "fin_previsto": null,
    "tipo": 5,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -3200,6 +3184,22 @@
    "nombre": "LENALIDOMIDA TEVA 20 MG CAPSULAS DURAS EFG, 21 cápsulas",
    "inicio": "2026-09-16",
    "fin_previsto": "2027-01-14",
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "722068",
+   "nombre": "BENDAMUSTINA GLENMARK 2,5 MG/ML POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 5 viales de 100 mg",
+   "inicio": "2026-09-15",
+   "fin_previsto": "2026-12-30",
+   "tipo": 10,
+   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. en un idioma distinto al castellano."
+  },
+  {
+   "cn": "708492",
+   "nombre": "ETORICOXIB VIATRIS 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 28 comprimidos (monododis) (Blister PVDC/PVC/Aluminio)",
+   "inicio": "2026-09-15",
+   "fin_previsto": "2027-01-21",
    "tipo": 5,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   }
