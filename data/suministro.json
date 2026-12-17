@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-17T11:20Z",
+ "actualizado": "2026-12-17T16:22Z",
  "fuente": "AEMPS · CIMA (problemas de suministro)",
- "activos": 928,
+ "activos": 925,
  "items": [
   {
    "cn": "625525",
@@ -1756,14 +1756,6 @@
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
-   "cn": "723851",
-   "nombre": "LEVOFLOXACINO KABI 5 MG/ML SOLUCION PARA PERFUSION EFG,20 frascos de 100 ml",
-   "inicio": "2026-11-05",
-   "fin_previsto": null,
-   "tipo": 5,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
    "cn": "726523",
    "nombre": "MINOXIDIL CINFA 50 MG/ML SOLUCION CUTANEA, 1 frasco de 120 ml",
    "inicio": "2026-11-05",
@@ -2980,14 +2972,6 @@
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
-   "cn": "728902",
-   "nombre": "VEKLURY 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 vial",
-   "inicio": "2026-09-30",
-   "fin_previsto": null,
-   "tipo": 10,
-   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano"
-  },
-  {
    "cn": "756925",
    "nombre": "CARMUSTINA ACCORD 100 MG POLVO Y DISOLVENTE PARA SOLUCION PARA PERFUSION EFG, 1 vial de 100 mg + vial de 3 ml de disolvente",
    "inicio": "2026-09-29",
@@ -3200,6 +3184,22 @@
    "nombre": "FOLINATO CALCICO ALTAN 50 mg POLVO PARA SOLUCION INYECTABLE EFG 25 viales",
    "inicio": "2026-09-15",
    "fin_previsto": null,
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "711203",
+   "nombre": "QUETIAPINA KERN PHARMA 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG, 60 comprimidos",
+   "inicio": "2026-09-15",
+   "fin_previsto": "2027-05-13",
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "660467",
+   "nombre": "MAYESTA 20 mg CAPSULAS BLANDAS , 50 cápsulas",
+   "inicio": "2026-09-14",
+   "fin_previsto": "2027-01-14",
    "tipo": 5,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   }
