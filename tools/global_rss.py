@@ -144,11 +144,12 @@ def check_feed(url):
 NORM = lambda s: re.sub(r"[\u0300-\u036f]", "", __import__("unicodedata").normalize("NFD", (s or "").lower()))
 EXCL = [
     ("Contenido promocional", r"\b(patrocinad|sponsored|partner content|paid post|publirreportaje|branded content|coupon|cupon|promo code|codigo descuento|best deals?|deal of the day|black friday deals?|ofertas? (de|del) dia|shop now|affiliate)\b"),
-    ("Entretenimiento o deportes", r"\b(horoscop|loteria|lottery|quiniela|euromillones|primitiva|celebrit|famos[oa]s|reality|netflix series|box office|taquilla|futbol|football|soccer|nba|nfl|liga|champions league|tenis|tennis|formula 1|golf|motogp|olympic|olimpic|recipe|receta|crucigrama|crossword|wordle|sudoku)\b"),
+    ("Entretenimiento o deportes", r"\b(horoscop|loteria|lottery|quiniela|euromillones|primitiva|celebrit|famos[oa]s|reality show|netflix series|box office|taquilla|futbol|football|soccer|nba|nfl|liga|champions league|tenis|tennis|formula 1|golf|motogp|olympic|olimpic|recipe|receta|crucigrama|crossword|wordle|sudoku)\b"),
     ("Guía de consumo o reseña de producto", r"^(review|reseña|analisis)[:\s]|\b(best .{0,30} (to buy|of 202\d)|gift guide|guia de regalos|how to watch|donde ver)\b"),
     ("Pieza de servicio sin valor informativo", r"\b(live updates?|minuto a minuto|en directo|newsletter|podcast|watch:|video:|vídeo:|en imagenes|in pictures|quiz|test:)\b"),
 ]
 EXCL = [(m, re.compile(r)) for m, r in EXCL]
+PROMO_DESC = re.compile(r"\b(sponsored by|patrocinado por|publirreportaje|paid post|partner content|contenido patrocinado)\b")
 SECT_EXCL = re.compile(r"/(sport|sports|deportes|entertainment|cultura|culture|lifestyle|estilo|gastronomia|food|travel|viajes|motor|television|tv|famosos|gente|style|horoscopo|shopping|escaparate|compras|crosswords|games|juegos)/", re.I)
 
 CAT = {  # subcategoría interna -> (categoría visible, patrón)
@@ -310,15 +311,21 @@ def main():
                 if SECT_EXCL.search(urllib.parse.urlsplit(i["link"]).path + "/"):
                     motivo = "Sección fuera de alcance (deportes, ocio, estilo…)"
                 else:
-                    for m, rx in EXCL:
-                        if rx.search(NORM(txt)):
+                    for m, rx in EXCL:  # sobre el titular: las entradillas traen texto genérico que daba falsos descartes
+                        if rx.search(NORM(i["title"])):
                             motivo = m
                             break
+                    if not motivo and PROMO_DESC.search(NORM(i["desc"])):
+                        motivo = "Contenido promocional"
+                    if not motivo and re.search(r"dataset: updated data|^[A-Z0-9_]{5,} - ", i["title"]):
+                        motivo = "Actualización técnica de una base de datos"
                 if motivo:
                     dia["descartadas"] += 1
                     descartes.append({"fecha": NOW.isoformat(timespec="minutes"), "fuente": s["nombre"], "titulo": i["title"][:200], "url": i["link"], "motivo": motivo})
                     continue
                 cats, subs, amb, paises = classify(txt + " " + " ".join(i["cats"]))
+                if amb == "internacional" and not paises and s["pais"] == "España":
+                    amb = "estatal"  # preclasificación: medio español sin otro país ni UE en el texto; la redacción decide
                 ag = next((n for n, rx in AGENCIAS if rx.search(NORM(txt))), None)
                 p = {"id": "p-" + hashlib.sha1(uc.encode()).hexdigest()[:12], "fuente": sid, "medio": s["nombre"], "idioma": s["idioma"], "tipo_fuente": s["tipo"],
                      "titulo": i["title"][:300], "resumen": i["desc"], "url": i["link"], "url_c": uc, "fecha": d.isoformat(timespec="minutes"),
