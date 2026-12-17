@@ -2,8 +2,31 @@
 """Favicons de los medios (icons/medios/<dominio>.<ext>) para el pie de cada noticia. Se ejecuta en GitHub Actions.
 Dominios: los de data/medios.json y los 80 más frecuentes en las URL de las noticias del archivo."""
 import collections, json, pathlib, re, sys, time, urllib.parse
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from fetch_logos import get, Icons  # noqa: E402
+import urllib.request
+from html.parser import HTMLParser
+
+UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+
+
+def get(url):
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=25) as r:
+        return r.read()
+
+
+class Icons(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.found = []
+
+    def handle_starttag(self, tag, a):
+        a = dict(a)
+        rel = (a.get("rel") or "").lower()
+        if tag == "link" and a.get("href") and "icon" in rel:
+            m = re.search(r"(\d+)x\d+", a.get("sizes") or "")
+            size = int(m.group(1)) if m else (180 if "apple-touch-icon" in rel else 32)
+            if a["href"].lower().split("?")[0].endswith(".svg"):
+                size = 1000
+            self.found.append((size, a["href"]))
 
 root = pathlib.Path(__file__).resolve().parent.parent
 out = root / "icons" / "medios"
