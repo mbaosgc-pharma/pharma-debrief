@@ -1,0 +1,26 @@
+name: Global · recopilación RSS
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
+permissions:
+  contents: write
+concurrency:
+  group: global-rss
+  cancel-in-progress: false
+jobs:
+  recopilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Leer RSS oficiales de las fuentes de Global
+        run: python3 -u tools/global_rss.py
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add data/global_feed.json data/global_estado.json data/global_descartes.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Global: recopilación $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 7; done

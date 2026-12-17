@@ -1,0 +1,1847 @@
+{
+ "_nota": "Registro de fuentes de Global. 'candidatos' son URL de RSS por verificar; el recopilador (tools/global_rss.py) solo usa las que responden con un feed válido y reciente, y además busca los RSS que anuncia la portada ('home'). Estado y métricas: data/global_estado.json. Las categorías de la fuente orientan la búsqueda; la categoría final de cada pieza se decide por su contenido.",
+ "categorias": [
+  "Economía",
+  "Mercados",
+  "Geopolítica",
+  "Empresas",
+  "Tecnología",
+  "Energía y materias primas",
+  "Comercio y logística",
+  "Política y sociedad",
+  "Salud y ciencia"
+ ],
+ "fuentes": [
+  {
+   "id": "reuters",
+   "nombre": "Reuters",
+   "dominio": "reuters.com",
+   "tipo": "Agencia",
+   "pais": "Internacional",
+   "idioma": "en",
+   "categorias": [
+    "Economía",
+    "Mercados",
+    "Empresas",
+    "Geopolítica",
+    "Tecnología",
+    "Energía y materias primas"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "Pendiente",
+   "candidatos": [],
+   "home": "https://reuters.com/",
+   "acceso": "Sin RSS público desde 2020; licencia Reuters Connect (de pago, precio bajo consulta)",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": "Requiere licencia"
+  },
+  {
+   "id": "bloomberg",
+   "nombre": "Bloomberg",
+   "dominio": "bloomberg.com",
+   "tipo": "Medio económico",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Mercados",
+    "Economía",
+    "Empresas",
+    "Tecnología"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://feeds.bloomberg.com/markets/news.rss",
+    "https://feeds.bloomberg.com/economics/news.rss",
+    "https://feeds.bloomberg.com/technology/news.rss",
+    "https://feeds.bloomberg.com/politics/news.rss"
+   ],
+   "home": "https://bloomberg.com/",
+   "acceso": "Muro de pago: solo titular y enlace al original; no se reproduce el artículo",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "ft",
+   "nombre": "Financial Times",
+   "dominio": "ft.com",
+   "tipo": "Medio económico",
+   "pais": "Reino Unido",
+   "idioma": "en",
+   "categorias": [
+    "Economía",
+    "Mercados",
+    "Empresas",
+    "Geopolítica"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.ft.com/rss/home",
+    "https://www.ft.com/world?format=rss",
+    "https://www.ft.com/companies?format=rss",
+    "https://www.ft.com/markets?format=rss",
+    "https://www.ft.com/global-economy?format=rss"
+   ],
+   "home": "https://ft.com/",
+   "acceso": "Muro de pago: solo titular y enlace al original; no se reproduce el artículo",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "wsj",
+   "nombre": "The Wall Street Journal",
+   "dominio": "wsj.com",
+   "tipo": "Medio económico",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Empresas",
+    "Mercados",
+    "Economía",
+    "Tecnología"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://feeds.a.dj.com/rss/RSSWorldNews.xml",
+    "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+    "https://feeds.a.dj.com/rss/WSJcomUSBusiness.xml",
+    "https://feeds.a.dj.com/rss/RSSWSJD.xml"
+   ],
+   "home": "https://wsj.com/",
+   "acceso": "Muro de pago: solo titular y enlace al original; no se reproduce el artículo",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "ap",
+   "nombre": "Associated Press",
+   "dominio": "apnews.com",
+   "tipo": "Agencia",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Geopolítica",
+    "Política y sociedad",
+    "Economía"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "Pendiente",
+   "candidatos": [],
+   "home": "https://apnews.com/",
+   "acceso": "Sin RSS oficial; licencia AP (de pago)",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": "Requiere licencia"
+  },
+  {
+   "id": "bbc",
+   "nombre": "BBC News",
+   "dominio": "bbc.com",
+   "tipo": "Medio generalista",
+   "pais": "Reino Unido",
+   "idioma": "en",
+   "categorias": [
+    "Geopolítica",
+    "Economía",
+    "Tecnología",
+    "Política y sociedad",
+    "Salud y ciencia"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+    "https://feeds.bbci.co.uk/news/health/rss.xml"
+   ],
+   "home": "https://www.bbc.com/news",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "economist",
+   "nombre": "The Economist",
+   "dominio": "economist.com",
+   "tipo": "Medio económico",
+   "pais": "Reino Unido",
+   "idioma": "en",
+   "categorias": [
+    "Economía",
+    "Geopolítica",
+    "Empresas",
+    "Política y sociedad"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.economist.com/finance-and-economics/rss.xml",
+    "https://www.economist.com/international/rss.xml",
+    "https://www.economist.com/business/rss.xml",
+    "https://www.economist.com/the-world-this-week/rss.xml"
+   ],
+   "home": "https://economist.com/",
+   "acceso": "Muro de pago: solo titular y enlace al original; no se reproduce el artículo",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "cnbc",
+   "nombre": "CNBC",
+   "dominio": "cnbc.com",
+   "tipo": "Medio económico",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Mercados",
+    "Economía",
+    "Empresas",
+    "Tecnología"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.cnbc.com/id/100003114/device/rss/rss.html",
+    "https://www.cnbc.com/id/20910258/device/rss/rss.html",
+    "https://www.cnbc.com/id/10001147/device/rss/rss.html",
+    "https://www.cnbc.com/id/19854910/device/rss/rss.html",
+    "https://www.cnbc.com/id/100727362/device/rss/rss.html"
+   ],
+   "home": "https://cnbc.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "nyt",
+   "nombre": "The New York Times",
+   "dominio": "nytimes.com",
+   "tipo": "Medio generalista",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Política y sociedad",
+    "Geopolítica",
+    "Economía",
+    "Tecnología"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+    "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml",
+    "https://rss.nytimes.com/services/xml/rss/nyt/Economy.xml",
+    "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+   ],
+   "home": "https://nytimes.com/",
+   "acceso": "Muro de pago: solo titular y enlace al original; no se reproduce el artículo",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "guardian",
+   "nombre": "The Guardian",
+   "dominio": "theguardian.com",
+   "tipo": "Medio generalista",
+   "pais": "Reino Unido",
+   "idioma": "en",
+   "categorias": [
+    "Política y sociedad",
+    "Geopolítica",
+    "Economía",
+    "Energía y materias primas"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.theguardian.com/world/rss",
+    "https://www.theguardian.com/business/rss",
+    "https://www.theguardian.com/business/economics/rss",
+    "https://www.theguardian.com/business/energy-industry/rss",
+    "https://www.theguardian.com/technology/rss"
+   ],
+   "home": "https://theguardian.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "forbes",
+   "nombre": "Forbes",
+   "dominio": "forbes.com",
+   "tipo": "Medio económico",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Empresas",
+    "Tecnología",
+    "Economía"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.forbes.com/business/feed/",
+    "https://www.forbes.com/innovation/feed/",
+    "https://www.forbes.com/money/feed/"
+   ],
+   "home": "https://forbes.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "fortune",
+   "nombre": "Fortune",
+   "dominio": "fortune.com",
+   "tipo": "Medio económico",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Empresas",
+    "Economía",
+    "Tecnología",
+    "Política y sociedad"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://fortune.com/feed/"
+   ],
+   "home": "https://fortune.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "expansion",
+   "nombre": "Expansión",
+   "dominio": "expansion.com",
+   "tipo": "Medio económico",
+   "pais": "España",
+   "idioma": "es",
+   "categorias": [
+    "Economía",
+    "Mercados",
+    "Empresas"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://e00-expansion.uecdn.es/rss/portada.xml",
+    "https://e00-expansion.uecdn.es/rss/economia.xml",
+    "https://e00-expansion.uecdn.es/rss/mercados.xml",
+    "https://e00-expansion.uecdn.es/rss/empresas.xml"
+   ],
+   "home": "https://expansion.com/",
+   "acceso": "Mixto: parte de los artículos son de pago; solo titular y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "cincodias",
+   "nombre": "Cinco Días",
+   "dominio": "cincodias.elpais.com",
+   "tipo": "Medio económico",
+   "pais": "España",
+   "idioma": "es",
+   "categorias": [
+    "Economía",
+    "Mercados",
+    "Empresas"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/portada",
+    "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/section/economia/portada",
+    "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/section/mercados/portada",
+    "https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/section/companias/portada"
+   ],
+   "home": "https://cincodias.elpais.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "eleconomista",
+   "nombre": "elEconomista",
+   "dominio": "eleconomista.es",
+   "tipo": "Medio económico",
+   "pais": "España",
+   "idioma": "es",
+   "categorias": [
+    "Economía",
+    "Mercados",
+    "Empresas",
+    "Energía y materias primas"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.eleconomista.es/rss/rss-economia.php",
+    "https://www.eleconomista.es/rss/rss-mercados.php",
+    "https://www.eleconomista.es/rss/rss-empresas.php",
+    "https://www.eleconomista.es/rss/rss-energia.php"
+   ],
+   "home": "https://eleconomista.es/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "elpais",
+   "nombre": "El País",
+   "dominio": "elpais.com",
+   "tipo": "Medio generalista",
+   "pais": "España",
+   "idioma": "es",
+   "categorias": [
+    "Política y sociedad",
+    "Economía",
+    "Geopolítica",
+    "Tecnología"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+    "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+    "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+    "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada"
+   ],
+   "home": "https://elpais.com/",
+   "acceso": "Mixto: límite de artículos gratuitos; solo titular y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "elmundo",
+   "nombre": "El Mundo",
+   "dominio": "elmundo.es",
+   "tipo": "Medio generalista",
+   "pais": "España",
+   "idioma": "es",
+   "categorias": [
+    "Política y sociedad",
+    "Economía",
+    "Geopolítica"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
+    "https://e00-elmundo.uecdn.es/elmundo/rss/economia.xml",
+    "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
+    "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml"
+   ],
+   "home": "https://elmundo.es/",
+   "acceso": "Mixto: parte de pago; solo titular y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "elconfidencial",
+   "nombre": "El Confidencial",
+   "dominio": "elconfidencial.com",
+   "tipo": "Medio generalista",
+   "pais": "España",
+   "idioma": "es",
+   "categorias": [
+    "Economía",
+    "Empresas",
+    "Política y sociedad",
+    "Tecnología"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://rss.elconfidencial.com/economia/",
+    "https://rss.elconfidencial.com/empresas/",
+    "https://rss.elconfidencial.com/mundo/",
+    "https://rss.elconfidencial.com/tecnologia/"
+   ],
+   "home": "https://elconfidencial.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "lavanguardia",
+   "nombre": "La Vanguardia",
+   "dominio": "lavanguardia.com",
+   "tipo": "Medio generalista",
+   "pais": "España",
+   "idioma": "es",
+   "categorias": [
+    "Economía",
+    "Política y sociedad",
+    "Geopolítica"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.lavanguardia.com/rss/economia.xml",
+    "https://www.lavanguardia.com/rss/internacional.xml",
+    "https://www.lavanguardia.com/rss/politica.xml"
+   ],
+   "home": "https://lavanguardia.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "efe",
+   "nombre": "Agencia EFE",
+   "dominio": "efe.com",
+   "tipo": "Agencia",
+   "pais": "España",
+   "idioma": "es",
+   "categorias": [
+    "Política y sociedad",
+    "Economía",
+    "Geopolítica"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://efe.com/feed/",
+    "https://efe.com/economia/feed/",
+    "https://efe.com/mundo/feed/"
+   ],
+   "home": "https://efe.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "europapress",
+   "nombre": "Europa Press",
+   "dominio": "europapress.es",
+   "tipo": "Agencia",
+   "pais": "España",
+   "idioma": "es",
+   "categorias": [
+    "Economía",
+    "Empresas",
+    "Política y sociedad"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.europapress.es/rss/rss.aspx",
+    "https://www.europapress.es/rss/rss.aspx?ch=00136",
+    "https://www.europapress.es/rss/rss.aspx?ch=00069",
+    "https://www.europapress.es/rss/rss.aspx?ch=00066"
+   ],
+   "home": "https://europapress.es/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "rtve",
+   "nombre": "RTVE",
+   "dominio": "rtve.es",
+   "tipo": "Medio público",
+   "pais": "España",
+   "idioma": "es",
+   "categorias": [
+    "Política y sociedad",
+    "Economía",
+    "Geopolítica",
+    "Salud y ciencia"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://api2.rtve.es/rss/temas_noticias.xml",
+    "https://api2.rtve.es/rss/temas_economia.xml",
+    "https://api2.rtve.es/rss/temas_mundo.xml",
+    "https://api2.rtve.es/rss/temas_ciencia-y-tecnologia.xml"
+   ],
+   "home": "https://www.rtve.es/noticias/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "techreview",
+   "nombre": "MIT Technology Review",
+   "dominio": "technologyreview.com",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Tecnología"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.technologyreview.com/feed/"
+   ],
+   "home": "https://technologyreview.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "techcrunch",
+   "nombre": "TechCrunch",
+   "dominio": "techcrunch.com",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Tecnología"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://techcrunch.com/feed/"
+   ],
+   "home": "https://techcrunch.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "wired",
+   "nombre": "Wired",
+   "dominio": "wired.com",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Tecnología"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.wired.com/feed/rss"
+   ],
+   "home": "https://wired.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "verge",
+   "nombre": "The Verge",
+   "dominio": "theverge.com",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Tecnología"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.theverge.com/rss/index.xml"
+   ],
+   "home": "https://theverge.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "ars",
+   "nombre": "Ars Technica",
+   "dominio": "arstechnica.com",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Tecnología"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://feeds.arstechnica.com/arstechnica/index"
+   ],
+   "home": "https://arstechnica.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "venturebeat",
+   "nombre": "VentureBeat",
+   "dominio": "venturebeat.com",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Tecnología"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://venturebeat.com/feed/"
+   ],
+   "home": "https://venturebeat.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "politico",
+   "nombre": "Politico Europe",
+   "dominio": "politico.eu",
+   "tipo": "Medio especializado",
+   "pais": "UE",
+   "idioma": "en",
+   "categorias": [
+    "Geopolítica",
+    "Política y sociedad"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.politico.eu/feed/"
+   ],
+   "home": "https://politico.eu/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "euractiv",
+   "nombre": "Euractiv",
+   "dominio": "euractiv.com",
+   "tipo": "Medio especializado",
+   "pais": "UE",
+   "idioma": "en",
+   "categorias": [
+    "Geopolítica",
+    "Política y sociedad",
+    "Economía"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.euractiv.com/feed/"
+   ],
+   "home": "https://euractiv.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "foreignaffairs",
+   "nombre": "Foreign Affairs",
+   "dominio": "foreignaffairs.com",
+   "tipo": "Análisis",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Geopolítica"
+   ],
+   "secciones": [],
+   "prioridad": 3,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.foreignaffairs.com/rss.xml"
+   ],
+   "home": "https://foreignaffairs.com/",
+   "acceso": "Muro de pago: solo titular y enlace al original; no se reproduce el artículo",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "nikkei",
+   "nombre": "Nikkei Asia",
+   "dominio": "asia.nikkei.com",
+   "tipo": "Medio económico",
+   "pais": "Japón",
+   "idioma": "en",
+   "categorias": [
+    "Geopolítica",
+    "Economía",
+    "Empresas"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://asia.nikkei.com/rss/feed/nar"
+   ],
+   "home": "https://asia.nikkei.com/",
+   "acceso": "Muro de pago: solo titular y enlace al original; no se reproduce el artículo",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "scmp",
+   "nombre": "South China Morning Post",
+   "dominio": "scmp.com",
+   "tipo": "Medio generalista",
+   "pais": "China (Hong Kong)",
+   "idioma": "en",
+   "categorias": [
+    "Geopolítica",
+    "Economía"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.scmp.com/rss/91/feed",
+    "https://www.scmp.com/rss/92/feed",
+    "https://www.scmp.com/rss/4/feed"
+   ],
+   "home": "https://scmp.com/",
+   "acceso": "Mixto: parte de pago; solo titular y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "aljazeera",
+   "nombre": "Al Jazeera",
+   "dominio": "aljazeera.com",
+   "tipo": "Medio generalista",
+   "pais": "Catar",
+   "idioma": "en",
+   "categorias": [
+    "Geopolítica",
+    "Política y sociedad"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.aljazeera.com/xml/rss/all.xml"
+   ],
+   "home": "https://aljazeera.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "energymonitor",
+   "nombre": "Energy Monitor",
+   "dominio": "energymonitor.ai",
+   "tipo": "Medio especializado",
+   "pais": "Reino Unido",
+   "idioma": "en",
+   "categorias": [
+    "Energía y materias primas"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.energymonitor.ai/feed/"
+   ],
+   "home": "https://energymonitor.ai/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "oilprice",
+   "nombre": "OilPrice",
+   "dominio": "oilprice.com",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Energía y materias primas"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://oilprice.com/rss/main"
+   ],
+   "home": "https://oilprice.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "spglobal",
+   "nombre": "S&P Global Commodity Insights",
+   "dominio": "spglobal.com",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Energía y materias primas"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "Pendiente",
+   "candidatos": [],
+   "home": "https://www.spglobal.com/commodity-insights/en",
+   "acceso": "Servicio de suscripción (Platts); sin RSS abierto verificado",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": "Requiere licencia"
+  },
+  {
+   "id": "icis",
+   "nombre": "ICIS",
+   "dominio": "icis.com",
+   "tipo": "Medio especializado",
+   "pais": "Reino Unido",
+   "idioma": "en",
+   "categorias": [
+    "Energía y materias primas",
+    "Empresas"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "Pendiente",
+   "candidatos": [],
+   "home": "https://www.icis.com/explore/resources/news/",
+   "acceso": "Servicio de suscripción; noticias abiertas limitadas",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": "Requiere licencia"
+  },
+  {
+   "id": "supplychaindive",
+   "nombre": "Supply Chain Dive",
+   "dominio": "supplychaindive.com",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Comercio y logística"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.supplychaindive.com/feeds/news/"
+   ],
+   "home": "https://supplychaindive.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "freightwaves",
+   "nombre": "FreightWaves",
+   "dominio": "freightwaves.com",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Comercio y logística"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.freightwaves.com/news/feed",
+    "https://www.freightwaves.com/feed"
+   ],
+   "home": "https://freightwaves.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "loadstar",
+   "nombre": "The Loadstar",
+   "dominio": "theloadstar.com",
+   "tipo": "Medio especializado",
+   "pais": "Reino Unido",
+   "idioma": "en",
+   "categorias": [
+    "Comercio y logística"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://theloadstar.com/feed/"
+   ],
+   "home": "https://theloadstar.com/",
+   "acceso": "Mixto: parte de pago; solo titular y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "joc",
+   "nombre": "Journal of Commerce",
+   "dominio": "joc.com",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Comercio y logística"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "Pendiente",
+   "candidatos": [],
+   "home": "https://joc.com/",
+   "acceso": "Suscripción de S&P Global; sin RSS abierto verificado",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": "Requiere licencia"
+  },
+  {
+   "id": "industryweek",
+   "nombre": "IndustryWeek",
+   "dominio": "industryweek.com",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Empresas"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.industryweek.com/rss.xml",
+    "https://www.industryweek.com/rss"
+   ],
+   "home": "https://industryweek.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "manufacturingdive",
+   "nombre": "Manufacturing Dive",
+   "dominio": "manufacturingdive.com",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Empresas"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.manufacturingdive.com/feeds/news/"
+   ],
+   "home": "https://manufacturingdive.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "cen",
+   "nombre": "Chemical & Engineering News",
+   "dominio": "cen.acs.org",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Empresas",
+    "Energía y materias primas",
+    "Salud y ciencia"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://cen.acs.org/feeds/rss/latestnews.xml"
+   ],
+   "home": "https://cen.acs.org/",
+   "acceso": "Mixto: parte de pago; solo titular y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "chemweek",
+   "nombre": "Chemical Week",
+   "dominio": "chemweek.com",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Empresas",
+    "Energía y materias primas"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "Pendiente",
+   "candidatos": [],
+   "home": "https://chemweek.com/",
+   "acceso": "Suscripción (S&P Global); sin RSS abierto verificado",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": "Requiere licencia"
+  },
+  {
+   "id": "nature",
+   "nombre": "Nature",
+   "dominio": "nature.com",
+   "tipo": "Revista científica",
+   "pais": "Reino Unido",
+   "idioma": "en",
+   "categorias": [
+    "Salud y ciencia"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.nature.com/nature.rss"
+   ],
+   "home": "https://nature.com/",
+   "acceso": "Mixto: artículos de investigación a menudo de pago; noticias abiertas",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "science",
+   "nombre": "Science",
+   "dominio": "science.org",
+   "tipo": "Revista científica",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Salud y ciencia"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.science.org/rss/news_current.xml"
+   ],
+   "home": "https://science.org/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "newscientist",
+   "nombre": "New Scientist",
+   "dominio": "newscientist.com",
+   "tipo": "Medio especializado",
+   "pais": "Reino Unido",
+   "idioma": "en",
+   "categorias": [
+    "Salud y ciencia"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.newscientist.com/feed/home/"
+   ],
+   "home": "https://newscientist.com/",
+   "acceso": "Mixto: parte de pago; solo titular y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "sciam",
+   "nombre": "Scientific American",
+   "dominio": "scientificamerican.com",
+   "tipo": "Medio especializado",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Salud y ciencia"
+   ],
+   "secciones": [],
+   "prioridad": 2,
+   "metodo": "RSS",
+   "candidatos": [
+    "http://rss.sciam.com/ScientificAmerican-Global",
+    "https://www.scientificamerican.com/platform/syndication/rss/"
+   ],
+   "home": "https://scientificamerican.com/",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "hbr",
+   "nombre": "Harvard Business Review",
+   "dominio": "hbr.org",
+   "tipo": "Análisis",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Empresas"
+   ],
+   "secciones": [],
+   "prioridad": 3,
+   "metodo": "RSS",
+   "candidatos": [
+    "http://feeds.hbr.org/harvardbusiness"
+   ],
+   "home": "https://hbr.org/",
+   "acceso": "Muro de pago: solo titular y enlace al original; no se reproduce el artículo",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "mckinsey",
+   "nombre": "McKinsey Insights",
+   "dominio": "mckinsey.com",
+   "tipo": "Consultora · informes",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Empresas",
+    "Economía"
+   ],
+   "secciones": [],
+   "prioridad": 3,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.mckinsey.com/insights/rss"
+   ],
+   "home": "https://www.mckinsey.com/featured-insights",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "bcg",
+   "nombre": "BCG Insights",
+   "dominio": "bcg.com",
+   "tipo": "Consultora · informes",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Empresas"
+   ],
+   "secciones": [],
+   "prioridad": 3,
+   "metodo": "Pendiente",
+   "candidatos": [],
+   "home": "https://www.bcg.com/publications",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "deloitte",
+   "nombre": "Deloitte Insights",
+   "dominio": "deloitte.com",
+   "tipo": "Consultora · informes",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Empresas"
+   ],
+   "secciones": [],
+   "prioridad": 3,
+   "metodo": "Pendiente",
+   "candidatos": [],
+   "home": "https://www2.deloitte.com/us/en/insights.html",
+   "acceso": "Abierto: titular, entradilla y enlace",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "bce",
+   "nombre": "Banco Central Europeo",
+   "dominio": "ecb.europa.eu",
+   "tipo": "Institucional",
+   "pais": "UE",
+   "idioma": "en",
+   "categorias": [
+    "Economía",
+    "Mercados"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.ecb.europa.eu/rss/press.html",
+    "https://www.ecb.europa.eu/rss/pub.html"
+   ],
+   "home": "https://www.ecb.europa.eu/home/html/index.en.html",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "fed",
+   "nombre": "Reserva Federal",
+   "dominio": "federalreserve.gov",
+   "tipo": "Institucional",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Economía",
+    "Mercados"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.federalreserve.gov/feeds/press_all.xml",
+    "https://www.federalreserve.gov/feeds/press_monetary.xml"
+   ],
+   "home": "https://federalreserve.gov/",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "bde",
+   "nombre": "Banco de España",
+   "dominio": "bde.es",
+   "tipo": "Institucional",
+   "pais": "España",
+   "idioma": "es",
+   "categorias": [
+    "Economía",
+    "Mercados"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "Pendiente",
+   "candidatos": [],
+   "home": "https://www.bde.es/wbe/es/",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "fmi",
+   "nombre": "FMI",
+   "dominio": "imf.org",
+   "tipo": "Institucional",
+   "pais": "Internacional",
+   "idioma": "en",
+   "categorias": [
+    "Economía",
+    "Mercados"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.imf.org/en/News/RSS?Language=ENG"
+   ],
+   "home": "https://imf.org/",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "bm",
+   "nombre": "Banco Mundial",
+   "dominio": "worldbank.org",
+   "tipo": "Institucional",
+   "pais": "Internacional",
+   "idioma": "en",
+   "categorias": [
+    "Economía",
+    "Política y sociedad"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.worldbank.org/en/news/all?format=rss"
+   ],
+   "home": "https://www.worldbank.org/en/news",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "ocde",
+   "nombre": "OCDE",
+   "dominio": "oecd.org",
+   "tipo": "Institucional",
+   "pais": "Internacional",
+   "idioma": "en",
+   "categorias": [
+    "Economía",
+    "Empresas",
+    "Política y sociedad"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "Pendiente",
+   "candidatos": [],
+   "home": "https://www.oecd.org/en/about/news.html",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "eurostat",
+   "nombre": "Eurostat",
+   "dominio": "ec.europa.eu/eurostat",
+   "tipo": "Institucional",
+   "pais": "UE",
+   "idioma": "en",
+   "categorias": [
+    "Economía",
+    "Empresas",
+    "Política y sociedad"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://ec.europa.eu/eurostat/api/dissemination/catalogue/rss/en/statistics-update.rss"
+   ],
+   "home": "https://ec.europa.eu/eurostat/web/main/news/euro-indicators",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "ine",
+   "nombre": "INE",
+   "dominio": "ine.es",
+   "tipo": "Institucional",
+   "pais": "España",
+   "idioma": "es",
+   "categorias": [
+    "Economía",
+    "Política y sociedad"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "Pendiente",
+   "candidatos": [],
+   "home": "https://www.ine.es/",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "ce",
+   "nombre": "Comisión Europea",
+   "dominio": "commission.europa.eu",
+   "tipo": "Institucional",
+   "pais": "UE",
+   "idioma": "en",
+   "categorias": [
+    "Geopolítica",
+    "Economía",
+    "Empresas",
+    "Política y sociedad"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://ec.europa.eu/commission/presscorner/api/rss?language=en"
+   ],
+   "home": "https://ec.europa.eu/commission/presscorner/home/en",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "pe",
+   "nombre": "Parlamento Europeo",
+   "dominio": "europarl.europa.eu",
+   "tipo": "Institucional",
+   "pais": "UE",
+   "idioma": "es",
+   "categorias": [
+    "Geopolítica",
+    "Política y sociedad"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.europarl.europa.eu/rss/doc/press-releases/es.xml"
+   ],
+   "home": "https://www.europarl.europa.eu/news/es",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "consejo",
+   "nombre": "Consejo de la UE",
+   "dominio": "consilium.europa.eu",
+   "tipo": "Institucional",
+   "pais": "UE",
+   "idioma": "es",
+   "categorias": [
+    "Geopolítica",
+    "Política y sociedad"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.consilium.europa.eu/es/rss/pressreleases.ashx"
+   ],
+   "home": "https://www.consilium.europa.eu/es/press/press-releases/",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "boe",
+   "nombre": "BOE",
+   "dominio": "boe.es",
+   "tipo": "Institucional",
+   "pais": "España",
+   "idioma": "es",
+   "categorias": [
+    "Política y sociedad",
+    "Economía",
+    "Empresas"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.boe.es/rss/boe.php"
+   ],
+   "home": "https://www.boe.es/",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "moncloa",
+   "nombre": "La Moncloa",
+   "dominio": "lamoncloa.gob.es",
+   "tipo": "Institucional",
+   "pais": "España",
+   "idioma": "es",
+   "categorias": [
+    "Política y sociedad",
+    "Economía"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "Pendiente",
+   "candidatos": [],
+   "home": "https://www.lamoncloa.gob.es/",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "omc",
+   "nombre": "OMC",
+   "dominio": "wto.org",
+   "tipo": "Institucional",
+   "pais": "Internacional",
+   "idioma": "en",
+   "categorias": [
+    "Comercio y logística",
+    "Geopolítica"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.wto.org/library/rss/latest_news_e.xml"
+   ],
+   "home": "https://wto.org/",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "unctad",
+   "nombre": "UNCTAD",
+   "dominio": "unctad.org",
+   "tipo": "Institucional",
+   "pais": "Internacional",
+   "idioma": "en",
+   "categorias": [
+    "Comercio y logística",
+    "Economía"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://unctad.org/rss.xml"
+   ],
+   "home": "https://unctad.org/news",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "aie",
+   "nombre": "Agencia Internacional de la Energía",
+   "dominio": "iea.org",
+   "tipo": "Institucional",
+   "pais": "Internacional",
+   "idioma": "en",
+   "categorias": [
+    "Energía y materias primas"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.iea.org/api/rss/news",
+    "https://www.iea.org/rss/news"
+   ],
+   "home": "https://www.iea.org/news",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "opep",
+   "nombre": "OPEP",
+   "dominio": "opec.org",
+   "tipo": "Institucional",
+   "pais": "Internacional",
+   "idioma": "en",
+   "categorias": [
+    "Energía y materias primas"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "Pendiente",
+   "candidatos": [],
+   "home": "https://www.opec.org/opec_web/en/press_room/28.htm",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "oit",
+   "nombre": "OIT",
+   "dominio": "ilo.org",
+   "tipo": "Institucional",
+   "pais": "Internacional",
+   "idioma": "en",
+   "categorias": [
+    "Política y sociedad",
+    "Economía"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "Pendiente",
+   "candidatos": [],
+   "home": "https://www.ilo.org/resource/news",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "sec",
+   "nombre": "SEC",
+   "dominio": "sec.gov",
+   "tipo": "Institucional",
+   "pais": "EE. UU.",
+   "idioma": "en",
+   "categorias": [
+    "Mercados",
+    "Empresas"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.sec.gov/news/pressreleases.rss"
+   ],
+   "home": "https://sec.gov/",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "cnmv",
+   "nombre": "CNMV",
+   "dominio": "cnmv.es",
+   "tipo": "Institucional",
+   "pais": "España",
+   "idioma": "es",
+   "categorias": [
+    "Mercados",
+    "Empresas"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "Pendiente",
+   "candidatos": [],
+   "home": "https://www.cnmv.es/portal/home.aspx",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "oms",
+   "nombre": "OMS",
+   "dominio": "who.int",
+   "tipo": "Institucional",
+   "pais": "Internacional",
+   "idioma": "en",
+   "categorias": [
+    "Salud y ciencia"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.who.int/rss-feeds/news-english.xml"
+   ],
+   "home": "https://who.int/",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "wef",
+   "nombre": "Foro Económico Mundial",
+   "dominio": "weforum.org",
+   "tipo": "Institucional",
+   "pais": "Internacional",
+   "idioma": "en",
+   "categorias": [
+    "Economía",
+    "Empresas",
+    "Geopolítica",
+    "Tecnología"
+   ],
+   "secciones": [],
+   "prioridad": 3,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.weforum.org/stories/feed/",
+    "https://www.weforum.org/feed"
+   ],
+   "home": "https://www.weforum.org/stories/",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  },
+  {
+   "id": "enisa",
+   "nombre": "ENISA",
+   "dominio": "enisa.europa.eu",
+   "tipo": "Institucional",
+   "pais": "UE",
+   "idioma": "en",
+   "categorias": [
+    "Tecnología"
+   ],
+   "secciones": [],
+   "prioridad": 1,
+   "metodo": "RSS",
+   "candidatos": [
+    "https://www.enisa.europa.eu/news/enisa-news/RSS",
+    "https://www.enisa.europa.eu/media/news-items/news-wires/RSS"
+   ],
+   "home": "https://www.enisa.europa.eu/news",
+   "acceso": "Fuente oficial: reutilización permitida con cita",
+   "frecuencia": "Cada hora",
+   "coste": "0 €",
+   "nota": ""
+  }
+ ]
+}

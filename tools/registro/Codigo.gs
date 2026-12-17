@@ -1,5 +1,5 @@
 /**
- * Pharma Debrief · registro de usuarios e interacciones (Google Apps Script) · versión 3
+ * Pharma Debrief · registro de usuarios e interacciones (Google Apps Script) · versión 4
  *
  * Guarda en esta hoja de cálculo a cada persona que se registra en la app: nombre, apellidos, compañía e intereses.
  * Los datos técnicos (suscripción a los avisos y perfil) llegan cifrados desde la app: solo GitHub Actions puede leerlos,
@@ -10,6 +10,9 @@
  * La pestaña «Registros» se crea sola.
  * Versión 3: añade la pestaña «Interacciones» (se crea sola), con una fila por visita a una sección (una por sesión) y por cada
  * acción (útil / no útil, compartir, añadir al calendario). Es anónima: no lleva nombre ni identificador de la persona. Se descarga como Excel desde Archivo > Descargar > Microsoft Excel (.xlsx).
+ * Versión 4: añade «Global · cobertura» (una fila por día, se actualiza cada hora) y «Global · fuentes» (estado de cada fuente,
+ * se reescribe en cada envío). Son métricas agregadas del recopilador de Global: no contienen datos personales.
+ * No toca la pestaña «Registros».
  */
 const HOJA = 'Registros';
 const COLS = ['Fecha de alta', 'Última actualización', 'Nombre', 'Apellidos', 'Compañía', 'Áreas de interés',
@@ -67,6 +70,52 @@ function interacciones_(d) {
 const txt_ = (v, n) => String(v == null ? '' : v).slice(0, n || 300);
 const lista_ = v => (Array.isArray(v) ? v : []).map(x => txt_(x, 120)).join(', ');
 
+// ---- Versión 4: métricas agregadas de Global (las envía GitHub Actions) ----
+const HOJA_GC = 'Global · cobertura';
+const COLS_GC = ['Fecha', 'Actualizado', 'Fuentes candidatas', 'Fuentes activas', 'Fuentes con incidencias', 'Pendientes de integración',
+  'Requieren licencia', 'Publicaciones descubiertas', 'Publicaciones recopiladas', 'Descartadas', 'Acontecimientos únicos',
+  'Duplicidades agrupadas', 'Cobertura por categoría', 'Cobertura por ámbito', 'Retraso mediano (min)', 'Errores de clasificación', 'Errores de deduplicación'];
+const HOJA_GF = 'Global · fuentes';
+const COLS_GF = ['Fuente', 'ID', 'Tipo', 'País', 'Prioridad', 'Estado', 'Última recopilación correcta', 'Último error', 'Descubiertas hoy',
+  'Recopiladas hoy', 'Procesadas hoy', 'Acontecimientos únicos hoy', 'Duplicidades hoy', 'Retraso mediano (min)', 'Coste', 'Acceso y reutilización'];
+
+function hojaCab_(nombre, cols) {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let h = ss.getSheetByName(nombre);
+  if (!h) h = ss.insertSheet(nombre);
+  const cab = h.getLastRow() ? h.getRange(1, 1, 1, h.getLastColumn()).getValues()[0] : [];
+  if (cab.slice(0, cols.length).join('|') !== cols.join('|')) {
+    h.getRange(1, 1, 1, cols.length).setValues([cols]);
+    h.setFrozenRows(1);
+    h.getRange(1, 1, 1, cols.length).setFontWeight('bold').setBackground('#1c3557').setFontColor('#ffffff');
+  }
+  return h;
+}
+const dic_ = o => Object.entries(o || {}).map(([k, v]) => k + ': ' + v).join(' · ');
+
+function global_(d) {
+  const r = d.resumen || {};
+  if (!r.fecha) return salida_({ ok: false, error: 'sin resumen' });
+  const h = hojaCab_(HOJA_GC, COLS_GC);
+  const fila = [txt_(r.fecha, 10), new Date(), +r.candidatas || 0, +r.operativas || 0, +r.con_incidencias || 0, +r.pendientes || 0,
+    +r.requieren_licencia || 0, +r.descubiertas_hoy || 0, +r.recopiladas_hoy || 0, +r.descartadas_hoy || 0, +r.eventos_unicos_hoy || 0,
+    +r.duplicidades_hoy || 0, txt_(dic_(r.por_categoria), 500), txt_(dic_(r.por_ambito), 200), r.retraso_mediano_min == null ? '' : +r.retraso_mediano_min,
+    +r.errores_clasificacion_hoy || 0, +r.errores_deduplicacion_hoy || 0];
+  const n = Math.max(h.getLastRow() - 1, 0);
+  const fechas = n ? h.getRange(2, 1, n, 1).getDisplayValues().map(x => x[0]) : [];
+  const i = fechas.indexOf(fila[0]);
+  if (i >= 0) h.getRange(i + 2, 1, 1, COLS_GC.length).setValues([fila]);
+  else h.getRange(h.getLastRow() + 1, 1, 1, COLS_GC.length).setValues([fila]);
+  const F = (Array.isArray(d.fuentes) ? d.fuentes : []).slice(0, 200).map(f => [txt_(f.nombre, 80), txt_(f.id, 40), txt_(f.tipo, 40),
+    txt_(f.pais, 40), +f.prioridad || '', txt_(f.estado, 40), txt_(f.ultima_ok, 30), txt_(f.ultimo_error, 200), +f.descubiertas || 0,
+    +f.recopiladas || 0, +f.procesadas || 0, +f.eventos_unicos || 0, +f.duplicidades || 0, f.retraso_mediano_min == null ? '' : +f.retraso_mediano_min,
+    txt_(f.coste, 60), txt_(f.acceso, 200)]);
+  const g = hojaCab_(HOJA_GF, COLS_GF);
+  if (g.getLastRow() > 1) g.getRange(2, 1, g.getLastRow() - 1, COLS_GF.length).clearContent();
+  if (F.length) g.getRange(2, 1, F.length, COLS_GF.length).setValues(F);
+  return salida_({ ok: true, fuentes: F.length });
+}
+
 // La app envía el registro con POST (se actualiza la fila de ese móvil si ya existía).
 function doPost(e) {
   const lock = LockService.getScriptLock();
@@ -74,6 +123,7 @@ function doPost(e) {
   try {
     const d = JSON.parse((e && e.postData && e.postData.contents) || '{}');
     if (d.tipo === 'interacciones') return interacciones_(d);
+    if (d.tipo === 'global') return global_(d);
     if (!d.id || !d.nombre || !d.apellidos) return salida_({ ok: false, error: 'faltan datos' });
     const h = hoja_();
     const n = Math.max(h.getLastRow() - 1, 0);
