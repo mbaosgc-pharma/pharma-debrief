@@ -4,6 +4,32 @@
  "criterio": "Compras de al menos 500 M$ y licencias de al menos 1.000 M$ (pago inicial más hitos), más compras sin importe revelado de grandes farmacéuticas. Biofarmacia: sin tecnología médica, diagnóstico ni CDMO.",
  "acuerdos": [
   {
+   "fecha": "2026-12-17",
+   "tipo": "Adquisición",
+   "comprador": "Cheplapharm",
+   "objetivo": "Sanofi (20 medicamentos maduros y 3 plantas)",
+   "titulo": "Cheplapharm se queda con 20 medicamentos maduros y tres plantas de Sanofi en una operación de 3.000 M€; Sanofi tendrá el 26,4 % de Cheplapharm",
+   "importe": "3.000 M€ (participación del 26,4 % + pagos en cinco años, con inventarios)",
+   "valor_musd": null,
+   "area": "Medicamentos maduros",
+   "areas": [],
+   "puntos": [
+    "Plantas de Ploërmel (Francia), Csanyikvölgy (Hungría) y Jurong (Singapur)",
+    "Traspaso comercial desde el T1 2027; cierre completo previsto en el T3 2027"
+   ],
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423931/0/en/press-release-sanofi-and-cheplapharm-announce-the-signing-of-their-strategic-partnership-agreement-for-mature-medicines.html",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "estado": "Pendiente",
+   "keywords": [
+    "Sanofi",
+    "Cheplapharm",
+    "Desinversión",
+    "Medicamentos maduros",
+    "M&A"
+   ]
+  },
+  {
    "fecha": "2026-12-16",
    "tipo": "Adquisición",
    "comprador": "Harmony Biosciences",
@@ -43,6 +69,42 @@
     "Neurelis",
     "Valtoco",
     "Epilepsia",
+    "M&A"
+   ]
+  },
+  {
+   "fecha": "2026-12-16",
+   "tipo": "Adquisición",
+   "comprador": "GSK",
+   "objetivo": "Clement Therapeutics",
+   "titulo": "GSK compra Clement Therapeutics (TCG Labs Soleil) y su biespecífico anti-TSLP/IL-33 para EPOC y asma por hasta 1.400 M$",
+   "importe": "Hasta 1.400 M$ (pago inicial + hitos; reparto no publicado)",
+   "valor_musd": 1400,
+   "area": "Respiratorio",
+   "areas": [
+    "inmunologia"
+   ],
+   "puntos": [
+    "CMT-133: anticuerpo biespecífico de acción prolongada contra TSLP e IL-33, en fase 1 (NCT07926737)",
+    "GSK obtiene los derechos mundiales; potencial de dosificación subcutánea espaciada"
+   ],
+   "url": "https://www.pharmaceutical-technology.com/news/gsk-respiratory-deal-1-4bn-clement-therapeutics-takeover/",
+   "alerta": false,
+   "confirmacion": "confirmado",
+   "estado": "Pendiente",
+   "activos": [
+    {
+     "nombre": "CMT-133",
+     "area": "Respiratorio (EPOC y asma)",
+     "fase": "Fase 1"
+    }
+   ],
+   "keywords": [
+    "GSK",
+    "Clement Therapeutics",
+    "EPOC",
+    "Asma",
+    "TSLP",
     "M&A"
    ]
   },
