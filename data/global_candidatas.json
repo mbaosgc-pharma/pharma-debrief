@@ -1,8 +1,40 @@
 {
-"actualizado": "2026-12-18T01:21+00:00",
-"total_acontecimientos": 1548,
+"actualizado": "2026-12-18T03:00+00:00",
+"total_acontecimientos": 1560,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
+{
+"evento": "g-02b5ad6881",
+"puntuacion": 12,
+"titulo": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
+"resumen": "Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.",
+"url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
+"medio": "The New York Times",
+"fecha": "2026-12-17T15:03+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU.",
+"Oriente Medio",
+"África"
+],
+"analisis": false,
+"otras": [
+{
+"medio": "The Guardian",
+"url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+"titulo": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+"idioma": "en"
+},
+{
+"medio": "BBC News",
+"url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
+"titulo": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 3
+},
 {
 "evento": "g-a5f7465cb0",
 "puntuacion": 11,
@@ -30,6 +62,30 @@
 }
 ],
 "fuentes_independientes": 3
+},
+{
+"evento": "g-1791bab7d7",
+"puntuacion": 9,
+"titulo": "BOJ Live News: Japan Raises Rates, Most Hikes Since 1989",
+"resumen": "",
+"url": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision",
+"medio": "Bloomberg",
+"fecha": "2026-12-18T02:17+00:00",
+"pre_categoria": "Economía",
+"pre_ambito": "internacional",
+"paises": [
+"Japón"
+],
+"analisis": false,
+"otras": [
+{
+"medio": "Nikkei Asia",
+"url": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989",
+"titulo": "BOJ raises rates to 1.5%, most hikes in a single year since 1989",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 2
 },
 {
 "evento": "g-7e964e4934",
@@ -118,32 +174,6 @@
 "medio": "BBC News",
 "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
 "titulo": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 2
-},
-{
-"evento": "g-02b5ad6881",
-"puntuacion": 9,
-"titulo": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-"resumen": "Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.",
-"url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-"medio": "The New York Times",
-"fecha": "2026-12-17T15:03+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU.",
-"Oriente Medio",
-"África"
-],
-"analisis": false,
-"otras": [
-{
-"medio": "The Guardian",
-"url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-"titulo": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
 "idioma": "en"
 }
 ],
@@ -2097,23 +2127,6 @@
 "pre_categoria": "Política y sociedad",
 "pre_ambito": "europeo",
 "paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-615d12ae96",
-"puntuacion": 8,
-"titulo": "Joint press release following the EU-India Leaders' meeting",
-"resumen": "The President of the European Council, António Costa, the President of the European Commission, Ursula von der Leyen, and the Prime Minister of India, Narendra Modi, met in Brussels on 16 December 2026.",
-"url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/",
-"medio": "Consejo de la UE",
-"fecha": "2026-12-16T20:05+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "internacional",
-"paises": [
-"India"
-],
 "analisis": false,
 "otras": [],
 "fuentes_independientes": 1
