@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-18T17:49+00:00",
-"total_acontecimientos": 2217,
+"actualizado": "2026-12-18T19:07+00:00",
+"total_acontecimientos": 2215,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -2128,21 +2128,6 @@
 "fuentes_independientes": 1
 },
 {
-"evento": "g-ad92ea90ac",
-"puntuacion": 8,
-"titulo": "Press release - Human rights violations in Tunisia, the West Bank and Afghanistan",
-"resumen": "On Thursday, Parliament adopted three resolutions on the human rights situations in Tunisia, the West Bank and Afghanistan. Source : © European Union, 2026 - EP",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49336/",
-"medio": "Parlamento Europeo",
-"fecha": "2026-12-17T12:54+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "europeo",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
 "evento": "g-30aa7c598f",
 "puntuacion": 8,
 "titulo": "What we know about Andy Burnham's 10-year plan",
@@ -3795,6 +3780,21 @@
 "titulo": "Anuncio de licitación de: Dirección General del Centro para el Desarrollo Tecnológico y la Innovación, E.P.E. Objeto: Servicios de delegado de protección de datos (DPD) y consultoría en materia de protección de datos del Centro para el Desarrollo Tecnológico y la Innovación, E.P.E. (CDTI) y la Sociedad Innvierte Economía Sostenible, SICC S.M.E., S.A. (INNVIERTE). Expediente: 11/2026 AB (SG/AJ).",
 "resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Referencia: BOE-B-2026-41483 - KBytes: 218 - Páginas: 3",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41483",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-57322e0f42",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Dirección de la Agencia Espacial Española. Objeto: Contrato de servicios para la operación y mantenimiento del Centro Español de Vigilancia y Seguimiento Espacial (S3TOC) para la Agencia Espacial Española, mediante procedimiento abierto. Expediente: 2026/00000067.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Referencia: BOE-B-2026-41485 - KBytes: 215 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41485",
 "medio": "BOE",
 "fecha": "2026-12-17T23:00+00:00",
 "pre_categoria": null,
