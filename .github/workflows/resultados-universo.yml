@@ -1,0 +1,29 @@
+name: Resultados del universo de compañías
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+    inputs:
+      minutos:
+        default: "40"
+permissions:
+  contents: write
+concurrency:
+  group: resultados-universo
+  cancel-in-progress: false
+jobs:
+  resultados:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - name: Nasdaq y SEC EDGAR
+        run: python3 -u tools/resultados_universo.py ${{ github.event.inputs.minutos || '40' }}
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add data/resultados_universo.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Resultados del universo $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 7; done
