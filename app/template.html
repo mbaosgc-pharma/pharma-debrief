@@ -1327,18 +1327,18 @@ html{background:var(--bg)}
 @keyframes mfwd{from{opacity:0;transform:translateX(18px)}}@keyframes mbk{from{opacity:0;transform:translateX(-18px)}}
 @media (prefers-reduced-motion:reduce){#menulist.mfwd,#menulist.mbk{animation:none}}
 .codn{display:flex;align-items:center;gap:16px;background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:14px;margin:0 0 10px}
-.codn svg{width:132px;height:132px;flex:none}.codn .dnn{font:700 22px Inter,sans-serif;fill:var(--ink)}.codn .dnl{font:500 9.5px Inter,sans-serif;fill:var(--mut)}
+.codn svg{width:132px;height:132px;flex:none}.codn .dnn{font:700 21px Inter,sans-serif;fill:var(--ink)}.codn .dnl{font:500 7.4px Inter,sans-serif;fill:var(--mut);letter-spacing:0}.codnn{margin:-4px 0 10px}
 .codn ul{list-style:none;margin:0;padding:0;flex:1;min-width:0;display:grid;gap:5px}.codn li{display:flex;align-items:center;gap:8px;font-size:13px;line-height:1.25}
-.codn li i{width:9px;height:9px;border-radius:3px;flex:none}.codn li span{flex:1;min-width:0}.codn li b{font-weight:600}
+.codn li i{width:9px;height:9px;border-radius:3px;flex:none}.codn li span{flex:1;min-width:0;overflow-wrap:anywhere}.codn li b{font-weight:600}
 @media (max-width:360px){.codn{flex-direction:column;align-items:stretch}.codn svg{align-self:center}}
 .cotabs{display:grid;grid-template-columns:1fr 1fr;background:var(--chip);border-radius:11px;padding:3px;gap:3px;margin:12px 0 6px}
 .cotabs button{border:0;background:transparent;color:var(--ink);font:500 14.5px Inter,sans-serif;min-height:38px;border-radius:9px;cursor:pointer}
 .cotabs button[aria-selected=true]{background:var(--sf);font-weight:600;box-shadow:0 1px 2px rgba(0,0,0,.08)}.cotabs .tn{color:var(--mut);font-weight:500;margin-left:4px}
-.conm{margin:10px 0 0}.conm .tn{color:var(--mut);margin-left:4px}
-.coer .ernx{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding-bottom:10px;border-bottom:1px solid var(--line)}.ernx span{width:100%;font-size:12.5px;color:var(--mut)}.ernx b{font-size:20px;font-weight:600}.ernx em{font-style:normal;font-size:12.5px;color:var(--mut)}
+.conm{margin:10px 0 0;flex-wrap:wrap!important;overflow:visible!important;white-space:normal}.conm .tn{color:var(--mut);margin-left:4px}
+.coer .ernx{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;padding-bottom:10px;border-bottom:1px solid var(--line)}.ernx span{width:100%;font-size:12.5px;color:var(--mut)}.ernx b{font-size:19px;font-weight:600}.erq li>div{overflow-wrap:anywhere}.ernx em{font-style:normal;font-size:12.5px;color:var(--mut)}
 .erq{list-style:none;margin:0;padding:0}.erq li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}.erq li:last-child{border-bottom:0}
 .erq li>div{flex:1;min-width:0;display:flex;flex-direction:column}.erq b{font-size:15px;font-weight:600}.erq small{font-size:12.5px;color:var(--mut);line-height:1.4}
-.erd{flex:none;font:600 13px Inter,sans-serif;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 11px;text-decoration:none;background:var(--sf)}.erd.na{color:var(--mut);font-weight:500;border-style:dashed}
+.erd svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-left:4px;vertical-align:-2px}.erd{flex:none;white-space:nowrap;font:600 13px Inter,sans-serif;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 11px;text-decoration:none;background:var(--sf)}.erd.na{color:var(--mut);font-weight:500;border-style:dashed}
 /* universo de compañías */
 .ures{display:grid;gap:0;background:var(--sf);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:6px}.ures>.note,.ures>.empty{margin:10px 14px}
 .urow{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:9px 14px;border:0;border-top:1px solid var(--line);background:transparent;color:var(--ink);text-align:left;font:inherit;cursor:pointer}.urow:first-child{border-top:0}
@@ -1346,7 +1346,7 @@ html{background:var(--bg)}
 .urow>em{font-style:normal;text-align:right;display:flex;flex-direction:column;align-items:flex-end;font-size:14px;font-variant-numeric:tabular-nums}.urow>em i{font-style:normal;font-size:12.5px}.urow .unew{color:var(--ac);font-weight:600}
 .ufi{display:grid;gap:6px;margin:10px 0 4px;padding:12px 14px;background:var(--sf);border:1px solid var(--line);border-radius:14px;font-size:13.5px}.ufi div{display:flex;gap:10px}.ufi dt{flex:0 0 108px;color:var(--mut)}.ufi dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .coact{margin-top:10px}.mkadd{width:auto}
-.ufl{display:flex;flex-wrap:wrap;gap:4px 10px}.ufl a{white-space:nowrap}.ufl .lnk{font-size:13.5px}
+.ufl{display:flex;flex-direction:column;gap:6px;min-width:0}.ufl a,.ufl span{overflow-wrap:anywhere;min-width:0}.ufl .lnk{font-size:13.5px}
 .osg>span:first-child{flex:none!important}.osg>.uinf{flex:1;min-width:0}
 .qdel{white-space:nowrap;width:auto!important;height:auto!important;border-radius:999px!important;padding:6px 12px!important}
 /* ===== Noticias · refinamiento editorial ===== */
@@ -2702,12 +2702,14 @@ function coPort(n){const id=coId(n),own=pcOf(n).map(p=>[p,'']);{const U0=coSelU&
   ((MNA&&MNA.acuerdos)||[]).filter(a=>a.tipo!=='Licencia'&&coId(a.comprador)===id).forEach(a=>pcOf(a.objetivo).forEach(p=>{if(!own.some(x=>x[0]===p))own.push([p,a])}));
   {const seen=new Set();for(let i=own.length-1;i>=0;i--){}own.sort((a,b)=>pcSales(b[0])-pcSales(a[0])||String(a[0].n).length-String(b[0].n).length);own.splice(0,own.length,...own.filter(x=>{const k=pcFw(x[0]);if(k.length>=4&&seen.has(k))return false;seen.add(k);return true}))}
   own.sort((a,b)=>pcSales(b[0])-pcSales(a[0])||String((b[0].us&&b[0].us.ap)||(b[0].eu&&b[0].eu.ap)||'').localeCompare(String((a[0].us&&a[0].us.ap)||(a[0].eu&&a[0].eu.ap)||'')));return own}
-const DONC=['#2F5D8A','#C46B2D','#3E8E7E','#8A5BA8','#B8913A','#5C7A99','#A8505F','#6E8B3D','#9AA3AD'];
-function coDonut(L){const C={};L.forEach(([p])=>{const a=(p.ar&&p.ar[0])||'Sin área asignada';C[a]=(C[a]||0)+1});let E=Object.entries(C).sort((a,b)=>b[1]-a[1]);
-  if(E.length>8){const o=E.slice(7).reduce((s,x)=>s+x[1],0);E=E.slice(0,7).concat([['Otras áreas',o]])}const T=L.length,R=42,c=2*Math.PI*R;let off=0;
-  const arcs=E.map(([k,v],i)=>{const d=v/T*c,g=E.length>1?Math.min(1.2,d*.15):0,s=`<circle r="${R}" cx="60" cy="60" fill="none" stroke="${DONC[i%DONC.length]}" stroke-width="16" stroke-dasharray="${Math.max(0,d-g).toFixed(2)} ${(c-d+g).toFixed(2)}" stroke-dashoffset="${(-off).toFixed(2)}" transform="rotate(-90 60 60)"><title>${esc(k)}: ${v}</title></circle>`;off+=d;return s}).join('');
-  return `<div class="codn"><svg viewBox="0 0 120 120" role="img" aria-label="Medicamentos por área terapéutica">${arcs}<text x="60" y="58" text-anchor="middle" class="dnn">${T}</text><text x="60" y="73" text-anchor="middle" class="dnl">medicamentos</text></svg>`+
-   `<ul>${E.map(([k,v],i)=>`<li><i style="background:${DONC[i%DONC.length]}"></i><span>${esc(k)}</span><b class="tn">${v}</b></li>`).join('')}</ul></div>`}
+/* colores de la interfaz (Acero claro): tinta, acero, ámbar y sus tonos; se adaptan al modo oscuro */
+const DONC=['var(--ink)','var(--ac)','var(--al)','color-mix(in srgb,var(--ac) 55%,var(--sf))','var(--mut)','color-mix(in srgb,var(--al) 55%,var(--sf))','color-mix(in srgb,var(--ink) 35%,var(--sf))','color-mix(in srgb,var(--ac) 28%,var(--sf))'];
+function coDonut(L){const C={};L.forEach(([p])=>{const a=p.ar&&p.ar[0];if(a)C[a]=(C[a]||0)+1});let E=Object.entries(C).sort((a,b)=>b[1]-a[1]);if(!E.length)return '';
+  if(E.length>8){const o=E.slice(7).reduce((s,x)=>s+x[1],0);E=E.slice(0,7).concat([['Otras áreas',o]])}const T=E.reduce((s,x)=>s+x[1],0),R=44,c=2*Math.PI*R;let off=0;
+  const arcs=E.map(([k,v],i)=>{const d=v/T*c,g=E.length>1?Math.min(1.4,d*.2):0,st=`<circle r="${R}" cx="60" cy="60" fill="none" style="stroke:${DONC[i%DONC.length]}" stroke-width="13" stroke-dasharray="${Math.max(0,d-g).toFixed(2)} ${(c-d+g).toFixed(2)}" stroke-dashoffset="${(-off).toFixed(2)}" transform="rotate(-90 60 60)"><title>${esc(k)}: ${v}</title></circle>`;off+=d;return st}).join('');
+  const sin=L.length-T;
+  return `<div class="codn"><svg viewBox="0 0 120 120" role="img" aria-label="Medicamentos por área terapéutica">${arcs}<text x="60" y="61" text-anchor="middle" class="dnn">${T}</text><text x="60" y="74" text-anchor="middle" class="dnl">medicamentos</text></svg>`+
+   `<ul>${E.map(([k,v],i)=>`<li><i style="background:${DONC[i%DONC.length]}"></i><span>${esc(k)}</span><b class="tn">${v}</b></li>`).join('')}</ul></div>`+(sin>0?`<p class="note codnn">${sin} medicamento${sin>1?'s':''} sin área terapéutica asignada no se incluye${sin>1?'n':''} en el gráfico.</p>`:'')}
 function coPortHtml(n,all){if(!PC)return '<p class="empty">Cargando productos de FDA y EMA…</p>';const L=coPort(n);if(!L.length)return '<p class="empty">Sin medicamentos innovadores autorizados por la FDA o la EMA a su nombre.</p>';
   const S=all?L:L.slice(0,15);
   return coDonut(L)+`<div class="mrk">${S.map(([p,a])=>{const U=pcLoeUS(p),[est,ec]=pcEstado(p),sl=pcSales(p);return `<button type="button" class="cpr" data-fx="${p._i}"><span><b>${esc(pcNm(p))}</b><small>${esc([p.a,pcInd(p)].filter(Boolean).join(' · '))}${a?` · <span class="aqt">vía ${esc(coShort(coBase(a.objetivo)))}</span>`:''}</small></span><em><span class="pcb ${ec}">${est}</span><small>${U?'LOE EE. UU. '+pcD(U.f):'Sin fecha'}${sl?' · '+sl.toLocaleString('es-ES',{useGrouping:'always'})+' M$':''}</small></em></button>`}).join('')}</div>`+(L.length>15&&!all?`<button type="button" class="btn2" data-coall>Ver los ${L.length} productos</button>`:'')}
@@ -2798,11 +2800,12 @@ const fmtL=f=>{try{const d=new Date(f+'T12:00:00');return d.getDate()+' '+MES[d.
 function coEarn(R,U0){resuLoad();const t=R&&R.ticker,E=(U0&&RESU&&RESU[U0.id])||null,M=!E&&RES&&RES.companias?RES.companias.find(c=>c.ticker===t):null;
   if(!RESU&&!M)return '<div class="cobx"><p class="sub" style="margin:0">Cargando el calendario de resultados…</p></div>';
   const pr=E?E.prox:M&&M.proximo?{fecha:M.proximo.fecha,estimada:M.proximo.estimada}:null;
-  const Q=E?E.q:M?(M.historico||[]).map((h,i)=>({per:h.periodo,bpa:h.bpa,bpa_est:h.bpa_est,sorpresa:h.sorpresa_pct,fecha:i===0&&M.ultimo?M.ultimo.fecha:null,doc:i===0&&M.ultimo&&M.ultimo.url?{url:M.ultimo.url,tipo:'Comunicado'}:null})):[];
+  const QL=p=>{const m=/^([A-Za-z]{3})\w*\s+(\d{4})/.exec(p||'');const i=m?['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'].indexOf(m[1].toLowerCase()):-1;return i>=0?`Q${Math.floor(i/3)+1} ${m[2]}`:p};
+  const Q=E?E.q:M?(M.historico||[]).map((h,i)=>({per:QL(h.periodo),bpa:h.bpa,bpa_est:h.bpa_est,sorpresa:h.sorpresa_pct,fecha:i===0&&M.ultimo?M.ultimo.fecha:null,doc:i===0&&M.ultimo&&M.ultimo.url?{url:M.ultimo.url,tipo:'Comunicado'}:null})):[];
   if(!pr&&!Q.length)return `<div class="cobx"><p class="sub" style="margin:0">${R&&R.ticker?'Sin calendario de resultados disponible: la compañía no cotiza en EE. UU. ni presenta sus resultados en la SEC, que son las fuentes que usamos.':'No cotiza: no presenta resultados trimestrales públicos.'}</p></div>`;
   let s='<div class="cobx coer">';
   s+=pr?`<div class="ernx"><span>Próxima earnings call</span><b>${fmtL(pr.fecha)}</b>${pr.estimada?'<em>Fecha estimada</em>':'<em>Fecha confirmada</em>'}</div>`:'<div class="ernx"><span>Próxima earnings call</span><b>Sin fecha publicada</b></div>';
-  if(Q.length)s+=`<ul class="erq">${Q.slice(0,4).map(q=>{const sp=q.sorpresa;return `<li><div><b>${esc(q.per||'—')}</b><small>${q.fecha?fmtL(q.fecha):''}${q.bpa!=null?` · BPA ${num(q.bpa)}${q.bpa_est!=null?` frente a ${num(q.bpa_est)}`:''}`:''}${sp!=null?` · <span class="${ucls(sp)}">${sg(sp)} %</span>`:''}</small></div>${q.doc&&url(q.doc.url)?`<a href="${url(q.doc.url)}" target="_blank" rel="noopener" class="erd">${q.doc.tipo==='PDF'?'PDF':'Resultados'} ↗</a>`:'<span class="erd na">Sin documento</span>'}</li>`}).join('')}</ul>`;
+  if(Q.length)s+=`<ul class="erq">${Q.slice(0,4).map(q=>{const sp=q.sorpresa;return `<li><div><b>${esc(q.per||'—')}</b><small>${[q.fecha?fmtL(q.fecha):'',q.bpa!=null?`BPA ${num(q.bpa)}${q.bpa_est!=null?` frente a ${num(q.bpa_est)}`:''}`:'',sp!=null?`<span class="${ucls(sp)}">${sg(sp)} %</span>`:''].filter(Boolean).join(' · ')}</small></div>${q.doc&&url(q.doc.url)?`<a href="${url(q.doc.url)}" target="_blank" rel="noopener" class="erd">${q.doc.tipo==='PDF'?'PDF':'Resultados'}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16 16 8M9 8h7v7"/></svg></a>`:'<span class="erd na">Sin documento</span>'}</li>`}).join('')}</ul>`;
   return s+`<p class="note" style="margin:8px 0 0">BPA ajustado frente al consenso (Nasdaq). Documentos: SEC EDGAR (8-K, punto 2.02, o 6-K); se enlaza el PDF cuando la compañía lo adjunta.</p></div>`}
 /* ---------- noticias de una compañía (pantalla propia con su menú) ---------- */
 let CONT='todas';
