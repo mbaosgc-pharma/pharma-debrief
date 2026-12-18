@@ -4,6 +4,8 @@ on:
     inputs:
       script:
         default: busqueda_viva.js
+      excluir:
+        default: ""
 jobs:
   prueba:
     runs-on: ubuntu-latest
@@ -13,3 +15,5 @@ jobs:
         with:
           node-version: 20
       - run: node tools/pruebas/${{ github.event.inputs.script || 'busqueda_viva.js' }}
+        env:
+          EXCLUIR: ${{ github.event.inputs.excluir }}
