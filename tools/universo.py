@@ -9,6 +9,7 @@ Fuente compartida para el buscador, M&A y Mercados. Une, sin duplicados y con un
      y 8731 (investigación biológica comercial) que tienen ticker en company_tickers_exchange.json: cubre las cotizadas en
      EE. UU. de cualquier tamaño, también microcapitalizaciones y OTC.
   3. data/companias.json: las fichas que ya tenía la app (operaciones, watchlist, blockbusters).
+  3b. data/patentcliff.json: titulares de autorizaciones de medicamentos innovadores en la FDA y la EMA (también privadas).
   4. data/altas.json: compañías que los usuarios encontraron en la búsqueda dinámica y abrieron o añadieron a Mercados.
 Cotizaciones: Yahoo Finance (chart/spark, último mes) para todos los tickers; capitalización en dólares de
 companiesmarketcap.com cuando la publica. Lo que no tiene datos queda marcado como tal, sin inventar nada.
@@ -323,6 +324,22 @@ def main():
                     r["src"].append("Pharma Debrief")
             else:
                 put({"id": "co:" + k, "n": c["nombre"], "a": [], "t": t, "x": c.get("bolsa"), "co": k, "cotiza": c.get("cotiza"), "src": ["Pharma Debrief"]})
+        # titulares de autorizaciones de medicamentos innovadores (FDA y EMA): compañías farmacéuticas por definición, también privadas
+        n_mah = 0
+        for pr in load("patentcliff.json", {"productos": []}).get("productos", []):
+            for c in re.split(r"\s*[;/]\s*", pr.get("co") or ""):
+                c = c.strip()
+                if len(c) < 3:
+                    continue
+                k = slug(c)
+                if not k or k in byslug:
+                    hit = byslug.get(k)
+                    if hit and "FDA/EMA" not in U[hit]["src"]:
+                        U[hit]["src"].append("FDA/EMA")
+                    continue
+                put({"id": "mah:" + k, "n": c, "a": [], "src": ["FDA/EMA"], "mah": 1})
+                n_mah += 1
+        print("titulares FDA/EMA nuevos:", n_mah)
     # altas de usuarios (búsqueda dinámica)
     for a in altas:
         i = a.get("id")
@@ -379,7 +396,7 @@ def main():
     res = {"actualizado": NOW.isoformat(timespec="minutes"), "total": len(out), "cotizadas": sum(1 for r in out if r.get("t")), "con_cotizacion": len(B),
            "privadas_o_sin_ticker": sum(1 for r in out if not r.get("t")), "extinguidas": sum(1 for r in out if r.get("fin")),
            "fuentes": {"Wikidata": "Compañías con sector farmacéutico o biotecnológico (cotizadas y privadas, todo el mundo)", "SEC EDGAR": "Registradas con SIC 2833-2836 y 8731 con ticker",
-                       "Pharma Debrief": "Fichas existentes (operaciones, watchlist y blockbusters)", "Yahoo Finance": "Cotización del último mes, con retraso", "companiesmarketcap.com": "Capitalización en dólares"},
+                       "Pharma Debrief": "Fichas existentes (operaciones, watchlist y blockbusters)", "FDA/EMA": "Titulares de autorizaciones de medicamentos innovadores (Drugs@FDA, Purple Book y EPAR)", "Yahoo Finance": "Cotización del último mes, con retraso", "companiesmarketcap.com": "Capitalización en dólares"},
            "clases": CLASES, "sufijos": EXSUF_RAW, "companias": out}
     (D / "universo.json").write_text(json.dumps(res, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (D / "universo_bolsa.json").write_text(json.dumps({"actualizado": res["actualizado"], "cotizaciones": B}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
