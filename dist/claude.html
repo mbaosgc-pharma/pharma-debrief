@@ -162,7 +162,7 @@ h2::before{content:"";width:5px;height:18px;border-radius:3px;background:var(--g
 .qp b.na{color:var(--mut)}
 .q[data-tk]{cursor:pointer}.q[data-tk]:active{background:var(--acs)}
 .shscrim{position:fixed;inset:0;z-index:44;background:rgba(10,20,22,.4);opacity:0;pointer-events:none;transition:opacity .2s}
-.sheet{position:fixed;z-index:45;left:0;right:0;bottom:0;max-height:92vh;overflow-y:auto;transform:translateY(105%);transition:transform .28s ease}
+.sheet{position:fixed;z-index:45;left:0;right:0;bottom:0;max-height:92vh;max-height:92dvh;overflow-y:auto;transform:translateY(105%);transition:transform .28s ease}
 body.shopen .shscrim{opacity:1;pointer-events:auto}body.shopen .sheet{transform:none}body.shopen{overflow:hidden}
 .shb{position:relative;max-width:780px;margin:0 auto;background:var(--sf);border-radius:22px 22px 0 0;padding:10px max(5vw,18px) calc(24px + env(safe-area-inset-bottom,0px));box-shadow:0 -10px 40px rgba(0,0,0,.2)}
 .shg{width:44px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 6px}
@@ -1363,7 +1363,7 @@ html{background:var(--bg)}
 .nfl [aria-pressed=true] i{background:var(--ink);border-color:var(--ink)}.nfl [aria-pressed=true] i::after{content:'';width:5px;height:9px;border:solid var(--sf);border-width:0 2px 2px 0;transform:translate(0,-1px) rotate(45deg)}
 .nfl [aria-pressed=true]>span:first-child{font-weight:600}
 .nfm{margin:4px 0 0;font-size:14px}
-.nfa{position:sticky;bottom:calc(-24px - env(safe-area-inset-bottom,0px));background:var(--sf);margin:8px calc(-1 * max(5vw,18px)) 0;padding:12px max(5vw,18px) calc(14px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+.nfs{padding-bottom:0!important}.nfa{position:sticky;bottom:0;z-index:2;background:var(--sf);margin:8px calc(-1 * max(5vw,18px)) 0;padding:12px max(5vw,18px) calc(14px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
 .nfa .btn{width:100%;background:var(--ink);color:var(--sf);font-size:15.5px;min-height:46px}
 .nds{padding-top:10px}.nds .nkk{margin-top:6px}.nds h2{margin:2px 40px 6px 0;font-size:23px;line-height:1.24;letter-spacing:-.015em;outline:none}
 .ndsub{margin:0 0 10px;font-size:16px;line-height:1.5;color:var(--mut)}
