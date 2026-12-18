@@ -227,7 +227,7 @@ def motivo_de(title, desc, link):
             return m
     if PROMO_DESC.search(NORM(desc)):
         return "Contenido promocional"
-    if re.search(r"dataset: updated data|^[A-Z0-9_]{5,} - ", title, re.I):
+    if re.search(r"dataset: updated data", title, re.I) or re.match(r"[A-Z0-9]+_[A-Z0-9_]+ - ", title):
         return "Actualización técnica de una base de datos"
     return None
 
