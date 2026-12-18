@@ -13,6 +13,7 @@ UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML,
 BUDGET = float(sys.argv[1]) * 60 if len(sys.argv) > 1 else 40 * 60
 SOLO = sys.argv[2].split(",") if len(sys.argv) > 2 and sys.argv[2] else None
 T0 = time.time()
+DBG = bool(SOLO)
 HOY = dt.date.today()
 
 
@@ -140,10 +141,14 @@ def crawl(c):
         seen.add(u)
         try:
             f, ct, b = get(op, u)
-        except Exception:
+        except Exception as e:
+            if DBG:
+                print("  ", c.get("n"), u, "->", str(e)[:80])
             continue
         pages += 1
-        if "html" not in ct.lower():
+        if DBG:
+            print("  ", c.get("n"), u, ct[:30], len(b))
+        if "html" not in ct.lower() and not b.lstrip()[:15].lower().startswith((b"<!doctype", b"<html")):
             continue
         nav = []
         for h, t, pre in links(f, b):
@@ -151,6 +156,8 @@ def crawl(c):
             if not any(hn.endswith(x) for x in base_dom) and not re.search(r"q4cdn|q4web|gcs-web|globenewswire|notified|cision|euroland|mzweb|irpass|s2\.q4|edge\.media", hn):
                 continue
             ctx = t + " | " + pre[-200:]
+            if DBG and DOC.search(h) and re.search(r"202[56]|2[56]\b", t + h + pre[-80:]):
+                print("     pdf?", h[:110], "|", t[:60], "|", pre[-80:])
             if DOC.search(h) and not NOT.search(t + " " + h.split("?")[0]):
                 Q = quarters(t + " " + urllib.parse.unquote(h), fy_mar) or quarters(ctx, fy_mar)
                 pres = bool(PRES.search(t) or PRES.search(urllib.parse.unquote(h)))
@@ -169,7 +176,7 @@ def crawl(c):
     # los cuatro trimestres más recientes con presentación verificada
     res = {}
     for q in sorted(cand, reverse=True):
-        if len(res) >= 4 or (q[0], q[1]) > ((HOY.year, (HOY.month - 1) // 3 + 1)):
+        if len(res) >= 4 or (q[0], q[1]) >= ((HOY.year, (HOY.month - 1) // 3 + 1)):
             continue
         for sc, h, t in sorted(cand[q], key=lambda x: -x[0])[:3]:
             ok, fin = pdf_ok(op, h)
