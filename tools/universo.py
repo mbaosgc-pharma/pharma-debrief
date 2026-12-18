@@ -419,10 +419,11 @@ def main():
         for cik, s in S.items():
             T = [(t.replace(".", "-"), ex) for t, ex in s["tk"]]
             main_t = sorted(T, key=lambda x: (x[1] == "OTC", len(x[0])))[0]
-            hit = bycik.get(str(cik)) or next((bytk[t] for t, _ in T if t in bytk), None)
+            hit = bycik.get(str(cik)) or next((bytk[t] for t, _ in T if t in bytk), None) or byslug.get(slug(s["n"]))  # p. ej. ADR OTC de Ipsen (IPSEY) → Ipsen
             if hit:
                 r = U[hit]
-                r["cik"] = str(cik)
+                r["cik"] = r.get("cik") or str(cik)
+                r["tt"] = list(dict.fromkeys(list(r.get("tt") or []) + [t for t, _ in T]))[:6]
                 r["t"] = r.get("t") or main_t[0]
                 r["x"] = r.get("x") or main_t[1]
                 if "SEC EDGAR" not in r["src"]:
