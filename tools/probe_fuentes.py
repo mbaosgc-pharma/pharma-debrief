@@ -2,7 +2,7 @@ import json, urllib.request, urllib.parse, sys
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 def get(u, h=None, data=None):
     r = urllib.request.Request(u, headers=dict({"User-Agent": UA, "Accept": "application/json,*/*"}, **(h or {})), data=data)
-    with urllib.request.urlopen(r, timeout=60) as x:
+    with urllib.request.urlopen(r, timeout=150) as x:
         return x.status, dict(x.headers), x.read()
 def t(name, f):
     try:
@@ -11,7 +11,7 @@ def t(name, f):
         print("   ERROR", type(e).__name__, str(e)[:200])
 NH = {"Accept": "application/json, text/plain, */*", "Accept-Language": "en-US,en;q=0.9", "Origin": "https://www.nasdaq.com", "Referer": "https://www.nasdaq.com/"}
 def nasdaq():
-    st, h, b = get("https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=10000&offset=0&download=true", NH)
+    st, h, b = get("https://api.nasdaq.com/api/screener/stocks?tableonly=true&limit=25&offset=0&sector=health_care&download=true", NH)
     j = json.loads(b); rows = j["data"]["rows"]; print("   filas", len(rows), list(rows[0].keys()))
     import collections
     hc = [r for r in rows if r.get("sector") == "Health Care"]
@@ -43,3 +43,8 @@ def apps():
     st, h, b = get(u + "?tipo=version"); print("  ", st, b[:200])
 for n, f in [("nasdaq", nasdaq), ("wikidata", wd), ("wd cors", wdcors)]:
     t(n, f)
+
+def secsic():
+    st, h, b = get("https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&SIC=2834&type=10-K&dateb=&owner=include&count=100&output=atom", {"User-Agent": "Pharma Debrief contacto@pharma-debrief.app", "Accept": "application/atom+xml,*/*"})
+    print("  ", st, len(b), b[:900])
+t("sec sic", secsic)
