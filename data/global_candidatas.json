@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-18T03:00+00:00",
-"total_acontecimientos": 1560,
+"actualizado": "2026-12-18T04:03+00:00",
+"total_acontecimientos": 1567,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -264,6 +264,31 @@
 "medio": "Ars Technica",
 "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
 "titulo": "Apple and Micron announce $8.5 billion deal for American-made memory",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 2
+},
+{
+"evento": "g-a311e30e72",
+"puntuacion": 8,
+"titulo": "South Korea approves US$7.6 billion for Texas power plant ahead of Trump talks",
+"resumen": "The South Korean government has approved the transfer of US$7.6 billion to the United ‌States for a project to build a power plant in Texas, the industry ministry said on Friday. The decision to transfer the funds follow",
+"url": "https://www.scmp.com/news/asia/east-asia/article/3378559/south-korea-approves-us76-billion-texas-power-plant-ahead-trump-talks",
+"medio": "South China Morning Post",
+"fecha": "2026-12-18T03:54+00:00",
+"pre_categoria": "Empresas",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU.",
+"Asia-Pacífico"
+],
+"analisis": false,
+"otras": [
+{
+"medio": "Nikkei Asia",
+"url": "https://asia.nikkei.com/politics/international-relations/south-korea-approves-7.6bn-for-texas-power-plant-ahead-of-lee-trump-talks",
+"titulo": "South Korea approves $7.6bn for Texas power plant ahead of Lee-Trump talks",
 "idioma": "en"
 }
 ],
@@ -2102,36 +2127,6 @@
 "fuentes_independientes": 2
 },
 {
-"evento": "g-45bb10c959",
-"puntuacion": 8,
-"titulo": "Pablo Hernández de Cos, nombrado presidente del Banco Central Europeo",
-"resumen": "El Consejo Europeo ha nombrado a Pablo Hernández de Cos próximo presidente del BCE. Laurence Boone y Markus Brunnermeier han sido nombrados miembros del Comité Ejecutivo del BCE.",
-"url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/",
-"medio": "Consejo de la UE",
-"fecha": "2026-12-16T21:45+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "europeo",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-a2ab957d70",
-"puntuacion": 8,
-"titulo": "Press release - EU priorities for 2027: competitiveness, resilience and affordability",
-"resumen": "The Presidents of the EU institutions signed a new Joint Declaration today on their shared priorities: strengthening Europe's competitiveness, security, and social model by end of 2027. Source : © European Union, 2026 - ",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49385/",
-"medio": "Parlamento Europeo",
-"fecha": "2026-12-16T21:33+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "europeo",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
 "evento": "g-c9ac14bff8",
 "puntuacion": 8,
 "titulo": "Science Corp. Is Making a ‘Living’ Brain Implant",
@@ -2202,28 +2197,6 @@
 }
 ],
 "fuentes_independientes": 1
-},
-{
-"evento": "g-90a02915f4",
-"puntuacion": 7,
-"titulo": "EU slaps TikTok with record €1.9 billion fine over addictive design",
-"resumen": "The Commission has also ordered TikTok to disable infinite scrolling and default video autoplay.",
-"url": "https://www.politico.eu/article/eu-slaps-e1-9-billion-fine-on-tiktok-over-addictive-design/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-"medio": "Politico Europe",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "europeo",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Wired",
-"url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
-"titulo": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 2
 },
 {
 "evento": "g-3a0a761c4d",
@@ -2420,6 +2393,28 @@
 }
 ],
 "fuentes_independientes": 1
+},
+{
+"evento": "g-90a02915f4",
+"puntuacion": 7,
+"titulo": "EU slaps TikTok with record €1.9 billion fine over addictive design",
+"resumen": "The Commission has also ordered TikTok to disable infinite scrolling and default video autoplay.",
+"url": "https://www.politico.eu/article/eu-slaps-e1-9-billion-fine-on-tiktok-over-addictive-design/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+"medio": "Politico Europe",
+"fecha": "2026-12-17T11:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "europeo",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "Wired",
+"url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+"titulo": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 2
 },
 {
 "evento": "g-d53de3d02b",
@@ -3700,6 +3695,21 @@
 "fecha": "2026-12-16T23:00+00:00",
 "pre_categoria": null,
 "pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-156b7c1ac9",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Dirección General de Carreteras. Objeto: 38-O-6540; 51.738/25 Estabilización del talud en la Autovía A-8, calzada derecha, entre los PP.KK. 392+600 y 392+700. Provincia de Asturias. Expediente: C51253365400.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41337 - KBytes: 214 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41337",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
 "paises": [],
 "analisis": false,
 "otras": [],
