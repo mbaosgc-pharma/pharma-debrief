@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T21:16+00:00",
+ "actualizado": "2026-12-18T21:39+00:00",
  "pharma": [
   {
    "nombre": "Eli Lilly",
@@ -8,7 +8,7 @@
    "producto": "Obesidad y diabetes",
    "fecha": "2026-12-18",
    "apertura": 1322.0,
-   "cierre": 1315.88,
+   "cierre": 1315.0,
    "prev": 1325.0,
    "moneda": "USD",
    "estado": "cerrado",
@@ -20,9 +20,9 @@
     1347.48,
     1331.11,
     1325.0,
-    1315.88
+    1315.0
    ],
-   "var": -0.69
+   "var": -0.75
   },
   {
    "nombre": "Johnson & Johnson",
@@ -101,7 +101,7 @@
    "producto": "Keytruda",
    "fecha": "2026-12-18",
    "apertura": 138.05,
-   "cierre": 136.13,
+   "cierre": 136.02,
    "prev": 137.89,
    "moneda": "USD",
    "estado": "cerrado",
@@ -113,9 +113,9 @@
     135.94,
     134.27,
     137.89,
-    136.13
+    136.02
    ],
-   "var": -1.28
+   "var": -1.36
   },
   {
    "nombre": "AstraZeneca",
@@ -193,7 +193,7 @@
    "producto": "Oncología, vacunas",
    "fecha": "2026-12-18",
    "apertura": 25.99,
-   "cierre": 25.81,
+   "cierre": 25.79,
    "prev": 26.01,
    "moneda": "USD",
    "estado": "cerrado",
@@ -205,9 +205,9 @@
     26.59,
     25.5,
     26.01,
-    25.81
+    25.79
    ],
-   "var": -0.77
+   "var": -0.85
   },
   {
    "nombre": "Sanofi",
@@ -401,7 +401,7 @@
    "logo": "genmab",
    "producto": "Epkinly, royalties de Darzalex",
    "fecha": "2026-12-18",
-   "apertura": 52.38,
+   "apertura": 52.44,
    "cierre": 51.6,
    "prev": 53.03,
    "moneda": "USD",
@@ -534,7 +534,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 371.57,
-   "min": 311.77,
+   "min": 311.84,
    "serie": [
     363.1,
     388.65,
@@ -579,7 +579,7 @@
    "url": "https://finviz.com/news/425729/belite-bio-announces-extension-of-fda-review-timeline-for-tinlarebant-nda",
    "importancia": "Sería el primer tratamiento aprobado para la enfermedad de Stargardt tipo 1. La FDA amplió la revisión 3 meses (antes, 12 de febrero).",
    "fecha": "2026-12-18",
-   "apertura": 133.2,
+   "apertura": 133.02,
    "cierre": 131.23,
    "prev": 134.6,
    "moneda": "USD",
@@ -690,7 +690,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 56.5,
-   "min": 51.59,
+   "min": 51.6,
    "serie": [
     41.5,
     42.33,
