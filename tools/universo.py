@@ -447,41 +447,66 @@ def main():
                 put({"id": "mah:" + k, "n": c, "a": [], "src": ["FDA/EMA"], "mah": 1})
                 n_mah += 1
         print("titulares FDA/EMA nuevos:", n_mah)
-    # filiales y marcas: se agrupan bajo su matriz (Wikidata P749; «X dba Matriz…»; o nombre que empieza por el de una matriz cotizada)
+    # filiales y marcas: se integran en su matriz (una sola compañía por grupo). Matriz: Wikidata P749; «X dba Matriz…»; o un nombre
+    # que contiene, como palabra propia, el nombre de otra compañía del universo («Sanofi Medley», «Lundbeck Latvia», «Berlin-Chemie Menarini»).
+    # Las filiales que cotizan por su cuenta (Chugai, Hanmi…) se mantienen aparte porque tienen su propia cotización.
     if not solo_altas:
-        lst = {slug(r["n"]): i for i, r in U.items() if r.get("t") and len(slug(r["n"])) >= 5 and not r.get("fin")}
+        GEN = {"pharma", "pharmaceutical", "pharmaceuticals", "grupo", "group", "groupe", "laboratorios", "laboratories", "laboratoires", "international", "global",
+               "health", "healthcare", "medical", "biotech", "sciences", "science", "therapeutics", "chemie", "chemical", "berlin", "consumer", "products", "industries",
+               "holding", "holdings", "corporation", "company", "limited", "biologics", "biosciences", "farmaceutica", "farmaceutico", "pharmaceutique", "generics",
+               "medicines", "research", "services", "america", "europe", "china", "japan", "india", "latvia", "lietuva", "eesti", "polska", "france", "deutschland",
+               "italia", "espana", "iberia", "nordic", "korea", "canada", "brasil", "mexico", "united", "national", "general", "first", "north", "south", "pacific", "asia"}
         AMBIG = {"merck"}
-        nf = 0
+        base = {}
+        for i, r in U.items():  # posibles matrices: el nombre más corto por slug
+            k = slug(r["n"])
+            if len(k) >= 5 and k not in GEN and not r.get("fin") and (k not in base or (bool(r.get("t")), -len(r["n"])) > (bool(U[base[k]].get("t")), -len(U[base[k]]["n"]))):
+                base[k] = i
+        par = {}
         for i, r in U.items():
             if r.get("t"):
-                r.pop("par", None) if r.get("par") not in U else None
                 continue
-            par = r.get("par") if r.get("par") in U else None
-            if not par:
+            p0 = r.get("par") if r.get("par") in U and r.get("par") != i else None
+            if not p0:
                 m = re.search(r"\bd/?b/?a\b\s+(.+)$", r["n"], re.I)
-                cand = [m.group(1)] if m else []
-                w0 = fold(r["n"]).split()[0] if r["n"].split() else ""
-                cand.append(w0)
-                for c0 in cand:
-                    k = slug(c0)
-                    if k in AMBIG:
+                ws = [re.sub(r"[^a-z0-9]", "", w) for w in re.split(r"[\s\-/,()]+", fold(r["n"]))]
+                ws = [w for w in ws if w]
+                toks = ([slug(m.group(1))] if m else []) + [a + b for a, b in zip(ws, ws[1:])] + ws  # primero pares («gedeon richter»), luego palabras
+                own = slug(r["n"])
+                for t in toks:
+                    if len(t) < 5 or t in GEN or t in AMBIG or t == own:
                         continue
-                    hit = lst.get(k) or next((lst[x] for x in lst if k.startswith(x) and len(x) >= 5 and x not in AMBIG), None)
-                    if hit and hit != i:
-                        par = hit
+                    hit = base.get(t)
+                    if hit and hit != i and slug(U[hit]["n"]) != own:
+                        p0 = hit
                         break
-            if par and par != i:
-                r["par"] = par
-                nf += 1
-            else:
-                r.pop("par", None)
-        for i, r in U.items():  # la matriz lista sus filiales (para la ficha y el buscador)
-            if r.get("par") in U:
-                U[r["par"]].setdefault("fil", []).append(r["n"])
+            if p0:
+                par[i] = p0
+        def top(i, seen=()):  # matriz última (Genzyme → Sanofi aunque haya niveles intermedios)
+            j = par.get(i)
+            return top(j, seen + (i,)) if j and j not in seen and j in par else (j or i)
+        nf = 0
+        for i in list(par):
+            P = top(i)
+            if P == i or P not in U or i not in U:
+                continue
+            r, pr = U.pop(i), U[P]
+            pr.setdefault("fil", []).append(r["n"])
+            pr.setdefault("mids", []).append(i)
+            pr["mids"] += [m for m in r.get("mids", [])]
+            pr["fil"] += r.get("fil", [])
+            for k in ("src",):
+                pr[k] = list(dict.fromkeys(list(pr.get(k) or []) + list(r.get(k) or [])))
+            for k in ("q", "lei", "cik"):
+                if r.get(k):
+                    pr.setdefault("fil_" + k, []).append(r[k])
+            nf += 1
         for r in U.values():
+            r.pop("par", None) if r.get("par") not in U else None
             if r.get("fil"):
-                r["fil"] = sorted(set(r["fil"]))[:30]
-        print("filiales agrupadas bajo su matriz:", nf)
+                r["fil"] = sorted(set(r["fil"]))
+                r["mids"] = sorted(set(r["mids"]))
+        print("filiales integradas en su matriz:", nf)
     # altas de usuarios (búsqueda dinámica)
     for a in altas:
         i = a.get("id")

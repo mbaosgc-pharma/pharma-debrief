@@ -2681,7 +2681,7 @@ function coPipeHtml(n,R0){const {L,C}=coPipe(n,R0),cl=R0&&R0._u?CTLV[norm(n)]:un
   s+=G.map(([f,X])=>`<details class="ppg"${f>=3?' open':''}><summary>${FASEB[f]} <em>${X.length}</em></summary>${X.slice(0,25).map(x=>`<div class="ppi"><div><b>${esc(x.n)}</b><small>${esc(x.c||'')}${x.src==='adq'?` · <span class="aqt">${esc(x.d.tipo==='Licencia'?'Licenciada':'Adquirida')} de ${esc(coShort(coBase(x.d.objetivo)))} (${fmtd(x.d.fecha)})</span>`:x.src==='pdufa'?` · decisión FDA ${pcD(x.pdufa)}`:x.e?` · ${x.e} ensayo${x.e===1?'':'s'}`:''}</small></div><span class="ppm" aria-label="${FASEB[f]}">${[0,1,2,3,4].map(k=>`<i class="${k<=f?(x.src==='adq'?'aq':'on'):''}"></i>`).join('')}</span></div>`).join('')}${X.length>25?`<p class="note">Y ${X.length-25} más.</p>`:''}</details>`).join('');
   if(C&&(C.ampliaciones||[]).length)s+=`<h3 class="coh3">Ensayos para nuevas indicaciones de productos ya aprobados</h3><div class="chips wrap">${C.ampliaciones.slice(0,14).map(x=>`<span class="chip0">${esc(x.n)} · F${x.f}</span>`).join('')}</div>`;
   return s+`<p class="note">Cartera propia: ensayos de fase 1 a 3 activos en ClinicalTrials.gov con la compañía como patrocinador principal${C?` (${(C.ensayos||0).toLocaleString('es-ES')} ensayos)`:''}; cada molécula en su fase más avanzada. Registro: en revisión de la FDA. Adquirida: activos de las operaciones de 2026.</p>`}
-function coPort(n){const id=coId(n),own=pcOf(n).map(p=>[p,'']);
+function coPort(n){const id=coId(n),own=pcOf(n).map(p=>[p,'']);{const U0=coSelU&&coBase(coSelU.n)===n?coSelU:uByName(n);((U0&&U0.fil)||[]).forEach(f=>pcOf(f).forEach(p=>{if(!own.some(x=>x[0]===p))own.push([p,''])}))}
   ((MNA&&MNA.acuerdos)||[]).filter(a=>a.tipo!=='Licencia'&&coId(a.comprador)===id).forEach(a=>pcOf(a.objetivo).forEach(p=>{if(!own.some(x=>x[0]===p))own.push([p,a])}));
   {const seen=new Set();for(let i=own.length-1;i>=0;i--){}own.sort((a,b)=>pcSales(b[0])-pcSales(a[0])||String(a[0].n).length-String(b[0].n).length);own.splice(0,own.length,...own.filter(x=>{const k=pcFw(x[0]);if(k.length>=4&&seen.has(k))return false;seen.add(k);return true}))}
   own.sort((a,b)=>pcSales(b[0])-pcSales(a[0])||String((b[0].us&&b[0].us.ap)||(b[0].eu&&b[0].eu.ap)||'').localeCompare(String((a[0].us&&a[0].us.ap)||(a[0].eu&&a[0].eu.ap)||'')));return own}
@@ -2701,15 +2701,19 @@ function uLoad(){if(UNIV||UNIVP)return UNIVP;const b=CFG.archivo?'':(CFG.base||'
    .then(([u,q])=>{UNIV=u&&u.companias?u:{companias:[],error:true};UNIVB=(q&&q.cotizaciones)||{};UXRX=(UNIV.sufijos||[]).map(([p,s])=>{try{return [new RegExp(p,'i'),s]}catch(_){return null}}).filter(Boolean);uIndex();
      if(route==='buscar')drawSearch();if(route==='compania'||route==='mercados')render()});return UNIVP}
 function uIndex(){const B=UNIV?UNIV.companias:[],ids=new Set(B.map(c=>c.id)),L=B.concat(uExtra().filter(x=>!ids.has(x.id)));
-  UIDX=L.map(c=>({c,n:norm(c.n),s:coSlug(c.n),a:(c.a||[]).map(norm),t:[c.t,...(c.tt||[])].filter(Boolean).map(norm),o:norm(c.o||'')}))}
-const uById=id=>UIDX?((UIDX.find(x=>x.c.id===id)||{}).c||null):null;
+  UMID=new Map();L.forEach(c=>(c.mids||[]).forEach(m=>UMID.set(m,c)));
+  UIDX=L.map(c=>({c,n:norm(c.n),s:coSlug(c.n),a:(c.a||[]).map(norm),f:(c.fil||[]).map(norm),t:[c.t,...(c.tt||[])].filter(Boolean).map(norm),o:norm(c.o||'')}))}
+let UMID=new Map();
+/* una sola compañía por grupo: los identificadores de las filiales integradas llevan a su matriz */
+const uById=id=>UIDX?((UIDX.find(x=>x.c.id===id)||{}).c||UMID.get(id)||null):null;
 const uByT=t=>{if(!UIDX||!t)return null;const k=norm(t);return (UIDX.find(x=>x.t.includes(k))||{}).c||null};
 function uByName(n){if(!UIDX||!n)return null;const s=coSlug(n),k=norm(coBase(n));return (UIDX.find(x=>x.s===s&&s.length>2)||UIDX.find(x=>x.n===k||x.a.includes(k))||{}).c||null}
 function uSearch(q,n,listed){if(!UIDX)return [];q=norm(q).trim();if(q.length<2)return [];const qs=coSlug(q),R=[];
   for(const x of UIDX){if(listed&&!x.c.t)continue;let sc=0;
     if(x.t.includes(q)||x.t.some(t=>t.split('.')[0]===q))sc=100;else if(x.n===q||(qs.length>2&&x.s===qs))sc=95;else if(x.n.startsWith(q))sc=80;else if((' '+x.n).includes(' '+q))sc=65;
     else if(x.a.some(a=>a===q||a.startsWith(q)))sc=55;else if(x.o&&x.o.includes(q))sc=45;else if(qs.length>3&&x.s.startsWith(qs))sc=40;else if(x.n.includes(q)||x.a.some(a=>a.includes(q)))sc=30;
-    if(!sc)continue;if(UNIVB[x.c.id])sc+=8;if(x.c.co)sc+=6;if(x.c.fin)sc-=25;R.push([sc,x.c])}
+    let via='';if(!sc){const k=x.f.findIndex(f=>f===q||f.startsWith(q)||(' '+f).includes(' '+q));if(k>=0){sc=50;via=x.c.fil[k]}}
+    if(!sc)continue;if(via){R.push([sc,Object.assign({},x.c,{_via:via})]);continue}if(UNIVB[x.c.id])sc+=8;if(x.c.co)sc+=6;if(x.c.fin)sc-=25;R.push([sc,x.c])}
   R.sort((a,b)=>b[0]-a[0]||a[1].n.length-b[1].n.length);return uGroup(R.map(r=>r[1])).slice(0,n||8)}
 /* filiales y marcas: si la matriz aparece, se agrupan en su fila; si no, se muestran como «Filial de …» */
 function uGroup(L){const ids=new Set(L.map(c=>c.id)),cnt={},out=[];
@@ -2720,7 +2724,8 @@ function uSym(t,ex){t=String(t||'').trim().toUpperCase().replace(/^[A-Z]+\s*[:�
 /* búsqueda dinámica: Wikidata (compañías farmacéuticas o biotecnológicas de cualquier país, cotizadas o privadas) y, si la hoja
    tiene la versión 5 del script, Yahoo Finance (cotizadas del sector salud). Lo que encuentra y no estaba se incorpora al universo. */
 const WDA='https://www.wikidata.org/w/api.php?origin=*&format=json&';
-async function uLiveWD(q){const s=await (await fetch(WDA+'action=wbsearchentities&type=item&limit=20&language=es&uselang=es&search='+encodeURIComponent(q))).json();
+async function uLiveWD(q){return (await uLiveWD0(q)).map(r=>{const P=r.par?uById(r.par):null;return P?Object.assign({},P,{_via:r.n}):r})}
+async function uLiveWD0(q){const s=await (await fetch(WDA+'action=wbsearchentities&type=item&limit=20&language=es&uselang=es&search='+encodeURIComponent(q))).json();
   const DS={};(s.search||[]).forEach(x=>DS[x.id]=x.description||((x.display||{}).description||{}).value||'');
   const ids=(s.search||[]).map(x=>x.id).filter(id=>!uById('wd:'+id));if(!ids.length)return [];
   const e=await (await fetch(WDA+'action=wbgetentities&props=labels|aliases|claims|descriptions&languages=es|en&ids='+ids.slice(0,20).join('|'))).json();
@@ -2747,7 +2752,7 @@ function uQuote(u){if(!u||!u.t)return null;if(UNIVB[u.id])return UNIVB[u.id];if(
   UQ[u.t]=null;uProxy({tipo:'cotizacion',s:u.t}).then(j=>{UQ[u.t]=j?{t:j.t,px:j.px,v:j.v,s:j.s||[],c:j.c,x:j.x,f:j.f,live:1}:false;if(route==='compania'||route==='mercados')render()});return null}
 const uPending=u=>u&&u.t&&!UNIVB[u.id]&&UQ[u.t]===null;
 function uRec(u){if(!u)return null;const q=uQuote(u);return {nombre:u.n,ticker:u.t||null,bolsa:(q&&q.x)||u.x||'',moneda:(q&&q.c)||'',precio:q?q.px:null,var:q?q.v:null,serie:q?q.s:[],cap_usd:q&&q.cap,fecha:q&&q.f,cotiza:u.t?true:(u.fin?false:null),_u:u}}
-function uRow(u){const q=UNIVB[u.id],pa=u.par?uById(u.par):null,sub=[pa&&!u.t?'Filial de '+pa.n:u.t?u.t+(u.x?' · '+u.x:''):(u.fin?'Extinguida '+String(u.fin).slice(0,4):'Sin ticker: privada o no cotiza'),pa&&u.t?'filial de '+pa.n:'',u.p,u._nf?'+'+u._nf+' filial'+(u._nf>1?'es':'')+' y marcas':''].filter(Boolean).join(' · ');
+function uRow(u){const q=UNIVB[u.id],pa=u.par?uById(u.par):null,sub=[u._via?'Incluye '+u._via:'',pa&&!u.t?'Filial de '+pa.n:u.t?u.t+(u.x?' · '+u.x:''):(u.fin?'Extinguida '+String(u.fin).slice(0,4):'Sin ticker: privada o no cotiza'),pa&&u.t?'filial de '+pa.n:'',u.p].filter(Boolean).join(' · ');
   return `<button type="button" class="urow" data-uco="${esc(u.id)}">${coLogo(u.n,'s')}<span class="uinf"><b>${esc(u.n)}</b><small>${esc(sub)}</small></span>${q&&q.px!=null?`<em><span>${num(q.px)} <small>${esc(q.c||'')}</small></span>${q.v!=null?`<i class="${ucls(q.v)}">${sg(q.v)} %</i>`:''}</em>`:u.live?'<em><small class="unew">Nueva</small></em>':''}</button>`}
 function openU(id){const u=uById(id)||(UFOUND[id]||null);if(!u)return;if(u.live)uSaveExtra(u);navPush();coSelU=u;coSelN=u.n;coLoad();pcLoad();go('compania');try{pdCount('evento/ficha-compania',true,u.n)}catch(_){}}
 const UFOUND={};let coSelU=null;
@@ -3683,8 +3688,8 @@ async function drawSearch(){const box=document.getElementById('sres');if(!box)re
   if(q0.length>=3&&!PC)pcLoad().then(()=>{if(route==='buscar'&&sq.trim()===q0)drawSearch()});
   const pre=(FX.length?`<h2>Medicamentos</h2>`+fxList(FX):'')+(q0.length>=2?`<h2>Compañías</h2><div class="ures">${CN.map(uRow).join('')}${q0.length>=3?'<p class="note" id="ulive">Buscando también en Wikidata y Yahoo Finance…</p>':''}${!CN.length&&q0.length<3?`<p class="empty">${UIDX?'Ninguna compañía con ese nombre.':'Cargando el universo de compañías…'}</p>`:''}</div>`:'')+(FX.length||q0.length>=2?'<h2>Noticias</h2>':'');
   if(q0.length>=3)uLoad().then(()=>uLive(q0)).then(X=>{if(sq.trim()!==q0)return;const el=document.getElementById('ulive');if(!el)return;X.forEach(u=>UFOUND[u.id]=u);
-    const shown=new Set(CN.map(c=>c.id)),X2=X.filter(u=>!(u.par&&!u.t&&shown.has(u.par)));
-    el.outerHTML=X2.length?`<p class="note">Encontradas en vivo, aún no estaban en la plataforma:</p>`+X2.slice(0,8).map(uRow).join(''):(CN.length?'':'<p class="empty">Ninguna compañía farmacéutica o biotecnológica con ese nombre.</p>')});
+    const shown=new Set(CN.map(c=>c.id)),X2=X.filter((u,i)=>!shown.has(u.id)&&X.findIndex(v=>v.id===u.id)===i);
+    el.outerHTML=X2.length?(X2.some(u=>u.live)?`<p class="note">Encontradas en vivo, aún no estaban en la plataforma:</p>`:'')+X2.slice(0,8).map(uRow).join(''):(CN.length?'':'<p class="empty">Ninguna compañía farmacéutica o biotecnológica con ese nombre.</p>')});
   box.innerHTML=pre+((sq.trim()||skw)?`<p class="sub">${R.length} resultado${R.length===1?'':'s'} en ${new Set(A.map(n=>n._f)).size} ediciones</p>`+(R.slice(0,60).map(sitem).join('')||'<p class="empty">Sin resultados. Prueba con otra palabra.</p>'):'<p class="empty">Escribe una palabra o toca un tema. Busca en las noticias, ensayos, operaciones y política global de las últimas ediciones.</p>')}
 V.buscar=()=>head('buscar','Busca por palabras o por los temas clave que Claude asigna a cada noticia.')+`<label class="srch"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><input id="sq" type="search" enterkeyhint="search" placeholder="Ej.: obesidad, Lilly, biosimilares" value="${esc(sq)}" autocomplete="off"></label><div class="chips" id="skws"></div><div class="sres" id="sres"></div>`;
 
