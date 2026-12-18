@@ -2732,8 +2732,8 @@ async function uLiveWD(q){const s=await (await fetch(WDA+'action=wbsearchentitie
     const pais=(val(C,'P17')[0]||{}).id;tk.forEach(x=>need.add(x.ex));if(pais)need.add(pais);const en=((E.labels||{}).en||{}).value;
     out.push({id:'wd:'+id,q:id,n:lab,a:[...new Set([...((E.aliases||{}).es||[]),...((E.aliases||{}).en||[])].map(x=>x.value).concat(en&&en!==lab?[en]:[]))].slice(0,8),_tk:tk,_p:pais,
       w:val(C,'P856')[0]||null,lei:val(C,'P1278')[0]||null,cik:val(C,'P5531')[0]||null,o:(val(C,'P1448')[0]||{}).text||null,fin:(val(C,'P576')[0]||{}).time?String(val(C,'P576')[0].time).slice(1,11):null,src:['Wikidata (búsqueda en vivo)'],live:1})}
-  if(need.size){const L=await (await fetch(WDA+'action=wbgetentities&props=labels&languages=es|en&ids='+[...need].slice(0,50).join('|'))).json(),lb=id=>{const x=(L.entities||{})[id];return x?(((x.labels||{}).es||(x.labels||{}).en||{}).value||null):null};
-    out.forEach(r=>{r.p=r._p?lb(r._p):null;const T=r._tk.map(x=>uSym(x.t,lb(x.ex)||'')).filter(Boolean);r.t=T[0]||null;r.tt=T.slice(0,4);r.x=r._tk[0]?lb(r._tk[0].ex):null;delete r._tk;delete r._p;if(r.t&&uByT(r.t))r._dup=1})}
+  if(need.size){const L=await (await fetch(WDA+'action=wbgetentities&props=labels&languages=es|en&ids='+[...need].slice(0,50).join('|'))).json(),lb=(id,en)=>{const x=(L.entities||{})[id];if(!x)return null;const l=x.labels||{};return ((en?l.en||l.es:l.es||l.en)||{}).value||null};
+    out.forEach(r=>{r.p=r._p?lb(r._p):null;const T=r._tk.map(x=>uSym(x.t,lb(x.ex,1)||'')).filter(Boolean);r.t=T[0]||null;r.tt=T.slice(0,4);r.x=r._tk[0]?lb(r._tk[0].ex):null;delete r._tk;delete r._p;if(r.t&&uByT(r.t))r._dup=1})}
   return out.filter(r=>!r._dup)}
 async function uProxy(params){if(!REG||!REG.url)return null;try{const r=await fetch(REG.url+'?'+new URLSearchParams(params));const j=await r.json();return j&&j.ok?j:null}catch(_){return null}}
 async function uLiveYF(q){const j=await uProxy({tipo:'buscar',q});if(!j||!j.resultados)return [];
