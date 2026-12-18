@@ -202,7 +202,7 @@ def main():
     if SOLO:
         lista = [x for x in lista if x["id"] in SOLO or x.get("n") in SOLO]
     # no repetir en el día las que ya tienen sus cuatro trimestres al día
-    hecho = lambda p: p and p.get("fecha") == HOY.isoformat()
+    hecho = lambda p: not SOLO and p and p.get("fecha") == HOY.isoformat() and len(p.get("q") or {}) >= 4
     lista = [x for x in lista if not hecho(prev.get(x["id"]))]
     out = dict(prev)
     n = ok = 0
