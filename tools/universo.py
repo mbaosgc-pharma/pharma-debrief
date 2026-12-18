@@ -66,8 +66,14 @@ def slug(n):
 
 # ---------- 1. Wikidata ----------
 def sparql(q):
-    b = get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q), UA_WD, "application/sparql-results+json", 120)
-    return json.loads(b)["results"]["bindings"]
+    for k in range(4):  # a veces la respuesta llega cortada: se reintenta
+        try:
+            b = get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q), UA_WD, "application/sparql-results+json", 150)
+            return json.loads(b)["results"]["bindings"]
+        except (json.JSONDecodeError, KeyError) as e:
+            print("SPARQL incompleto, reintento", k + 1, e)
+            time.sleep(10 * (k + 1))
+    raise RuntimeError("Wikidata SPARQL no responde")
 
 
 def v(r, k):
