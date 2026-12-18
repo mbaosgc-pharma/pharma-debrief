@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-18",
  "etiqueta": "Viernes 18 de diciembre de 2026",
- "tipo": "Edición diaria y semanal",
- "actualizado": "08:17",
+ "tipo": "Edición diaria y semanal · actualizada a las 09:11",
+ "actualizado": "09:11",
  "resumen": [
   {
    "t": "La FDA aprueba Glemway (CagriSema) de Novo Nordisk, la primera combinación semanal de GLP-1 y amilina para la obesidad (−22,7 % de peso en REDEFINE 1); llegará a EE. UU. a principios de enero",
@@ -75,6 +75,106 @@
   }
  ],
  "actualidad": [
+  {
+   "id": "n9",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [
+    "oncologia"
+   ],
+   "titulo": "Myrio Therapeutics y Boehringer Ingelheim colaboran para descubrir anticuerpos muy selectivos contra cánceres de difícil tratamiento",
+   "titular": "Boehringer Ingelheim se alía con Myrio para buscar anticuerpos contra dianas intracelulares del cáncer",
+   "subtitulo": "Hasta cinco programas de descubrimiento con la plataforma ReD de la australiana Myrio, dirigidos a complejos péptido-HLA de tumores sólidos.",
+   "medio": "Myrio Therapeutics (nota de prensa)",
+   "fecha": "2026-12-17",
+   "hora": "14:00",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423435/0/en/myrio-therapeutics-and-boehringer-ingelheim-collaborate-to-discover-highly-selective-antibodies-for-hard-to-treat-cancers.html",
+   "puntos": [
+    "Hasta cinco programas sobre dianas intracelulares presentadas como péptido-HLA en la superficie tumoral",
+    "Pago inicial, hitos y royalties; importes no revelados",
+    "Myrio es una biotecnológica privada de Melbourne"
+   ],
+   "keywords": [
+    "Boehringer Ingelheim",
+    "Myrio Therapeutics",
+    "Anticuerpos",
+    "Tumores sólidos",
+    "Licencias"
+   ],
+   "confirmacion": "confirmado",
+   "alerta": false,
+   "cierre": false
+  },
+  {
+   "id": "n10",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [
+    "terapia-genica"
+   ],
+   "titulo": "Tenaya Therapeutics anuncia una transición en la dirección alineada con la priorización de su cartera",
+   "titular": "Tenaya buscará socios para sus terapias génicas cardiacas y cambia de director médico",
+   "subtitulo": "TN-201 (miocardiopatía hipertrófica) y TN-401 (MAVD) pasan a buscar socio para la fase avanzada; la compañía se centra en el inhibidor de HDAC6 TN-301.",
+   "medio": "Tenaya Therapeutics (nota de prensa)",
+   "fecha": "2026-12-17",
+   "hora": "14:05",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3423481/0/en/tenaya-therapeutics-announces-leadership-transition-aligned-with-portfolio-prioritization.html",
+   "puntos": [
+    "TN-201 (MYBPC3) y TN-401 (PKP2): búsqueda de socios para el desarrollo avanzado",
+    "Recursos a TN-301 (HDAC6), con al menos una fase 2 en el segundo semestre de 2027",
+    "Se jubila el director técnico (15-feb) y sale el director médico (1-ene); Matt Pollman, interino"
+   ],
+   "keywords": [
+    "Tenaya Therapeutics",
+    "Terapia génica",
+    "Miocardiopatía hipertrófica",
+    "TN-201",
+    "TN-301"
+   ],
+   "confirmacion": "confirmado",
+   "alerta": false,
+   "cierre": false,
+   "fuentes": [
+    {
+     "medio": "Endpoints News",
+     "url": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/",
+     "titulo": "Zealand halts an obesity trial; Tenaya stops gene therapies; antimicrobial data and deals"
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [
+    "oncologia"
+   ],
+   "titulo": "Prelude Therapeutics anuncia el precio de una oferta pública de 35 millones de dólares",
+   "titular": "Prelude capta 35 M$ para combinar su inhibidor PRMT5 con daraxonrasib en páncreas",
+   "subtitulo": "La biotecnológica coloca acciones a 4 $ tras anunciar que desarrollará PRT811 con el inhibidor RAS de Revolution Medicines en adenocarcinoma ductal de páncreas.",
+   "medio": "Prelude Therapeutics (nota de prensa)",
+   "fecha": "2026-12-18",
+   "hora": "04:51",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424165/0/en/prelude-therapeutics-announces-pricing-of-35-0-million-public-offering.html",
+   "puntos": [
+    "6,25 millones de acciones a 4,00 $ y warrants prefinanciados; unos 35 M$ brutos",
+    "Goldman Sachs, único colocador; cierre previsto hacia el 21 de diciembre",
+    "PRT811 + daraxonrasib mostró actividad preclínica en cáncer de páncreas con y sin deleción de MTAP"
+   ],
+   "keywords": [
+    "Prelude Therapeutics",
+    "PRMT5",
+    "Daraxonrasib",
+    "Cáncer de páncreas",
+    "Ampliación de capital"
+   ],
+   "confirmacion": "confirmado",
+   "alerta": false,
+   "cierre": false
+  },
   {
    "id": "n1",
    "ambito": "estatal",
@@ -576,7 +676,7 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 1331.47,
+    "max": 1331.5,
     "min": 1315.25,
     "serie": [
      1374.86,
@@ -623,7 +723,7 @@
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 285.57,
-    "min": 279.9,
+    "min": 279.85,
     "serie": [
      290.78,
      286.58,
@@ -639,23 +739,21 @@
     "logo": "roche",
     "producto": "Oncología y diagnóstico",
     "bolsa": "SIX Swiss",
-    "fecha": "2026-12-17",
-    "apertura": 387.0,
+    "fecha": "2026-12-16",
+    "apertura": 386.1,
     "cierre": 394.9,
-    "prev": 388.6,
+    "prev": 388.4,
     "moneda": "CHF",
-    "estado": "cerrado",
+    "estado": "en sesión",
     "fuente": "Yahoo Finance",
-    "max": 394.9,
-    "min": 386.2,
+    "max": 390.3,
+    "min": 386.0,
     "serie": [
-     393.0,
      387.7,
      388.4,
-     388.6,
-     394.9
+     388.6
     ],
-    "var": 1.62
+    "var": 1.67
    },
    {
     "nombre": "Merck & Co.",
@@ -669,7 +767,7 @@
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 139.61,
+    "max": 139.69,
     "min": 135.99,
     "serie": [
      139.17,
@@ -716,7 +814,7 @@
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 149.8,
-    "min": 147.62,
+    "min": 147.61,
     "serie": [
      151.71,
      149.52,
@@ -826,14 +924,14 @@
     "logo": "gilead",
     "producto": "Lenacapavir, anito-cel",
     "fecha": "2026-12-17",
-    "apertura": 154.7,
+    "apertura": 154.72,
     "cierre": 154.56,
     "prev": 155.24,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 155.35,
-    "min": 152.98,
+    "max": 155.37,
+    "min": 152.97,
     "serie": [
      166.23,
      159.62,
@@ -879,7 +977,7 @@
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 1037.85,
-    "min": 1020.21,
+    "min": 1017.55,
     "serie": [
      1041.1,
      1034.47,
@@ -918,13 +1016,13 @@
     "logo": "moderna",
     "producto": "Vacunas de ARNm",
     "fecha": "2026-12-17",
-    "apertura": 261.98,
+    "apertura": 262.2,
     "cierre": 242.05,
     "prev": 220.83,
     "moneda": "USD",
     "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 282.47,
+    "max": 282.5,
     "min": 239.25,
     "serie": [
      235.11,
@@ -964,7 +1062,7 @@
     "logo": "genmab",
     "producto": "Epkinly, royalties de Darzalex",
     "fecha": "2026-12-17",
-    "apertura": 51.96,
+    "apertura": 52.01,
     "cierre": 53.03,
     "prev": 52.2,
     "moneda": "USD",
@@ -1050,6 +1148,32 @@
  },
  "ensayos": {
   "resultados": [
+   {
+    "area": "Oftalmología",
+    "titulo": "ATSN-101 de Atsena en amaurosis congénita de Leber tipo 1: la mejora visual se mantiene a tres años (JAMA Ophthalmology)",
+    "fase": "Fase 1/2",
+    "medio": "Atsena Therapeutics (nota de prensa)",
+    "fecha": "2026-12-17",
+    "url": "https://www.globenewswire.com/news-release/2026/12/17/3423816/0/en/atsena-therapeutics-announces-positive-three-year-data-from-phase-1-2-trial-of-atsn-101-in-leber-congenital-amaurosis-type-1-published-in-jama-ophthalmology.html",
+    "puntos": [
+     "Terapia génica subretiniana de dosis única en 15 pacientes con LCA1 (GUCY2D)",
+     "Dosis alta: +19,0 dB en sensibilidad a la luz a 3 años en el ojo tratado (+1,8 dB sin tratar)",
+     "Sin eventos adversos graves relacionados; fase 3 global prevista en los próximos meses"
+    ],
+    "significa": "Durabilidad a tres años que respalda el paso a fase 3 con Nippon Shinyaku como socio en EE. UU. y Japón.",
+    "nct": "NCT03920007",
+    "areas": [
+     "terapia-genica"
+    ],
+    "keywords": [
+     "Atsena Therapeutics",
+     "ATSN-101",
+     "Terapia génica",
+     "Amaurosis congénita de Leber",
+     "Nippon Shinyaku"
+    ],
+    "alerta": false
+   },
    {
     "area": "Dermatología",
     "titulo": "ABS-201 de Absci en alopecia androgénica: datos interinos de fase 1/2a sin clara relación dosis-respuesta; la acción pierde un tercio",
