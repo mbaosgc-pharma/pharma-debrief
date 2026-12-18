@@ -128,7 +128,8 @@ def wikidata():
         q = qid(v(r, "c"))
         if q in W:
             W[q].setdefault("tk", []).append((v(r, "t"), v(r, "exl") or qid(v(r, "ex"))))
-    print(f"Wikidata: {len(W)} compañías · {sum(1 for w in W.values() if w.get('tk'))} con ticker · {sum(1 for w in W.values() if w.get('fin'))} extinguidas")
+    W["__clases__"] = {"ind": ind, "cls": cls}
+    print(f"Wikidata: {len(W) - 1} compañías · {sum(1 for w in W.values() if w.get('tk'))} con ticker · {sum(1 for w in W.values() if w.get('fin'))} extinguidas")
     return W
 
 
@@ -142,6 +143,7 @@ EXSUF = [(r"nasdaq(?! (copenhagen|stockholm|helsinki|iceland|riga|tallinn|vilniu
          (r"johannesburg", ".JO"), (r"b3|bm&f|bovespa|são paulo", ".SA"), (r"mexican stock|bolsa mexicana", ".MX"), (r"saudi|tadawul", ".SR"), (r"istanbul|borsa istanbul", ".IS"),
          (r"new zealand", ".NZ"), (r"bursa malaysia", ".KL"), (r"stock exchange of thailand", ".BK"), (r"indonesia stock", ".JK"), (r"philippine stock", ".PS"),
          (r"euronext oslo", ".OL"), (r"athens", ".AT"), (r"budapest", ".BD"), (r"prague", ".PR"), (r"iceland", ".IC")]
+EXSUF_RAW = list(EXSUF)
 EXSUF = [(re.compile(a, re.I), b) for a, b in EXSUF]
 
 
@@ -259,8 +261,10 @@ def main():
     altas = load("altas.json", {"altas": []}).get("altas", [])
     if solo_altas:
         U = {c["id"]: c for c in prev.get("companias", [])}
+        CLASES = prev.get("clases", {})
     else:
         W, S = wikidata(), sec()
+        CLASES = W.pop("__clases__")
         U = {}
         bycik, bytk, byslug = {}, {}, {}
 
@@ -359,7 +363,7 @@ def main():
            "privadas_o_sin_ticker": sum(1 for r in out if not r.get("t")), "extinguidas": sum(1 for r in out if r.get("fin")),
            "fuentes": {"Wikidata": "Compañías con sector farmacéutico o biotecnológico (cotizadas y privadas, todo el mundo)", "SEC EDGAR": "Registradas con SIC 2833-2836 y 8731 con ticker",
                        "Pharma Debrief": "Fichas existentes (operaciones, watchlist y blockbusters)", "Yahoo Finance": "Cotización del último mes, con retraso", "companiesmarketcap.com": "Capitalización en dólares"},
-           "companias": out}
+           "clases": CLASES, "sufijos": EXSUF_RAW, "companias": out}
     (D / "universo.json").write_text(json.dumps(res, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     (D / "universo_bolsa.json").write_text(json.dumps({"actualizado": res["actualizado"], "cotizaciones": B}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"universo: {res['total']} compañías · {res['cotizadas']} con ticker · {res['con_cotizacion']} con cotización · {res['privadas_o_sin_ticker']} sin ticker · {res['extinguidas']} extinguidas")
