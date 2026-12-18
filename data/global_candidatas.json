@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-18T10:02+00:00",
-"total_acontecimientos": 1851,
+"actualizado": "2026-12-18T10:58+00:00",
+"total_acontecimientos": 1889,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -62,6 +62,30 @@
 }
 ],
 "fuentes_independientes": 3
+},
+{
+"evento": "g-4aa5039fd4",
+"puntuacion": 9,
+"titulo": "Barcelona suspende la concesión de licencias para instalar centros de datos",
+"resumen": "La moratoria, de un año durante el que se pensará cómo se regulan, no incluye ni el Barcelona Supercomputing Center ni universidades o centros de investigación",
+"url": "https://elpais.com/espana/catalunya/2026-12-18/barcelona-suspende-la-concesion-de-licencias-para-instalar-centros-de-datos.html",
+"medio": "El País",
+"fecha": "2026-12-18T09:32+00:00",
+"pre_categoria": "Tecnología",
+"pre_ambito": "ccaa",
+"paises": [
+"Rusia"
+],
+"analisis": false,
+"otras": [
+{
+"medio": "El Confidencial",
+"url": "https://www.elconfidencial.com/empresas/2026-12-18/barcelona-suspende-licencias-centros-datos-1hms_4487440/",
+"titulo": "Barcelona suspende temporalmente la concesión de licencias para instalar centros de datos",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 2
 },
 {
 "evento": "g-c33089cc87",
@@ -294,6 +318,24 @@
 "fuentes_independientes": 2
 },
 {
+"evento": "g-fb5ac27d5f",
+"puntuacion": 8,
+"titulo": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
+"resumen": "European Commission News Brussels, 18 Dec 2026 Commission President von der Leyen and European Council President António Costa met with Indian Prime Minister Modi in Brussels on Wednesday, 16 December, wher...",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
+"medio": "Comisión Europea",
+"fecha": "2026-12-18T09:59+00:00",
+"pre_categoria": "Mercados",
+"pre_ambito": "internacional",
+"paises": [
+"India",
+"Ucrania"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
 "evento": "g-7a1d69d660",
 "puntuacion": 8,
 "titulo": "Enlargement: EU opens accession negotiations with Ukraine on the remaining two clusters",
@@ -447,11 +489,26 @@
 },
 {
 "medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEN00119",
-"titulo": "TEN00119 - \"Dataset: updated structure and data\"",
+"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TPS00082",
+"titulo": "TPS00082 - \"Dataset: updated structure and data\"",
 "idioma": "en"
 }
 ],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-2c230a6af0",
+"puntuacion": 8,
+"titulo": "Commission updates EU steel tariff quota distribution",
+"resumen": "European Commission Press release Brussels, 18 Dec 2026 The European Commission published today a new implementing act updating the distribution of steel tariff quotas to the EU's trading partners defined in an implement",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2852",
+"medio": "Comisión Europea",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "europeo",
+"paises": [],
+"analisis": false,
+"otras": [],
 "fuentes_independientes": 1
 },
 {
@@ -2314,6 +2371,105 @@
 "fuentes_independientes": 2
 },
 {
+"evento": "g-4437bfcb35",
+"puntuacion": 7,
+"titulo": "TEIBP030 - \"Dataset: updated structure and data\"",
+"resumen": "Balance of payments, current and capital account, monthly data",
+"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIBP030",
+"medio": "Eurostat",
+"fecha": "2026-12-18T11:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "Eurostat",
+"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIBP040",
+"titulo": "TEIBP040 - \"Dataset: updated structure and data\"",
+"idioma": "en"
+},
+{
+"medio": "Eurostat",
+"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS200",
+"titulo": "TEIIS200 - \"Dataset: updated structure and data\"",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-5d064efc76",
+"puntuacion": 7,
+"titulo": "TEIIS210 - \"Dataset: updated structure and data\"",
+"resumen": "Retail trade turnover - food, beverages and tobacco",
+"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS210",
+"medio": "Eurostat",
+"fecha": "2026-12-18T11:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "Eurostat",
+"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS220",
+"titulo": "TEIIS220 - \"Dataset: updated structure and data\"",
+"idioma": "en"
+},
+{
+"medio": "Eurostat",
+"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS230",
+"titulo": "TEIIS230 - \"Dataset: updated structure and data\"",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-ca146dc492",
+"puntuacion": 7,
+"titulo": "TEIIS240 - \"Dataset: updated structure and data\"",
+"resumen": "Retail trade volume of sales - total",
+"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS240",
+"medio": "Eurostat",
+"fecha": "2026-12-18T11:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "Eurostat",
+"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS250",
+"titulo": "TEIIS250 - \"Dataset: updated structure and data\"",
+"idioma": "en"
+},
+{
+"medio": "Eurostat",
+"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS260",
+"titulo": "TEIIS260 - \"Dataset: updated structure and data\"",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-8c3a9780c5",
+"puntuacion": 7,
+"titulo": "TEIIS270 - \"Dataset: updated structure and data\"",
+"resumen": "Retail trade volume of sales - automotive fuel",
+"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS270",
+"medio": "Eurostat",
+"fecha": "2026-12-18T11:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
 "evento": "g-552d1d501a",
 "puntuacion": 7,
 "titulo": "EU Balance of Payments and International Investment Position statistical sources and methods - B.o.p. and i.i.p. e-book",
@@ -2359,9 +2515,9 @@
 {
 "evento": "g-546652bb23",
 "puntuacion": 7,
-"titulo": "TPS00082 - \"Dataset: updated structure and data\"",
-"resumen": "Social benefits by function - million EUR",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TPS00082",
+"titulo": "TPS00083 - \"Dataset: updated structure and data\"",
+"resumen": "Net social benefits by function",
+"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TPS00083",
 "medio": "Eurostat",
 "fecha": "2026-12-17T23:00+00:00",
 "pre_categoria": null,
@@ -2371,8 +2527,14 @@
 "otras": [
 {
 "medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TPS00083",
-"titulo": "TPS00083 - \"Dataset: updated structure and data\"",
+"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIBP010",
+"titulo": "TEIBP010 - \"Dataset: updated structure and data\"",
+"idioma": "en"
+},
+{
+"medio": "Eurostat",
+"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIBP020",
+"titulo": "TEIBP020 - \"Dataset: updated structure and data\"",
 "idioma": "en"
 }
 ],
@@ -3619,111 +3781,6 @@
 "titulo": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública la solicitud presentada por Aquacría Lafigal S.L. para la concesión demanial consistente en la ampliación de piscifactoría de cría de lenguado en la explanada de La Figar.",
 "resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41496 - KBytes: 198 - Páginas: 1",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41496",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-bd5f8e2673",
-"puntuacion": 7,
-"titulo": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública solicitud de modificación sustancial de la concesión administrativa de Técnicas Submarinas S.L.",
-"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41497 - KBytes: 198 - Páginas: 1",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41497",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-27f5ec8ace",
-"puntuacion": 7,
-"titulo": "Anuncio de la Comisión Nacional de los Mercados y la Competencia por el que se hace pública la Resolución de 3 de diciembre de 2026 sobre la modificación de los criterios aplicables a la autorización de subasignaciones de numeración.",
-"resumen": "V. Anuncios. - B. Otros anuncios oficiales - COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA - Referencia: BOE-B-2026-41541 - KBytes: 199 - Páginas: 1",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41541",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-ef7f96ce21",
-"puntuacion": 7,
-"titulo": "Anuncio de 26/11/2026, de la Delegación Provincial de Desarrollo Sostenible de Albacete, sobre la admisión definitiva del permiso de investigación Tobarra, número 1.962.",
-"resumen": "V. Anuncios. - B. Otros anuncios oficiales - COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA - Referencia: BOE-B-2026-41543 - KBytes: 199 - Páginas: 1",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41543",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "ccaa",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-ed9eeda3a2",
-"puntuacion": 7,
-"titulo": "Anuncio de la Universidad de Las Palmas de Gran Canaria sobre extravío de título universitario.",
-"resumen": "V. Anuncios. - B. Otros anuncios oficiales - UNIVERSIDADES - Referencia: BOE-B-2026-41546 - KBytes: 196 - Páginas: 1",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41546",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "ccaa",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-21c36aae71",
-"puntuacion": 7,
-"titulo": "Anuncio de la Facultad de Ciencias Políticas y Sociología de la Universidad Complutense de Madrid sobre extravío de título universitario.",
-"resumen": "V. Anuncios. - B. Otros anuncios oficiales - UNIVERSIDADES - Referencia: BOE-B-2026-41547 - KBytes: 196 - Páginas: 1",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41547",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-c9ea408f5e",
-"puntuacion": 7,
-"titulo": "Anuncio de la Comunidad de Regantes de Isso sobre la convocatoria de la Asamblea General Ordinaria.",
-"resumen": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2026-41548 - KBytes: 198 - Páginas: 1",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41548",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-472c5cccea",
-"puntuacion": 7,
-"titulo": "Anuncio de la Comunidad de Regantes Santa Bárbara de Macastre sobre convocatoria de Junta.",
-"resumen": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2026-41549 - KBytes: 199 - Páginas: 1",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41549",
 "medio": "BOE",
 "fecha": "2026-12-17T23:00+00:00",
 "pre_categoria": null,
