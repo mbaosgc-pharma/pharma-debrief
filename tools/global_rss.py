@@ -219,6 +219,19 @@ def classify(t):
     return cats, subs, amb, paises
 
 
+def motivo_de(title, desc, link):
+    if SECT_EXCL.search(urllib.parse.urlsplit(link).path + "/"):
+        return "Sección fuera de alcance (deportes, ocio, estilo…)"
+    for m, rx in EXCL:  # sobre el titular: las entradillas traen texto genérico que daba falsos descartes
+        if rx.search(NORM(title)):
+            return m
+    if PROMO_DESC.search(NORM(desc)):
+        return "Contenido promocional"
+    if re.search(r"dataset: updated data|^[A-Z0-9_]{5,} - ", title, re.I):
+        return "Actualización técnica de una base de datos"
+    return None
+
+
 def canon(u):
     try:
         p = urllib.parse.urlsplit(u.strip())
@@ -296,6 +309,14 @@ def main():
                 seen.add(uc)
                 if uc in old:
                     p = old[uc]
+                    m2 = motivo_de(i["title"], i["desc"], i["link"])
+                    if m2:  # reglas nuevas también sobre lo ya recopilado
+                        descartes.append({"fecha": NOW.isoformat(timespec="minutes"), "fuente": s["nombre"], "titulo": i["title"][:200], "url": i["link"], "motivo": m2})
+                        continue
+                    c2, s2, a2, p2 = classify(i["title"] + " · " + i["desc"] + " " + " ".join(i["cats"]))
+                    if a2 == "internacional" and not p2 and s["pais"] == "España":
+                        a2 = "estatal"
+                    p.update({"pre_categorias": c2[:3], "subcategorias": s2[:6], "pre_ambito": a2, "paises": p2})
                     if p.get("titulo") != i["title"]:  # actualización material del titular en la misma URL
                         p["titulo_anterior"] = p.get("titulo")
                         p["titulo"] = i["title"]
@@ -307,18 +328,7 @@ def main():
                     continue  # anterior a la ventana: no es una publicación nueva
                 dia["descubiertas"] += 1
                 txt = i["title"] + " · " + i["desc"]
-                motivo = None
-                if SECT_EXCL.search(urllib.parse.urlsplit(i["link"]).path + "/"):
-                    motivo = "Sección fuera de alcance (deportes, ocio, estilo…)"
-                else:
-                    for m, rx in EXCL:  # sobre el titular: las entradillas traen texto genérico que daba falsos descartes
-                        if rx.search(NORM(i["title"])):
-                            motivo = m
-                            break
-                    if not motivo and PROMO_DESC.search(NORM(i["desc"])):
-                        motivo = "Contenido promocional"
-                    if not motivo and re.search(r"dataset: updated data|^[A-Z0-9_]{5,} - ", i["title"]):
-                        motivo = "Actualización técnica de una base de datos"
+                motivo = motivo_de(i["title"], i["desc"], i["link"])
                 if motivo:
                     dia["descartadas"] += 1
                     descartes.append({"fecha": NOW.isoformat(timespec="minutes"), "fuente": s["nombre"], "titulo": i["title"][:200], "url": i["link"], "motivo": motivo})
@@ -336,7 +346,7 @@ def main():
                 dia["recopiladas"] += 1
                 nuevas.append(p)
                 todas.append(p)
-    todas += [p for uc, p in old.items() if uc not in seen]  # siguen en la ventana aunque el RSS ya no las muestre
+    todas += [p for uc, p in old.items() if uc not in seen and not motivo_de(p["titulo"], p.get("resumen", ""), p["url"])]  # siguen en la ventana aunque el RSS ya no las muestre
     # 3) ventana y agrupación (técnica y textual, mismo idioma; entre idiomas la decide la redacción)
     lim = NOW - dt.timedelta(hours=VENTANA_H)
     todas = [p for p in todas if pdate(p["fecha"]) and pdate(p["fecha"]) >= lim]
