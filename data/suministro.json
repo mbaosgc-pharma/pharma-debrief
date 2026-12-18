@@ -1,7 +1,7 @@
 {
- "actualizado": "2026-12-18T11:19Z",
+ "actualizado": "2026-12-18T16:20Z",
  "fuente": "AEMPS · CIMA (problemas de suministro)",
- "activos": 939,
+ "activos": 934,
  "items": [
   {
    "cn": "685786",
@@ -1868,14 +1868,6 @@
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
-   "cn": "663979",
-   "nombre": "ACARBOSA VIATRIS 50 MG COMPRIMIDOS, 100 comprimidos",
-   "inicio": "2026-11-05",
-   "fin_previsto": null,
-   "tipo": 5,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
    "cn": "722015",
    "nombre": "DAGAN 10 MG COMPRIMIDOS BUCODISPERSABLES EFG 30 comprimidos",
    "inicio": "2026-11-05",
@@ -1954,14 +1946,6 @@
    "fin_previsto": "2027-01-28",
    "tipo": 5,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
-   "cn": "936526",
-   "nombre": "TROMALYT 300, CAPSULAS DURAS DE LIBERACION PROLONGADA , 28 cápsulas",
-   "inicio": "2026-11-04",
-   "fin_previsto": null,
-   "tipo": 3,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "698825",
@@ -2426,14 +2410,6 @@
    "fin_previsto": "2027-01-28",
    "tipo": 9,
    "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
-  },
-  {
-   "cn": "719821",
-   "nombre": "ANAGRELIDA STADA 0,5 MG CAPSULAS DURAS EFG, 100 cápsulas",
-   "inicio": "2026-10-25",
-   "fin_previsto": null,
-   "tipo": 5,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "730302",
@@ -3202,6 +3178,30 @@
    "fin_previsto": "2027-02-25",
    "tipo": 5,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "712905",
+   "nombre": "PALONOSETRON ACCORD 250 MICROGRAMOS SOLUCION INYECTABLE EFG, 1 vial de 5 ml",
+   "inicio": "2026-09-21",
+   "fin_previsto": "2026-12-30",
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "728173",
+   "nombre": "PITAVASTATINA KERN PHARMA 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 28 comprimidos",
+   "inicio": "2026-09-21",
+   "fin_previsto": "2027-01-10",
+   "tipo": 5,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "653154",
+   "nombre": "PRIMENE 10% SOLUCIÓN PARA PERFUSIÓN , 1 frasco de 250 ml",
+   "inicio": "2026-09-21",
+   "fin_previsto": "2027-09-09",
+   "tipo": 10,
+   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano y con caducidad inferior a 3 meses."
   }
  ]
 }
