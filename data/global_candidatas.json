@@ -1,8 +1,38 @@
 {
-"actualizado": "2026-12-18T20:54+00:00",
-"total_acontecimientos": 2202,
+"actualizado": "2026-12-18T21:52+00:00",
+"total_acontecimientos": 2190,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
+{
+"evento": "g-06399a7633",
+"puntuacion": 12,
+"titulo": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
+"resumen": "El joven recibió su sentencia en una corte federal de Nueva York dos años después del asesinato del ejecutivo. “La idea de que yo pudiera ser un héroe y Brian Thompson un villano es totalmente errónea”, dijo Mangione en ",
+"url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
+"medio": "El País",
+"fecha": "2026-12-18T21:27+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU."
+],
+"analisis": false,
+"otras": [
+{
+"medio": "Europa Press",
+"url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
+"titulo": "Luigi Mangione, condenado a 35 años de cárcel por el asesinato del CEO de UnitedHealthCare",
+"idioma": "es"
+},
+{
+"medio": "El Confidencial",
+"url": "https://www.elconfidencial.com/mundo/2026-12-18/mangione-condena-35-anos_4488224/",
+"titulo": "Luigi Mangione, condenado a 35 años de cárcel por el asesinato del CEO de UnitedHealthCare",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 3
+},
 {
 "evento": "g-02b5ad6881",
 "puntuacion": 12,
@@ -36,28 +66,30 @@
 "fuentes_independientes": 3
 },
 {
-"evento": "g-a5f7465cb0",
+"evento": "g-65474a8884",
 "puntuacion": 11,
-"titulo": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-"resumen": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users.",
-"url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-"medio": "CNBC",
-"fecha": "2026-12-17T12:17+00:00",
+"titulo": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+"resumen": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione is scheduled to appear at Manhattan federal court on Friday for his sentencing in the killin",
+"url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+"medio": "The Guardian",
+"fecha": "2026-12-18T08:00+00:00",
 "pre_categoria": null,
-"pre_ambito": "europeo",
-"paises": [],
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU."
+],
 "analisis": false,
 "otras": [
 {
-"medio": "Euractiv",
-"url": "https://www.rapporteur.com/news/eu-fines-tiktok-e1-91-billion-over-addictive-app-design/",
-"titulo": "EU fines TikTok €1.91 billion over addictive app design",
+"medio": "Financial Times",
+"url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
+"titulo": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
 "idioma": "en"
 },
 {
-"medio": "TechCrunch",
-"url": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
-"titulo": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+"medio": "Forbes",
+"url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/18/luigi-mangione-sentenced-to-over-35-years-in-prison/",
+"titulo": "Luigi Mangione Sentenced To Over 35 Years In Prison",
 "idioma": "en"
 }
 ],
@@ -2331,6 +2363,30 @@
 "fuentes_independientes": 1
 },
 {
+"evento": "g-fed6e9ef18",
+"puntuacion": 7,
+"titulo": "Luigi Mangione sentenced to over 35 years after health exec killing",
+"resumen": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+"url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+"medio": "Al Jazeera",
+"fecha": "2026-12-18T21:38+00:00",
+"pre_categoria": null,
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU."
+],
+"analisis": false,
+"otras": [
+{
+"medio": "South China Morning Post",
+"url": "https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo",
+"titulo": "Luigi Mangione sentenced to more than 35 years for killing US health insurance CEO",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 2
+},
+{
 "evento": "g-d353118b75",
 "puntuacion": 7,
 "titulo": "Enlargement: EU and Albania provisionally close negotiations on trans-European networks",
@@ -3756,36 +3812,6 @@
 "titulo": "Anuncio del Administrador de Infraestructuras Ferroviarias por el que se somete a información pública a efectos de declaración de la necesidad de ocupación del Proyecto de Construcción de Supresión del Paso a Nivel del P.K. 89/360 En La Línea Aranguren ¿ La Asunción Universidad de La Red de Ancho Métrico (Ram) T.M. Guardo (Palencia).",
 "resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41495 - KBytes: 230 - Páginas: 2",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41495",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-81272024b8",
-"puntuacion": 7,
-"titulo": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública la solicitud presentada por Aquacría Lafigal S.L. para la concesión demanial consistente en la ampliación de piscifactoría de cría de lenguado en la explanada de La Figar.",
-"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41496 - KBytes: 198 - Páginas: 1",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41496",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-bd5f8e2673",
-"puntuacion": 7,
-"titulo": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública solicitud de modificación sustancial de la concesión administrativa de Técnicas Submarinas S.L.",
-"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41497 - KBytes: 198 - Páginas: 1",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41497",
 "medio": "BOE",
 "fecha": "2026-12-17T23:00+00:00",
 "pre_categoria": null,
