@@ -1,15 +1,15 @@
 {
- "actualizado": "2026-12-17T19:03+01:00",
+ "actualizado": "2026-12-18T08:41+01:00",
  "cipm": {
   "docs": [
    {
     "tipo": "nota",
     "titulo": "Nota informativa CIPM Diciembre 2026",
-    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Diciembre_2026.pdf",
+    "url": "https://www.sanidad.gob.es/areas/farmacia/precios/comisionInteministerial/acuerdosNotasInformativas/docs/Nota_informativa_CIPM_Diciembreeee_2026.pdf",
     "mes": "2026-12",
-    "pdf": "pdf/cipm/Nota_informativa_CIPM_Diciembre_2026.pdf",
+    "pdf": "pdf/cipm/Nota_informativa_CIPM_Diciembreeee_2026.pdf",
+    "paginas": 3,
     "fecha": "2026-12-16",
-    "paginas": 2,
     "nuevos": [
      {
       "nombre": "Eurneffy",
@@ -20,17 +20,30 @@
      {
       "nombre": "Zynyz",
       "principio": "retifanlimab",
-      "indicacion": "Tratamiento, en combinación con carboplatino y paclitaxel, de primera línea en pacientes adultos con carcinoma de células escamosas del canal anal (CCECA) metastásico o localmente recurrente e inoperable. La nueva indicación del medicamento ya financiado para el que la CIPM ha propuesto la financiación en esta reunión es:",
+      "indicacion": "Tratamiento, en combinación con carboplatino y paclitaxel, de primera línea en pacientes adultos con carcinoma de células escamosas del canal anal (CCECA) metastásico o localmente recurrente e inoperable.",
       "huerfano": true
      },
+     {
+      "nombre": "Trixeo Aerosphere",
+      "principio": "formoterol, glicopirronio, budesonida",
+      "indicacion": "Tratamiento de mantenimiento del asma en pacientes de 12 años o más que no están adecuadamente controlados con una combinación de una dosis media de corticosteroide inhalado y un agonista beta2 de acción prolongada.",
+      "huerfano": false
+     }
+    ],
+    "indicaciones": [
      {
       "nombre": "Scemblix",
       "principio": "asciminib",
       "indicacion": "Tratamiento de pacientes adultos con leucemia mieloide crónica en fase crónica con cromosoma Filadelfia positivo.",
       "huerfano": false
+     },
+     {
+      "nombre": "Apixabán: Se ha acordado la financiación para todas las presentaciones actualmen",
+      "principio": "",
+      "indicacion": "Apixabán: Se ha acordado la financiación para todas las presentaciones actualmente incluidas en la prestación farmacéutica del SNS para: o Tratamiento de la trombosis venosa profunda (TVP) y de la embolia pulmonar (EP), y prevención de las recurrencias de la TVP y de la EP en pacientes adultos. o Tratamiento del tromboembolismo venoso (TEV) y prevención del TEV recurrente en pacientes pediátricos de 28 días hasta menos de 18 años de edad.",
+      "huerfano": false
      }
     ],
-    "indicaciones": [],
     "v": 2
    },
    {
