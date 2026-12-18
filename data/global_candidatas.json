@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-18T14:09+00:00",
-"total_acontecimientos": 2122,
+"actualizado": "2026-12-18T15:00+00:00",
+"total_acontecimientos": 2159,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -317,28 +317,6 @@
 "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
 "titulo": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
 "idioma": "en"
-}
-],
-"fuentes_independientes": 2
-},
-{
-"evento": "g-e2b1c711cb",
-"puntuacion": 9,
-"titulo": "Deoleo prevé su disolución y liquidación tras vender su negocio a Dcoop y Acesur",
-"resumen": "Deoleo, fabricante de Hojiblanca y Carbonell, prevé su disolución y liquidación una vez que se cierre la venta de la totalidad de su participación en Deoleo Holding (el 50,996%) al consorcio formado por Dcoop y Acesur, c",
-"url": "https://www.europapress.es/economia/noticia-deoleo-preve-disolucion-liquidacion-vender-negocio-dcoop-acesur-20261217085245.html",
-"medio": "Europa Press",
-"fecha": "2026-12-17T07:52+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Cinco Días",
-"url": "https://cincodias.elpais.com/companias/2026-12-17/deoleo-preve-su-disolucion-y-liquidacion-tras-vender-su-negocio-a-dcoop-y-acesur.html",
-"titulo": "Deoleo prevé su disolución y liquidación tras vender su negocio a Dcoop y Acesur",
-"idioma": "es"
 }
 ],
 "fuentes_independientes": 2
@@ -2131,61 +2109,6 @@
 "fuentes_independientes": 1
 },
 {
-"evento": "g-b4919806d9",
-"puntuacion": 8,
-"titulo": "Press release - Regional funds post-2028: MEPs want funding in housing, urban and rural areas",
-"resumen": "The Regional Development Committee adopted its position on the EU’s future regional funds for 2028-2034 to help EU regions and local communities prosper. Committee on Regional Development Source : © European Union, 2026 ",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261204IPR49240/",
-"medio": "Parlamento Europeo",
-"fecha": "2026-12-17T08:57+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "europeo",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-8870aee0c4",
-"puntuacion": 8,
-"titulo": "Commission proposes amendments to support farmers facing energy crisis and water scarcity",
-"resumen": "European Commission Press release Brussels, 17 Dec 2026 The European Commission is today proposing targeted amendments to the Common Agricultural Policy (CAP) for 2023-2027.",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2869",
-"medio": "Comisión Europea",
-"fecha": "2026-12-17T08:49+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "europeo",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-a836feadd7",
-"puntuacion": 8,
-"titulo": "EU adopts 22nd package of sanctions against Russia*",
-"resumen": "European Commission Press release Brussels, 17 Dec 2026 The European Commission welcomes the adoption by EU Member States of the 22nd package of sanctions against Russia.",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2867",
-"medio": "Comisión Europea",
-"fecha": "2026-12-17T08:28+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "internacional",
-"paises": [
-"Rusia",
-"Ucrania"
-],
-"analisis": false,
-"otras": [
-{
-"medio": "Comisión Europea",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_2868",
-"titulo": "Questions and Answers on the 22nd package of sanctions against Russia",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
 "evento": "g-30aa7c598f",
 "puntuacion": 8,
 "titulo": "What we know about Andy Burnham's 10-year plan",
@@ -3815,6 +3738,66 @@
 "titulo": "Anuncio de formalización de contratos de: Junta de Contratación del Ministerio de Cultura . Objeto: Suministro de gasóleo \"C\" de calefacción para determinadas dependencias del Ministerio de Cultura. Expediente: JS260068.",
 "resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CULTURA - Referencia: BOE-B-2026-41476 - KBytes: 210 - Páginas: 2",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41476",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-8a37059d9f",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Subdirección General de Análisis Presupuestario y Gestión Financiera del Instituto de Mayores y Servicios Sociales . Objeto: Contrato de concesión del servicio de gestión de la cafetería del Centro de Atención a Personas con Discapacidad Física de Alcuéscar (Cáceres). Expediente: 505/2026.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030 - Referencia: BOE-B-2026-41480 - KBytes: 205 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41480",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-65c31e7791",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Dirección General del Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas (CIEMAT). Objeto: Obras de adecuación, renovación, pruebas y legalización integral de las salas de calderas y sus equipos, en el complejo CIEMAT-MONCLOA. Expediente: 306342.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Referencia: BOE-B-2026-41481 - KBytes: 217 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41481",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-ab4fed7d8e",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: Dirección General del Centro para el Desarrollo Tecnológico y la Innovación, E.P.E. Objeto: Servicios de delegado de protección de datos (DPD) y consultoría en materia de protección de datos del Centro para el Desarrollo Tecnológico y la Innovación, E.P.E. (CDTI) y la Sociedad Innvierte Economía Sostenible, SICC S.M.E., S.A. (INNVIERTE). Expediente: 11/2026 AB (SG/AJ).",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Referencia: BOE-B-2026-41483 - KBytes: 218 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41483",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-57322e0f42",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Dirección de la Agencia Espacial Española. Objeto: Contrato de servicios para la operación y mantenimiento del Centro Español de Vigilancia y Seguimiento Espacial (S3TOC) para la Agencia Espacial Española, mediante procedimiento abierto. Expediente: 2026/00000067.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Referencia: BOE-B-2026-41485 - KBytes: 215 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41485",
 "medio": "BOE",
 "fecha": "2026-12-17T23:00+00:00",
 "pre_categoria": null,
