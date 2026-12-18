@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-18",
  "periodo": "2026/2027",
  "trimestres": [
   "T4 2026",
@@ -16,12 +16,11 @@
    "area": "Obesidad",
    "indicacion": "Control de peso crónico en adultos con obesidad o sobrepeso",
    "por_que": "Primera combinación inyectable de un análogo de amilina con un GLP-1",
-   "pdufa": "2026-12",
-   "pdufa_aprox": true,
-   "estado": "PDUFA",
+   "pdufa": "2026-12-17",
+   "estado": "Aprobado (2026-12-17)",
    "ema_estado": "Sin solicitud en la UE confirmada en las fuentes revisadas",
    "ema_est": "T1 2028",
-   "url": "https://www.primetherapeutics.com/fda-decisions-expected-december-2026",
+   "url": "https://www.globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
    "alerta": true,
    "grupos": [
     "obesidad"
