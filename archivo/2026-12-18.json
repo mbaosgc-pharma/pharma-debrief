@@ -1,12 +1,17 @@
 {
  "fecha": "2026-12-18",
  "etiqueta": "Viernes 18 de diciembre de 2026",
- "tipo": "Edición diaria y semanal · actualizada a las 21:11",
- "actualizado": "21:11",
+ "tipo": "Edición diaria y semanal · actualizada al cierre",
+ "actualizado": "22:17",
  "resumen": [
   {
    "t": "La FDA aprueba Glemway (CagriSema) de Novo Nordisk, la primera combinación semanal de GLP-1 y amilina para la obesidad (−22,7 % de peso en REDEFINE 1); llegará a EE. UU. a principios de enero",
    "url": "https://www.globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
+   "alerta": true
+  },
+  {
+   "t": "La FDA propone la mayor reforma de las normas de ensayos clínicos desde 1987 y elige nueve proyectos para su piloto de IND acelerado (TrialBlazer)",
+   "url": "https://www.hhs.gov/press-room/fda-proposes-first-major-clinical-trial-regulatory-overhaul-in-40-years-operation-trialblazer.html",
    "alerta": true
   },
   {
@@ -15,13 +20,13 @@
    "alerta": false
   },
   {
-   "t": "La AEMPS comunica casi dos meses de falta de atorvastatina Viatris 20 mg; Zelboraf y Mektovi, también en desabastecimiento temporal",
-   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261218/aemps-desabastecimiento-dos-meses-conocido-tratamiento-colesterol/368778_0.html",
+   "t": "Alemania prepara unos 700 M€ anuales para eximir a las farmacéuticas del nuevo descuento obligatorio de precios a cambio de inversión (Rheinische Post)",
+   "url": "https://finance.yahoo.com/healthcare/articles/germany-plans-750-million-annual-075541011.html",
    "alerta": false
   },
   {
-   "t": "Alemania prepara unos 700 M€ anuales para eximir a las farmacéuticas del nuevo descuento obligatorio de precios a cambio de inversión (Rheinische Post)",
-   "url": "https://finance.yahoo.com/healthcare/articles/germany-plans-750-million-annual-075541011.html",
+   "t": "Novo Nordisk cierra con −2,2 % en Copenhague y cerca de −4 % en Nueva York pese a la aprobación de Glemway: dudas por precio y por el cara a cara con Zepbound",
+   "url": "https://www.financialmarkets.com/article/novos-glemway-approval-rally-turned-into-a-loss-by-the-copenhagen-close",
    "alerta": false
   }
  ],
@@ -75,6 +80,186 @@
   }
  ],
  "actualidad": [
+  {
+   "id": "c1",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "regulacion",
+   "areas": [],
+   "titulo": "FDA Proposes First Major Clinical Trial Regulatory Overhaul in 40 Years, Advances Operation TrialBlazer",
+   "titular": "La FDA propone la mayor reforma de las normas de ensayos clínicos desde 1987",
+   "subtitulo": "Propuesta de regla sobre responsabilidades de promotores e investigadores y selección de nueve parejas para el piloto de IND acelerado de Operation TrialBlazer.",
+   "medio": "HHS (nota de prensa)",
+   "fecha": "2026-12-18",
+   "hora": "19:19",
+   "url": "https://www.hhs.gov/press-room/fda-proposes-first-major-clinical-trial-regulatory-overhaul-in-40-years-operation-trialblazer.html",
+   "puntos": [
+    "Propuesta de regla sobre responsabilidades de promotores e investigadores: primera gran revisión desde 1987",
+    "Gestión de calidad proporcional al riesgo, supervisión de diseños nuevos, integridad de datos digitales y menos papeleo",
+    "Alineación con las guías internacionales ICH; la FDA anticipa «ahorros significativos» para la industria",
+    "Nueve parejas promotor-institución elegidas para el piloto de IND acelerado entre más de 100 solicitudes"
+   ],
+   "porque": "Puede abaratar y acelerar los ensayos en EE. UU. y reforzar su atractivo frente a Europa y China para la primera fase clínica.",
+   "keywords": [
+    "FDA",
+    "EE. UU.",
+    "Ensayos clínicos",
+    "Operation TrialBlazer",
+    "IND",
+    "ICH"
+   ],
+   "confirmacion": "confirmado",
+   "alerta": true,
+   "prioridad": "alta",
+   "cierre": true,
+   "fuentes": [
+    {
+     "medio": "Avacta (nota de prensa)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/18/3424625/0/en/avacta-s-ava6207-dual-payload-pre-cision-plus-peptide-drug-conjugate-program-selected-for-the-u-s-fda-trialblazer-expedited-ind-pilot-program.html",
+     "titulo": "Avacta's AVA6207 Dual Payload pre|CISION Plus Peptide Drug Conjugate Program Selected for the U.S. FDA TrialBlazer Expedited IND Pilot Program",
+     "hora": "19:53"
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [
+    "obesidad"
+   ],
+   "titulo": "Novo's Glemway Approval Rally Turned Into a Loss by the Copenhagen Close",
+   "titular": "Novo Nordisk cae un 2,2 % en Copenhague pese a la aprobación de Glemway",
+   "subtitulo": "La subida inicial del 3,5 % se convirtió en pérdidas; los ADR cedieron alrededor de un 4 % en Nueva York.",
+   "medio": "FinancialMarkets.com",
+   "fecha": "2026-12-18",
+   "url": "https://www.financialmarkets.com/article/novos-glemway-approval-rally-turned-into-a-loss-by-the-copenhagen-close",
+   "puntos": [
+    "Abrió a 289 coronas (+3,5 %) y cerró a 272,95 (−2,24 %): −6,4 % desde el máximo del día",
+    "Jefferies ve Glemway como «producto puente» y cuestiona el autopago de 299 $ frente a 349 $ de Wegovy",
+    "En el ensayo directo, Glemway logró ~20 % de pérdida de peso frente al 23,6 % de Zepbound",
+    "Precio de lista para asegurados y cobertura, a principios de enero"
+   ],
+   "keywords": [
+    "Novo Nordisk",
+    "Glemway",
+    "CagriSema",
+    "Obesidad",
+    "Eli Lilly",
+    "Bolsa"
+   ],
+   "confirmacion": "confirmado",
+   "alerta": false,
+   "cierre": true,
+   "fuentes": [
+    {
+     "medio": "International Business Times (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/healthcare/articles/novo-nordisks-weight-loss-shot-152605896.html",
+     "titulo": "Novo Nordisk's New Weight-Loss Shot Got FDA Approval. Its Stock is Still Falling.",
+     "hora": "16:26"
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "areas": [],
+   "titulo": "España, ante la oportunidad de liderar la nueva política europea de enfermedades raras",
+   "titular": "La Eurocámara pide un reglamento europeo de enfermedades raras; España busca liderarlo",
+   "subtitulo": "El Parlamento Europeo aprobó el 15 de diciembre el informe sobre el Plan de Acción de Enfermedades Raras; en España solo el 64 % de los huérfanos autorizados está financiado.",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-18",
+   "hora": "14:10",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261218/espana-ante-la-oportunidad-de-liderar-nueva-politica-europea-enfermedades-raras/368853_0.html",
+   "puntos": [
+    "Informe aprobado con 541 votos a favor, 44 en contra y 61 abstenciones; pide a la Comisión un reglamento específico",
+    "Aelmhu: 216 ensayos en enfermedades raras autorizados en España en 2025 (~22 % del total)",
+    "A 31 de agosto, el SNS financiaba 105 de los 164 medicamentos huérfanos autorizados en la UE (64 %)"
+   ],
+   "keywords": [
+    "Enfermedades raras",
+    "Medicamentos huérfanos",
+    "Parlamento Europeo",
+    "Aelmhu",
+    "Financiación",
+    "España"
+   ],
+   "confirmacion": "confirmado",
+   "alerta": false,
+   "cierre": true
+  },
+  {
+   "id": "c4",
+   "ambito": "estatal",
+   "tipo": "norma",
+   "tema": "regulacion",
+   "areas": [
+    "oncologia"
+   ],
+   "titulo": "El CSD modifica las prohibiciones antidopaje en diuréticos, inhaladores y corticoides",
+   "titular": "El CSD publica la lista antidopaje de 2027 con imlunestrant, seladelpar, eplerenona y finerenona",
+   "subtitulo": "La Resolución de 14 de diciembre del Consejo Superior de Deportes, en vigor el 1 de enero de 2027, incorpora cuatro fármacos ya prohibidos por la AMA y fija topes a los broncodilatadores inhalados.",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-18",
+   "hora": "11:00",
+   "url": "https://diariofarma.com/2026/12/18/el-csd-modifica-las-prohibiciones-antidopaje-en-diureticos-inhaladores-y-corticoides",
+   "puntos": [
+    "Entran imlunestrant (mama), seladelpar (colangitis biliar primaria), eplerenona y finerenona",
+    "Eplerenona y finerenona, prohibidas dentro y fuera de competición por su efecto enmascarante",
+    "Salbutamol inhalado permitido hasta 1.600 µg/24 h; formoterol, 54 µg/día"
+   ],
+   "keywords": [
+    "CSD",
+    "Antidopaje",
+    "BOE",
+    "Imlunestrant",
+    "Finerenona",
+    "Seladelpar"
+   ],
+   "confirmacion": "confirmado",
+   "alerta": false,
+   "cierre": true,
+   "fuentes": [
+    {
+     "medio": "Redacción Médica",
+     "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261218/cuatro-farmacos-contra-el-cancer-las-enfermedades-hepaticas-cardiovasculares-entran-en-la-lista-antidopaje/368801_0.html",
+     "titulo": "Cuatro fármacos contra el cáncer, las enfermedades hepáticas y cardiovasculares entran en la lista antidopaje",
+     "hora": "10:20"
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "areas": [],
+   "titulo": "«Europa debe ser un entorno competitivo para las biofarmacéuticas y evitar que se vayan a China o EEUU»",
+   "titular": "Merz Therapeutics pide a Europa competitividad para retener a las biofarmacéuticas",
+   "subtitulo": "Dan Staner, presidente para Europa de Merz Therapeutics, advierte del avance de China en I+D y de la presión de la política de precios de EE. UU.",
+   "medio": "Redacción Médica",
+   "fecha": "2026-12-18",
+   "hora": "13:11",
+   "url": "https://www.redaccionmedica.com/empresas/industria-farmaceutica/20261218/europa-debe-ser-un-entorno-competitivo-para-las-biofarmaceuticas-evitar-que-se-vayan-china-eeuu/368445_0.html",
+   "puntos": [
+    "Staner preside Merz Therapeutics Europa desde febrero de 2026",
+    "Señala el crecimiento de la I+D china y la presión de los precios de EE. UU. sobre Europa",
+    "Merz espera resultados de su fase 3 en migraña a finales de 2027"
+   ],
+   "keywords": [
+    "Merz Therapeutics",
+    "Competitividad",
+    "Europa",
+    "China",
+    "Política de precios"
+   ],
+   "confirmacion": "confirmado",
+   "alerta": false,
+   "cierre": true
+  },
   {
    "id": "u21a",
    "ambito": "internacional",
@@ -911,10 +1096,10 @@
     "producto": "Obesidad y diabetes",
     "fecha": "2026-12-18",
     "apertura": 1322.0,
-    "cierre": 1314.55,
+    "cierre": 1315.88,
     "prev": 1325.0,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 1325.58,
     "min": 1285.35,
@@ -923,9 +1108,9 @@
      1347.48,
      1331.11,
      1325.0,
-     1314.55
+     1315.88
     ],
-    "var": -0.79
+    "var": -0.69
    },
    {
     "nombre": "Johnson & Johnson",
@@ -934,21 +1119,21 @@
     "producto": "Oncología e inmunología",
     "fecha": "2026-12-18",
     "apertura": 252.88,
-    "cierre": 255.06,
+    "cierre": 254.11,
     "prev": 252.92,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 255.4,
+    "max": 256.03,
     "min": 251.32,
     "serie": [
      259.54,
      255.67,
      253.5,
      252.92,
-     255.06
+     254.11
     ],
-    "var": 0.85
+    "var": 0.47
    },
    {
     "nombre": "AbbVie",
@@ -957,10 +1142,10 @@
     "producto": "Skyrizi, Rinvoq",
     "fecha": "2026-12-18",
     "apertura": 285.41,
-    "cierre": 284.31,
+    "cierre": 285.17,
     "prev": 284.88,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 287.88,
     "min": 282.6,
@@ -969,9 +1154,9 @@
      280.53,
      284.5,
      284.88,
-     284.31
+     285.17
     ],
-    "var": -0.2
+    "var": 0.1
    },
    {
     "nombre": "Roche",
@@ -1004,10 +1189,10 @@
     "producto": "Keytruda",
     "fecha": "2026-12-18",
     "apertura": 138.05,
-    "cierre": 136.56,
+    "cierre": 136.13,
     "prev": 137.89,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 138.36,
     "min": 134.84,
@@ -1016,9 +1201,9 @@
      135.94,
      134.27,
      137.89,
-     136.57
+     136.13
     ],
-    "var": -0.96
+    "var": -1.28
    },
    {
     "nombre": "AstraZeneca",
@@ -1027,21 +1212,21 @@
     "producto": "Oncología, ADC",
     "fecha": "2026-12-18",
     "apertura": 175.89,
-    "cierre": 174.2,
+    "cierre": 173.3,
     "prev": 175.7,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 176.05,
-    "min": 173.19,
+    "min": 173.07,
     "serie": [
      180.5,
      177.31,
      173.58,
      175.7,
-     174.2
+     173.3
     ],
-    "var": -0.85
+    "var": -1.37
    },
    {
     "nombre": "Novartis",
@@ -1050,10 +1235,10 @@
     "producto": "Radioligandos",
     "fecha": "2026-12-18",
     "apertura": 149.83,
-    "cierre": 149.18,
+    "cierre": 148.82,
     "prev": 149.7,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 150.07,
     "min": 148.68,
@@ -1062,9 +1247,9 @@
      149.45,
      148.38,
      149.7,
-     149.18
+     148.82
     ],
-    "var": -0.35
+    "var": -0.59
    },
    {
     "nombre": "Novo Nordisk",
@@ -1073,10 +1258,10 @@
     "producto": "Semaglutida, CagriSema",
     "fecha": "2026-12-18",
     "apertura": 39.81,
-    "cierre": 38.7,
+    "cierre": 38.49,
     "prev": 40.21,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 39.86,
     "min": 38.41,
@@ -1085,9 +1270,9 @@
      39.89,
      39.61,
      40.21,
-     38.7
+     38.49
     ],
-    "var": -3.76
+    "var": -4.28
    },
    {
     "nombre": "Pfizer",
@@ -1096,10 +1281,10 @@
     "producto": "Oncología, vacunas",
     "fecha": "2026-12-18",
     "apertura": 25.99,
-    "cierre": 25.89,
+    "cierre": 25.81,
     "prev": 26.01,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 26.06,
     "min": 25.59,
@@ -1108,9 +1293,9 @@
      26.59,
      25.5,
      26.01,
-     25.89
+     25.81
     ],
-    "var": -0.46
+    "var": -0.77
    },
    {
     "nombre": "Sanofi",
@@ -1119,21 +1304,21 @@
     "producto": "Dupixent",
     "fecha": "2026-12-18",
     "apertura": 51.68,
-    "cierre": 51.95,
+    "cierre": 51.56,
     "prev": 51.72,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 51.97,
-    "min": 51.48,
+    "max": 51.98,
+    "min": 51.44,
     "serie": [
      52.92,
      52.96,
      51.84,
      51.72,
-     51.94
+     51.56
     ],
-    "var": 0.44
+    "var": -0.31
    }
   ],
   "biotech": [
@@ -1144,10 +1329,10 @@
     "producto": "MariTide (obesidad)",
     "fecha": "2026-12-18",
     "apertura": 475.71,
-    "cierre": 474.59,
+    "cierre": 475.54,
     "prev": 471.95,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 478.24,
     "min": 465.48,
@@ -1156,9 +1341,9 @@
      464.08,
      466.91,
      471.95,
-     474.59
+     475.54
     ],
-    "var": 0.56
+    "var": 0.76
    },
    {
     "nombre": "Gilead",
@@ -1167,21 +1352,21 @@
     "producto": "Lenacapavir, anito-cel",
     "fecha": "2026-12-18",
     "apertura": 155.03,
-    "cierre": 155.74,
+    "cierre": 156.56,
     "prev": 154.56,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 156.85,
+    "max": 156.9,
     "min": 153.16,
     "serie": [
      159.62,
      154.43,
      155.24,
      154.56,
-     155.74
+     156.56
     ],
-    "var": 0.76
+    "var": 1.29
    },
    {
     "nombre": "Vertex",
@@ -1190,10 +1375,10 @@
     "producto": "Dolor no opioide, renal",
     "fecha": "2026-12-18",
     "apertura": 527.03,
-    "cierre": 525.38,
+    "cierre": 524.96,
     "prev": 528.35,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 531.02,
     "min": 520.24,
@@ -1202,9 +1387,9 @@
      519.85,
      516.94,
      528.35,
-     525.38
+     524.96
     ],
-    "var": -0.56
+    "var": -0.64
    },
    {
     "nombre": "Regeneron",
@@ -1213,19 +1398,19 @@
     "producto": "Dupixent, oncología",
     "fecha": "2026-12-18",
     "apertura": 1024.74,
-    "cierre": 1029.84,
+    "cierre": 1029.9,
     "prev": 1023.72,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
-    "max": 1034.52,
+    "max": 1035.36,
     "min": 1012.29,
     "serie": [
      1034.47,
      1010.46,
      1022.52,
      1023.72,
-     1029.84
+     1029.9
     ],
     "var": 0.6
    },
@@ -1236,21 +1421,21 @@
     "producto": "Vyvgart (FcRn)",
     "fecha": "2026-12-18",
     "apertura": 1134.27,
-    "cierre": 1128.85,
+    "cierre": 1124.52,
     "prev": 1141.08,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 1136.77,
-    "min": 1124.12,
+    "min": 1121.39,
     "serie": [
      1125.22,
      1127.05,
      1132.99,
      1141.08,
-     1128.84
+     1124.52
     ],
-    "var": -1.07
+    "var": -1.45
    },
    {
     "nombre": "Moderna",
@@ -1259,10 +1444,10 @@
     "producto": "Vacunas de ARNm",
     "fecha": "2026-12-18",
     "apertura": 242.12,
-    "cierre": 239.45,
+    "cierre": 240.76,
     "prev": 242.05,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 247.88,
     "min": 226.3,
@@ -1271,9 +1456,9 @@
      218.63,
      220.83,
      242.05,
-     239.45
+     240.76
     ],
-    "var": -1.07
+    "var": -0.53
    },
    {
     "nombre": "BeOne Medicines",
@@ -1282,10 +1467,10 @@
     "producto": "Brukinsa (zanubrutinib)",
     "fecha": "2026-12-18",
     "apertura": 447.46,
-    "cierre": 448.33,
+    "cierre": 447.92,
     "prev": 444.58,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 451.42,
     "min": 443.23,
@@ -1294,9 +1479,9 @@
      433.74,
      443.56,
      444.58,
-     448.33
+     447.92
     ],
-    "var": 0.84
+    "var": 0.75
    },
    {
     "nombre": "Genmab",
@@ -1304,22 +1489,22 @@
     "logo": "genmab",
     "producto": "Epkinly, royalties de Darzalex",
     "fecha": "2026-12-18",
-    "apertura": 52.44,
-    "cierre": 51.92,
+    "apertura": 52.38,
+    "cierre": 51.6,
     "prev": 53.03,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 52.65,
-    "min": 51.79,
+    "min": 51.52,
     "serie": [
      52.9,
      53.23,
      52.2,
      53.03,
-     51.92
+     51.6
     ],
-    "var": -2.09
+    "var": -2.7
    },
    {
     "nombre": "Alnylam",
@@ -1327,11 +1512,11 @@
     "logo": "alnylam",
     "producto": "Amvuttra (ARNi)",
     "fecha": "2026-12-18",
-    "apertura": 171.99,
-    "cierre": 173.03,
+    "apertura": 170.76,
+    "cierre": 172.37,
     "prev": 171.22,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 174.46,
     "min": 169.63,
@@ -1340,9 +1525,9 @@
      166.35,
      170.12,
      171.22,
-     173.03
+     172.37
     ],
-    "var": 1.06
+    "var": 0.67
    },
    {
     "nombre": "Incyte",
@@ -1351,10 +1536,10 @@
     "producto": "Jakafi, Opzelura",
     "fecha": "2026-12-18",
     "apertura": 116.96,
-    "cierre": 118.03,
+    "cierre": 117.35,
     "prev": 118.36,
     "moneda": "USD",
-    "estado": "en sesión",
+    "estado": "cerrado",
     "fuente": "Yahoo Finance",
     "max": 118.78,
     "min": 116.96,
@@ -1363,28 +1548,22 @@
      117.5,
      116.28,
      118.36,
-     118.03
+     117.35
     ],
-    "var": -0.28
+    "var": -0.85
    }
   ],
-  "sesion_us": "2026-12-17",
-  "sesion_eu": "2026-12-17",
-  "resumen": "Mejor: Moderna (+9,61 %), por el análisis interino positivo de su vacuna de ARNm con Keytruda en cáncer de vejiga (INTerpath-005). Peor: Eli Lilly (−0,46 %). Novo Nordisk subió un 1,51 % antes de conocerse, tras el cierre, la aprobación de Glemway (CagriSema).",
-  "nota": "Cotizaciones de cierre del 17 de diciembre (ADR en EE. UU. para Roche, AstraZeneca, Novartis, Novo Nordisk, Sanofi, argenx y BeOne). Fuente: Yahoo Finance.",
+  "sesion_us": "2026-12-18",
+  "sesion_eu": "2026-12-18",
+  "resumen": "Mejor: Gilead (+1,29 %) en biotech y Roche (+1,22 %) en pharma. Peor: Novo Nordisk (−4,28 % en Nueva York; −2,24 % en Copenhague), que perdió la subida inicial por la aprobación de Glemway ante las dudas sobre su precio y su eficacia frente a Zepbound. Ningún valor se movió más de un ±5 %; sesión de vencimiento trimestral de derivados.",
+  "nota": "Cotizaciones de cierre del 18 de diciembre (ADR en EE. UU. para Roche, AstraZeneca, Novartis, Novo Nordisk, Sanofi, argenx y BeOne). Fuente: Yahoo Finance.",
   "otros": [],
   "notas": [
    {
-    "titulo": "La vacuna de ARNm de Merck y Moderna muestra eficacia en cáncer de vejiga",
-    "medio": "STAT",
-    "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
-    "texto": "Explica la subida del 9,61 % de Moderna y del 2,7 % de Merck."
-   },
-   {
-    "titulo": "FDA approves Novo's Glemway (CagriSema)",
-    "medio": "Novo Nordisk",
-    "url": "https://www.globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html",
-    "texto": "Aprobación anunciada a las 17:15 (hora de Nueva York), tras el cierre: la reacción de Novo Nordisk y Eli Lilly llegará hoy."
+    "titulo": "Novo's Glemway Approval Rally Turned Into a Loss by the Copenhagen Close",
+    "medio": "FinancialMarkets.com",
+    "url": "https://www.financialmarkets.com/article/novos-glemway-approval-rally-turned-into-a-loss-by-the-copenhagen-close",
+    "texto": "Explica la caída de Novo Nordisk (−4,28 %): Jefferies ve Glemway como «producto puente» y el mercado pesa el cara a cara con Zepbound."
    }
   ]
  },
