@@ -226,7 +226,7 @@ def spark(syms):
 def chart_meta(s):
     for host in ("query1", "query2"):
         try:
-            j = json.loads(get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(s)}?range=1mo&interval=1d", timeout=30, tries=1))
+            j = json.loads(get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(s)}?range=1mo&interval=1d", timeout=20, tries=1))
             r = j["chart"]["result"][0]
             cl = [round(x, 4) for x in r["indicators"]["quote"][0]["close"] if x is not None]
             m = r["meta"]
@@ -336,32 +336,38 @@ def main():
     syms = {r["t"]: i for i, r in U.items() if r.get("t") and not r.get("fin")}
     todo = list(syms) if not solo_altas else [r["t"] for i, r in U.items() if r.get("t") and i not in B]
     print("tickers a cotizar:", len(todo))
-    sp = spark(todo)
-    print("spark con datos:", len(sp))
     cap = caps() if not solo_altas else {}
     fecha = NOW.date().isoformat()
-    falt = [s for s in todo if s not in sp]
-    for s in todo:
-        i = syms.get(s)
-        if not i:
-            continue
-        q = sp.get(s)
-        if not q and s in falt[:300]:  # lo que spark no devuelve se reintenta con chart (máx. 300 por ejecución)
-            q = chart_meta(s)
-            time.sleep(0.25)
-        if q and not q.get("c"):
-            q["c"] = (B.get(i) or {}).get("c") or cur_of(s)
-        if not q or q.get("px") is None:
-            B.pop(i, None)
-            U[i]["sd"] = 1  # sin datos bursátiles en Yahoo para ese ticker
-            continue
-        U[i].pop("sd", None)
-        pr = q.get("prev") or (q["s"][-2] if len(q.get("s") or []) > 1 else None)
-        old = B.get(i, {})
-        B[i] = {"t": s, "px": q["px"], "v": round((q["px"] / pr - 1) * 100, 2) if pr else None, "s": q.get("s") or [], "c": q.get("c") or old.get("c"),
-                "x": q.get("x") or old.get("x") or U[i].get("x"), "cap": cap.get(s) or old.get("cap"), "f": fecha}
-        if B[i]["x"] and not U[i].get("x"):
-            U[i]["x"] = B[i]["x"]
+    # orden: fichas propias, cotizadas en EE. UU., resto; presupuesto de tiempo para no pasar de la hora del workflow
+    pri = lambda t: (0 if U[syms[t]].get("co") else 1 if "." not in t else 2, t)
+    todo = sorted(set(todo), key=pri)
+    import concurrent.futures as cf
+    t0, BUDGET, got, fail = time.time(), (25 * 60 if not solo_altas else 8 * 60), 0, 0
+
+    def one(sym):
+        if time.time() - t0 > BUDGET:
+            return sym, "tiempo"
+        return sym, chart_meta(sym)
+
+    with cf.ThreadPoolExecutor(5) as ex:
+        for sym, q in ex.map(one, todo):
+            i = syms.get(sym)
+            if not i or q == "tiempo":
+                continue
+            if not q or q.get("px") is None:
+                fail += 1
+                if i not in B:
+                    U[i]["sd"] = 1  # sin datos bursátiles en Yahoo para ese ticker
+                continue
+            got += 1
+            U[i].pop("sd", None)
+            pr = q.get("prev") or (q["s"][-2] if len(q.get("s") or []) > 1 else None)
+            old = B.get(i, {})
+            B[i] = {"t": sym, "px": q["px"], "v": round((q["px"] / pr - 1) * 100, 2) if pr else None, "s": q.get("s") or [], "c": q.get("c") or old.get("c") or cur_of(sym),
+                    "x": q.get("x") or old.get("x") or U[i].get("x"), "cap": cap.get(sym) or old.get("cap"), "f": fecha}
+            if B[i]["x"] and not U[i].get("x"):
+                U[i]["x"] = B[i]["x"]
+    print(f"cotizaciones: {got} actualizadas · {fail} sin datos · {len(todo) - got - fail} pendientes por tiempo (se conservan las anteriores)")
     L = sorted(U.values(), key=lambda r: (0 if r["id"] in B else 1, fold(r["n"])))
     out = []
     for r in L:
