@@ -224,16 +224,27 @@ def spark(syms):
     return out
 
 
+UA_YF = "Mozilla/5.0 (pharma-debrief; +https://mbaosgc-pharma.github.io/pharma-debrief/)"  # el mismo que usa tools/companias.py: con UA de navegador sin cookies Yahoo responde 429
+ERRS = {}
+
+
 def chart_meta(s):
     for host in ("query1", "query2"):
         try:
-            j = json.loads(get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(s)}?range=1mo&interval=1d", timeout=20, tries=1))
+            with urllib.request.urlopen(urllib.request.Request(f"https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(s)}?range=1mo&interval=1d", headers={"User-Agent": UA_YF}), timeout=20) as x:
+                j = json.loads(x.read())
             r = j["chart"]["result"][0]
             cl = [round(x, 4) for x in r["indicators"]["quote"][0]["close"] if x is not None]
             m = r["meta"]
             return {"s": cl[-23:], "px": m.get("regularMarketPrice") or (cl[-1] if cl else None), "prev": m.get("chartPreviousClose"), "c": m.get("currency"),
                     "x": m.get("fullExchangeName") or m.get("exchangeName"), "nm": m.get("longName") or m.get("shortName")}
-        except Exception:  # noqa: BLE001
+        except urllib.error.HTTPError as e:
+            ERRS[e.code] = ERRS.get(e.code, 0) + 1
+            if e.code == 404:
+                return None
+            time.sleep(1.5)
+        except Exception as e:  # noqa: BLE001
+            ERRS[type(e).__name__] = ERRS.get(type(e).__name__, 0) + 1
             time.sleep(0.8)
     return None
 
@@ -384,6 +395,7 @@ def main():
                     "x": q.get("x") or old.get("x") or U[i].get("x"), "cap": cap.get(sym) or old.get("cap"), "f": fecha}
             if B[i]["x"] and not U[i].get("x"):
                 U[i]["x"] = B[i]["x"]
+    print("errores Yahoo:", ERRS)
     print(f"cotizaciones: {got} actualizadas · {fail} sin datos · {len(todo) - got - fail} pendientes por tiempo (se conservan las anteriores)")
     L = sorted(U.values(), key=lambda r: (0 if r["id"] in B else 1, fold(r["n"])))
     out = []
