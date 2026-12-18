@@ -1,7 +1,31 @@
 {
- "actualizado": "2026-12-18T06:20Z",
+ "actualizado": "2026-12-18T11:19Z",
  "fuente": "BOE · API de datos abiertos (sumario)",
  "dias": [
+  {
+   "fecha": "2026-12-18",
+   "total": 225,
+   "items": [
+    {
+     "id": "BOE-B-2026-41478",
+     "titulo": "Anuncio de formalización de contratos de: Gerencia de Atención Sanitaria del Instituto Nacional de Gestión Sanitaria en Ceuta. Objeto: Servicio de oxigenoterapia medicinal y otras terapias respiratorias domiciliarias a pacientes del INGESA en Ceuta. Expediente: PA/2026/020/GCE.",
+     "departamento": "MINISTERIO DE SANIDAD",
+     "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+     "epigrafe": "",
+     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41478",
+     "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41478.pdf"
+    },
+    {
+     "id": "BOE-B-2026-41479",
+     "titulo": "Anuncio de formalización de contratos de: Gerencia de Atención Sanitaria de Melilla - Instituto Nacional de Gestión Sanitaria. Objeto: Suministro del medicamento exclusivo de la empresa ROCHE FARMA, S.A. para la Gerencia de Atención Sanitaria de Melilla. Expediente: P.N.S.P. 2026-164-GME.",
+     "departamento": "MINISTERIO DE SANIDAD",
+     "seccion": "V. Anuncios. - A. Contratación del Sector Público",
+     "epigrafe": "",
+     "url_html": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41479",
+     "url_pdf": "https://www.boe.es/boe/dias/2026/12/18/pdfs/BOE-B-2026-41479.pdf"
+    }
+   ]
+  },
   {
    "fecha": "2026-12-17",
    "total": 232,
