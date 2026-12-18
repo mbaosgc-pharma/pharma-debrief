@@ -237,6 +237,17 @@ def chart_meta(s):
     return None
 
 
+CURSUF = {"": "USD", ".L": "GBp", ".PA": "EUR", ".DE": "EUR", ".SW": "CHF", ".T": "JPY", ".HK": "HKD", ".NS": "INR", ".BO": "INR", ".SS": "CNY", ".SZ": "CNY",
+          ".KS": "KRW", ".KQ": "KRW", ".TO": "CAD", ".V": "CAD", ".AX": "AUD", ".CO": "DKK", ".ST": "SEK", ".OL": "NOK", ".HE": "EUR", ".MI": "EUR", ".MC": "EUR",
+          ".AS": "EUR", ".BR": "EUR", ".TA": "ILA", ".TW": "TWD", ".TWO": "TWD", ".SI": "SGD", ".WA": "PLN", ".VI": "EUR", ".LS": "EUR", ".IR": "EUR", ".JO": "ZAc",
+          ".SA": "BRL", ".MX": "MXN", ".SR": "SAR", ".IS": "TRY", ".NZ": "NZD", ".KL": "MYR", ".BK": "THB", ".JK": "IDR", ".PS": "PHP", ".AT": "EUR", ".BD": "HUF", ".PR": "CZK", ".IC": "ISK"}
+
+
+def cur_of(s):
+    m = re.search(r"\.[A-Z]{1,3}$", s or "")
+    return CURSUF.get(m.group(0) if m else "", None)
+
+
 def caps():
     try:
         txt = get("https://companiesmarketcap.com/?download=csv", timeout=60).decode("utf-8", "replace")
@@ -335,11 +346,11 @@ def main():
         if not i:
             continue
         q = sp.get(s)
-        meta = None
-        if not q or s in falt[:150] or i not in B or not B[i].get("c"):
-            meta = chart_meta(s) if (not q or not (B.get(i) or {}).get("c")) else None
+        if not q and s in falt[:300]:  # lo que spark no devuelve se reintenta con chart (máx. 300 por ejecución)
+            q = chart_meta(s)
             time.sleep(0.25)
-        q = meta or q
+        if q and not q.get("c"):
+            q["c"] = (B.get(i) or {}).get("c") or cur_of(s)
         if not q or q.get("px") is None:
             B.pop(i, None)
             U[i]["sd"] = 1  # sin datos bursátiles en Yahoo para ese ticker
