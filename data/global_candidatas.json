@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-18T11:55+00:00",
-"total_acontecimientos": 1955,
+"actualizado": "2026-12-18T13:16+00:00",
+"total_acontecimientos": 2071,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -158,6 +158,30 @@
 "fuentes_independientes": 2
 },
 {
+"evento": "g-6babf4b53f",
+"puntuacion": 9,
+"titulo": "Elizabeth Holmes, la fundadora de la empresa Theranos condenada por fraude, pide a un tribunal que anule su sentencia",
+"resumen": "En un documento a una corte de California, su defensa esgrime que el Gobierno suprimió información clave en su juicio",
+"url": "https://elpais.com/us/2026-12-18/elizabeth-holmes-la-fundadora-de-la-empresa-theranos-condenada-por-fraude-pide-a-un-tribunal-que-anule-su-sentencia.html",
+"medio": "El País",
+"fecha": "2026-12-18T04:02+00:00",
+"pre_categoria": "Política y sociedad",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU."
+],
+"analisis": false,
+"otras": [
+{
+"medio": "Europa Press",
+"url": "https://www.europapress.es/economia/noticia-economia-elizabeth-holmes-fundadora-theranos-condenada-fraude-pide-tribunal-eeuu-anule-sentencia-20261218124024.html",
+"titulo": "Elizabeth Holmes, fundadora de Theranos y condenada por fraude, pide a un tribunal de EEUU que anule su sentencia",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 2
+},
+{
 "evento": "g-1791bab7d7",
 "puntuacion": 9,
 "titulo": "BOJ Live News: Japan Raises Rates, Most Hikes Since 1989",
@@ -176,6 +200,30 @@
 "medio": "Nikkei Asia",
 "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989",
 "titulo": "BOJ raises rates to 1.5%; most hikes in a single year since 1989",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 2
+},
+{
+"evento": "g-74d359ecfd",
+"puntuacion": 9,
+"titulo": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+"resumen": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+"url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+"medio": "BBC News",
+"fecha": "2026-12-17T23:45+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU."
+],
+"analisis": false,
+"otras": [
+{
+"medio": "The Guardian",
+"url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+"titulo": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
 "idioma": "en"
 }
 ],
@@ -340,6 +388,21 @@
 }
 ],
 "fuentes_independientes": 2
+},
+{
+"evento": "g-e999947465",
+"puntuacion": 8,
+"titulo": "Guatemala: Council upholds restrictive measures for another year",
+"resumen": "The Council prolonged EU restrictive measures in view of the situation in Guatemala until 13 January 2028.",
+"url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/18/guatemala-council-upholds-restrictive-measures-for-another-year/",
+"medio": "Consejo de la UE",
+"fecha": "2026-12-18T12:00+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "europeo",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
 },
 {
 "evento": "g-4b9f4ebd0f",
@@ -2425,6 +2488,21 @@
 "fuentes_independientes": 2
 },
 {
+"evento": "g-d353118b75",
+"puntuacion": 7,
+"titulo": "Enlargement: EU and Albania provisionally close negotiations on trans-European networks",
+"resumen": "The EU and Albania provisionally closed accession negotiations on trans-European networks (chapter 21).",
+"url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/18/enlargement-eu-and-albania-provisionally-close-negotiations-on-trans-european-networks/",
+"medio": "Consejo de la UE",
+"fecha": "2026-12-18T12:25+00:00",
+"pre_categoria": null,
+"pre_ambito": "europeo",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
 "evento": "g-4437bfcb35",
 "puntuacion": 7,
 "titulo": "TEIBP030 - \"Dataset: updated structure and data\"",
@@ -3730,66 +3808,6 @@
 "titulo": "Anuncio de formalización de contratos de: Subdirección General de Análisis Presupuestario y Gestión Financiera del Instituto de Mayores y Servicios Sociales . Objeto: Contrato de concesión del servicio de gestión de la cafetería del Centro de Atención a Personas con Discapacidad Física de Alcuéscar (Cáceres). Expediente: 505/2026.",
 "resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030 - Referencia: BOE-B-2026-41480 - KBytes: 205 - Páginas: 1",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41480",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-65c31e7791",
-"puntuacion": 7,
-"titulo": "Anuncio de formalización de contratos de: Dirección General del Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas (CIEMAT). Objeto: Obras de adecuación, renovación, pruebas y legalización integral de las salas de calderas y sus equipos, en el complejo CIEMAT-MONCLOA. Expediente: 306342.",
-"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Referencia: BOE-B-2026-41481 - KBytes: 217 - Páginas: 2",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41481",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-ab4fed7d8e",
-"puntuacion": 7,
-"titulo": "Anuncio de licitación de: Dirección General del Centro para el Desarrollo Tecnológico y la Innovación, E.P.E. Objeto: Servicios de delegado de protección de datos (DPD) y consultoría en materia de protección de datos del Centro para el Desarrollo Tecnológico y la Innovación, E.P.E. (CDTI) y la Sociedad Innvierte Economía Sostenible, SICC S.M.E., S.A. (INNVIERTE). Expediente: 11/2026 AB (SG/AJ).",
-"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Referencia: BOE-B-2026-41483 - KBytes: 218 - Páginas: 3",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41483",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-57322e0f42",
-"puntuacion": 7,
-"titulo": "Anuncio de formalización de contratos de: Dirección de la Agencia Espacial Española. Objeto: Contrato de servicios para la operación y mantenimiento del Centro Español de Vigilancia y Seguimiento Espacial (S3TOC) para la Agencia Espacial Española, mediante procedimiento abierto. Expediente: 2026/00000067.",
-"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Referencia: BOE-B-2026-41485 - KBytes: 215 - Páginas: 2",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41485",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-08f237355d",
-"puntuacion": 7,
-"titulo": "Anuncio de licitación de: Dirección General de la Entidad Pública Empresarial RED.ES. Objeto: Servicio de asistencia para las actuaciones de auditorías técnicas de programas de Red.es en el marco del FEDER 2021-2027. Expediente: 030/26-AF.",
-"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA - Referencia: BOE-B-2026-41491 - KBytes: 220 - Páginas: 3",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41491",
 "medio": "BOE",
 "fecha": "2026-12-17T23:00+00:00",
 "pre_categoria": null,
