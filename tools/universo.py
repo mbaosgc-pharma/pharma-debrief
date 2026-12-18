@@ -87,7 +87,7 @@ def wikidata():
     for r in lab:
         Q.setdefault(v(r, "l"), []).append(qid(v(r, "x")))
     print("Wikidata clases:", Q)
-    ind = sorted(set([q for k in ("pharmaceutical industry", "biotechnology", "biopharmaceutical industry") for q in Q.get(k, [])] + ["Q12303494", "Q679692"]))  # + biotechnology industry, biopharmaceutical
+    ind = sorted(set([q for k in ("pharmaceutical industry", "biotechnology", "biopharmaceutical industry") for q in Q.get(k, [])] + ["Q12303494", "Q679692", "Q222046"]))  # + biotechnology industry, biopharmaceutical, genomics
     cls = sorted(set(q for k in ("pharmaceutical company", "biotechnology company", "biopharmaceutical company", "drug manufacturer", "pharmaceutical manufacturer") for q in Q.get(k, [])))
     vals_i = " ".join("wd:" + q for q in ind)
     vals_c = " ".join("wd:" + q for q in cls)
@@ -143,7 +143,7 @@ def wikidata():
 
 
 BIZ = ["Q4830453", "Q6881511", "Q891723", "Q783794", "Q167037", "Q43229", "Q1589009", "Q658255"]  # empresa, compañía, sociedad cotizada, corporación…
-DESC_RX = re.compile(r"pharmac|biotech|biopharm|farmac[eé]ut|biofarm|drug (company|maker|manufacturer|developer)|vaccine|vacuna|laboratorio farmac|generic drug|medicamento|biolog(ic|ics) (company|manufacturer)|biosimilar|cdmo|contract (development|manufacturing)", re.I)
+DESC_RX = re.compile(r"pharmac|biotech|biotecnol|biopharm|farmac[eé]ut|biofarm|pharmazeut|pharmaceutique|genomics company|drug (company|maker|manufacturer|developer)|vaccine|vacuna|laboratorio farmac|generic drug|medicamento|biolog(ic|ics) (company|manufacturer)|biosimilar|cdmo|contract (development|manufacturing)", re.I)
 
 
 def wd_api(params):
@@ -152,7 +152,7 @@ def wd_api(params):
 
 def wd_desc(W):
     found = set()
-    for term in ("pharmaceutical", "biopharmaceutical", "biotechnology", "farmacéutica", "pharmaceutique", "pharmazeutisch", "laboratorio farmacéutico", "generic drugs", "vaccine manufacturer"):
+    for term in ("pharmaceutical", "biopharmaceutical", "biotechnology", "farmacéutica", "biotecnología", "pharmaceutique", "pharmazeutisch", "laboratorio farmacéutico", "generic drugs", "vaccine manufacturer"):
         for c in BIZ[:4]:
             off = 0
             while off < 5000:
