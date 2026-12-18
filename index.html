@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-18T00:08:33+00:00 -->
+<!-- build-stamp 2026-12-18T00:09:04+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -3848,7 +3848,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-18T00:08:33+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-18T00:09:04+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
