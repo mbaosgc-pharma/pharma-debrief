@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-18T05:02+00:00",
-"total_acontecimientos": 1445,
+"actualizado": "2026-12-18T05:57+00:00",
+"total_acontecimientos": 1505,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -720,30 +720,6 @@
 "fuentes_independientes": 1
 },
 {
-"evento": "g-3471427c91",
-"puntuacion": 8,
-"titulo": "Telefónica cierra la venta de su filial en México a Melissa por 420 millones de euros",
-"resumen": "La operadora española ingresará 93 millones en efectivo y financiará el resto mediante un crédito al comprador",
-"url": "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html",
-"medio": "Cinco Días",
-"fecha": "2026-12-16T21:54+00:00",
-"pre_categoria": null,
-"pre_ambito": "internacional",
-"paises": [
-"América Latina"
-],
-"analisis": false,
-"otras": [
-{
-"medio": "La Vanguardia",
-"url": "https://www.lavanguardia.com/economia/20261217/11710449/telefonica-cierra-venta-empresas-mexico-420-millones-euros.html",
-"titulo": "Telefónica cierra la venta de sus empresas en México por 420 millones de euros",
-"idioma": "es"
-}
-],
-"fuentes_independientes": 2
-},
-{
 "evento": "g-c9ac14bff8",
 "puntuacion": 8,
 "titulo": "Science Corp. Is Making a ‘Living’ Brain Implant",
@@ -1091,6 +1067,468 @@
 "fuentes_independientes": 1
 },
 {
+"evento": "g-bc7cc9f219",
+"puntuacion": 6,
+"titulo": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
+"resumen": "Advocates say state took ‘quite extreme steps’ to amend heritage agreement for space project expected to seriously affect Eyre peninsula southern emu-wren and Mallee whipbird Get our breaking news email , free app or dai",
+"url": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
+"medio": "The Guardian",
+"fecha": "2026-12-18T05:48+00:00",
+"pre_categoria": "Salud y ciencia",
+"pre_ambito": "internacional",
+"paises": [
+"Asia-Pacífico"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-b90989050b",
+"puntuacion": 6,
+"titulo": "Pesimismo en los parqués pese a la subida del Nasdaq",
+"resumen": "Los futuros estadounidenses y europeos caen. El Nikkei sube un 1% tras la subida de tipos por parte del Banco de Japón al nivel más alto en 31 años",
+"url": "https://cincodias.elpais.com/mercados-financieros/2026-12-18/la-bolsa-y-el-ibex-35.html",
+"medio": "Cinco Días",
+"fecha": "2026-12-18T05:45+00:00",
+"pre_categoria": "Economía",
+"pre_ambito": "estatal",
+"paises": [
+"Japón"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-0c843abcaf",
+"puntuacion": 6,
+"titulo": "India coalmine explosion kills 42 as toxic gases impede rescue mission",
+"resumen": "Reaching the far end of the mine could take ‌up to five more days with hopes of finding any survivors fading Rescuers battled toxic gases on the sixth day of operations ⁠at an underground coalmine in eastern India on Fri",
+"url": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+"medio": "The Guardian",
+"fecha": "2026-12-18T05:33+00:00",
+"pre_categoria": "Empresas",
+"pre_ambito": "internacional",
+"paises": [
+"India"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-d121ebddab",
+"puntuacion": 6,
+"titulo": "Black Box Extends Rally on $140 Million Texas Data Center Order",
+"resumen": "Black Box Ltd. shares soared Friday after the Indian digital infrastructure provider secured an additional $140 million order from a US hyperscaler for a data center project in Texas, extending a rally that has more than",
+"url": "https://www.bloomberg.com/news/articles/2026-12-18/black-box-extends-rally-on-140-million-texas-data-center-order",
+"medio": "Bloomberg",
+"fecha": "2026-12-18T05:29+00:00",
+"pre_categoria": "Mercados",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU."
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-b76eae1973",
+"puntuacion": 6,
+"titulo": "USDD/THB: Thai Baht Falls to 20-Month Low on Stock Outflows, Tourism Risks",
+"resumen": "The Thai baht dropped to its lowest level in 20 months as foreign outflows from stocks and a slowdown in tourism weighed on the currency.",
+"url": "https://www.bloomberg.com/news/articles/2026-12-18/usdd-thb-thai-baht-falls-to-20-month-low-on-stock-outflows-tourism-risks",
+"medio": "Bloomberg",
+"fecha": "2026-12-18T05:27+00:00",
+"pre_categoria": "Mercados",
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-d7c2b717b7",
+"puntuacion": 6,
+"titulo": "Singapore Banks Suffer $44 Billion Rout as AI Lending Fears Grow",
+"resumen": "Singapore’s top banks have shed $44 billion in market value since the US tightened chip export restrictions in mid-November, fueling concerns over their loan exposure to Southeast Asian data center developers.",
+"url": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow",
+"medio": "Bloomberg",
+"fecha": "2026-12-18T05:22+00:00",
+"pre_categoria": "Tecnología",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU.",
+"Asia-Pacífico"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-34d248b6ad",
+"puntuacion": 6,
+"titulo": "Czechs Fear JPMorgan Upgrade Would Backfire and Spur Bond Losses",
+"resumen": "Long viewed as one the world’s safest emerging markets for bonds, the Czech Republic is bracing for potential outflows if JPMorgan Chase & Co. decides to promote the country to developed market status.",
+"url": "https://www.bloomberg.com/news/articles/2026-12-18/czechs-fear-jpmorgan-upgrade-would-backfire-and-spur-bond-losses",
+"medio": "Bloomberg",
+"fecha": "2026-12-18T05:15+00:00",
+"pre_categoria": "Mercados",
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-cb3aca4ccd",
+"puntuacion": 6,
+"titulo": "How managers can coach their teams as AI changes the job",
+"resumen": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+"url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
+"medio": "CNBC",
+"fecha": "2026-12-18T05:01+00:00",
+"pre_categoria": "Tecnología",
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-2daac8ecf4",
+"puntuacion": 6,
+"titulo": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+"resumen": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
+"url": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+"medio": "The New York Times",
+"fecha": "2026-12-18T05:01+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU.",
+"Reino Unido",
+"Oriente Medio"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-b140e62346",
+"puntuacion": 6,
+"titulo": "IMF Urges Poland to Cut Budget Deficit to Ward Off Shocks",
+"resumen": "Poland needs to sharply cut the budget deficit to ward off potential shocks and continue to catch up with advanced economies, according to the International Monetary Fund.",
+"url": "https://www.bloomberg.com/news/articles/2026-12-18/imf-urges-poland-to-cut-budget-deficit-to-ward-off-shocks",
+"medio": "Bloomberg",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Economía",
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-262980f604",
+"puntuacion": 6,
+"titulo": "Burnham’s £20bn carbon capture U-turn triggers regional funding row",
+"resumen": "It’s the third major reversal of UK government support for the technology in 15 years",
+"url": "https://www.ft.com/content/a6f185d7-dbcf-44db-8e91-22eec44207bb?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Comercio y logística",
+"pre_ambito": "internacional",
+"paises": [
+"Reino Unido"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-565befb6a5",
+"puntuacion": 6,
+"titulo": "Trump-linked firm sets up vehicle to invest in Bezos AI venture",
+"resumen": "Dominari-backed entity acquires $14mn interest in start-up working with US government on industrial and defence technology",
+"url": "https://www.ft.com/content/8e04b1ac-10d7-41a6-9b7b-5a0bd1bb26e2?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Empresas",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU."
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-db04ad5a53",
+"puntuacion": 6,
+"titulo": "‘Behaviour has to change’: Meg O’Neill on BP’s culture shake-up",
+"resumen": "Overly complex management structures and bad investments have held back UK oil major, says group chief",
+"url": "https://www.ft.com/content/df921643-402d-4125-86b3-964076b949f1?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Energía y materias primas",
+"pre_ambito": "internacional",
+"paises": [
+"Reino Unido"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-f5416fafda",
+"puntuacion": 6,
+"titulo": "UK paid Spanish group £200mn sweetener to rescue Titanic shipbuilder",
+"resumen": "Revelation over Harland & Wolff deal will pose questions for ministers who approved changes to Royal Navy contract at end of 2024",
+"url": "https://www.ft.com/content/b38fd640-cb9d-43cd-8124-30f4a5ec6d0f?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Empresas",
+"pre_ambito": "estatal",
+"paises": [
+"Reino Unido"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-da0dc972df",
+"puntuacion": 6,
+"titulo": "US cyber insurance claims hit record after surge in AI-powered attacks",
+"resumen": "Insurers are struggling to cope with a deluge of claims from US companies as cybercriminals run riot",
+"url": "https://www.ft.com/content/8989a867-f6e7-4f23-bc87-8c1588f3ee94?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU."
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-c5f404cca7",
+"puntuacion": 6,
+"titulo": "US retail investors’ exposure to AI stocks grows to more than a third",
+"resumen": "Concentration of holdings adds to fears that slowdown in the sector could hit American consumers and the wider economy",
+"url": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Mercados",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU."
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-d49e935d64",
+"puntuacion": 6,
+"titulo": "Private equity investor Hg explores selling software businesses",
+"resumen": "Tech-focused group considers sales of Visma and The Access Group units to return cash to backers",
+"url": "https://www.ft.com/content/0a8b0521-ac31-436c-a545-03541c885a8b?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Mercados",
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-780bb033e3",
+"puntuacion": 6,
+"titulo": "Axa chief says using Chinese AI is ‘unavoidable’",
+"resumen": "Thomas Buberl signals openness to Chinese models and argues the technology could increase rather than reduce demand for workers",
+"url": "https://www.ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Tecnología",
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-58da139d2b",
+"puntuacion": 6,
+"titulo": "Forget ‘M&Ms and cheap wine’: UFC owners bet £4.5bn on transforming theatre",
+"resumen": "Hollywood duo Ari Emanuel and Mark Shapiro unveil strategy to transform Broadway and the West End after ATG takeover",
+"url": "https://www.ft.com/content/445299f2-86ae-4084-bd29-21f9c790bfa7?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Empresas",
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-d3566f62ad",
+"puntuacion": 6,
+"titulo": "Anthropic debates whether AI chatbot might deserve rights",
+"resumen": "Staff have discussed whether sentient AI might one day be entitled to moral rights and welfare considerations",
+"url": "https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Tecnología",
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-05272aeac9",
+"puntuacion": 6,
+"titulo": "China leaps ahead with AI-powered sewage treatment",
+"resumen": "Fully automated underground wastewater plant highlights the country’s advances in water technology",
+"url": "https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Empresas",
+"pre_ambito": "internacional",
+"paises": [
+"China"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-4f90e191a9",
+"puntuacion": 6,
+"titulo": "France set to adopt budget after Lecornu proposes more generous pensions",
+"resumen": "Premier’s minority government expected to survive a confidence vote in the National Assembly",
+"url": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Economía",
+"pre_ambito": "internacional",
+"paises": [
+"Francia"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-75805f7208",
+"puntuacion": 6,
+"titulo": "Why the world should hope for a ‘Goldilocks’ AI scare",
+"resumen": "There is an ideological contest over the technology that threatens to hobble international co-operation",
+"url": "https://www.ft.com/content/77c7bd5a-745a-4287-9e54-62a29fc6422f?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Empresas",
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-d3e0960705",
+"puntuacion": 6,
+"titulo": "Young people’s mental health is improving — why?",
+"resumen": "There are many theories but few are a neat fit for the evidence",
+"url": "https://www.ft.com/content/ad7dc5fd-38ea-4d88-b4f8-d14a4e3a38ac?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Empresas",
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-bd05461eb2",
+"puntuacion": 6,
+"titulo": "The Iranian port city on the front line of the war",
+"resumen": "Bandar Abbas, which sits along the Strait of Hormuz, has borne the brunt of the 10-month conflict",
+"url": "https://www.ft.com/content/f69aa407-4797-4e67-9143-47ade47a6c57?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"Oriente Medio"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-5be8db2223",
+"puntuacion": 6,
+"titulo": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+"resumen": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
+"url": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+"medio": "The New York Times",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"Alemania",
+"Rusia"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-5c1b5a1e8b",
+"puntuacion": 6,
+"titulo": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+"resumen": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they ove",
+"url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+"medio": "The Guardian",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU.",
+"Rusia",
+"Ucrania"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-6826690e69",
+"puntuacion": 6,
+"titulo": "Traffic on UK roads expected to peak on Friday as Christmas getaway begins",
+"resumen": "Long delays likely on motorways due to festive season and last big commute, with trains and airports also busy Drivers have been warned to prepare for heavy traffic on Friday, which is predicted to be the busiest day of ",
+"url": "https://www.theguardian.com/uk-news/2026/dec/18/traffic-britain-motorways-peak-christmas",
+"medio": "The Guardian",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Comercio y logística",
+"pre_ambito": "internacional",
+"paises": [
+"Reino Unido"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
 "evento": "g-7056632fe3",
 "puntuacion": 6,
 "titulo": "Los pulpos han aprendido a vivir dentro de las botellas de plástico y eso revela el problema que tenemos entre manos",
@@ -1099,6 +1537,83 @@
 "medio": "El Confidencial",
 "fecha": "2026-12-18T05:00+00:00",
 "pre_categoria": "Salud y ciencia",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-6e3da410fc",
+"puntuacion": 6,
+"titulo": "Polémica de 'Hierro' en Rusia",
+"resumen": "La Duma pide a Putin que inmortalice a Félix Dzerzhinski, fundador de la Cheka, la primera policía secreta soviética",
+"url": "https://www.lavanguardia.com/internacional/20261218/11711277/polemica-de-hierro-en-rusia-la-duma-pide-a-putin-que-inmortalice-a-felix-dzerzhinski-fundador-de-la-cheka.html",
+"medio": "La Vanguardia",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"Rusia"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-1dcddebd30",
+"puntuacion": 6,
+"titulo": "La ola de cibertaques golpea a la Agencia Tributaria, Booking y Milanuncios: a quién afecta y qué buscan los hackers",
+"resumen": "Redsys, Aena, Indra, LaLiga, SEUR o HM Hospitales, entre otras, han sufrido incidentes en diciembre",
+"url": "https://www.lavanguardia.com/economia/20261218/11711358/ola-cibertaques-golpea-agencia-tributaria-booking-milanuncios-afecta-que-buscan-hackers.html",
+"medio": "La Vanguardia",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Tecnología",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-5c956bf10c",
+"puntuacion": 6,
+"titulo": "“Remigración” y empleo",
+"resumen": "La constitución del nuevo gobierno se acerca, y, con él, llega la “remigración”, que, se entienda como se entienda, constituye un aspecto cardinal del posible acuerdo PP-Vox. Por ello quizás convenga recordar algunos dat",
+"url": "https://www.lavanguardia.com/economia/20261218/11711331/remigracion-empleo.html",
+"medio": "La Vanguardia",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Economía",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-7e5c690be5",
+"puntuacion": 6,
+"titulo": "El arte de crear pinceles",
+"resumen": "El fabricante Escoda factura 2,7 millones de euros y emplea a 28 personas",
+"url": "https://www.lavanguardia.com/dinero/20261218/11711322/arte-crear-pinceles.html",
+"medio": "La Vanguardia",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Empresas",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-f9cde65d97",
+"puntuacion": 6,
+"titulo": "La “remigración” acapara el foco en las conversaciones entre el PP y Vox",
+"resumen": "Negociadores reconocen que los contactos están siendo algo mas “duros”",
+"url": "https://www.lavanguardia.com/politica/20261218/11711398/remigracion-acapara-foco-conversaciones-pp-vox.html",
+"medio": "La Vanguardia",
+"fecha": "2026-12-18T05:00+00:00",
+"pre_categoria": "Política y sociedad",
 "pre_ambito": "estatal",
 "paises": [],
 "analisis": false,
@@ -1123,6 +1638,51 @@
 "fuentes_independientes": 1
 },
 {
+"evento": "g-0304967cbb",
+"puntuacion": 6,
+"titulo": "Los retos de la vivienda en España, según Francisco Bartolomé Flores Torres y Manuel Diez del Corral",
+"resumen": "Al frente de Alma Grupo Inmobiliario, analizan los desafíos del mercado residencial español y apuestan por una nueva etapa de crecimiento basada en la calidad, la diversificación y las alianzas estratégicas",
+"url": "https://www.lavanguardia.com/economia/20261218/11708919/vivienda-inmobiliaria-promocion-inversion-mercado-construccion-suelo-crecimiento-calidad-diversificacion-brl.html",
+"medio": "La Vanguardia",
+"fecha": "2026-12-18T04:55+00:00",
+"pre_categoria": "Política y sociedad",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-c4fbb22986",
+"puntuacion": 6,
+"titulo": "Asian stocks post modest gains after big Wall Street jump",
+"resumen": "Futures point to Nasdaq 100 moderating after best one-day performance in almost a month",
+"url": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
+"medio": "Financial Times",
+"fecha": "2026-12-18T04:51+00:00",
+"pre_categoria": "Mercados",
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-25caccb422",
+"puntuacion": 6,
+"titulo": "El comercio se la juega en Navidad: el sector prevé un aumento de las ventas inferior al 3%",
+"resumen": "Cámara Valencia prevé una facturación real o ligeramente inferior a las de las últimas fiestas navideñas, en un año de acusada pérdida de dinamismo comercial que los comerciantes intentarán revertir estas semanas",
+"url": "https://www.lavanguardia.com/local/valencia/20261218/11711226/comercio-juega-navidad-sector-preve-aumento-ventas-inferior-3.html",
+"medio": "La Vanguardia",
+"fecha": "2026-12-18T04:50+00:00",
+"pre_categoria": "Empresas",
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
 "evento": "g-04d90ecaa1",
 "puntuacion": 6,
 "titulo": "Angus Taylor says antisemitism royal commission report ‘not good enough’ as peak Jewish group welcomes findings",
@@ -1134,25 +1694,6 @@
 "pre_ambito": "internacional",
 "paises": [
 "Asia-Pacífico"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-419600e6f7",
-"puntuacion": 6,
-"titulo": "G20: lo peor, en el multilateralismo, ha pasado",
-"resumen": "El foro ha sobrevivido a la presidencia de EEUU y Reino Unido intentará pasar página revitalizando el trabajo del grupo para regular la IA",
-"url": "https://cincodias.elpais.com/opinion/2026-12-18/g20-lo-peor-en-el-multilateralismo-ha-pasado.html",
-"medio": "Cinco Días",
-"fecha": "2026-12-18T04:45+00:00",
-"pre_categoria": "Tecnología",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU.",
-"China",
-"Reino Unido"
 ],
 "analisis": false,
 "otras": [],
@@ -1189,6 +1730,25 @@
 "fuentes_independientes": 1
 },
 {
+"evento": "g-419600e6f7",
+"puntuacion": 6,
+"titulo": "G20: lo peor, en el multilateralismo, ha pasado",
+"resumen": "El foro ha sobrevivido a la presidencia de EEUU y Reino Unido intentará pasar página revitalizando el trabajo del grupo para regular la IA",
+"url": "https://cincodias.elpais.com/opinion/2026-12-18/g20-lo-peor-en-el-multilateralismo-ha-pasado.html",
+"medio": "Cinco Días",
+"fecha": "2026-12-18T04:45+00:00",
+"pre_categoria": "Tecnología",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU.",
+"China",
+"Reino Unido"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
 "evento": "g-c1f5bc2ec5",
 "puntuacion": 6,
 "titulo": "BOJ’s Inflation Concerns Merit Hawkish Stance: Amova’s Fink",
@@ -1206,6 +1766,24 @@
 "fuentes_independientes": 1
 },
 {
+"evento": "g-cae15505da",
+"puntuacion": 6,
+"titulo": "Los billetes de avión subirán a la estratosfera",
+"resumen": "Las tarifas podrían dispararse hasta un 20% en Europa en 2027, con el riesgo de provocar cancelaciones masivas",
+"url": "https://cincodias.elpais.com/opinion/2026-12-18/los-billetes-de-avion-subiran-a-la-estratosfera.html",
+"medio": "El País",
+"fecha": "2026-12-18T04:40+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"Francia",
+"Oriente Medio"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
 "evento": "g-e976589cd4",
 "puntuacion": 6,
 "titulo": "La deuda pública se dispara y casi supera a la de empresas y familias",
@@ -1216,6 +1794,23 @@
 "pre_categoria": "Economía",
 "pre_ambito": "estatal",
 "paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-5d153a006e",
+"puntuacion": 6,
+"titulo": "Imperial Brands puede exigir una oferta mejor",
+"resumen": "Una prima mayor podría doblegar su resistencia ante Altria y Japan Tobacco",
+"url": "https://cincodias.elpais.com/opinion/2026-12-18/imperial-brands-puede-exigir-una-oferta-mejor.html",
+"medio": "Cinco Días",
+"fecha": "2026-12-18T04:40+00:00",
+"pre_categoria": "Empresas",
+"pre_ambito": "internacional",
+"paises": [
+"Japón"
+],
 "analisis": false,
 "otras": [],
 "fuentes_independientes": 1
@@ -1254,61 +1849,11 @@
 "fuentes_independientes": 1
 },
 {
-"evento": "g-5d153a006e",
-"puntuacion": 6,
-"titulo": "Imperial Brands puede exigir una oferta mejor",
-"resumen": "Una prima mayor podría doblegar su resistencia ante Altria y Japan Tobacco",
-"url": "https://cincodias.elpais.com/opinion/2026-12-18/imperial-brands-puede-exigir-una-oferta-mejor.html",
-"medio": "Cinco Días",
-"fecha": "2026-12-18T04:40+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [
-"Japón"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-cae15505da",
-"puntuacion": 6,
-"titulo": "Los billetes de avión subirán a la estratosfera",
-"resumen": "Las tarifas podrían dispararse hasta un 20% en Europa en 2027, con el riesgo de provocar cancelaciones masivas",
-"url": "https://cincodias.elpais.com/opinion/2026-12-18/los-billetes-de-avion-subiran-a-la-estratosfera.html",
-"medio": "El País",
-"fecha": "2026-12-18T04:40+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "internacional",
-"paises": [
-"Francia",
-"Oriente Medio"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
 "evento": "g-d881f7701f",
 "puntuacion": 6,
 "titulo": "El Gobierno prevé prorrogar el escudo antiopas en el último Consejo de Ministros",
 "resumen": "El Ejecutivo se inclina por extender este blindaje, que protege a las compañías estratégicas españolas de inversiones extranjeras, pero siguen en el aire las medidas para empresas que entraron en pérdidas durante la pand",
 "url": "https://elpais.com/economia/2026-12-18/el-gobierno-preve-prorrogar-el-escudo-antiopas-en-el-ultimo-consejo-de-ministros.html",
-"medio": "Cinco Días",
-"fecha": "2026-12-18T04:30+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-5ac1a2e244",
-"puntuacion": 6,
-"titulo": "El ascensor social no llega a la última planta: la pobreza y la riqueza se perpetúan en España",
-"resumen": "El 60% de los hogares con más ingresos en 2017 y la mitad de los más humildes seguían en esa posición ocho años después, una movilidad muy inferior a la del resto",
-"url": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
 "medio": "Cinco Días",
 "fecha": "2026-12-18T04:30+00:00",
 "pre_categoria": "Economía",
@@ -1342,6 +1887,175 @@
 "medio": "Cinco Días",
 "fecha": "2026-12-18T04:30+00:00",
 "pre_categoria": "Economía",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-fc5c80a49d",
+"puntuacion": 6,
+"titulo": "El traspaso de poderes de Lagarde a Cos: energía cara, efectos de segunda ronda y nubarrones de incertidumbre",
+"resumen": "El objetivo de inflación del 2% se retrasa a 2029 según las previsiones del banco central, que espera que el pico del alza de la energía se alcance en este cuarto trimestre de 2026",
+"url": "https://cincodias.elpais.com/mercados-financieros/2026-12-18/el-traspaso-de-poderes-de-lagarde-a-cos-energia-cara-efectos-de-segunda-ronda-y-nubarrones-de-incertidumbre.html",
+"medio": "El País",
+"fecha": "2026-12-18T04:30+00:00",
+"pre_categoria": "Economía",
+"pre_ambito": "europeo",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-5ac1a2e244",
+"puntuacion": 6,
+"titulo": "El ascensor social no llega a la última planta: la pobreza y la riqueza se perpetúan en España",
+"resumen": "El 60% de los hogares con más ingresos en 2017 y la mitad de los más humildes seguían en esa posición ocho años después, una movilidad muy inferior a la del resto",
+"url": "https://elpais.com/economia/2026-12-18/el-ascensor-social-no-llega-a-la-ultima-planta-la-pobreza-y-la-riqueza-se-perpetuan-en-espana.html",
+"medio": "Cinco Días",
+"fecha": "2026-12-18T04:30+00:00",
+"pre_categoria": "Economía",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-6498cb2702",
+"puntuacion": 6,
+"titulo": "Bill Meury (CEO de Incyte): “Espero que el peso de nuestro negocio fuera de EE UU pase del 10% al 25% en cinco años”",
+"resumen": "La biofarmacéutica tiene seis fármacos en fase III en oncología y hematología. En España, 45 entidades participan en 20 ensayos clínicos",
+"url": "https://cincodias.elpais.com/extras/ciencia-salud/2026-12-18/bill-meury-ceo-de-incyte-espero-que-el-peso-de-nuestro-negocio-fuera-de-ee-uu-pase-del-10-al-25-en-cinco-anos.html",
+"medio": "Cinco Días",
+"fecha": "2026-12-18T04:30+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "estatal",
+"paises": [
+"EE. UU."
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-d53c93190b",
+"puntuacion": 6,
+"titulo": "La ardua tarea de vigilar a quienes controlan la IA",
+"resumen": "La expansión de los agentes de IA abre nuevas oportunidades para las empresas, pero también plantea interrogantes sobre la supervisión humana, la responsabilidad y el poder de las grandes tecnológicas",
+"url": "https://cincodias.elpais.com/aniversario/48-a/2026-12-18/la-ardua-tarea-de-vigilar-a-quienes-controlan-la-ia.html",
+"medio": "Cinco Días",
+"fecha": "2026-12-18T04:30+00:00",
+"pre_categoria": "Mercados",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU."
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-e5ea83cf7c",
+"puntuacion": 6,
+"titulo": "Una nueva crisis petrolera acorrala a la economía mundial",
+"resumen": "La guerra en Oriente Próximo dispara el precio de la electricidad y los carburantes, asfixiando a los sectores productivos y el poder adquisitivo de los hogares",
+"url": "https://cincodias.elpais.com/aniversario/48-a/2026-12-18/una-nueva-crisis-petrolera-acorrala-a-la-economia-mundial.html",
+"medio": "Cinco Días",
+"fecha": "2026-12-18T04:30+00:00",
+"pre_categoria": "Economía",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-c68c827aec",
+"puntuacion": 6,
+"titulo": "Una hoja de ruta para los grandes desafíos globales",
+"resumen": "Falta canalizar recursos hacia marcos regulatorios que faciliten la inversión",
+"url": "https://cincodias.elpais.com/aniversario/48-a/2026-12-18/una-hoja-de-ruta-para-los-grandes-desafios-globales.html",
+"medio": "Cinco Días",
+"fecha": "2026-12-18T04:30+00:00",
+"pre_categoria": "Empresas",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-f6821037f3",
+"puntuacion": 6,
+"titulo": "Invertir para impulsar la prosperidad",
+"resumen": "La vivienda necesita respuestas específicas, empezando por ampliar la oferta",
+"url": "https://cincodias.elpais.com/aniversario/48-a/2026-12-18/invertir-para-impulsar-la-prosperidad.html",
+"medio": "Cinco Días",
+"fecha": "2026-12-18T04:30+00:00",
+"pre_categoria": "Política y sociedad",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-c643438952",
+"puntuacion": 6,
+"titulo": "Aprovechar las oportunidades de la era de la electricidad",
+"resumen": "Podemos sustituir los fósiles en el 50% de los usos del transporte y la climatización y en el 40% de la industria",
+"url": "https://cincodias.elpais.com/aniversario/48-a/2026-12-18/aprovechar-las-oportunidades-de-la-era-de-la-electricidad.html",
+"medio": "Cinco Días",
+"fecha": "2026-12-18T04:30+00:00",
+"pre_categoria": "Energía y materias primas",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-393d37bde4",
+"puntuacion": 6,
+"titulo": "Transformar el presente, construir el futuro",
+"resumen": "Europa y España necesitan, además, movilizar mejor su ahorro",
+"url": "https://cincodias.elpais.com/aniversario/48-a/2026-12-18/transformar-el-presente-construir-el-futuro.html",
+"medio": "Cinco Días",
+"fecha": "2026-12-18T04:30+00:00",
+"pre_categoria": "Economía",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-88d1357622",
+"puntuacion": 6,
+"titulo": "El libro que ninguna gran editorial quería y hoy es uno de los ‘best sellers’ del año: “La industria literaria dice buscar la diversidad y la inclusión. Es mentira”",
+"resumen": "Conversamos con Josh Silver, autor de la novela ‘Una más’, que ha sido el gran éxito editorial en el mundo anglosajón. Ha obsesionado a celebridades, ‘influencers’ y artistas, de Alexandra de Hannover a Jonathan Anderson",
+"url": "https://elpais.com/eps/2026-12-18/el-libro-que-ninguna-gran-editorial-queria-y-hoy-es-uno-de-los-best-sellers-del-ano-la-industria-literaria-dice-defender-la-diversidad-y-la-inclusion-es-mentira.html",
+"medio": "El País",
+"fecha": "2026-12-18T04:30+00:00",
+"pre_categoria": "Salud y ciencia",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": true,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-fd83f3f6cc",
+"puntuacion": 6,
+"titulo": "Déjalo para mañana: a veces procrastinar es una opción racional",
+"resumen": "Un modelo matemático de la Universidad de Nueva York explica por qué aplazamos las tareas tediosas y concluye que a veces tiene sentido hacerlo",
+"url": "https://elpais.com/salud-y-bienestar/2026-12-18/dejalo-para-manana-a-veces-procrastinar-es-una-opcion-racional.html",
+"medio": "El País",
+"fecha": "2026-12-18T04:30+00:00",
+"pre_categoria": "Salud y ciencia",
 "pre_ambito": "estatal",
 "paises": [],
 "analisis": false,
@@ -1420,21 +2134,6 @@
 "pre_ambito": "estatal",
 "paises": [],
 "analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-88d1357622",
-"puntuacion": 6,
-"titulo": "El libro que ninguna gran editorial quería y hoy es uno de los ‘best sellers’ del año: “La industria literaria dice buscar la diversidad y la inclusión. Es mentira”",
-"resumen": "Conversamos con Josh Silver, autor de la novela ‘Una más’, que ha sido el gran éxito editorial en el mundo anglosajón. Ha obsesionado a celebridades, ‘influencers’ y artistas, de Alexandra de Hannover a Jonathan Anderson",
-"url": "https://elpais.com/eps/2026-12-18/el-libro-que-ninguna-gran-editorial-queria-y-hoy-es-uno-de-los-best-sellers-del-ano-la-industria-literaria-dice-defender-la-diversidad-y-la-inclusion-es-mentira.html",
-"medio": "El País",
-"fecha": "2026-12-18T04:30+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": true,
 "otras": [],
 "fuentes_independientes": 1
 },
@@ -1542,21 +2241,6 @@
 "fuentes_independientes": 1
 },
 {
-"evento": "g-32b4f70fbb",
-"puntuacion": 6,
-"titulo": "De Camerún a España para trabajar en un rodaje: la ONG que abre el cine a personas migrantes",
-"resumen": "La organización Futuro Audiovisual forma a personas inmigrantes que residen en España para trabajar en la industria del cine y la televisión, y potencia unas habilidades tan útiles en un rodaje como en sus procesos migra",
-"url": "https://elpais.com/videos/2026-12-18/de-camerun-a-espana-para-trabajar-en-un-rodaje-la-ong-que-abre-el-cine-a-los-inmigrantes.html",
-"medio": "El País",
-"fecha": "2026-12-18T04:30+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
 "evento": "g-24a4fd35e0",
 "puntuacion": 6,
 "titulo": "La Asamblea Educativa de Cataluña convoca una nueva tanda de huelgas a las puertas de las elecciones sindicales",
@@ -1606,21 +2290,6 @@
 "fuentes_independientes": 1
 },
 {
-"evento": "g-fc5c80a49d",
-"puntuacion": 6,
-"titulo": "El traspaso de poderes de Lagarde a Cos: energía cara, efectos de segunda ronda y nubarrones de incertidumbre",
-"resumen": "El objetivo de inflación del 2% se retrasa a 2029 según las previsiones del banco central, que espera que el pico del alza de la energía se alcance en este cuarto trimestre de 2026",
-"url": "https://cincodias.elpais.com/mercados-financieros/2026-12-18/el-traspaso-de-poderes-de-lagarde-a-cos-energia-cara-efectos-de-segunda-ronda-y-nubarrones-de-incertidumbre.html",
-"medio": "El País",
-"fecha": "2026-12-18T04:30+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "europeo",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
 "evento": "g-458abd3442",
 "puntuacion": 6,
 "titulo": "Harrogate, la ciudad inglesa que esconde el mayor misterio sin resolver de Agatha Christie",
@@ -1638,21 +2307,6 @@
 "fuentes_independientes": 1
 },
 {
-"evento": "g-fd83f3f6cc",
-"puntuacion": 6,
-"titulo": "Déjalo para mañana: a veces procrastinar es una opción racional",
-"resumen": "Un modelo matemático de la Universidad de Nueva York explica por qué aplazamos las tareas tediosas y concluye que a veces tiene sentido hacerlo",
-"url": "https://elpais.com/salud-y-bienestar/2026-12-18/dejalo-para-manana-a-veces-procrastinar-es-una-opcion-racional.html",
-"medio": "El País",
-"fecha": "2026-12-18T04:30+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
 "evento": "g-37c094c625",
 "puntuacion": 6,
 "titulo": "Enfermedades raras: un desafío común para toda Europa",
@@ -1663,6 +2317,38 @@
 "pre_categoria": "Política y sociedad",
 "pre_ambito": "europeo",
 "paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-32b4f70fbb",
+"puntuacion": 6,
+"titulo": "De Camerún a España para trabajar en un rodaje: la ONG que abre el cine a personas migrantes",
+"resumen": "La organización Futuro Audiovisual forma a personas inmigrantes que residen en España para trabajar en la industria del cine y la televisión, y potencia unas habilidades tan útiles en un rodaje como en sus procesos migra",
+"url": "https://elpais.com/videos/2026-12-18/de-camerun-a-espana-para-trabajar-en-un-rodaje-la-ong-que-abre-el-cine-a-los-inmigrantes.html",
+"medio": "El País",
+"fecha": "2026-12-18T04:30+00:00",
+"pre_categoria": "Política y sociedad",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-b815d40d4a",
+"puntuacion": 6,
+"titulo": "La guerra de Irán frustra los planes del Tesoro de reducir sus emisiones de deuda",
+"resumen": "El organismo mantiene en 55.000 millones de euros sus necesidades de financiación neta tras tres paquetes anticrisis que superan los 12.000 millones, mientras aumenta el coste de las nuevas emisiones",
+"url": "https://cincodias.elpais.com/mercados-financieros/2026-12-18/la-guerra-de-iran-frustra-los-planes-del-tesoro-de-reducir-sus-emisiones-de-deuda.html",
+"medio": "Cinco Días",
+"fecha": "2026-12-18T04:25+00:00",
+"pre_categoria": "Economía",
+"pre_ambito": "internacional",
+"paises": [
+"Oriente Medio"
+],
 "analisis": false,
 "otras": [],
 "fuentes_independientes": 1
@@ -1828,6 +2514,23 @@
 "fuentes_independientes": 1
 },
 {
+"evento": "g-6babf4b53f",
+"puntuacion": 6,
+"titulo": "Elizabeth Holmes, la fundadora de la empresa Theranos condenada por fraude, pide a un tribunal que anule su sentencia",
+"resumen": "En un documento a una corte de California, su defensa esgrime que el Gobierno suprimió información clave en su juicio",
+"url": "https://elpais.com/us/2026-12-18/elizabeth-holmes-la-fundadora-de-la-empresa-theranos-condenada-por-fraude-pide-a-un-tribunal-que-anule-su-sentencia.html",
+"medio": "El País",
+"fecha": "2026-12-18T04:02+00:00",
+"pre_categoria": "Política y sociedad",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU."
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
 "evento": "g-3dddc1b203",
 "puntuacion": 6,
 "titulo": "China Lithium Futures Jump as Falling Stockpiles Improve Outlook",
@@ -1839,23 +2542,6 @@
 "pre_ambito": "internacional",
 "paises": [
 "China"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-de3818e03b",
-"puntuacion": 6,
-"titulo": "Malaysia’s Exports Grow at Record Pace in November on Tech Boom",
-"resumen": "Malaysia’s exports grew at the fastest pace on record in November, driven by surging technology shipments.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-18/malaysia-s-exports-grow-at-record-pace-in-november-on-tech-boom",
-"medio": "Bloomberg",
-"fecha": "2026-12-18T04:00+00:00",
-"pre_categoria": "Comercio y logística",
-"pre_ambito": "internacional",
-"paises": [
-"Asia-Pacífico"
 ],
 "analisis": false,
 "otras": [],
@@ -1879,32 +2565,17 @@
 "fuentes_independientes": 1
 },
 {
-"evento": "g-b5eb9067ef",
+"evento": "g-de3818e03b",
 "puntuacion": 6,
-"titulo": "Seis de cada diez pymes que aún no exportan ven en la IA la llave para salir fuera",
-"resumen": "A pesar de la incertidumbre geopolítica, la internacionalización sigue asociada a mejores expectativas de crecimiento. La mitad del tejido empresarial admite que el comercio internacional ha ganado peso estratégico",
-"url": "https://www.elconfidencial.com/empresas/2026-12-18/pymes-espana-internacionalizacion-bra_4484019/",
-"medio": "El Confidencial",
+"titulo": "Malaysia’s Exports Grow at Record Pace in November on Tech Boom",
+"resumen": "Malaysia’s exports grew at the fastest pace on record in November, driven by surging technology shipments.",
+"url": "https://www.bloomberg.com/news/articles/2026-12-18/malaysia-s-exports-grow-at-record-pace-in-november-on-tech-boom",
+"medio": "Bloomberg",
 "fecha": "2026-12-18T04:00+00:00",
-"pre_categoria": "Tecnología",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-5be8a6c029",
-"puntuacion": 6,
-"titulo": "Prim ultima la compra de la distribuidora de implantes traumatológicos del capital riesgo vasco",
-"resumen": "El fabricante de material sanitario, que cotiza en bolsa, se queda con Bemed-Jemed un año después de que el fondo francés Capza negociara su compra",
-"url": "https://www.elconfidencial.com/empresas/2026-12-18/talde-y-orza-ultiman-la-venta-de-su-distribuidora-de-implantes-traumatologicos-al-grupo-prim_4485980/",
-"medio": "El Confidencial",
-"fecha": "2026-12-18T04:00+00:00",
-"pre_categoria": "Mercados",
+"pre_categoria": "Comercio y logística",
 "pre_ambito": "internacional",
 "paises": [
-"Francia"
+"Asia-Pacífico"
 ],
 "analisis": false,
 "otras": [],
@@ -1958,6 +2629,38 @@
 "paises": [
 "EE. UU.",
 "Rusia"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-b5eb9067ef",
+"puntuacion": 6,
+"titulo": "Seis de cada diez pymes que aún no exportan ven en la IA la llave para salir fuera",
+"resumen": "A pesar de la incertidumbre geopolítica, la internacionalización sigue asociada a mejores expectativas de crecimiento. La mitad del tejido empresarial admite que el comercio internacional ha ganado peso estratégico",
+"url": "https://www.elconfidencial.com/empresas/2026-12-18/pymes-espana-internacionalizacion-bra_4484019/",
+"medio": "El Confidencial",
+"fecha": "2026-12-18T04:00+00:00",
+"pre_categoria": "Tecnología",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-5be8a6c029",
+"puntuacion": 6,
+"titulo": "Prim ultima la compra de la distribuidora de implantes traumatológicos del capital riesgo vasco",
+"resumen": "El fabricante de material sanitario, que cotiza en bolsa, se queda con Bemed-Jemed un año después de que el fondo francés Capza negociara su compra",
+"url": "https://www.elconfidencial.com/empresas/2026-12-18/talde-y-orza-ultiman-la-venta-de-su-distribuidora-de-implantes-traumatologicos-al-grupo-prim_4485980/",
+"medio": "El Confidencial",
+"fecha": "2026-12-18T04:00+00:00",
+"pre_categoria": "Mercados",
+"pre_ambito": "internacional",
+"paises": [
+"Francia"
 ],
 "analisis": false,
 "otras": [],
@@ -2797,718 +3500,6 @@
 "pre_categoria": "Economía",
 "pre_ambito": "internacional",
 "paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-d38ae8c7a6",
-"puntuacion": 6,
-"titulo": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-"resumen": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-"url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-"medio": "CNBC",
-"fecha": "2026-12-17T23:53+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [
-"Japón"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-7bf79aaa2e",
-"puntuacion": 6,
-"titulo": "Lutnick Defends His Record Amid Cabinet Rifts Over China",
-"resumen": "Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects Alice Huang to be indicted soon, while defending his department’s handling of export controls. Peterson Institute for International Economics",
-"url": "https://www.bloomberg.com/news/videos/2026-12-17/lutnick-defends-his-record-amid-cabinet-rifts-over-china-video",
-"medio": "Bloomberg",
-"fecha": "2026-12-17T23:49+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "internacional",
-"paises": [
-"China"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-7ccdc85790",
-"puntuacion": 6,
-"titulo": "Louisiana immigrant detention center failed to provide prenatal care, federal watchdog finds",
-"resumen": "After surprise inspection, inspector general found pregnant detainees were not taken to OB-GYN for over two months A southern Louisiana detention facility failed to provide urgent and essential prenatal care to pregnant ",
-"url": "https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees",
-"medio": "The Guardian",
-"fecha": "2026-12-17T23:48+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU."
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-809d512ad8",
-"puntuacion": 6,
-"titulo": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
-"resumen": "Condominium prices in central Tokyo’s most expensive neighborhoods are dropping, breaking a boom that started in 2024, as the likelihood of more interest rate hikes by the Bank of Japan weighs on the real estate market.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs",
-"medio": "Bloomberg",
-"fecha": "2026-12-17T23:47+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [
-"Japón"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-74d359ecfd",
-"puntuacion": 6,
-"titulo": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-"resumen": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-"url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-"medio": "BBC News",
-"fecha": "2026-12-17T23:45+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU."
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-06b9121e3b",
-"puntuacion": 6,
-"titulo": "ECONOMÍA",
-"resumen": "La agencia de ráting avisa de un horizonte en España en el que la combinación de una población cada vez más envejecida y una posible ralentización de la inmigración limitará el crecimiento. Leer",
-"url": "https://www.expansion.com/economia/2026/12/18/mensaje-s-p-futuro-gobierno-sostenibilidad-pensiones-exige-nuevas-reformas.html",
-"medio": "Expansión",
-"fecha": "2026-12-17T23:44+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-0b06d02ddb",
-"puntuacion": 6,
-"titulo": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
-"resumen": "Epstein files bill automatically becomes law despite president’s veto after Senate and House pass measure by significantly higher margins than the two-thirds required Full report: US House and Senate override Trump’s vet",
-"url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
-"medio": "The Guardian",
-"fecha": "2026-12-17T23:43+00:00",
-"pre_categoria": "Tecnología",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU."
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-195b4464b8",
-"puntuacion": 6,
-"titulo": "INVERSIÓN",
-"resumen": "Dos cotizadas españolas pagan dividendo en las dos próximas semana. Hoy es el último día para comprar acciones de una de ellas con derecho a cobrar el dividendo y la próxima semana se acaba el plazo para adquirir títulos",
-"url": "https://www.expansion.com/inversion/2026/12/18/dos-dividendos-cazar-rapido.html",
-"medio": "Expansión",
-"fecha": "2026-12-17T23:43+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-7fe5e0e365",
-"puntuacion": 6,
-"titulo": "ECONOMÍA",
-"resumen": "La pensión máxima experimentará un incremento del 3,615%, ligeramente por encima de la media del 3,5%, hasta los 3.481 euros (48.734 euros anuales). Leer",
-"url": "https://www.expansion.com/economia/2026/12/18/pensiones-2027-asi-aumentaran-nominas-jubilados.html",
-"medio": "Expansión",
-"fecha": "2026-12-17T23:43+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-ac80d8ec9a",
-"puntuacion": 6,
-"titulo": "Jim Cramer: Steer clear of these two rideshare stocks as robotaxi competition heats up",
-"resumen": "CNBC’s Jim Cramer said Uber and Lyft face a bumpy road ahead as growing competition from robotaxis threatens their future earnings power.",
-"url": "https://www.cnbc.com/2026/12/17/cramer-avoid-these-two-rideshare-stocks-amid-robotaxi-competition.html",
-"medio": "CNBC",
-"fecha": "2026-12-17T23:38+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-ee27f4b830",
-"puntuacion": 6,
-"titulo": "LaGuardia traffic controllers not fired for leaving early on night of deadly crash, union says",
-"resumen": "Inspector general’s office said on Tuesday that the two air traffic controllers had been fired Two ⁠air traffic controllers who were on duty but not present during a deadly ground collision at ⁠New York’s LaGuardia ⁠airp",
-"url": "https://www.theguardian.com/us-news/2026/dec/17/laguardia-crash-air-traffic-controllers",
-"medio": "The Guardian",
-"fecha": "2026-12-17T23:38+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU."
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-441406bb10",
-"puntuacion": 6,
-"titulo": "Buxadé cree que la actuación de la Fiscalía intenta afectar las negociaciones con el PP",
-"resumen": "El jefe de la delegación de Vox en el Parlamento Europeo se mostró tranquilo respecto a esas actuaciones y defendió la legalidad de los contratos de los asistentes de sus eurodiputados",
-"url": "https://www.lavanguardia.com/politica/20261218/11711634/buxade-cree-actuacion-fiscalia-intenta-afectar-negociaciones-pp.html",
-"medio": "La Vanguardia",
-"fecha": "2026-12-17T23:34+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "europeo",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-59e84da08d",
-"puntuacion": 6,
-"titulo": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
-"resumen": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
-"url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
-"medio": "CNBC",
-"fecha": "2026-12-17T23:33+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-1a39274518",
-"puntuacion": 6,
-"titulo": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
-"resumen": "Japan’s consumer inflation accelerated to the fastest pace in a year due to a jump in electricity costs, further backing the case for the Bank of Japan to raise its benchmark interest rate later in the day.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj",
-"medio": "Bloomberg",
-"fecha": "2026-12-17T23:33+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [
-"Japón"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-cd98be3414",
-"puntuacion": 6,
-"titulo": "MERCADOS",
-"resumen": "Las empresas víctimas de ciberataques sufren en Bolsa más por la magnitud y duración de la interrupción que por el ataque en sí. Leer",
-"url": "https://www.expansion.com/mercados/2026/12/18/actuar-bolsa-frente-ola-ciberataques.html",
-"medio": "Expansión",
-"fecha": "2026-12-17T23:29+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-c3df7bcc2f",
-"puntuacion": 6,
-"titulo": "Nvidia Scandal Consumes Washington in Lutnick Hearing, Signaling Rocky AI 2027",
-"resumen": "The Commerce Secretary went on the defensive against senators of both parties, signaling more battles to come over how China acquired top Nvidia chips.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-scandal-consumes-washington-in-lutnick-hearing-signaling-rocky-ai-2027",
-"medio": "Bloomberg",
-"fecha": "2026-12-17T23:28+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU.",
-"China"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-f763735ef0",
-"puntuacion": 6,
-"titulo": "INVERSIÓN",
-"resumen": "M&G se muestra muy selectiva en sus posiciones en Bolsa, bonos, mercados privados e inmobiliario para un 2027 que tilda de incierto. Leer",
-"url": "https://www.expansion.com/inversion/2026/12/18/m-g-aconseja-girar-ia-value-europeo.html",
-"medio": "Expansión",
-"fecha": "2026-12-17T23:26+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-f3cf39cfdc",
-"puntuacion": 6,
-"titulo": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-"resumen": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-"url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-"medio": "BBC News",
-"fecha": "2026-12-17T23:22+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU."
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-a22f0b7c0f",
-"puntuacion": 6,
-"titulo": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-"resumen": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-"url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-"medio": "CNBC",
-"fecha": "2026-12-17T23:21+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-232586157b",
-"puntuacion": 6,
-"titulo": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
-"resumen": "CNBC’s Jim Cramer said Thursday’s market rally was driven less by positive developments than by the absence of bad news.",
-"url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
-"medio": "CNBC",
-"fecha": "2026-12-17T23:15+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-a9d70e5404",
-"puntuacion": 6,
-"titulo": "Música",
-"resumen": "Amaral repasan más de tres décadas de trayectoria en un encuentro de La Lectura con suscriptores: desde sus inicios en pequeños locales al cierre de su gira más multitudinaria Leer",
-"url": "https://www.elmundo.es/la-lectura/2026/12/18/6b2014fbe85ece4f1e8b456f.html",
-"medio": "El Mundo",
-"fecha": "2026-12-17T23:12+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-6a026335c1",
-"puntuacion": 6,
-"titulo": "NAB Resolves Brief Outage Impacting Account, Transaction Data",
-"resumen": "National Australia Bank Ltd. resolved a brief outage to some of its online banking services on Friday that left customers unable to view account balances and transaction histories, weeks after a cyberattack disrupted its",
-"url": "https://www.bloomberg.com/news/articles/2026-12-17/nab-says-some-users-can-t-see-account-balance-transaction-data",
-"medio": "Bloomberg",
-"fecha": "2026-12-17T23:11+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "internacional",
-"paises": [
-"Asia-Pacífico"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-40ffd17606",
-"puntuacion": 6,
-"titulo": "Australian Migration Declines Further After Government Cutbacks",
-"resumen": "The number of people permanently moving to Australia has fallen further, likely reflecting the center-left government’s efforts to slow the pace of population growth and defuse a political backlash against immigration.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-17/australian-migration-declines-further-after-government-cutbacks",
-"medio": "Bloomberg",
-"fecha": "2026-12-17T23:11+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [
-"Asia-Pacífico"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-260a2f3590",
-"puntuacion": 6,
-"titulo": "INVERSIÓN",
-"resumen": "La compañía de la Bolsa española con mayor rentabilidad por dividendo, del 13,7% para 2027, es una clara opción de inversión para todas las firmas. El próximo 31 de diciembre realizará el primero de los tres pagos que ab",
-"url": "https://www.expansion.com/inversion/2026/12/18/numero-1-dividendo-dara-campanadas-pago-80-millones-euros.html",
-"medio": "Expansión",
-"fecha": "2026-12-17T23:11+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-3505a70cf4",
-"puntuacion": 6,
-"titulo": "Trump once again becomes his own worst enemy with inexplicable Epstein veto",
-"resumen": "Instead of quietly letting it pass, US president set himself up for historic override by both House and Senate US politics – live Some of Donald Trump’s decisions are on brand. Others defy conventional wisdom and turn ou",
-"url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
-"medio": "The Guardian",
-"fecha": "2026-12-17T23:11+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU."
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-ce25987f13",
-"puntuacion": 6,
-"titulo": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
-"resumen": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
-"url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-"medio": "The New York Times",
-"fecha": "2026-12-17T23:09+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU.",
-"China"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-0c60700497",
-"puntuacion": 6,
-"titulo": "EQUIPOS FINANCIEROS",
-"resumen": "La firma fundada en 2019 por Borja Oyarzábal y Borja Pérez Arauna cuenta con unos activos bajo gestión de 4.000 millones de euros entre sus tres estrategias: fondos de ‘private equity’, de deuda privada y de fondos. Leer",
-"url": "https://www.expansion.com/mercados/fondos/2026/12/18/tresmares-capital-gestora-santander-busca-pymes-campeonas-futuro.html",
-"medio": "Expansión",
-"fecha": "2026-12-17T23:09+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-2996ec81e3",
-"puntuacion": 6,
-"titulo": "Vida Saludable",
-"resumen": "El frío puede hacer que nuestros músculos estén más tenson, que necesitemos más tiempo para entrar en calor y que determinadas molestias articulares se hagan más evidentes. Sin embargo, lo último que necesitamos es aband",
-"url": "https://www.elmundo.es/yodona/vida-saludable/2026/12/18/6b1ba756fc6c836f568b457c.html",
-"medio": "El Mundo",
-"fecha": "2026-12-17T23:07+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-fb15249a93",
-"puntuacion": 6,
-"titulo": "Ayuso anuncia una plataforma para reforzar los contenidos de la PAU por la huelga",
-"resumen": "La líder regional se ha preguntado en qué condiciones se van a tener que examinar en mayo los alumnos que sufren la huelga educativa",
-"url": "https://www.lavanguardia.com/local/madrid/20261218/11711628/ayuso-anuncia-plataforma-reforzar-contenidos-pau-huelga.html",
-"medio": "La Vanguardia",
-"fecha": "2026-12-17T23:07+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "ccaa",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-1af0cc1801",
-"puntuacion": 6,
-"titulo": "Reino Unido",
-"resumen": "Burnham planea sustituir una institución con casi siete siglos de historia por un Senado de representación proporcional que daría mayor peso político a los partidos minoritarios y plantearía nuevos interrogantes sobre la",
-"url": "https://www.elmundo.es/internacional/2026/12/18/6b243834e9cf4a013c8b4580.html",
-"medio": "El Mundo",
-"fecha": "2026-12-17T23:06+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [
-"Reino Unido"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-7d3d05f28b",
-"puntuacion": 6,
-"titulo": "When Botswana Discovered Diamonds Aren’t Forever",
-"resumen": "As lab-grown gems rise and prices fall, a nation built on the diamond trade is trying to remake its economy. Bloomberg Originals explains how.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-17/when-botswana-discovered-diamonds-aren-t-forever",
-"medio": "Bloomberg",
-"fecha": "2026-12-17T23:05+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-ada794bd35",
-"puntuacion": 6,
-"titulo": "Actualidad Económica",
-"resumen": "Burnham desvía 20.000 millones de la captura de dióxido de carbono a construir pisos asequibles Leer",
-"url": "https://www.elmundo.es/economia/2026/12/18/6b241400e85eceaf4d8b458d.html",
-"medio": "El Mundo",
-"fecha": "2026-12-17T23:04+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-f708ad3a47",
-"puntuacion": 6,
-"titulo": "País Vasco",
-"resumen": "El empresario vasco ya controla desde el grupo inversor Mirai una treintena de pymes en sectores estratégicos. La compra de la empresa de máquinas de vending ha enfrentado a Euskadi y a Navarra porque incluye el cambio d",
-"url": "https://www.elmundo.es/pais-vasco/2026/12/18/6b1d0628e4d4d8a6798b45a2.html",
-"medio": "El Mundo",
-"fecha": "2026-12-17T23:04+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "ccaa",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-253085fc90",
-"puntuacion": 6,
-"titulo": "Investors Look Beyond BOJ Hike for Ueda’s Signals on Next Moves",
-"resumen": "Investors are confident they know what Bank of Japan Governor Kazuo Ueda will do. It’s what he says that will determine whether they rethink their positions across assets.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-17/investors-look-beyond-boj-hike-for-ueda-s-signals-on-next-moves",
-"medio": "Bloomberg",
-"fecha": "2026-12-17T23:04+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [
-"Japón"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-c262e9abef",
-"puntuacion": 6,
-"titulo": "Política",
-"resumen": "Por primera vez, la Fiscalía Europea pide un suplicatorio contra un diputado español Leer",
-"url": "https://www.elmundo.es/espana/2026/12/18/6b244c6b21efa0fd518b45df.html",
-"medio": "El Mundo",
-"fecha": "2026-12-17T23:03+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-d752c4b4cb",
-"puntuacion": 6,
-"titulo": "HKMA’s New Yuan Liquidity Facility Faces Cost, Setup Hurdles",
-"resumen": "Hong Kong’s new offshore yuan liquidity tool may see muted demand at launch next week, as relatively high borrowing costs and a lengthy setup process keep banks on the sidelines, market participants say.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-17/hkma-s-new-yuan-liquidity-facility-faces-cost-setup-hurdles",
-"medio": "Bloomberg",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-d8fe8d2b8c",
-"puntuacion": 6,
-"titulo": "Hong Kong Finance Elite Snap Up Luxury Homes After Deal Boom",
-"resumen": "Financial executives in Hong Kong are driving a surge in luxury property purchases after a blockbuster year for equity offerings and trading set the stage for bumper bonuses.",
-"url": "https://www.bloomberg.com/news/articles/2026-12-17/hong-kong-finance-elite-snap-up-luxury-homes-after-deal-boom",
-"medio": "Bloomberg",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Bloomberg",
-"url": "https://www.bloomberg.com/news/videos/2026-12-18/hong-kong-finance-elite-snap-up-luxury-homes-video",
-"titulo": "Hong Kong Finance Elite Snap Up Luxury Homes After Deal Boom",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-108f94c848",
-"puntuacion": 6,
-"titulo": "AI Rally Accelerates as Chip Stocks Stage Historic Comeback",
-"resumen": "The Close brings you the latest news and analysis leading up to the final minutes and seconds before and after the closing bell on Wall Street. Today's guests are Yardeni Research President & Chief Investment Strategist ",
-"url": "https://www.bloomberg.com/news/videos/2026-12-17/the-close-12-17-2026-video",
-"medio": "Bloomberg",
-"fecha": "2026-12-17T22:52+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-b16a4fd08c",
-"puntuacion": 6,
-"titulo": "Arm Race: Inside the Labs Trying to Build Intelligent Robots",
-"resumen": "Will they need reams of real-world data? Or can they be trained largely in A.I. simulations? At two labs, you can watch the different ideas in action.",
-"url": "https://www.nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
-"medio": "The New York Times",
-"fecha": "2026-12-17T22:52+00:00",
-"pre_categoria": "Tecnología",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-8341364235",
-"puntuacion": 6,
-"titulo": "Higher benefits for people who have paid into system under Burnham’s plan",
-"resumen": "Prime minister says those who lose jobs will get more than people who have never been in work in welfare shake-up People who lose their jobs will get higher benefits compared with those who have never been in work, Andy ",
-"url": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
-"medio": "The Guardian",
-"fecha": "2026-12-17T22:52+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [
-"Reino Unido"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-d4c0233b35",
-"puntuacion": 6,
-"titulo": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
-"resumen": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison Get our breaking news email , free app or daily news podcast Daniel Duggan faces up to 65 years in prison and will a",
-"url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb",
-"medio": "The Guardian",
-"fecha": "2026-12-17T22:51+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU.",
-"China",
-"Asia-Pacífico"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-3024886ce2",
-"puntuacion": 6,
-"titulo": "Nueva York se convierte en la primera ciudad de EE UU en regular las operaciones de reparto de Amazon",
-"resumen": "El Consejo Municipal aprueba una ley respaldada por el alcalde Mamdani para limitar la subcontratación de las entregas de la compañía",
-"url": "https://elpais.com/us/2026-12-17/nueva-york-se-convierte-en-la-primera-ciudad-de-ee-uu-en-regular-las-operaciones-de-reparto-de-amazon.html",
-"medio": "El País",
-"fecha": "2026-12-17T22:49+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU."
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-e2f38b5266",
-"puntuacion": 6,
-"titulo": "Revolve’s Fashion Dir. On Brands Best Positioned Amid AI",
-"resumen": "Divya Mathur, Revolve’s Chief Merchandising Officer and Fashion Director, discusses what the company’s broad selection and curation reveal about consumer demand. She says consumers are spending on fashion, but trying to ",
-"url": "https://www.bloomberg.com/news/videos/2026-12-17/revolve-s-fashion-dir-on-brands-best-positioned-amid-ai-video",
-"medio": "Bloomberg",
-"fecha": "2026-12-17T22:46+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-88197857f4",
-"puntuacion": 6,
-"titulo": "Estados Unidos levanta las sanciones a Daniella Cabello, ministra de Turismo e hija de Diosdado Cabello",
-"resumen": "El Departamento del Tesoro retira de su lista negra a la funcionaria, sancionada a finales de 2024 por la Administración de Joe Biden, en medio de la liberación de más de 200 presos políticos en Venezuela",
-"url": "https://elpais.com/america/2026-12-17/estados-unidos-levanta-las-sanciones-a-daniella-cabello-ministra-de-turismo-e-hija-de-diosdado-cabello.html",
-"medio": "El País",
-"fecha": "2026-12-17T22:46+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU.",
-"América Latina"
-],
 "analisis": false,
 "otras": [],
 "fuentes_independientes": 1
