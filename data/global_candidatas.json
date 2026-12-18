@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-18T22:51+00:00",
-"total_acontecimientos": 2167,
+"actualizado": "2026-12-18T23:47+00:00",
+"total_acontecimientos": 2151,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -324,28 +324,6 @@
 "fuentes_independientes": 2
 },
 {
-"evento": "g-8efef387bf",
-"puntuacion": 9,
-"titulo": "Los accionistas de Mobico, matriz de Alsa, aprueban la opa de Cosmen y Asterion",
-"resumen": "La transacción obtuvo respaldos del 85,43% y 92,52% en sendas votaciones, pero todavía necesita el visto bueno judicial y regulatorio",
-"url": "https://www.elconfidencial.com/empresas/2026-12-17/accionistas-aprueban-opa-mobico-alsa-1hms_4486946/",
-"medio": "El Confidencial",
-"fecha": "2026-12-17T16:25+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Cinco Días",
-"url": "https://cincodias.elpais.com/companias/2026-12-17/los-accionistas-de-la-matriz-de-alsa-aprueban-la-opa-de-cosmen-y-asterion.html",
-"titulo": "Los accionistas de la matriz de Alsa aprueban la opa de Cosmen y Asterion",
-"idioma": "es"
-}
-],
-"fuentes_independientes": 2
-},
-{
 "evento": "g-b30817ac86",
 "puntuacion": 9,
 "titulo": "Palace seeks assurances over Burnham plan to replace House of Lords",
@@ -412,6 +390,21 @@
 }
 ],
 "fuentes_independientes": 2
+},
+{
+"evento": "g-9fbfc2b74d",
+"puntuacion": 8,
+"titulo": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+"resumen": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) co",
+"url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+"medio": "SEC",
+"fecha": "2026-12-18T21:12+00:00",
+"pre_categoria": "Mercados",
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
 },
 {
 "evento": "g-0cc0863ded",
