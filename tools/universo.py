@@ -93,7 +93,7 @@ def wikidata():
     vals_c = " ".join("wd:" + q for q in cls)
     base = f"""{{ VALUES ?ind {{ {vals_i} }} ?c wdt:P452 ?ind }} UNION {{ VALUES ?cl {{ {vals_c} }} ?c wdt:P31 ?cl }}
         FILTER NOT EXISTS {{ ?c wdt:P31 wd:Q5 }}"""
-    rows = sparql(f"""SELECT DISTINCT ?c ?en ?es ?off ?pais ?web ?lei ?cik ?fin WHERE {{ {base}
+    rows = sparql(f"""SELECT DISTINCT ?c ?en ?es ?off ?pais ?web ?lei ?cik ?fin ?par WHERE {{ {base} OPTIONAL {{ ?c wdt:P749 ?par }}
         OPTIONAL {{ ?c rdfs:label ?en FILTER(lang(?en)="en") }} OPTIONAL {{ ?c rdfs:label ?es FILTER(lang(?es)="es") }}
         OPTIONAL {{ ?c wdt:P1448 ?off }} OPTIONAL {{ ?c wdt:P17 ?p . ?p rdfs:label ?pais FILTER(lang(?pais)="es") }}
         OPTIONAL {{ ?c wdt:P856 ?web }} OPTIONAL {{ ?c wdt:P1278 ?lei }} OPTIONAL {{ ?c wdt:P5531 ?cik }} OPTIONAL {{ ?c wdt:P576 ?fin }} }}""")
@@ -121,6 +121,8 @@ def wikidata():
                 w[kk] = v(r, k)
         if v(r, "fin"):
             w["fin"] = v(r, "fin")[:10]
+        if v(r, "par") and not w.get("par"):
+            w["par"] = qid(v(r, "par"))
     for r in al:
         q = qid(v(r, "c"))
         if q in W and len(W[q]["a"]) < 8:
@@ -200,8 +202,9 @@ def wd_entities(F, W, check_desc=True):
                 al.add(en)
             off = val("P1448")
             fin = val("P576")
+            pv = [x.get("id") for x in val("P749") if isinstance(x, dict)]
             rows.append((q, {"q": q, "n": lab, "a": set(list(al)[:8]), "src": ["Wikidata"], "_tk": tk, "_p": pais, "w": (val("P856") or [None])[0], "lei": (val("P1278") or [None])[0],
-                             "cik": (val("P5531") or [None])[0], "o": off[0].get("text") if off and isinstance(off[0], dict) else None, "fin": fin[0]["time"][1:11] if fin and isinstance(fin[0], dict) and fin[0].get("time") else None}))
+                             "cik": (val("P5531") or [None])[0], "par": pv[0] if pv else None, "o": off[0].get("text") if off and isinstance(off[0], dict) else None, "fin": fin[0]["time"][1:11] if fin and isinstance(fin[0], dict) and fin[0].get("time") else None}))
         time.sleep(0.3)
     lab = {}
     N = sorted(need)
@@ -390,7 +393,7 @@ def main():
             T = [t for t in T if t]
             us = [t for t in T if "." not in t or "-" in t]
             r = {"id": "wd:" + q, "q": q, "n": w["n"], "a": sorted(a for a in w["a"] if a and slug(a) != slug(w["n"]))[:8], "p": w.get("p"), "w": w.get("w"), "lei": w.get("lei"),
-                 "cik": w.get("cik"), "o": w.get("o"), "t": (us or T or [None])[0], "tt": T[:4], "x": None, "fin": w.get("fin"), "src": ["Wikidata"]}
+                 "cik": w.get("cik"), "o": w.get("o"), "par": ("wd:" + w["par"]) if w.get("par") else None, "t": (us or T or [None])[0], "tt": T[:4], "x": None, "fin": w.get("fin"), "src": ["Wikidata"]}
             put(r)
         for cik, s in S.items():
             T = [(t.replace(".", "-"), ex) for t, ex in s["tk"]]
@@ -444,6 +447,41 @@ def main():
                 put({"id": "mah:" + k, "n": c, "a": [], "src": ["FDA/EMA"], "mah": 1})
                 n_mah += 1
         print("titulares FDA/EMA nuevos:", n_mah)
+    # filiales y marcas: se agrupan bajo su matriz (Wikidata P749; «X dba Matriz…»; o nombre que empieza por el de una matriz cotizada)
+    if not solo_altas:
+        lst = {slug(r["n"]): i for i, r in U.items() if r.get("t") and len(slug(r["n"])) >= 5 and not r.get("fin")}
+        AMBIG = {"merck"}
+        nf = 0
+        for i, r in U.items():
+            if r.get("t"):
+                r.pop("par", None) if r.get("par") not in U else None
+                continue
+            par = r.get("par") if r.get("par") in U else None
+            if not par:
+                m = re.search(r"\bd/?b/?a\b\s+(.+)$", r["n"], re.I)
+                cand = [m.group(1)] if m else []
+                w0 = fold(r["n"]).split()[0] if r["n"].split() else ""
+                cand.append(w0)
+                for c0 in cand:
+                    k = slug(c0)
+                    if k in AMBIG:
+                        continue
+                    hit = lst.get(k) or next((lst[x] for x in lst if k.startswith(x) and len(x) >= 5 and x not in AMBIG), None)
+                    if hit and hit != i:
+                        par = hit
+                        break
+            if par and par != i:
+                r["par"] = par
+                nf += 1
+            else:
+                r.pop("par", None)
+        for i, r in U.items():  # la matriz lista sus filiales (para la ficha y el buscador)
+            if r.get("par") in U:
+                U[r["par"]].setdefault("fil", []).append(r["n"])
+        for r in U.values():
+            if r.get("fil"):
+                r["fil"] = sorted(set(r["fil"]))[:30]
+        print("filiales agrupadas bajo su matriz:", nf)
     # altas de usuarios (búsqueda dinámica)
     for a in altas:
         i = a.get("id")

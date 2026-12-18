@@ -2712,7 +2712,11 @@ function uSearch(q,n,listed){if(!UIDX)return [];q=norm(q).trim();if(q.length<2)r
     if(x.t.includes(q)||x.t.some(t=>t.split('.')[0]===q))sc=100;else if(x.n===q||(qs.length>2&&x.s===qs))sc=95;else if(x.n.startsWith(q))sc=80;else if((' '+x.n).includes(' '+q))sc=65;
     else if(x.a.some(a=>a===q||a.startsWith(q)))sc=55;else if(x.o&&x.o.includes(q))sc=45;else if(qs.length>3&&x.s.startsWith(qs))sc=40;else if(x.n.includes(q)||x.a.some(a=>a.includes(q)))sc=30;
     if(!sc)continue;if(UNIVB[x.c.id])sc+=8;if(x.c.co)sc+=6;if(x.c.fin)sc-=25;R.push([sc,x.c])}
-  return R.sort((a,b)=>b[0]-a[0]||a[1].n.length-b[1].n.length).slice(0,n||8).map(r=>r[1])}
+  R.sort((a,b)=>b[0]-a[0]||a[1].n.length-b[1].n.length);return uGroup(R.map(r=>r[1])).slice(0,n||8)}
+/* filiales y marcas: si la matriz aparece, se agrupan en su fila; si no, se muestran como «Filial de …» */
+function uGroup(L){const ids=new Set(L.map(c=>c.id)),cnt={},out=[];
+  L.forEach(c=>{if(c.par&&!c.t&&ids.has(c.par)){cnt[c.par]=(cnt[c.par]||0)+1;return}out.push(c)});
+  return out.map(c=>cnt[c.id]?Object.assign({},c,{_nf:cnt[c.id]}):c)}
 function uSym(t,ex){t=String(t||'').trim().toUpperCase().replace(/^[A-Z]+\s*[:：]\s*/,'');if(!t||t.length>15)return null;
   for(const [rx,suf] of (UXRX||[]))if(rx.test(ex||'')){if(suf==='.HK')t=t.replace(/^0+/,'').padStart(4,'0');if(suf===''&&t.includes('.'))t=t.replace('.','-');return t+suf}return null}
 /* búsqueda dinámica: Wikidata (compañías farmacéuticas o biotecnológicas de cualquier país, cotizadas o privadas) y, si la hoja
@@ -2731,7 +2735,7 @@ async function uLiveWD(q){const s=await (await fetch(WDA+'action=wbsearchentitie
     const tk=(C.P414||[]).filter(x=>!(x.qualifiers||{}).P582).map(x=>({ex:x.mainsnak.datavalue&&x.mainsnak.datavalue.value.id,t:((((x.qualifiers||{}).P249||[])[0]||{}).datavalue||{}).value})).filter(x=>x.t&&x.ex);
     const pais=(val(C,'P17')[0]||{}).id;tk.forEach(x=>need.add(x.ex));if(pais)need.add(pais);const en=((E.labels||{}).en||{}).value;
     out.push({id:'wd:'+id,q:id,n:lab,a:[...new Set([...((E.aliases||{}).es||[]),...((E.aliases||{}).en||[])].map(x=>x.value).concat(en&&en!==lab?[en]:[]))].slice(0,8),_tk:tk,_p:pais,
-      w:val(C,'P856')[0]||null,lei:val(C,'P1278')[0]||null,cik:val(C,'P5531')[0]||null,o:(val(C,'P1448')[0]||{}).text||null,fin:(val(C,'P576')[0]||{}).time?String(val(C,'P576')[0].time).slice(1,11):null,src:['Wikidata (búsqueda en vivo)'],live:1})}
+      par:((val(C,'P749')[0]||{}).id&&uById('wd:'+val(C,'P749')[0].id))?'wd:'+val(C,'P749')[0].id:null,w:val(C,'P856')[0]||null,lei:val(C,'P1278')[0]||null,cik:val(C,'P5531')[0]||null,o:(val(C,'P1448')[0]||{}).text||null,fin:(val(C,'P576')[0]||{}).time?String(val(C,'P576')[0].time).slice(1,11):null,src:['Wikidata (búsqueda en vivo)'],live:1})}
   if(need.size){const L=await (await fetch(WDA+'action=wbgetentities&props=labels&languages=es|en&ids='+[...need].slice(0,50).join('|'))).json(),lb=(id,en)=>{const x=(L.entities||{})[id];if(!x)return null;const l=x.labels||{};return ((en?l.en||l.es:l.es||l.en)||{}).value||null};
     out.forEach(r=>{r.p=r._p?lb(r._p):null;const T=r._tk.map(x=>uSym(x.t,lb(x.ex,1)||'')).filter(Boolean);r.t=T[0]||null;r.tt=T.slice(0,4);r.x=r._tk[0]?lb(r._tk[0].ex):null;delete r._tk;delete r._p;if(r.t&&uByT(r.t))r._dup=1})}
   return out.filter(r=>!r._dup)}
@@ -2745,7 +2749,7 @@ function uQuote(u){if(!u||!u.t)return null;if(UNIVB[u.id])return UNIVB[u.id];if(
   UQ[u.t]=null;uProxy({tipo:'cotizacion',s:u.t}).then(j=>{UQ[u.t]=j?{t:j.t,px:j.px,v:j.v,s:j.s||[],c:j.c,x:j.x,f:j.f,live:1}:false;if(route==='compania'||route==='mercados')render()});return null}
 const uPending=u=>u&&u.t&&!UNIVB[u.id]&&UQ[u.t]===null;
 function uRec(u){if(!u)return null;const q=uQuote(u);return {nombre:u.n,ticker:u.t||null,bolsa:(q&&q.x)||u.x||'',moneda:(q&&q.c)||'',precio:q?q.px:null,var:q?q.v:null,serie:q?q.s:[],cap_usd:q&&q.cap,fecha:q&&q.f,cotiza:u.t?true:(u.fin?false:null),_u:u}}
-function uRow(u){const q=UNIVB[u.id],sub=[u.t?u.t+(u.x?' · '+u.x:''):(u.fin?'Extinguida '+String(u.fin).slice(0,4):'Sin ticker: privada o no cotiza'),u.p].filter(Boolean).join(' · ');
+function uRow(u){const q=UNIVB[u.id],pa=u.par?uById(u.par):null,sub=[pa&&!u.t?'Filial de '+pa.n:u.t?u.t+(u.x?' · '+u.x:''):(u.fin?'Extinguida '+String(u.fin).slice(0,4):'Sin ticker: privada o no cotiza'),pa&&u.t?'filial de '+pa.n:'',u.p,u._nf?'+'+u._nf+' filial'+(u._nf>1?'es':'')+' y marcas':''].filter(Boolean).join(' · ');
   return `<button type="button" class="urow" data-uco="${esc(u.id)}">${coLogo(u.n,'s')}<span class="uinf"><b>${esc(u.n)}</b><small>${esc(sub)}</small></span>${q&&q.px!=null?`<em><span>${num(q.px)} <small>${esc(q.c||'')}</small></span>${q.v!=null?`<i class="${ucls(q.v)}">${sg(q.v)} %</i>`:''}</em>`:u.live?'<em><small class="unew">Nueva</small></em>':''}</button>`}
 function openU(id){const u=uById(id)||(UFOUND[id]||null);if(!u)return;if(u.live)uSaveExtra(u);navPush();coSelU=u;coSelN=u.n;coLoad();pcLoad();go('compania');try{pdCount('evento/ficha-compania',true,u.n)}catch(_){}}
 const UFOUND={};let coSelU=null;
@@ -2764,6 +2768,8 @@ function ctLive(n){const k=norm(n);if(CTLV[k]!==undefined)return CTLV[k];CTLV[k]
 let coAll=false;
 function uFicha(u){const L=[];if(u.p)L.push(['País',esc(u.p)]);if(u.o&&norm(u.o)!==norm(u.n))L.push(['Denominación',esc(u.o)]);if((u.a||[]).length)L.push(['También',esc(u.a.slice(0,4).join(', '))]);
   if(u.w&&url(u.w))L.push(['Web',`<a href="${url(u.w)}" target="_blank" rel="noopener">${esc(String(u.w).replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,''))}</a>`]);
+  if(u.par){const pa=uById(u.par);if(pa)L.unshift(['Matriz',`<a href="#" data-uco="${esc(pa.id)}">${esc(pa.n)}</a>`])}
+  if((u.fil||[]).length)L.push(['Filiales y marcas',esc(u.fil.slice(0,8).join(', '))+(u.fil.length>8?` y ${u.fil.length-8} más`:'')]);
   const ids=[u.q?`<a href="https://www.wikidata.org/wiki/${esc(u.q)}" target="_blank" rel="noopener">Wikidata ${esc(u.q)}</a>`:'',u.lei?`<a href="https://search.gleif.org/#/record/${esc(u.lei)}" target="_blank" rel="noopener">LEI ${esc(u.lei)}</a>`:'',u.cik?`<a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${esc(u.cik)}" target="_blank" rel="noopener">SEC CIK ${esc(u.cik)}</a>`:''].filter(Boolean);
   if(ids.length)L.push(['Identificadores',ids.join(' · ')]);if(!L.length)return '';return `<dl class="ufi">${L.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`}
 V.compania=()=>{coLoad();pcLoad();const n=coSelN;
@@ -3679,7 +3685,8 @@ async function drawSearch(){const box=document.getElementById('sres');if(!box)re
   if(q0.length>=3&&!PC)pcLoad().then(()=>{if(route==='buscar'&&sq.trim()===q0)drawSearch()});
   const pre=(FX.length?`<h2>Medicamentos</h2>`+fxList(FX):'')+(q0.length>=2?`<h2>Compañías</h2><div class="ures">${CN.map(uRow).join('')}${q0.length>=3?'<p class="note" id="ulive">Buscando también en Wikidata y Yahoo Finance…</p>':''}${!CN.length&&q0.length<3?`<p class="empty">${UIDX?'Ninguna compañía con ese nombre.':'Cargando el universo de compañías…'}</p>`:''}</div>`:'')+(FX.length||q0.length>=2?'<h2>Noticias</h2>':'');
   if(q0.length>=3)uLoad().then(()=>uLive(q0)).then(X=>{if(sq.trim()!==q0)return;const el=document.getElementById('ulive');if(!el)return;X.forEach(u=>UFOUND[u.id]=u);
-    el.outerHTML=X.length?`<p class="note">Encontradas en vivo, aún no estaban en la plataforma:</p>`+X.slice(0,8).map(uRow).join(''):(CN.length?'':'<p class="empty">Ninguna compañía farmacéutica o biotecnológica con ese nombre.</p>')});
+    const shown=new Set(CN.map(c=>c.id)),X2=X.filter(u=>!(u.par&&!u.t&&shown.has(u.par)));
+    el.outerHTML=X2.length?`<p class="note">Encontradas en vivo, aún no estaban en la plataforma:</p>`+X2.slice(0,8).map(uRow).join(''):(CN.length?'':'<p class="empty">Ninguna compañía farmacéutica o biotecnológica con ese nombre.</p>')});
   box.innerHTML=pre+((sq.trim()||skw)?`<p class="sub">${R.length} resultado${R.length===1?'':'s'} en ${new Set(A.map(n=>n._f)).size} ediciones</p>`+(R.slice(0,60).map(sitem).join('')||'<p class="empty">Sin resultados. Prueba con otra palabra.</p>'):'<p class="empty">Escribe una palabra o toca un tema. Busca en las noticias, ensayos, operaciones y política global de las últimas ediciones.</p>')}
 V.buscar=()=>head('buscar','Busca por palabras o por los temas clave que Claude asigna a cada noticia.')+`<label class="srch"><svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg><input id="sq" type="search" enterkeyhint="search" placeholder="Ej.: obesidad, Lilly, biosimilares" value="${esc(sq)}" autocomplete="off"></label><div class="chips" id="skws"></div><div class="sres" id="sres"></div>`;
 
