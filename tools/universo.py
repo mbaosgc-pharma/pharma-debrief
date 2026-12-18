@@ -164,13 +164,16 @@ def wd_desc(W):
                 off = j["continue"]["sroffset"]
                 time.sleep(0.3)
     print("candidatas por descripción:", len(found))
-    F = sorted(found)
+    wd_entities(sorted(found), W)
+
+
+def wd_entities(F, W, check_desc=True):
     need, rows = set(), []
     for i in range(0, len(F), 50):
         j = wd_api({"action": "wbgetentities", "ids": "|".join(F[i:i + 50]), "props": "labels|aliases|descriptions|claims", "languages": "es|en"})
         for q, E in (j.get("entities") or {}).items():
             d = " ".join(((E.get("descriptions") or {}).get(l) or {}).get("value", "") for l in ("en", "es"))
-            if not DESC_RX.search(d):
+            if check_desc and not DESC_RX.search(d):
                 continue
             C = E.get("claims") or {}
             val = lambda p: [((x.get("mainsnak") or {}).get("datavalue") or {}).get("value") for x in C.get(p, [])]
@@ -507,4 +510,10 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if "--prueba-ids" in sys.argv:
+        W = {}
+        wd_entities(sys.argv[sys.argv.index("--prueba-ids") + 1].split(","), W, check_desc=False)
+        for q, w in W.items():
+            print(q, w.get("n"), w.get("tk"), [ysym(t, ex) for t, ex in w.get("tk", [])])
+    else:
+        main()

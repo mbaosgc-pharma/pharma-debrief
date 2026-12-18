@@ -14,6 +14,6 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node tools/pruebas/${{ github.event.inputs.script || 'busqueda_viva.js' }}
+      - run: if [[ "${{ github.event.inputs.script }}" == *.sh ]]; then bash tools/pruebas/${{ github.event.inputs.script }}; else node tools/pruebas/${{ github.event.inputs.script || 'busqueda_viva.js' }}; fi
         env:
           EXCLUIR: ${{ github.event.inputs.excluir }}
