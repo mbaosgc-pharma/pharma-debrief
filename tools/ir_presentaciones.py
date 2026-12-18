@@ -148,6 +148,9 @@ def crawl(c):
         pages += 1
         if DBG:
             print("  ", c.get("n"), u, ct[:30], len(b))
+            if "briefing" in u or "presentation" in u:
+                for m in list(dict.fromkeys(re.findall(rb"""(?:src|href|data-[a-z-]+)=["']([^"']+\.(?:js|json|xml|pdf)[^"']*)""", b)))[:25]:
+                    print("      ref", m[:140].decode("latin-1"))
         if "html" not in ct.lower() and not b.lstrip()[:15].lower().startswith((b"<!doctype", b"<html")):
             continue
         nav = []
