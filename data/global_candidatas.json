@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-18T13:16+00:00",
-"total_acontecimientos": 2071,
+"actualizado": "2026-12-18T14:09+00:00",
+"total_acontecimientos": 2122,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -388,6 +388,21 @@
 }
 ],
 "fuentes_independientes": 2
+},
+{
+"evento": "g-1064fcc43b",
+"puntuacion": 8,
+"titulo": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+"resumen": "",
+"url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+"medio": "Banco Central Europeo",
+"fecha": "2026-12-18T14:00+00:00",
+"pre_categoria": "Economía",
+"pre_ambito": "europeo",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
 },
 {
 "evento": "g-e999947465",
@@ -2171,19 +2186,26 @@
 "fuentes_independientes": 1
 },
 {
-"evento": "g-323ef3e6bf",
+"evento": "g-30aa7c598f",
 "puntuacion": 8,
-"titulo": "Press release - EP TODAY",
-"resumen": "Thursday 17 December 2026 Source : © European Union, 2026 - EP",
-"url": "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49324/",
-"medio": "Parlamento Europeo",
-"fecha": "2026-12-17T07:33+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "europeo",
+"titulo": "What we know about Andy Burnham's 10-year plan",
+"resumen": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\".",
+"url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+"medio": "BBC News",
+"fecha": "2026-12-17T07:10+00:00",
+"pre_categoria": null,
+"pre_ambito": "internacional",
 "paises": [],
 "analisis": false,
-"otras": [],
-"fuentes_independientes": 1
+"otras": [
+{
+"medio": "Financial Times",
+"url": "https://www.ft.com/content/872b6dca-254b-4419-82b8-5507304642a2?syn-25a6b1a6=1",
+"titulo": "What’s in Burnham’s 10-year plan?",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 2
 },
 {
 "evento": "g-95e3106518",
@@ -3793,21 +3815,6 @@
 "titulo": "Anuncio de formalización de contratos de: Junta de Contratación del Ministerio de Cultura . Objeto: Suministro de gasóleo \"C\" de calefacción para determinadas dependencias del Ministerio de Cultura. Expediente: JS260068.",
 "resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CULTURA - Referencia: BOE-B-2026-41476 - KBytes: 210 - Páginas: 2",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41476",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-8a37059d9f",
-"puntuacion": 7,
-"titulo": "Anuncio de formalización de contratos de: Subdirección General de Análisis Presupuestario y Gestión Financiera del Instituto de Mayores y Servicios Sociales . Objeto: Contrato de concesión del servicio de gestión de la cafetería del Centro de Atención a Personas con Discapacidad Física de Alcuéscar (Cáceres). Expediente: 505/2026.",
-"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030 - Referencia: BOE-B-2026-41480 - KBytes: 205 - Páginas: 1",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41480",
 "medio": "BOE",
 "fecha": "2026-12-17T23:00+00:00",
 "pre_categoria": null,
