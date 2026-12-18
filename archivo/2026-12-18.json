@@ -1,8 +1,8 @@
 {
  "fecha": "2026-12-18",
  "etiqueta": "Viernes 18 de diciembre de 2026",
- "tipo": "Edición diaria y semanal · actualizada a las 09:11",
- "actualizado": "09:11",
+ "tipo": "Edición diaria y semanal · actualizada a las 13:09",
+ "actualizado": "13:09",
  "resumen": [
   {
    "t": "La FDA aprueba Glemway (CagriSema) de Novo Nordisk, la primera combinación semanal de GLP-1 y amilina para la obesidad (−22,7 % de peso en REDEFINE 1); llegará a EE. UU. a principios de enero",
@@ -20,8 +20,8 @@
    "alerta": false
   },
   {
-   "t": "El Banco de Japón sube los tipos al 1,5 %, su tercera subida del año, y el Banco de Inglaterra los mantiene con una subida posible en febrero",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989",
+   "t": "Alemania prepara unos 700 M€ anuales para eximir a las farmacéuticas del nuevo descuento obligatorio de precios a cambio de inversión (Rheinische Post)",
+   "url": "https://finance.yahoo.com/healthcare/articles/germany-plans-750-million-annual-075541011.html",
    "alerta": false
   }
  ],
@@ -75,6 +75,93 @@
   }
  ],
  "actualidad": [
+  {
+   "id": "u13a",
+   "ambito": "europeo",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "titulo": "Germany plans $750-million annual support for drugmakers, Rheinische Post reports",
+   "titular": "Alemania prepara unos 700 M€ anuales para eximir a las farmacéuticas del descuento obligatorio de precios",
+   "subtitulo": "Un borrador del Gobierno alemán amplía las exenciones al descuento obligatorio sobre medicamentos con patente para atraer I+D y producción.",
+   "medio": "Reuters (vía Yahoo Finance)",
+   "fecha": "2026-12-18",
+   "hora": "08:55",
+   "url": "https://finance.yahoo.com/healthcare/articles/germany-plans-750-million-annual-075541011.html",
+   "puntos": [
+    "Unos 700 M€ (750 M$) al año con cargo a los presupuestos federales, sin coste para los asegurados",
+    "Exención del descuento adicional que entra en vigor en enero si se cumplen varios criterios de inversión",
+    "Eli Lilly y Pfizer habían amenazado este año con recortar inversiones en Alemania",
+    "Información de la Rheinische Post a partir de un borrador del Consejo de Ministros"
+   ],
+   "porque": "Primer gran país de la UE que compensa con dinero público los descuentos obligatorios para retener inversión farmacéutica frente a EE. UU.",
+   "keywords": [
+    "Alemania",
+    "Descuento obligatorio",
+    "Precio de medicamentos",
+    "Inversión",
+    "Eli Lilly",
+    "Pfizer"
+   ],
+   "confirmacion": "fuentes",
+   "alerta": true,
+   "cierre": false
+  },
+  {
+   "id": "u13b",
+   "ambito": "internacional",
+   "tipo": "noticia",
+   "tema": "corporativo",
+   "titulo": "Rob Davis (MSD) presidirá la Ifpma y el BCR a partir de febrero de 2027",
+   "titular": "Rob Davis, consejero delegado de MSD, presidirá la IFPMA desde febrero de 2027",
+   "subtitulo": "Sustituye a Thomas Schinecker (Roche) al frente de la patronal mundial y del Biopharmaceutical CEO Roundtable para 2027-2028.",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-18",
+   "hora": "12:51",
+   "url": "https://diariofarma.com/2026/12/18/rob-davis-msd-presidira-la-ifpma-y-el-bcr-a-partir-de-febrero-de-2027",
+   "puntos": [
+    "Relevo el 17 de febrero de 2027; mandato 2027-2028",
+    "Vicepresidentes: Shashank Deshpande (Boehringer Ingelheim) y Osamu Okuda (Chugai)",
+    "David Reddy sigue como director general de la IFPMA"
+   ],
+   "keywords": [
+    "IFPMA",
+    "MSD",
+    "Rob Davis",
+    "Roche",
+    "Patronal"
+   ],
+   "confirmacion": "confirmado",
+   "alerta": false,
+   "cierre": false
+  },
+  {
+   "id": "u13c",
+   "ambito": "ccaa",
+   "tipo": "noticia",
+   "tema": "acceso",
+   "titulo": "El convenio de Pafcan en Canarias asume las metas del Plan de Salud de 2026-2031",
+   "titular": "Canarias renueva con las farmacias el programa de ayuda al fumador (Pafcan) hasta 2029",
+   "subtitulo": "El Servicio Canario de la Salud y los colegios de farmacéuticos firman el convenio, publicado en el BOC.",
+   "medio": "Diariofarma",
+   "fecha": "2026-12-18",
+   "hora": "12:17",
+   "url": "https://diariofarma.com/2026/12/18/el-convenio-de-pafcan-en-canarias-asume-las-metas-del-plan-de-salud-de-2026-2031",
+   "puntos": [
+    "Vigente hasta finales de 2029, prorrogable hasta 2033; facturación por receta electrónica",
+    "Objetivo: +10 % anual de personas con fármacos del Pafcan dispensados",
+    "Meta de más del 30 % de abandono del tabaco entre los inscritos"
+   ],
+   "keywords": [
+    "Canarias",
+    "Pafcan",
+    "Tabaquismo",
+    "Farmacia comunitaria",
+    "Servicio Canario de la Salud"
+   ],
+   "confirmacion": "confirmado",
+   "alerta": false,
+   "cierre": false
+  },
   {
    "id": "n9",
    "ambito": "internacional",
@@ -630,6 +717,31 @@
  ],
  "aprobaciones": [
   {
+   "titulo": "Japón aprueba Dupixent (Sanofi/Regeneron) en niños de 2 a 11 años con urticaria crónica espontánea, primer biológico en esa edad",
+   "medio": "Sanofi (nota de prensa)",
+   "fecha": "2026-12-18",
+   "tema": "regulacion",
+   "areas": [
+    "inmunologia"
+   ],
+   "confirmacion": "confirmado",
+   "url": "https://www.globenewswire.com/news-release/2026/12/18/3424171/0/en/press-release-sanofi-and-regeneron-s-dupixent-approved-as-the-first-biologic-medicine-in-japan-to-treat-young-children-with-chronic-spontaneous-urticaria.html",
+   "puntos": [
+    "Aprobación del Ministerio de Sanidad japonés (MHLW) para niños no controlados con la terapia actual",
+    "Programa LIBERTY-CUPID: en CUPIDKids (n=15) el picor bajó un 54 % a la semana 24",
+    "Tercera enfermedad de inflamación tipo 2 con Dupixent aprobado en menores de 12 años en Japón"
+   ],
+   "keywords": [
+    "Sanofi",
+    "Regeneron",
+    "Dupixent",
+    "Japón",
+    "Urticaria crónica espontánea",
+    "Pediatría"
+   ],
+   "alerta": false
+  },
+  {
    "titulo": "La FDA aprueba Glemway (CagriSema) de Novo Nordisk, primera combinación de GLP-1 y amilina para la obesidad",
    "medio": "Novo Nordisk (nota de prensa)",
    "fecha": "2026-12-17",
@@ -739,21 +851,23 @@
     "logo": "roche",
     "producto": "Oncología y diagnóstico",
     "bolsa": "SIX Swiss",
-    "fecha": "2026-12-16",
-    "apertura": 386.1,
-    "cierre": 394.9,
-    "prev": 388.4,
+    "fecha": "2026-12-18",
+    "apertura": 396.0,
+    "cierre": 396.1,
+    "prev": 394.9,
     "moneda": "CHF",
     "estado": "en sesión",
     "fuente": "Yahoo Finance",
-    "max": 390.3,
-    "min": 386.0,
+    "max": 397.1,
+    "min": 392.9,
     "serie": [
      387.7,
      388.4,
-     388.6
+     388.6,
+     394.9,
+     396.1
     ],
-    "var": 1.67
+    "var": 0.3
    },
    {
     "nombre": "Merck & Co.",
@@ -1197,6 +1311,28 @@
    }
   ],
   "nuevos": [
+   {
+    "modalidad": "CAR-T",
+    "titulo": "ARI-HER2 · Hospital Clínic-Idibaps · cáncer de mama HER2+ avanzado",
+    "fase": "Fase 1",
+    "promotor": "Hospital Clínic-Idibaps y CB-CCC (coordina SOLTI)",
+    "url": "https://diariofarma.com/2026/12/18/clinic-idibaps-inicia-un-ensayo-fase-i-con-car-t-academica-para-mama-her2",
+    "puntos": [
+     "CAR-T académica con receptor anti-HER2 de baja afinidad; 9–18 pacientes tratadas previamente, incluido trastuzumab deruxtecán",
+     "Centros: Clínic (Aleix Prat), 12 de Octubre y Clínica Universidad de Navarra",
+     "Datos preliminares de seguridad previstos en 2027"
+    ],
+    "areas": [
+     "oncologia"
+    ],
+    "keywords": [
+     "CAR-T",
+     "Hospital Clínic",
+     "Cáncer de mama",
+     "HER2",
+     "España"
+    ]
+   },
    {
     "modalidad": "Proteína de fusión",
     "titulo": "EGL-003 · Egle Therapeutics · dermatitis atópica",
