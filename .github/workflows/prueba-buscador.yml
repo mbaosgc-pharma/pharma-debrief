@@ -1,5 +1,9 @@
 name: Prueba del buscador de compañías
-on: workflow_dispatch
+on:
+  workflow_dispatch:
+    inputs:
+      script:
+        default: busqueda_viva.js
 jobs:
   prueba:
     runs-on: ubuntu-latest
@@ -8,4 +12,4 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node tools/pruebas/busqueda_viva.js
+      - run: node tools/pruebas/${{ github.event.inputs.script || 'busqueda_viva.js' }}
