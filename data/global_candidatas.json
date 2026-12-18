@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-18T10:58+00:00",
-"total_acontecimientos": 1889,
+"actualizado": "2026-12-18T11:55+00:00",
+"total_acontecimientos": 1955,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -182,6 +182,30 @@
 "fuentes_independientes": 2
 },
 {
+"evento": "g-998bd9528a",
+"puntuacion": 9,
+"titulo": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+"resumen": "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition.",
+"url": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+"medio": "The New York Times",
+"fecha": "2026-12-17T20:57+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"Reino Unido"
+],
+"analisis": false,
+"otras": [
+{
+"medio": "Financial Times",
+"url": "https://www.ft.com/content/be1c01b7-f3ee-4900-a9ae-eda9f933087c?syn-25a6b1a6=1",
+"titulo": "Why does Burnham want to scrap the House of Lords?",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 2
+},
+{
 "evento": "g-7e964e4934",
 "puntuacion": 9,
 "titulo": "Congress overrides Trump’s Epstein bill veto",
@@ -316,6 +340,36 @@
 }
 ],
 "fuentes_independientes": 2
+},
+{
+"evento": "g-4b9f4ebd0f",
+"puntuacion": 8,
+"titulo": "European Peace Facility: Council adopts €20 million package to support the Army of the Republic of North Macedonia",
+"resumen": "Today the Council adopted the fourth bilateral assistance measure under the European Peace Facility (EPF) to strengthen the operational readiness of the army of the Republic of North Macedonia.",
+"url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/18/european-peace-facility-council-adopts-20-million-package-to-support-the-army-of-the-republic-of-north-macedonia/",
+"medio": "Consejo de la UE",
+"fecha": "2026-12-18T11:20+00:00",
+"pre_categoria": "Comercio y logística",
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-9894c7d4ba",
+"puntuacion": 8,
+"titulo": "Enlargement: EU and Moldova open negotiations on two remaining clusters",
+"resumen": "The EU and Moldova opened negotiations on the EU acquis related to green agenda and sustainable connectivity (cluster 4) and resources, agriculture and cohesion (cluster 5).",
+"url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/18/enlargement-eu-and-moldova-open-negotiations-on-two-remaining-clusters/",
+"medio": "Consejo de la UE",
+"fecha": "2026-12-18T11:15+00:00",
+"pre_categoria": "Energía y materias primas",
+"pre_ambito": "europeo",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
 },
 {
 "evento": "g-fb5ac27d5f",
@@ -1754,7 +1808,7 @@
 {
 "evento": "g-2216bfc54f",
 "puntuacion": 8,
-"titulo": "Simplification: Council greenlights law to cut red tape for small packaging producers",
+"titulo": "Simplificación: el Consejo da luz verde a un Reglamento que reduce la burocracia para los pequeños productores de envases",
 "resumen": "Council adopts a new regulation suspending extended producer responsibility for small packaging producers.",
 "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/",
 "medio": "Consejo de la UE",
@@ -1966,7 +2020,7 @@
 {
 "evento": "g-efe5eccc10",
 "puntuacion": 8,
-"titulo": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU",
+"titulo": "Vigésimo segundo paquete de sanciones: la UE prorroga otros tres años las sanciones y corta las redes financieras, los flujos de ingresos y el acceso a la UE de Rusia",
 "resumen": "The Council adopted the 22nd package of economic and individual restrictive measures, tightening the pressure on Russia by targeting key sectors of its economy and further undermining its ability to wage its war of aggre",
 "url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
 "medio": "Consejo de la UE",
@@ -2477,6 +2531,21 @@
 "url": "https://www.ecb.europa.eu//press/pubbydate/2026/html/ecb.bopiipbook202612.en.html",
 "medio": "Banco Central Europeo",
 "fecha": "2026-12-18T09:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "europeo",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-5ab3bc4dac",
+"puntuacion": 7,
+"titulo": "Daily News 18 / 12 / 2026",
+"resumen": "European Commission Daily news Brussels, 18 Dec 2026 Commission announces tentative allocation of remaining €12.7 billion under SAFE The European Commission has adopted the tentative allocation under the second c...",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2882",
+"medio": "Comisión Europea",
+"fecha": "2026-12-18T08:26+00:00",
 "pre_categoria": null,
 "pre_ambito": "europeo",
 "paises": [],
@@ -3721,66 +3790,6 @@
 "titulo": "Anuncio de licitación de: Dirección General de la Entidad Pública Empresarial RED.ES. Objeto: Servicio de asistencia para las actuaciones de auditorías técnicas de programas de Red.es en el marco del FEDER 2021-2027. Expediente: 030/26-AF.",
 "resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA - Referencia: BOE-B-2026-41491 - KBytes: 220 - Páginas: 3",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41491",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-8d93c1776a",
-"puntuacion": 7,
-"titulo": "Resolución de la Dirección General para la Eficiencia del Servicio Público de Justicia sobre la prescripción por abandono de depósitos y consignaciones judiciales.",
-"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Referencia: BOE-B-2026-41492 - KBytes: 472 - Páginas: 54",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41492",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-8bfb667b1d",
-"puntuacion": 7,
-"titulo": "Extracto de la Resolución de 10 de diciembre de 2026 de la Dirección del Centro Universitario de la Guardia Civil, mediante la cual se hace pública la convocatoria por la que se establecen las condiciones para la concesión de subvenciones otorgadas por el Centro Universitario de la Guardia Civil, destinadas a financiar la realización de actividades de investigación en el ámbito de la seguridad en 2026.",
-"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DEL INTERIOR - Referencia: BOE-B-2026-41494 - KBytes: 203 - Páginas: 2",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41494",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-caece41e44",
-"puntuacion": 7,
-"titulo": "Anuncio del Administrador de Infraestructuras Ferroviarias por el que se somete a información pública a efectos de declaración de la necesidad de ocupación del Proyecto de Construcción de Supresión del Paso a Nivel del P.K. 89/360 En La Línea Aranguren ¿ La Asunción Universidad de La Red de Ancho Métrico (Ram) T.M. Guardo (Palencia).",
-"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41495 - KBytes: 230 - Páginas: 2",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41495",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-81272024b8",
-"puntuacion": 7,
-"titulo": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública la solicitud presentada por Aquacría Lafigal S.L. para la concesión demanial consistente en la ampliación de piscifactoría de cría de lenguado en la explanada de La Figar.",
-"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41496 - KBytes: 198 - Páginas: 1",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41496",
 "medio": "BOE",
 "fecha": "2026-12-17T23:00+00:00",
 "pre_categoria": null,
