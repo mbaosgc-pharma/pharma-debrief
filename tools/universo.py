@@ -454,7 +454,8 @@ def main():
         GEN = {"pharma", "pharmaceutical", "pharmaceuticals", "grupo", "group", "groupe", "laboratorios", "laboratories", "laboratoires", "international", "global",
                "health", "healthcare", "medical", "biotech", "sciences", "science", "therapeutics", "chemie", "chemical", "berlin", "consumer", "products", "industries",
                "holding", "holdings", "corporation", "company", "limited", "biologics", "biosciences", "farmaceutica", "farmaceutico", "pharmaceutique", "generics",
-               "medicines", "research", "services", "labs", "care", "life", "gene", "cell", "cure", "farma", "bios", "chem", "corp", "group", "nova", "novo", "alfa", "beta", "omega", "delta", "sigma", "america", "europe", "china", "japan", "india", "latvia", "lietuva", "eesti", "polska", "france", "deutschland",
+               "medicines", "research", "services", "technologies", "technology", "genomics", "diagnostics", "biopharma", "biotherapeutics", "solutions", "systems",
+               "partners", "ventures", "capital", "innovations", "bioscience", "therapeutic", "farmaceuticos", "farmaceuticas", "laboratorio", "laboratoire", "labs", "care", "life", "gene", "cell", "cure", "farma", "bios", "chem", "corp", "group", "nova", "novo", "alfa", "beta", "omega", "delta", "sigma", "america", "europe", "china", "japan", "india", "latvia", "lietuva", "eesti", "polska", "france", "deutschland",
                "italia", "espana", "iberia", "nordic", "korea", "canada", "brasil", "mexico", "united", "national", "general", "first", "north", "south", "pacific", "asia"}
         AMBIG = {"merck"}
         base = {}
@@ -462,8 +463,8 @@ def main():
         for i, r in U.items():  # posibles matrices: por nombre y, si cotiza, también por sus nombres alternativos («Roche»)
             if r.get("fin"):
                 continue
-            for k in [slug(r["n"])] + ([slug(a) for a in (r.get("a") or [])] if r.get("t") else []):
-                if len(k) >= 4 and k not in GEN and (k not in base or better(i, base[k])):
+            for j, k in enumerate([slug(r["n"])] + ([slug(a) for a in (r.get("a") or [])] if r.get("t") else [])):
+                if (len(k) >= 5 or (j == 0 and len(k) == 4)) and k not in GEN and (k not in base or better(i, base[k])):
                     base[k] = i
         par = {}
         for i, r in U.items():
@@ -474,9 +475,12 @@ def main():
                 m = re.search(r"\bd/?b/?a\b\s+(.+)$", r["n"], re.I)
                 ws = [re.sub(r"[^a-z0-9]", "", w) for w in re.split(r"[\s\-/,()]+", fold(r["n"]))]
                 ws = [w for w in ws if w]
-                toks = ([slug(m.group(1))] if m else []) + [a + b for a, b in zip(ws, ws[1:])] + ws  # primero pares («gedeon richter»), luego palabras
+                while ws and ws[0] in GEN:  # «Grupo Chiesi», «Laboratorios Farmacéuticos Rovi»
+                    ws = ws[1:]
+                # solo el comienzo del nombre (la marca): «Gedeon Richter (China)», «Lundbeck Latvia»; nunca una palabra cualquiera del medio
+                toks = ([slug(m.group(1))] if m else []) + ([ws[0] + ws[1]] if len(ws) > 1 else []) + ws[:1]
                 own = slug(r["n"])
-                if base.get(own) not in (None, i) and U[base[own]].get("t") and own not in AMBIG:
+                if base.get(own) not in (None, i) and own not in AMBIG:  # mismo nombre normalizado: es la misma compañía
                     toks = [own] + toks  # mismo nombre que una cotizada: es la misma compañía
                 for t in toks:
                     if len(t) < 4 or t in GEN or t in AMBIG or (t == own and base.get(t) == i):
