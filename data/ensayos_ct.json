@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T07:04+00:00",
+ "actualizado": "2026-12-18T07:06+00:00",
  "fuente": "ClinicalTrials.gov",
  "enfermedades": [
   {
@@ -997,43 +997,6 @@
      ]
     },
     {
-     "nct": "NCT06171789",
-     "titulo": "PRO1107 in Patients With Advanced Solid Tumors",
-     "fase": "Fase 1 / Fase 2",
-     "estado": "Terminado",
-     "patrocinador": "Genmab",
-     "n": 33,
-     "resultados": "2026-10-29",
-     "fin": "2025-08-18",
-     "intervenciones": [
-      "GEN1107"
-     ],
-     "condiciones": [
-      "Endometrial Cancer",
-      "Ovarian Cancer",
-      "Triple Negative Breast Cancer"
-     ],
-     "acr": "",
-     "tipo": "INTERVENTIONAL",
-     "ph": [
-      "PHASE1",
-      "PHASE2"
-     ],
-     "st": "TERMINATED",
-     "inicio": "2024-01-03",
-     "act": "2026-10-29",
-     "interv": [
-      {
-       "n": "GEN1107",
-       "t": "DRUG"
-      }
-     ],
-     "paises": [
-      "China",
-      "United States"
-     ]
-    },
-    {
      "nct": "NCT04165083",
      "titulo": "KEYMAKER-U01 Substudy 2: Efficacy and Safety Study of Pembrolizumab (MK-3475) When Used With Investigational Agents in Treatment-naïve Participants With Anti-programmed Cell Death Receptor Ligand 1 (PD-L1) Positive Advanced Non-small Cell Lung Cancer (NSCLC) (MK-3475-01B/KEYMAKER-U01B)",
      "fase": "Fase 2",
@@ -1079,6 +1042,43 @@
       "Poland",
       "South Korea",
       "Spain",
+      "United States"
+     ]
+    },
+    {
+     "nct": "NCT06171789",
+     "titulo": "PRO1107 in Patients With Advanced Solid Tumors",
+     "fase": "Fase 1 / Fase 2",
+     "estado": "Terminado",
+     "patrocinador": "Genmab",
+     "n": 33,
+     "resultados": "2026-10-29",
+     "fin": "2025-08-18",
+     "intervenciones": [
+      "GEN1107"
+     ],
+     "condiciones": [
+      "Endometrial Cancer",
+      "Ovarian Cancer",
+      "Triple Negative Breast Cancer"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2024-01-03",
+     "act": "2026-10-29",
+     "interv": [
+      {
+       "n": "GEN1107",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "China",
       "United States"
      ]
     },
@@ -1907,54 +1907,6 @@
      ]
     },
     {
-     "nct": "NCT02542657",
-     "titulo": "Ixazomib With Pomalidomide, Clarithromycin and Dexamethasone in Treating Patients With Multiple Myeloma",
-     "fase": "Fase 1 / Fase 2",
-     "estado": "Completado",
-     "patrocinador": "Joseph Tuscano",
-     "n": 32,
-     "resultados": "2026-11-02",
-     "fin": "2022-12-07",
-     "intervenciones": [
-      "Clarithromycin",
-      "Dexamethasone",
-      "Ixazomib Citrate"
-     ],
-     "condiciones": [
-      "Myeloma"
-     ],
-     "acr": "",
-     "tipo": "INTERVENTIONAL",
-     "ph": [
-      "PHASE1",
-      "PHASE2"
-     ],
-     "st": "COMPLETED",
-     "inicio": "2015-10-22",
-     "act": "2026-12-02",
-     "interv": [
-      {
-       "n": "Clarithromycin",
-       "t": "DRUG"
-      },
-      {
-       "n": "Dexamethasone",
-       "t": "DRUG"
-      },
-      {
-       "n": "Ixazomib Citrate",
-       "t": "DRUG"
-      },
-      {
-       "n": "Pomalidomide",
-       "t": "DRUG"
-      }
-     ],
-     "paises": [
-      "United States"
-     ]
-    },
-    {
      "nct": "NCT05497804",
      "titulo": "Combination Treatment Therapy Approaches for the Treatment of High-Risk Multiple Myeloma, REACH Trial",
      "fase": "Fase 2",
@@ -2003,6 +1955,54 @@
       },
       {
        "n": "Lenalidomide",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
+     ]
+    },
+    {
+     "nct": "NCT02542657",
+     "titulo": "Ixazomib With Pomalidomide, Clarithromycin and Dexamethasone in Treating Patients With Multiple Myeloma",
+     "fase": "Fase 1 / Fase 2",
+     "estado": "Completado",
+     "patrocinador": "Joseph Tuscano",
+     "n": 32,
+     "resultados": "2026-11-02",
+     "fin": "2022-12-07",
+     "intervenciones": [
+      "Clarithromycin",
+      "Dexamethasone",
+      "Ixazomib Citrate"
+     ],
+     "condiciones": [
+      "Myeloma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2015-10-22",
+     "act": "2026-12-02",
+     "interv": [
+      {
+       "n": "Clarithromycin",
+       "t": "DRUG"
+      },
+      {
+       "n": "Dexamethasone",
+       "t": "DRUG"
+      },
+      {
+       "n": "Ixazomib Citrate",
+       "t": "DRUG"
+      },
+      {
+       "n": "Pomalidomide",
        "t": "DRUG"
       }
      ],
@@ -2442,40 +2442,6 @@
      ]
     },
     {
-     "nct": "NCT04601831",
-     "titulo": "'Re-Priming' RT After Incomplete Response to CAR-T in R/R NHL",
-     "fase": "Fase 1 / Fase 2",
-     "estado": "Completado",
-     "patrocinador": "University of Texas Southwestern Medical Center",
-     "n": 14,
-     "resultados": "2026-12-08",
-     "fin": "2024-08-06",
-     "intervenciones": [
-      "Focal radiation therapy (RT)"
-     ],
-     "condiciones": [
-      "Non-Hodgkin Lymphoma"
-     ],
-     "acr": "",
-     "tipo": "INTERVENTIONAL",
-     "ph": [
-      "PHASE1",
-      "PHASE2"
-     ],
-     "st": "COMPLETED",
-     "inicio": "2020-12-23",
-     "act": "2026-12-08",
-     "interv": [
-      {
-       "n": "Focal radiation therapy (RT)",
-       "t": "RADIATION"
-      }
-     ],
-     "paises": [
-      "United States"
-     ]
-    },
-    {
      "nct": "NCT03179930",
      "titulo": "Combination Therapy With Entinostat and Pembrolizumab in Relapsed and Refractory Lymphomas",
      "fase": "Fase 2",
@@ -2509,6 +2475,40 @@
       {
        "n": "Pembrolizumab",
        "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
+     ]
+    },
+    {
+     "nct": "NCT04601831",
+     "titulo": "'Re-Priming' RT After Incomplete Response to CAR-T in R/R NHL",
+     "fase": "Fase 1 / Fase 2",
+     "estado": "Completado",
+     "patrocinador": "University of Texas Southwestern Medical Center",
+     "n": 14,
+     "resultados": "2026-12-08",
+     "fin": "2024-08-06",
+     "intervenciones": [
+      "Focal radiation therapy (RT)"
+     ],
+     "condiciones": [
+      "Non-Hodgkin Lymphoma"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-12-23",
+     "act": "2026-12-08",
+     "interv": [
+      {
+       "n": "Focal radiation therapy (RT)",
+       "t": "RADIATION"
       }
      ],
      "paises": [
@@ -3378,6 +3378,39 @@
    "q": "melanoma",
    "estudios": [
     {
+     "nct": "NCT03315975",
+     "titulo": "Flu Vaccine Responses in the Setting of Melanoma Treatment",
+     "fase": "Fase 4",
+     "estado": "Completado",
+     "patrocinador": "University of Pennsylvania",
+     "n": 4,
+     "resultados": "2026-12-17",
+     "fin": "2026-07-01",
+     "intervenciones": [
+      "Inactivated influenza vaccine"
+     ],
+     "condiciones": [
+      "Viral Vaccines"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2017-10-20",
+     "act": "2026-12-17",
+     "interv": [
+      {
+       "n": "Inactivated influenza vaccine",
+       "t": "BIOLOGICAL"
+      }
+     ],
+     "paises": [
+      "United States"
+     ]
+    },
+    {
      "nct": "NCT04700072",
      "titulo": "Substudy 02D: Safety and Efficacy of Pembrolizumab in Combination With Investigational Agents or Pembrolizumab Alone in Participants With Melanoma Brain Metastasis (MK-3475-02D/KEYMAKER-U02)",
      "fase": "Fase 1 / Fase 2",
@@ -3866,49 +3899,6 @@
      "paises": [
       "United States"
      ]
-    },
-    {
-     "nct": "NCT03743766",
-     "titulo": "Nivolumab, BMS-936558 in Combination With Relatlimab, BMS-986016 in Patients With Metastatic Melanoma Naïve to Prior Immunotherapy in the Metastatic Setting",
-     "fase": "Fase 2",
-     "estado": "Completado",
-     "patrocinador": "John Kirkwood",
-     "n": 43,
-     "resultados": "2026-08-31",
-     "fin": "2024-07-03",
-     "intervenciones": [
-      "Relatlimab",
-      "Nivolumab",
-      "Relatlimab + Nivolumab"
-     ],
-     "condiciones": [
-      "Melanoma"
-     ],
-     "acr": "",
-     "tipo": "INTERVENTIONAL",
-     "ph": [
-      "PHASE2"
-     ],
-     "st": "COMPLETED",
-     "inicio": "2019-03-29",
-     "act": "2026-08-31",
-     "interv": [
-      {
-       "n": "Relatlimab",
-       "t": "DRUG"
-      },
-      {
-       "n": "Nivolumab",
-       "t": "DRUG"
-      },
-      {
-       "n": "Relatlimab + Nivolumab",
-       "t": "DRUG"
-      }
-     ],
-     "paises": [
-      "United States"
-     ]
     }
    ]
   },
@@ -4052,46 +4042,6 @@
      ]
     },
     {
-     "nct": "NCT06588296",
-     "titulo": "Ixekizumab Concomitantly Administered With Tirzepatide in Adults With Psoriatic Arthritis and Obesity or Overweight",
-     "fase": "Fase 3",
-     "estado": "Completado",
-     "patrocinador": "Eli Lilly and Company",
-     "n": 279,
-     "resultados": "2026-12-08",
-     "fin": "2025-11-18",
-     "intervenciones": [
-      "Ixekizumab",
-      "Tirzepatide"
-     ],
-     "condiciones": [
-      "Psoriatic Arthritis",
-      "Obesity"
-     ],
-     "acr": "TOGETHER-PsA",
-     "tipo": "INTERVENTIONAL",
-     "ph": [
-      "PHASE3"
-     ],
-     "st": "COMPLETED",
-     "inicio": "2024-09-24",
-     "act": "2026-12-08",
-     "interv": [
-      {
-       "n": "Ixekizumab",
-       "t": "DRUG"
-      },
-      {
-       "n": "Tirzepatide",
-       "t": "DRUG"
-      }
-     ],
-     "paises": [
-      "Puerto Rico",
-      "United States"
-     ]
-    },
-    {
      "nct": "NCT06662539",
      "titulo": "Once-weekly Petrelintide Versus Placebo for Obesity or Overweight With Co-morbidities",
      "fase": "Fase 2",
@@ -4128,6 +4078,46 @@
      "paises": [
       "Poland",
       "Romania",
+      "United States"
+     ]
+    },
+    {
+     "nct": "NCT06588296",
+     "titulo": "Ixekizumab Concomitantly Administered With Tirzepatide in Adults With Psoriatic Arthritis and Obesity or Overweight",
+     "fase": "Fase 3",
+     "estado": "Completado",
+     "patrocinador": "Eli Lilly and Company",
+     "n": 279,
+     "resultados": "2026-12-08",
+     "fin": "2025-11-18",
+     "intervenciones": [
+      "Ixekizumab",
+      "Tirzepatide"
+     ],
+     "condiciones": [
+      "Psoriatic Arthritis",
+      "Obesity"
+     ],
+     "acr": "TOGETHER-PsA",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2024-09-24",
+     "act": "2026-12-08",
+     "interv": [
+      {
+       "n": "Ixekizumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Tirzepatide",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Puerto Rico",
       "United States"
      ]
     },
@@ -6227,6 +6217,57 @@
      ]
     },
     {
+     "nct": "NCT04649229",
+     "titulo": "Mechanisms Underlying Hypotensive Response to ARB/NEP Inhibition - Aim 3",
+     "fase": "Fase 4",
+     "estado": "Completado",
+     "patrocinador": "Yale University",
+     "n": 46,
+     "resultados": "2026-10-27",
+     "fin": "2025-05-22",
+     "intervenciones": [
+      "LCZ 696",
+      "Placebo",
+      "Para-aminohippurate"
+     ],
+     "condiciones": [
+      "Heart Failure"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2021-05-27",
+     "act": "2026-10-27",
+     "interv": [
+      {
+       "n": "LCZ 696",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      },
+      {
+       "n": "Para-aminohippurate",
+       "t": "DRUG"
+      },
+      {
+       "n": "Iohexol",
+       "t": "DRUG"
+      },
+      {
+       "n": "Aprepitant",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "United States"
+     ]
+    },
+    {
      "nct": "NCT05737940",
      "titulo": "A Study of AZD3427 in Participants With Heart Failure and Pulmonary Hypertension Group 2",
      "fase": "Fase 2",
@@ -6275,57 +6316,6 @@
       "Spain",
       "Sweden",
       "United Kingdom",
-      "United States"
-     ]
-    },
-    {
-     "nct": "NCT04649229",
-     "titulo": "Mechanisms Underlying Hypotensive Response to ARB/NEP Inhibition - Aim 3",
-     "fase": "Fase 4",
-     "estado": "Completado",
-     "patrocinador": "Yale University",
-     "n": 46,
-     "resultados": "2026-10-27",
-     "fin": "2025-05-22",
-     "intervenciones": [
-      "LCZ 696",
-      "Placebo",
-      "Para-aminohippurate"
-     ],
-     "condiciones": [
-      "Heart Failure"
-     ],
-     "acr": "",
-     "tipo": "INTERVENTIONAL",
-     "ph": [
-      "PHASE4"
-     ],
-     "st": "COMPLETED",
-     "inicio": "2021-05-27",
-     "act": "2026-10-27",
-     "interv": [
-      {
-       "n": "LCZ 696",
-       "t": "DRUG"
-      },
-      {
-       "n": "Placebo",
-       "t": "DRUG"
-      },
-      {
-       "n": "Para-aminohippurate",
-       "t": "DRUG"
-      },
-      {
-       "n": "Iohexol",
-       "t": "DRUG"
-      },
-      {
-       "n": "Aprepitant",
-       "t": "DRUG"
-      }
-     ],
-     "paises": [
       "United States"
      ]
     },
@@ -8852,37 +8842,59 @@
      ]
     },
     {
-     "nct": "NCT04060303",
-     "titulo": "ENhanced Recovery in CHildren Undergoing Surgery",
-     "fase": "Fase 3",
-     "estado": "Completado",
-     "patrocinador": "Northwestern University",
-     "n": 597,
+     "nct": "NCT03616821",
+     "titulo": "Placebo-Controlled Study of Brazikumab in Participants With Moderately to Severely Active Ulcerative Colitis",
+     "fase": "Fase 2",
+     "estado": "Terminado",
+     "patrocinador": "AstraZeneca",
+     "n": 242,
      "resultados": "2026-06-23",
-     "fin": "2024-11-06",
+     "fin": "2023-10-23",
      "intervenciones": [
-      "Perioperative surgical care"
+      "Brazikumab",
+      "Placebo"
      ],
      "condiciones": [
-      "Inflammatory Bowel Disease",
-      "Crohn's Disease",
-      "Ulcerative Colitis"
+      "Ulcerative Colitis",
+      "IBD"
      ],
-     "acr": "ENRICH-US",
+     "acr": "Expedition",
      "tipo": "INTERVENTIONAL",
      "ph": [
-      "PHASE3"
+      "PHASE2"
      ],
-     "st": "COMPLETED",
-     "inicio": "2020-07-01",
-     "act": "2026-08-07",
+     "st": "TERMINATED",
+     "inicio": "2018-08-07",
+     "act": "2026-06-23",
      "interv": [
       {
-       "n": "Perioperative surgical care",
-       "t": "PROCEDURE"
+       "n": "Brazikumab",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
       }
      ],
      "paises": [
+      "Canada",
+      "Czechia",
+      "Germany",
+      "Hungary",
+      "India",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Poland",
+      "Puerto Rico",
+      "Russia",
+      "Slovakia",
+      "South Africa",
+      "South Korea",
+      "Spain",
+      "Taiwan",
+      "Ukraine",
+      "United Kingdom",
       "United States"
      ]
     }
@@ -9068,51 +9080,6 @@
      ]
     },
     {
-     "nct": "NCT06372496",
-     "titulo": "Pragmatic Open - Label Randomized Clinical Trial of FF/UMEC/VI vs Non-ellipta Usual Care ICS-LABA for Adult Participants With Uncontrolled Asthma",
-     "fase": "Fase 4",
-     "estado": "Activo, sin reclutar",
-     "patrocinador": "GlaxoSmithKline",
-     "n": 1358,
-     "resultados": "2026-10-06",
-     "fin": "2025-07-28",
-     "intervenciones": [
-      "Fluticasone furoate/umeclidinium bromide/vilanterol trifenatate",
-      "Inhaled corticosteroids/long-acting beta-2 agonists"
-     ],
-     "condiciones": [
-      "Asthma"
-     ],
-     "acr": "PERFORM",
-     "tipo": "INTERVENTIONAL",
-     "ph": [
-      "PHASE4"
-     ],
-     "st": "ACTIVE_NOT_RECRUITING",
-     "inicio": "2024-04-16",
-     "act": "2026-10-06",
-     "interv": [
-      {
-       "n": "Fluticasone furoate/umeclidinium bromide/vilanterol trifenatate",
-       "t": "DRUG"
-      },
-      {
-       "n": "Inhaled corticosteroids/long-acting beta-2 agonists",
-       "t": "DRUG"
-      }
-     ],
-     "paises": [
-      "Argentina",
-      "Australia",
-      "Canada",
-      "China",
-      "Japan",
-      "South Korea",
-      "Taiwan",
-      "United States"
-     ]
-    },
-    {
      "nct": "NCT06261957",
      "titulo": "A Study to Assess and Compare Safety and Tolerability of 3 Months Treatment With Salbutamol Administered Via MDI Containing Propellant HFA-152a or HFA-134a in Participants ≥ 18 Years of Age With Asthma",
      "fase": "Fase 3",
@@ -9159,6 +9126,51 @@
       "Spain",
       "Thailand",
       "United Kingdom",
+      "United States"
+     ]
+    },
+    {
+     "nct": "NCT06372496",
+     "titulo": "Pragmatic Open - Label Randomized Clinical Trial of FF/UMEC/VI vs Non-ellipta Usual Care ICS-LABA for Adult Participants With Uncontrolled Asthma",
+     "fase": "Fase 4",
+     "estado": "Activo, sin reclutar",
+     "patrocinador": "GlaxoSmithKline",
+     "n": 1358,
+     "resultados": "2026-10-06",
+     "fin": "2025-07-28",
+     "intervenciones": [
+      "Fluticasone furoate/umeclidinium bromide/vilanterol trifenatate",
+      "Inhaled corticosteroids/long-acting beta-2 agonists"
+     ],
+     "condiciones": [
+      "Asthma"
+     ],
+     "acr": "PERFORM",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE4"
+     ],
+     "st": "ACTIVE_NOT_RECRUITING",
+     "inicio": "2024-04-16",
+     "act": "2026-10-06",
+     "interv": [
+      {
+       "n": "Fluticasone furoate/umeclidinium bromide/vilanterol trifenatate",
+       "t": "DRUG"
+      },
+      {
+       "n": "Inhaled corticosteroids/long-acting beta-2 agonists",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Canada",
+      "China",
+      "Japan",
+      "South Korea",
+      "Taiwan",
       "United States"
      ]
     },
@@ -10099,6 +10111,85 @@
    "q": "multiple sclerosis",
    "estudios": [
     {
+     "nct": "NCT04458051",
+     "titulo": "Primary Progressive Multiple Sclerosis (PPMS) Study of Bruton's Tyrosine Kinase (BTK) Inhibitor Tolebrutinib (SAR442168) (PERSEUS)",
+     "fase": "Fase 3",
+     "estado": "Completado",
+     "patrocinador": "Sanofi",
+     "n": 767,
+     "resultados": "2026-12-17",
+     "fin": "2025-11-14",
+     "intervenciones": [
+      "Tolebrutinib",
+      "Placebo"
+     ],
+     "condiciones": [
+      "Primary Progressive Multiple Sclerosis"
+     ],
+     "acr": "PERSEUS",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE3"
+     ],
+     "st": "COMPLETED",
+     "inicio": "2020-08-13",
+     "act": "2026-12-17",
+     "interv": [
+      {
+       "n": "Tolebrutinib",
+       "t": "DRUG"
+      },
+      {
+       "n": "Placebo",
+       "t": "DRUG"
+      }
+     ],
+     "paises": [
+      "Argentina",
+      "Australia",
+      "Austria",
+      "Belarus",
+      "Belgium",
+      "Brazil",
+      "Bulgaria",
+      "Canada",
+      "Chile",
+      "China",
+      "Colombia",
+      "Croatia",
+      "Czechia",
+      "Denmark",
+      "Estonia",
+      "France",
+      "Georgia",
+      "Germany",
+      "Greece",
+      "Hungary",
+      "India",
+      "Israel",
+      "Italy",
+      "Japan",
+      "Latvia",
+      "Mexico",
+      "Netherlands",
+      "Norway",
+      "Peru",
+      "Poland",
+      "Portugal",
+      "Romania",
+      "Russia",
+      "Serbia",
+      "South Africa",
+      "Spain",
+      "Sweden",
+      "Thailand",
+      "Turkey (Türkiye)",
+      "Ukraine",
+      "United Kingdom",
+      "United States"
+     ]
+    },
+    {
      "nct": "NCT05864846",
      "titulo": "A Study to Investigate Behavioral and Other Co-Occurring Outcomes With Epidiolex as Add-On Therapy in Participants Aged 1 to 65 Years of Age With Tuberous Sclerosis Complex",
      "fase": "Fase 4",
@@ -10626,62 +10717,6 @@
       "Switzerland",
       "Ukraine",
       "United Kingdom",
-      "United States"
-     ]
-    },
-    {
-     "nct": "NCT04815967",
-     "titulo": "Efficacy and Safety Study of MYOBLOC® in the Treatment of Adult Upper Limb Spasticity",
-     "fase": "Fase 2 / Fase 3",
-     "estado": "Terminado",
-     "patrocinador": "Solstice Neurosciences, LLC, a subsidiary of MDD US Operations, LLC",
-     "n": 32,
-     "resultados": "2026-05-27",
-     "fin": "2023-04-23",
-     "intervenciones": [
-      "Phase 2; Low Dose MYOBLOC (10,000 Units)",
-      "Phase 2; High Dose MYOBLOC (20,000 Units)",
-      "Phase 2; Placebo"
-     ],
-     "condiciones": [
-      "Spasticity",
-      "Cerebrovascular Accident",
-      "Multiple Sclerosis"
-     ],
-     "acr": "",
-     "tipo": "INTERVENTIONAL",
-     "ph": [
-      "PHASE2",
-      "PHASE3"
-     ],
-     "st": "TERMINATED",
-     "inicio": "2021-11-02",
-     "act": "2026-05-27",
-     "interv": [
-      {
-       "n": "Phase 2; Low Dose MYOBLOC (10,000 Units)",
-       "t": "DRUG"
-      },
-      {
-       "n": "Phase 2; High Dose MYOBLOC (20,000 Units)",
-       "t": "DRUG"
-      },
-      {
-       "n": "Phase 2; Placebo",
-       "t": "DRUG"
-      },
-      {
-       "n": "Phase 3; MYOBLOC",
-       "t": "DRUG"
-      },
-      {
-       "n": "Phase 3; Placebo",
-       "t": "DRUG"
-      }
-     ],
-     "paises": [
-      "Hungary",
-      "Poland",
       "United States"
      ]
     }
@@ -11382,41 +11417,6 @@
      ]
     },
     {
-     "nct": "NCT05164471",
-     "titulo": "Phase 1/2 Dose Confirmation Study of FLT180a in Hemophilia B",
-     "fase": "Fase 1 / Fase 2",
-     "estado": "Terminado",
-     "patrocinador": "Spur Therapeutics",
-     "n": 6,
-     "resultados": "2026-07-31",
-     "fin": "2023-05-31",
-     "intervenciones": [
-      "verbrinacogene setparvovec"
-     ],
-     "condiciones": [
-      "Hemophilia B"
-     ],
-     "acr": "",
-     "tipo": "INTERVENTIONAL",
-     "ph": [
-      "PHASE1",
-      "PHASE2"
-     ],
-     "st": "TERMINATED",
-     "inicio": "2021-12-06",
-     "act": "2026-07-31",
-     "interv": [
-      {
-       "n": "verbrinacogene setparvovec",
-       "t": "GENETIC"
-      }
-     ],
-     "paises": [
-      "United Kingdom",
-      "United States"
-     ]
-    },
-    {
      "nct": "NCT05695391",
      "titulo": "Safety and Efficacy of FVIIa to Prevent Excessive Bleeding in Hemophilia Patients With Inhibitors Undergoing Major Surgery",
      "fase": "Fase 3",
@@ -11451,6 +11451,41 @@
       "South Africa",
       "Thailand",
       "Turkey (Türkiye)",
+      "United States"
+     ]
+    },
+    {
+     "nct": "NCT05164471",
+     "titulo": "Phase 1/2 Dose Confirmation Study of FLT180a in Hemophilia B",
+     "fase": "Fase 1 / Fase 2",
+     "estado": "Terminado",
+     "patrocinador": "Spur Therapeutics",
+     "n": 6,
+     "resultados": "2026-07-31",
+     "fin": "2023-05-31",
+     "intervenciones": [
+      "verbrinacogene setparvovec"
+     ],
+     "condiciones": [
+      "Hemophilia B"
+     ],
+     "acr": "",
+     "tipo": "INTERVENTIONAL",
+     "ph": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "st": "TERMINATED",
+     "inicio": "2021-12-06",
+     "act": "2026-07-31",
+     "interv": [
+      {
+       "n": "verbrinacogene setparvovec",
+       "t": "GENETIC"
+      }
+     ],
+     "paises": [
+      "United Kingdom",
       "United States"
      ]
     },
