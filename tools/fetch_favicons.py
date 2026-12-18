@@ -42,7 +42,7 @@ for f in (root / "archivo").glob("????-??-??.json"):
         for u in [n.get("url")] + [x.get("url") for x in (n.get("fuentes") or []) + (n.get("enlaces") or [])]:
             if u:
                 cnt[host(u)] += 1
-doms = [x["d"] for x in json.loads((root / "data" / "medios.json").read_text(encoding="utf-8"))["fuentes"]] + [h for h, _ in cnt.most_common(80)]
+doms = [x["d"] for x in json.loads((root / "data" / "medios.json").read_text(encoding="utf-8"))["fuentes"]] + [x["dominio"].split("/")[0] for x in json.loads((root / "data" / "fuentes_global.json").read_text(encoding="utf-8"))["fuentes"]] + [h for h, _ in cnt.most_common(80)]
 idx = json.loads((out / "index.json").read_text(encoding="utf-8")) if (out / "index.json").exists() else {}
 for d in dict.fromkeys(doms):
     if not d or d in idx:
