@@ -1,17 +1,17 @@
 {
-"actualizado": "2026-12-18T21:52+00:00",
-"total_acontecimientos": 2190,
+"actualizado": "2026-12-18T22:51+00:00",
+"total_acontecimientos": 2167,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
-"evento": "g-06399a7633",
-"puntuacion": 12,
-"titulo": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
-"resumen": "El joven recibió su sentencia en una corte federal de Nueva York dos años después del asesinato del ejecutivo. “La idea de que yo pudiera ser un héroe y Brian Thompson un villano es totalmente errónea”, dijo Mangione en ",
-"url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
-"medio": "El País",
-"fecha": "2026-12-18T21:27+00:00",
-"pre_categoria": "Geopolítica",
+"evento": "g-65474a8884",
+"puntuacion": 14,
+"titulo": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
+"resumen": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione is scheduled to appear at Manhattan federal court on Friday for his sentencing in the killin",
+"url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+"medio": "The Guardian",
+"fecha": "2026-12-18T08:00+00:00",
+"pre_categoria": null,
 "pre_ambito": "internacional",
 "paises": [
 "EE. UU."
@@ -19,19 +19,31 @@
 "analisis": false,
 "otras": [
 {
-"medio": "Europa Press",
-"url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
-"titulo": "Luigi Mangione, condenado a 35 años de cárcel por el asesinato del CEO de UnitedHealthCare",
-"idioma": "es"
+"medio": "Financial Times",
+"url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
+"titulo": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
+"idioma": "en"
 },
 {
-"medio": "El Confidencial",
-"url": "https://www.elconfidencial.com/mundo/2026-12-18/mangione-condena-35-anos_4488224/",
-"titulo": "Luigi Mangione, condenado a 35 años de cárcel por el asesinato del CEO de UnitedHealthCare",
-"idioma": "es"
+"medio": "The Guardian",
+"url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+"titulo": "Luigi Mangione sentenced to 35 years in prison in killing of healthcare CEO – as it happened",
+"idioma": "en"
+},
+{
+"medio": "BBC News",
+"url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+"titulo": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+"idioma": "en"
+},
+{
+"medio": "Forbes",
+"url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/18/luigi-mangione-sentenced-to-over-35-years-in-prison/",
+"titulo": "Luigi Mangione Sentenced To Over 35 Years In Prison",
+"idioma": "en"
 }
 ],
-"fuentes_independientes": 3
+"fuentes_independientes": 4
 },
 {
 "evento": "g-02b5ad6881",
@@ -66,14 +78,14 @@
 "fuentes_independientes": 3
 },
 {
-"evento": "g-65474a8884",
-"puntuacion": 11,
-"titulo": "Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO",
-"resumen": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione is scheduled to appear at Manhattan federal court on Friday for his sentencing in the killin",
-"url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
-"medio": "The Guardian",
-"fecha": "2026-12-18T08:00+00:00",
-"pre_categoria": null,
+"evento": "g-06399a7633",
+"puntuacion": 9,
+"titulo": "Luigi Mangione es condenado a 35 años de prisión por la muerte del CEO de UnitedHealthcare",
+"resumen": "El joven recibió su sentencia en una corte federal de Nueva York dos años después del asesinato del ejecutivo. “La idea de que yo pudiera ser un héroe y Brian Thompson un villano es totalmente errónea”, dijo Mangione en ",
+"url": "https://elpais.com/us/2026-12-18/luigi-mangione-es-sentenciado-a-35-anos-de-prision-por-la-muerte-del-ceo-de-unitedhealthcare.html",
+"medio": "El País",
+"fecha": "2026-12-18T21:27+00:00",
+"pre_categoria": "Geopolítica",
 "pre_ambito": "internacional",
 "paises": [
 "EE. UU."
@@ -81,19 +93,19 @@
 "analisis": false,
 "otras": [
 {
-"medio": "Financial Times",
-"url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
-"titulo": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
-"idioma": "en"
+"medio": "Europa Press",
+"url": "https://www.europapress.es/internacional/noticia-luigi-mangione-condenado-35-anos-carcel-asesinato-ceo-unitedhealthcare-20261218222913.html",
+"titulo": "Luigi Mangione, condenado a 35 años y cuatro meses de cárcel por el asesinato del CEO de UnitedHealthCare",
+"idioma": "es"
 },
 {
-"medio": "Forbes",
-"url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/18/luigi-mangione-sentenced-to-over-35-years-in-prison/",
-"titulo": "Luigi Mangione Sentenced To Over 35 Years In Prison",
-"idioma": "en"
+"medio": "El Confidencial",
+"url": "https://www.elconfidencial.com/mundo/2026-12-18/mangione-condena-35-anos_4488224/",
+"titulo": "Luigi Mangione, condenado a 35 años de cárcel por el asesinato del CEO de UnitedHealthCare",
+"idioma": "es"
 }
 ],
-"fuentes_independientes": 3
+"fuentes_independientes": 2
 },
 {
 "evento": "g-4aa5039fd4",
@@ -1984,83 +1996,6 @@
 "fuentes_independientes": 2
 },
 {
-"evento": "g-1fbb5cc4e4",
-"puntuacion": 8,
-"titulo": "Statement by Executive Vice-President Virkkunen and Commissioners Brunner and Šuica ahead of International Migrants Day",
-"resumen": "European Commission Statement Brussels, 17 Dec 2026 On International Migrants Day, the European Union recognises the resilience, aspirations and contributions of millions of migrants across the globe, as well as ...",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2879",
-"medio": "Comisión Europea",
-"fecha": "2026-12-17T16:50+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "europeo",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-2216bfc54f",
-"puntuacion": 8,
-"titulo": "Simplificación: el Consejo da luz verde a un Reglamento que reduce la burocracia para los pequeños productores de envases",
-"resumen": "Council adopts a new regulation suspending extended producer responsibility for small packaging producers.",
-"url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/17/simplification-council-greenlights-law-to-cut-red-tape-for-small-packaging-producers/",
-"medio": "Consejo de la UE",
-"fecha": "2026-12-17T16:43+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-dad33e2b4a",
-"puntuacion": 8,
-"titulo": "Media advisory - Accession conferences with Ukraine, Republic of Moldova and Albania of 18 December 2026",
-"resumen": "Approximate timings and press opportunities.",
-"url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/17/media-advisory-accession-conferences-with-ukraine-republic-of-moldova-and-albania-of-18-december-2026/",
-"medio": "Consejo de la UE",
-"fecha": "2026-12-17T16:25+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "internacional",
-"paises": [
-"Ucrania"
-],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-b195c7a14a",
-"puntuacion": 8,
-"titulo": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-"resumen": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
-"url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
-"medio": "Reserva Federal",
-"fecha": "2026-12-17T16:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-0696aae906",
-"puntuacion": 8,
-"titulo": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-"resumen": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
-"url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
-"medio": "Reserva Federal",
-"fecha": "2026-12-17T16:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
 "evento": "g-30aa7c598f",
 "puntuacion": 8,
 "titulo": "What we know about Andy Burnham's 10-year plan",
@@ -2365,7 +2300,7 @@
 {
 "evento": "g-fed6e9ef18",
 "puntuacion": 7,
-"titulo": "Luigi Mangione sentenced to over 35 years after health exec killing",
+"titulo": "Luigi Mangione sentenced to more than 35 years after health exec killing",
 "resumen": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
 "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
 "medio": "Al Jazeera",
@@ -3816,6 +3751,81 @@
 "fecha": "2026-12-17T23:00+00:00",
 "pre_categoria": null,
 "pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-81272024b8",
+"puntuacion": 7,
+"titulo": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública la solicitud presentada por Aquacría Lafigal S.L. para la concesión demanial consistente en la ampliación de piscifactoría de cría de lenguado en la explanada de La Figar.",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41496 - KBytes: 198 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41496",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-bd5f8e2673",
+"puntuacion": 7,
+"titulo": "Anuncio de la Autoridad Portuaria de Gijón por el que se somete a información pública solicitud de modificación sustancial de la concesión administrativa de Técnicas Submarinas S.L.",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41497 - KBytes: 198 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41497",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-27f5ec8ace",
+"puntuacion": 7,
+"titulo": "Anuncio de la Comisión Nacional de los Mercados y la Competencia por el que se hace pública la Resolución de 3 de diciembre de 2026 sobre la modificación de los criterios aplicables a la autorización de subasignaciones de numeración.",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA - Referencia: BOE-B-2026-41541 - KBytes: 199 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41541",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-ef7f96ce21",
+"puntuacion": 7,
+"titulo": "Anuncio de 26/11/2026, de la Delegación Provincial de Desarrollo Sostenible de Albacete, sobre la admisión definitiva del permiso de investigación Tobarra, número 1.962.",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - COMUNIDAD AUTÓNOMA DE CASTILLA-LA MANCHA - Referencia: BOE-B-2026-41543 - KBytes: 199 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41543",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-ed9eeda3a2",
+"puntuacion": 7,
+"titulo": "Anuncio de la Universidad de Las Palmas de Gran Canaria sobre extravío de título universitario.",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - UNIVERSIDADES - Referencia: BOE-B-2026-41546 - KBytes: 196 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41546",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
 "paises": [],
 "analisis": false,
 "otras": [],
