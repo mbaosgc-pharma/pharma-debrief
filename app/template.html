@@ -2719,12 +2719,14 @@ function uSym(t,ex){t=String(t||'').trim().toUpperCase().replace(/^[A-Z]+\s*[:ï¼
    tiene la versiÃ³n 5 del script, Yahoo Finance (cotizadas del sector salud). Lo que encuentra y no estaba se incorpora al universo. */
 const WDA='https://www.wikidata.org/w/api.php?origin=*&format=json&';
 async function uLiveWD(q){const s=await (await fetch(WDA+'action=wbsearchentities&type=item&limit=20&language=es&uselang=es&search='+encodeURIComponent(q))).json();
+  const DS={};(s.search||[]).forEach(x=>DS[x.id]=x.description||((x.display||{}).description||{}).value||'');
   const ids=(s.search||[]).map(x=>x.id).filter(id=>!uById('wd:'+id));if(!ids.length)return [];
   const e=await (await fetch(WDA+'action=wbgetentities&props=labels|aliases|claims&languages=es|en&ids='+ids.slice(0,20).join('|'))).json();
   const IND=new Set((UNIV.clases||{}).ind||[]),CLS=new Set((UNIV.clases||{}).cls||[]),val=(C,p)=>(C[p]||[]).map(x=>x.mainsnak&&x.mainsnak.datavalue&&x.mainsnak.datavalue.value).filter(Boolean);
   const out=[],need=new Set();
   for(const id of ids){const E=(e.entities||{})[id];if(!E||!E.claims)continue;const C=E.claims;
-    if(!(val(C,'P452').some(v=>IND.has(v.id))||val(C,'P31').some(v=>CLS.has(v.id))))continue;
+    const BZ=new Set((UNIV.clases||{}).biz||[]),DRX=new RegExp((UNIV.clases||{}).desc||'pharmac|biotech|farmac','i'),p31=val(C,'P31').map(v=>v.id);
+    if(!(val(C,'P452').some(v=>IND.has(v.id))||p31.some(v=>CLS.has(v))||(p31.some(v=>BZ.has(v))&&DRX.test(DS[id]||''))))continue;
     const lab=((E.labels||{}).es||(E.labels||{}).en||{}).value;if(!lab)continue;
     const tk=(C.P414||[]).filter(x=>!(x.qualifiers||{}).P582).map(x=>({ex:x.mainsnak.datavalue&&x.mainsnak.datavalue.value.id,t:((((x.qualifiers||{}).P249||[])[0]||{}).datavalue||{}).value})).filter(x=>x.t&&x.ex);
     const pais=(val(C,'P17')[0]||{}).id;tk.forEach(x=>need.add(x.ex));if(pais)need.add(pais);const en=((E.labels||{}).en||{}).value;

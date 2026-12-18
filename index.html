@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-18T11:45:54+00:00 -->
+<!-- build-stamp 2026-12-18T11:51:36+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -1362,6 +1362,8 @@ html{background:var(--bg)}
 .urow>em{font-style:normal;text-align:right;display:flex;flex-direction:column;align-items:flex-end;font-size:14px;font-variant-numeric:tabular-nums}.urow>em i{font-style:normal;font-size:12.5px}.urow .unew{color:var(--ac);font-weight:600}
 .ufi{display:grid;gap:6px;margin:10px 0 4px;padding:12px 14px;background:var(--sf);border:1px solid var(--line);border-radius:14px;font-size:13.5px}.ufi div{display:flex;gap:10px}.ufi dt{flex:0 0 108px;color:var(--mut)}.ufi dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .coact{margin-top:10px}.mkadd{width:auto}
+.osg>span:first-child{flex:none!important}.osg>.uinf{flex:1;min-width:0}
+.qdel{white-space:nowrap;width:auto!important;height:auto!important;border-radius:999px!important;padding:6px 12px!important}
 /* ===== Noticias · refinamiento editorial ===== */
 .tn{font-variant-numeric:tabular-nums}
 .nhd{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 2px}.nhd h1{margin:0}
@@ -2746,12 +2748,14 @@ function uSym(t,ex){t=String(t||'').trim().toUpperCase().replace(/^[A-Z]+\s*[:�
    tiene la versión 5 del script, Yahoo Finance (cotizadas del sector salud). Lo que encuentra y no estaba se incorpora al universo. */
 const WDA='https://www.wikidata.org/w/api.php?origin=*&format=json&';
 async function uLiveWD(q){const s=await (await fetch(WDA+'action=wbsearchentities&type=item&limit=20&language=es&uselang=es&search='+encodeURIComponent(q))).json();
+  const DS={};(s.search||[]).forEach(x=>DS[x.id]=x.description||((x.display||{}).description||{}).value||'');
   const ids=(s.search||[]).map(x=>x.id).filter(id=>!uById('wd:'+id));if(!ids.length)return [];
   const e=await (await fetch(WDA+'action=wbgetentities&props=labels|aliases|claims&languages=es|en&ids='+ids.slice(0,20).join('|'))).json();
   const IND=new Set((UNIV.clases||{}).ind||[]),CLS=new Set((UNIV.clases||{}).cls||[]),val=(C,p)=>(C[p]||[]).map(x=>x.mainsnak&&x.mainsnak.datavalue&&x.mainsnak.datavalue.value).filter(Boolean);
   const out=[],need=new Set();
   for(const id of ids){const E=(e.entities||{})[id];if(!E||!E.claims)continue;const C=E.claims;
-    if(!(val(C,'P452').some(v=>IND.has(v.id))||val(C,'P31').some(v=>CLS.has(v.id))))continue;
+    const BZ=new Set((UNIV.clases||{}).biz||[]),DRX=new RegExp((UNIV.clases||{}).desc||'pharmac|biotech|farmac','i'),p31=val(C,'P31').map(v=>v.id);
+    if(!(val(C,'P452').some(v=>IND.has(v.id))||p31.some(v=>CLS.has(v))||(p31.some(v=>BZ.has(v))&&DRX.test(DS[id]||''))))continue;
     const lab=((E.labels||{}).es||(E.labels||{}).en||{}).value;if(!lab)continue;
     const tk=(C.P414||[]).filter(x=>!(x.qualifiers||{}).P582).map(x=>({ex:x.mainsnak.datavalue&&x.mainsnak.datavalue.value.id,t:((((x.qualifiers||{}).P249||[])[0]||{}).datavalue||{}).value})).filter(x=>x.t&&x.ex);
     const pais=(val(C,'P17')[0]||{}).id;tk.forEach(x=>need.add(x.ex));if(pais)need.add(pais);const en=((E.labels||{}).en||{}).value;
@@ -3485,7 +3489,7 @@ function coQuote(t){const c=coList().find(x=>x.ticker===t);if(!c){const u=uByT(t
   return {nombre:c.nombre,ticker:c.ticker,cierre:c.precio,var:c.var,moneda:c.moneda||'USD',serie:se.slice(-5),prev:se.length>1?se[se.length-2]:null,cap:c.cap||null,logo:coKey(c.nombre)||'',_user:1}}
 function otrasSug(){const q=norm(oq).trim(),box=document.getElementById('osug');if(!box)return;if(q.length<2){box.innerHTML='';box.hidden=true;return}
   uLoad();const {ph,bt,M}=mk(),have=new Set(ph.concat(bt,M.radar||[]).map(r=>r.ticker).concat(getO()));
-  const L=uSearch(oq,8,true).filter(u=>!have.has(u.t)),row=u=>`<button type="button" class="osg" data-oadd="${esc(u.t)}"${u.live?` data-ouid="${esc(u.id)}"`:''}>${coLogo(u.n,'s')}<span><b>${esc(u.n)}</b><small>${esc([u.t,u.x,u.p].filter(Boolean).join(' · '))}${UNIVB[u.id]?'':u.live?' · nueva':' · sin datos bursátiles'}</small></span><em>Añadir</em></button>`;
+  const L=uSearch(oq,8,true).filter(u=>!have.has(u.t)),row=u=>`<button type="button" class="osg" data-oadd="${esc(u.t)}"${u.live?` data-ouid="${esc(u.id)}"`:''}>${coLogo(u.n,'s')}<span class="uinf"><b>${esc(u.n)}</b><small>${esc([u.t,u.x,u.p].filter(Boolean).join(' · '))}${UNIVB[u.id]?'':u.live?' · nueva':' · sin datos bursátiles'}</small></span><em>Añadir</em></button>`;
   box.hidden=false;box.innerHTML=(L.map(row).join('')||'')+(oq.trim().length>=3?'<p class="note osl" id="osl">Buscando también en Wikidata y Yahoo Finance…</p>':'')+(!L.length&&oq.trim().length<3?(UIDX?'<p class="empty" style="padding:8px 4px">Sin compañías cotizadas con ese nombre.</p>':'<p class="note">Cargando el universo de compañías…</p>'):'');
   if(oq.trim().length>=3){const q0=oq;uLoad().then(()=>uLive(q0)).then(X=>{if(oq!==q0)return;const el=document.getElementById('osl');if(!el)return;const Y=X.filter(u=>u.t&&!have.has(u.t)&&!L.some(l=>l.t===u.t));Y.forEach(u=>UFOUND[u.id]=u);
     el.outerHTML=Y.map(row).join('')+(!Y.length&&!L.length?'<p class="empty" style="padding:8px 4px">Sin compañías cotizadas con ese nombre en el universo ni en la búsqueda en vivo.</p>':'')})}}
@@ -3964,7 +3968,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-18T11:45:54+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-18T11:51:36+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}

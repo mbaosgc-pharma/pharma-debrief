@@ -87,8 +87,8 @@ def wikidata():
     for r in lab:
         Q.setdefault(v(r, "l"), []).append(qid(v(r, "x")))
     print("Wikidata clases:", Q)
-    ind = [q for k in ("pharmaceutical industry", "biotechnology", "biopharmaceutical industry") for q in Q.get(k, [])]
-    cls = [q for k in ("pharmaceutical company", "biotechnology company", "biopharmaceutical company", "drug manufacturer", "pharmaceutical manufacturer") for q in Q.get(k, [])]
+    ind = sorted(set([q for k in ("pharmaceutical industry", "biotechnology", "biopharmaceutical industry") for q in Q.get(k, [])] + ["Q12303494", "Q679692"]))  # + biotechnology industry, biopharmaceutical
+    cls = sorted(set(q for k in ("pharmaceutical company", "biotechnology company", "biopharmaceutical company", "drug manufacturer", "pharmaceutical manufacturer") for q in Q.get(k, [])))
     vals_i = " ".join("wd:" + q for q in ind)
     vals_c = " ".join("wd:" + q for q in cls)
     base = f"""{{ VALUES ?ind {{ {vals_i} }} ?c wdt:P452 ?ind }} UNION {{ VALUES ?cl {{ {vals_c} }} ?c wdt:P31 ?cl }}
@@ -129,9 +129,88 @@ def wikidata():
         q = qid(v(r, "c"))
         if q in W:
             W[q].setdefault("tk", []).append((v(r, "t"), v(r, "exl") or qid(v(r, "ex"))))
-    W["__clases__"] = {"ind": ind, "cls": cls}
+    # complemento: muchas compañías no tienen sector en Wikidata (Celltrion, Samsung Biologics…). Se buscan empresas cuya descripción
+    # las define como farmacéuticas o biotecnológicas (búsqueda de Wikidata, por clase de empresa) y se comprueba la descripción.
+    n0 = len(W)
+    try:
+        wd_desc(W)
+    except Exception as e:  # noqa: BLE001
+        print("Wikidata por descripción:", e)
+    print("Wikidata por descripción: +", len(W) - n0)
+    W["__clases__"] = {"ind": ind, "cls": cls, "biz": BIZ, "desc": DESC_RX.pattern}
     print(f"Wikidata: {len(W) - 1} compañías · {sum(1 for w in W.values() if w.get('tk'))} con ticker · {sum(1 for w in W.values() if w.get('fin'))} extinguidas")
     return W
+
+
+BIZ = ["Q4830453", "Q6881511", "Q891723", "Q783794", "Q167037", "Q43229", "Q1589009", "Q658255"]  # empresa, compañía, sociedad cotizada, corporación…
+DESC_RX = re.compile(r"pharmac|biotech|biopharm|farmac[eé]ut|biofarm|drug (company|maker|manufacturer|developer)|vaccine|vacuna|laboratorio farmac|generic drug|medicamento|biolog(ic|ics) (company|manufacturer)|biosimilar|cdmo|contract (development|manufacturing)", re.I)
+
+
+def wd_api(params):
+    return json.loads(get("https://www.wikidata.org/w/api.php?format=json&" + urllib.parse.urlencode(params), UA_WD, timeout=60))
+
+
+def wd_desc(W):
+    found = set()
+    for term in ("pharmaceutical", "biopharmaceutical", "biotechnology", "farmacéutica", "pharmaceutique", "pharmazeutisch", "laboratorio farmacéutico", "generic drugs", "vaccine manufacturer"):
+        for c in BIZ[:4]:
+            off = 0
+            while off < 5000:
+                j = wd_api({"action": "query", "list": "search", "srsearch": f"haswbstatement:P31={c} {term}", "srlimit": 500, "sroffset": off, "srnamespace": 0, "srprop": ""})
+                R = [x["title"] for x in j.get("query", {}).get("search", [])]
+                found.update(q for q in R if q not in W)
+                if "continue" not in j or not R:
+                    break
+                off = j["continue"]["sroffset"]
+                time.sleep(0.3)
+    print("candidatas por descripción:", len(found))
+    F = sorted(found)
+    need, rows = set(), []
+    for i in range(0, len(F), 50):
+        j = wd_api({"action": "wbgetentities", "ids": "|".join(F[i:i + 50]), "props": "labels|aliases|descriptions|claims", "languages": "es|en"})
+        for q, E in (j.get("entities") or {}).items():
+            d = " ".join(((E.get("descriptions") or {}).get(l) or {}).get("value", "") for l in ("en", "es"))
+            if not DESC_RX.search(d):
+                continue
+            C = E.get("claims") or {}
+            val = lambda p: [((x.get("mainsnak") or {}).get("datavalue") or {}).get("value") for x in C.get(p, [])]
+            if any(isinstance(x, dict) and x.get("id") == "Q5" for x in val("P31")):
+                continue
+            lab = ((E.get("labels") or {}).get("es") or (E.get("labels") or {}).get("en") or {}).get("value")
+            if not lab:
+                continue
+            tk = []
+            for x in C.get("P414", []):
+                if (x.get("qualifiers") or {}).get("P582"):
+                    continue
+                ex = (((x.get("mainsnak") or {}).get("datavalue") or {}).get("value") or {}).get("id")
+                t = ((((x.get("qualifiers") or {}).get("P249") or [{}])[0].get("datavalue")) or {}).get("value")
+                if ex and t:
+                    tk.append((t, ex))
+                    need.add(ex)
+            pais = (val("P17")[0] or {}).get("id") if val("P17") and isinstance(val("P17")[0], dict) else None
+            if pais:
+                need.add(pais)
+            en = ((E.get("labels") or {}).get("en") or {}).get("value")
+            al = {a["value"] for l in ("es", "en") for a in (E.get("aliases") or {}).get(l, [])}
+            if en and en != lab:
+                al.add(en)
+            off = val("P1448")
+            fin = val("P576")
+            rows.append((q, {"q": q, "n": lab, "a": set(list(al)[:8]), "src": ["Wikidata"], "_tk": tk, "_p": pais, "w": (val("P856") or [None])[0], "lei": (val("P1278") or [None])[0],
+                             "cik": (val("P5531") or [None])[0], "o": off[0].get("text") if off and isinstance(off[0], dict) else None, "fin": fin[0]["time"][1:11] if fin and isinstance(fin[0], dict) and fin[0].get("time") else None}))
+        time.sleep(0.3)
+    lab = {}
+    N = sorted(need)
+    for i in range(0, len(N), 50):
+        j = wd_api({"action": "wbgetentities", "ids": "|".join(N[i:i + 50]), "props": "labels", "languages": "es|en"})
+        for q, E in (j.get("entities") or {}).items():
+            L = E.get("labels") or {}
+            lab[q] = {"es": (L.get("es") or {}).get("value"), "en": (L.get("en") or {}).get("value")}
+    for q, w in rows:
+        w["p"] = (lab.get(w.pop("_p")) or {}).get("es") if w.get("_p") else w.pop("_p", None)
+        w["tk"] = [(t, (lab.get(ex) or {}).get("en") or ex) for t, ex in w.pop("_tk")]
+        W[q] = {k: v for k, v in w.items() if v is not None}
 
 
 EXSUF = [(r"nasdaq(?! (copenhagen|stockholm|helsinki|iceland|riga|tallinn|vilnius))|new york stock exchange|nyse|otc|american stock exchange", ""),
