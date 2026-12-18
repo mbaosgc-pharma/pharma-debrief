@@ -2599,7 +2599,7 @@ function coKey(name){const t=norm(String(name||'').replace(/\s*\(.*?\)/g,'')).re
   if(!h){const sp=' '+tc+' ';h=COIX.find(([k,n])=>n.length>=5&&sp.includes(' '+n+' '))}
   if(!h){const f=tc.split(' ')[0];if(f.length>=5&&!/^(pharma|medical|american|united|general|health|global|international|national|laboratoires?|bio|biotech)$/.test(f))h=COIX.find(([k,n])=>n.split(' ')[0]===f)}
   return h?h[0]:''}
-const coLogoKey=name=>{coKey('x');const t=norm(String(name||'').replace(/\s*\(.*?\)/g,'')).replace(/[.,]/g,'').replace(CORX,'').replace(/\s+/g,' ').trim(),h=(COIX||[]).find(([k,n])=>n===t);return h?h[0]:''};
+const coLogoKey=name=>{const f=x=>norm(String(x||'').replace(/\s*\(.*?\)/g,'')).replace(/[.,]/g,'').replace(CORX,'').replace(/\s+/g,' ').trim(),t=f(name);const h=Object.entries(LOGOS||{}).find(([k,v])=>v&&(v.tipo==='filial'||v.tipo==='compania')&&f(v.nombre||k)===t);return h?h[0]:''};
 const coLogo=(name,cls)=>{const k=coSub&&coBase(name)===coBase(coSub.n)?coLogoKey(name):coKey(name);return logo(k?[k]:[],name,cls||'m')};
 const coHas=name=>{const k=coKey(name);return !!(k&&LOGOS&&LOGOS[k])};
 const coShort=n=>String(n||'').replace(/\s*\(.*?\)/g,'').replace(/\s+(Therapeutics|Pharmaceuticals|Pharmaceutical|Pharma|Biosciences|Bioscience|Biologics|Life Science|Life Sciences|Medicines|Holdings|Inc\.?|plc|AG|SA)$/i,'').trim();
@@ -2807,7 +2807,7 @@ const fmtL=f=>{try{const d=new Date(f+'T12:00:00');return d.getDate()+' '+MES[d.
 const uTop=u=>{let x=u,i=0;while(x&&x.par&&x.par!==x.id&&i++<6){const p=uById(x.par);if(!p)break;x=p}return x};
 const uIsSub=u=>!!(u&&u.par&&u.par!==u.id&&uById(u.par));
 function coEarn(R,U0){resuLoad();
-  if(uIsSub(U0)&&!U0.t){const pa=uTop(U0);return `<div class="cobx"><p class="sub" style="margin:0 0 10px">${esc(U0.n)} no presenta resultados por separado: se consolidan en los de <a href="#" data-uco="${esc(pa.id)}">${esc(pa.n)}</a>, su matriz. Estas son sus earnings calls.</p></div>`+coEarn(uRec(pa),pa)}
+  if(uIsSub(U0)&&!(RESU&&RESU[U0.id])&&!(PRES&&PRES[U0.id])){const pa=uTop(U0);return `<div class="cobx"><p class="sub" style="margin:0 0 10px">${esc(U0.n)} no presenta resultados por separado: se consolidan en los de <a href="#" data-uco="${esc(pa.id)}">${esc(pa.n)}</a>, su matriz. Estas son sus earnings calls.</p></div>`+coEarn(uRec(pa),pa)}
   const t=R&&R.ticker,E=(U0&&RESU&&RESU[U0.id])||null,M=!E&&RES&&RES.companias?RES.companias.find(c=>c.ticker===t):null,P=(U0&&PRES&&PRES[U0.id])||null,PQ=(P&&P.q)||{};
   if(!RESU)return '<div class="cobx"><p class="sub" style="margin:0">Cargando el calendario de resultados…</p></div>';
   const pr=E?E.prox:M&&M.proximo?{fecha:M.proximo.fecha,estimada:M.proximo.estimada}:null;
@@ -2853,7 +2853,7 @@ function uFicha(u){const L=[];if(u.p)L.push(['País',esc(u.p)]);if(u.o&&norm(u.o
 V.compania=()=>{coLoad();pcLoad();const n=coSelN;
   if(!n){const N=[...new Set(((MNA&&MNA.acuerdos)||[]).flatMap(a=>[coBase(a.comprador),coBase(a.objetivo)]))].sort((a,b)=>a.localeCompare(b));
     return head('compania')+`<p class="sub">Elige una compañía de las operaciones de 2026.</p><div class="chips wrap">${N.map(x=>`<button type="button" data-co="${esc(x)}">${esc(x)}</button>`).join('')}</div>`}
-  uLoad();const U0=coSelU&&coBase(coSelU.n)===n?coSelU:uByName(n);coSub=uIsSub(U0)?U0:null;const r0=coRec(n),R=(r0&&!(coSub&&coId(r0.nombre)!==coId(n)&&!subHit(r0.nombre,coSub)))?r0:uRec(U0)||r0,D=coDeals(n),nm=n;MNAL=D.slice();
+  uLoad();const U0=coSelU&&coBase(coSelU.n)===n?coSelU:uByName(n);coSub=uIsSub(U0)?U0:null;const r0=coRec(n),R=coSub?(r0&&subHit(r0.nombre,coSub)&&!subHit(r0.nombre,uTop(coSub))?r0:uRec(U0)):(r0||uRec(U0)),D=coDeals(n),nm=n;MNAL=D.slice();
   if(R&&R._u&&!R.ct){const c=ctLive(n);if(c&&!c.error)R.ct=c}
   if(!ARCH)loadArch().then(()=>{if(route==='compania'){const y=scrollY;render().then(()=>scrollTo(0,y))}});
   let s=backBtn()+coHead(nm,R,D)+coTabs('f',ARCH?coNewsItems(n,U0).length:null);

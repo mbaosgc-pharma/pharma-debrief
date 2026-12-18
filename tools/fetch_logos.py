@@ -98,7 +98,7 @@ def file_info(name):
 
 spec = json.loads((root / "data" / "logos.json").read_text(encoding="utf-8"))
 idx, fallos = {}, []
-jobs = [(k, "compania", t) for k, t in spec["companias"].items()] + [(p.lower(), "producto", p) for p in spec["productos"]]
+jobs = [(k, "compania", t) for k, t in spec["companias"].items()] + [(k, "filial", t) for k, t in spec.get("filiales", {}).items()] + [(p.lower(), "producto", p) for p in spec["productos"]]
 dom = spec.get("dominios", {})
 
 
