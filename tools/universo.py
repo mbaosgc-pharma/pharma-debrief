@@ -374,7 +374,28 @@ def main():
         W, S = wikidata(), sec()
         CLASES = W.pop("__clases__")
         U = {}
-        bycik, bytk, byslug = {}, {}, {}
+        bycik, bytk, cands = {}, {}, {}
+
+        class BySlug(dict):  # el mejor candidato por nombre normalizado: cotizada, nombre propio antes que alias, sin paréntesis, más corto
+            def _best(self, k):
+                L = cands.get(k) or []
+                L = [x for x in L if x[1] in U]
+                if not L:
+                    return None
+                return min(L, key=lambda x: (0 if U[x[1]].get("t") else 1, x[0], 1 if "(" in U[x[1]]["n"] else 0, len(U[x[1]]["n"])))[1]
+            def get(self, k, d=None):
+                return self._best(k) or d
+            def __contains__(self, k):
+                return self._best(k) is not None
+            def __getitem__(self, k):
+                v = self._best(k)
+                if v is None:
+                    raise KeyError(k)
+                return v
+            def setdefault(self, k, v, alias=0):
+                cands.setdefault(k, []).append((alias, v))
+                return v
+        byslug = BySlug()
 
         def put(r):
             U[r["id"]] = r
@@ -382,11 +403,11 @@ def main():
                 bycik[str(int(r["cik"]))] = r["id"]
             if r.get("t"):
                 bytk[r["t"]] = r["id"]
-            byslug.setdefault(slug(r["n"]), r["id"])
+            byslug.setdefault(slug(r["n"]), r["id"], 0)
             for al in (r.get("a") or []):
                 k = slug(al)
                 if len(k) > 4:
-                    byslug.setdefault(k, r["id"])
+                    byslug.setdefault(k, r["id"], 1)
 
         for q, w in W.items():
             T = [ysym(t, ex) for t, ex in w.get("tk", [])]
