@@ -454,14 +454,17 @@ def main():
         GEN = {"pharma", "pharmaceutical", "pharmaceuticals", "grupo", "group", "groupe", "laboratorios", "laboratories", "laboratoires", "international", "global",
                "health", "healthcare", "medical", "biotech", "sciences", "science", "therapeutics", "chemie", "chemical", "berlin", "consumer", "products", "industries",
                "holding", "holdings", "corporation", "company", "limited", "biologics", "biosciences", "farmaceutica", "farmaceutico", "pharmaceutique", "generics",
-               "medicines", "research", "services", "america", "europe", "china", "japan", "india", "latvia", "lietuva", "eesti", "polska", "france", "deutschland",
+               "medicines", "research", "services", "labs", "care", "life", "gene", "cell", "cure", "farma", "bios", "chem", "corp", "group", "nova", "novo", "alfa", "beta", "omega", "delta", "sigma", "america", "europe", "china", "japan", "india", "latvia", "lietuva", "eesti", "polska", "france", "deutschland",
                "italia", "espana", "iberia", "nordic", "korea", "canada", "brasil", "mexico", "united", "national", "general", "first", "north", "south", "pacific", "asia"}
         AMBIG = {"merck"}
         base = {}
-        for i, r in U.items():  # posibles matrices: el nombre más corto por slug
-            k = slug(r["n"])
-            if len(k) >= 5 and k not in GEN and not r.get("fin") and (k not in base or (bool(r.get("t")), -len(r["n"])) > (bool(U[base[k]].get("t")), -len(U[base[k]]["n"]))):
-                base[k] = i
+        better = lambda i, j: (bool(U[i].get("t")), -len(U[i]["n"])) > (bool(U[j].get("t")), -len(U[j]["n"]))
+        for i, r in U.items():  # posibles matrices: por nombre y, si cotiza, también por sus nombres alternativos («Roche»)
+            if r.get("fin"):
+                continue
+            for k in [slug(r["n"])] + ([slug(a) for a in (r.get("a") or [])] if r.get("t") else []):
+                if len(k) >= 4 and k not in GEN and (k not in base or better(i, base[k])):
+                    base[k] = i
         par = {}
         for i, r in U.items():
             if r.get("t"):
@@ -473,11 +476,15 @@ def main():
                 ws = [w for w in ws if w]
                 toks = ([slug(m.group(1))] if m else []) + [a + b for a, b in zip(ws, ws[1:])] + ws  # primero pares («gedeon richter»), luego palabras
                 own = slug(r["n"])
+                if base.get(own) not in (None, i) and U[base[own]].get("t") and own not in AMBIG:
+                    toks = [own] + toks  # mismo nombre que una cotizada: es la misma compañía
                 for t in toks:
-                    if len(t) < 5 or t in GEN or t in AMBIG or t == own:
+                    if len(t) < 4 or t in GEN or t in AMBIG or (t == own and base.get(t) == i):
                         continue
                     hit = base.get(t)
-                    if hit and hit != i and slug(U[hit]["n"]) != own:
+                    if hit and len(t) == 4 and not U[hit].get("t"):
+                        continue  # nombres de 4 letras solo hacia una cotizada (Teva, KRKA)
+                    if hit and hit != i:
                         p0 = hit
                         break
             if p0:
