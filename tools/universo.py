@@ -539,20 +539,21 @@ def main():
                 continue
             r, pr = U.pop(i), U[P]
             pr.setdefault("fil", []).append(r["n"])
+            pr.setdefault("filr", []).append({k: r[k] for k in ("id", "n", "p", "w", "q", "lei", "cik", "fin", "o") if r.get(k)})  # ficha propia de la filial
+            pr["filr"] += r.get("filr", [])
             pr.setdefault("mids", []).append(i)
             pr["mids"] += [m for m in r.get("mids", [])]
             pr["fil"] += r.get("fil", [])
             for k in ("src",):
                 pr[k] = list(dict.fromkeys(list(pr.get(k) or []) + list(r.get(k) or [])))
-            for k in ("q", "lei", "cik"):
-                if r.get(k):
-                    pr.setdefault("fil_" + k, []).append(r[k])
             nf += 1
         for r in U.values():
             r.pop("par", None) if r.get("par") not in U else None
             if r.get("fil"):
                 r["fil"] = sorted(set(r["fil"]))
                 r["mids"] = sorted(set(r["mids"]))
+                seen = set()
+                r["filr"] = sorted([x for x in r.get("filr", []) if not (x["id"] in seen or seen.add(x["id"]))], key=lambda x: x["n"].lower())
         print("filiales integradas en su matriz:", nf)
     # altas de usuarios (búsqueda dinámica)
     for a in altas:

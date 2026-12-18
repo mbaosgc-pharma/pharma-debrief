@@ -1326,6 +1326,11 @@ html{background:var(--bg)}
 #menulist.mfwd{animation:mfwd .2s ease}#menulist.mbk{animation:mbk .2s ease}
 @keyframes mfwd{from{opacity:0;transform:translateX(18px)}}@keyframes mbk{from{opacity:0;transform:translateX(-18px)}}
 @media (prefers-reduced-motion:reduce){#menulist.mfwd,#menulist.mbk{animation:none}}
+.codn{display:flex;align-items:center;gap:16px;background:var(--sf);border:1px solid var(--line);border-radius:14px;padding:14px;margin:0 0 10px}
+.codn svg{width:132px;height:132px;flex:none}.codn .dnn{font:700 22px Inter,sans-serif;fill:var(--ink)}.codn .dnl{font:500 9.5px Inter,sans-serif;fill:var(--mut)}
+.codn ul{list-style:none;margin:0;padding:0;flex:1;min-width:0;display:grid;gap:5px}.codn li{display:flex;align-items:center;gap:8px;font-size:13px;line-height:1.25}
+.codn li i{width:9px;height:9px;border-radius:3px;flex:none}.codn li span{flex:1;min-width:0}.codn li b{font-weight:600}
+@media (max-width:360px){.codn{flex-direction:column;align-items:stretch}.codn svg{align-self:center}}
 /* universo de compañías */
 .ures{display:grid;gap:0;background:var(--sf);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:6px}.ures>.note,.ures>.empty{margin:10px 14px}
 .urow{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:9px 14px;border:0;border-top:1px solid var(--line);background:transparent;color:var(--ink);text-align:left;font:inherit;cursor:pointer}.urow:first-child{border-top:0}
@@ -1333,6 +1338,7 @@ html{background:var(--bg)}
 .urow>em{font-style:normal;text-align:right;display:flex;flex-direction:column;align-items:flex-end;font-size:14px;font-variant-numeric:tabular-nums}.urow>em i{font-style:normal;font-size:12.5px}.urow .unew{color:var(--ac);font-weight:600}
 .ufi{display:grid;gap:6px;margin:10px 0 4px;padding:12px 14px;background:var(--sf);border:1px solid var(--line);border-radius:14px;font-size:13.5px}.ufi div{display:flex;gap:10px}.ufi dt{flex:0 0 108px;color:var(--mut)}.ufi dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .coact{margin-top:10px}.mkadd{width:auto}
+.ufl{display:flex;flex-wrap:wrap;gap:4px 10px}.ufl a{white-space:nowrap}.ufl .lnk{font-size:13.5px}
 .osg>span:first-child{flex:none!important}.osg>.uinf{flex:1;min-width:0}
 .qdel{white-space:nowrap;width:auto!important;height:auto!important;border-radius:999px!important;padding:6px 12px!important}
 /* ===== Noticias · refinamiento editorial ===== */
@@ -2660,6 +2666,8 @@ function coSpark(a){a=(a||[]).filter(x=>typeof x==='number');if(a.length<2)retur
 function mkAddBtn(t,u){if(!t)return '';const own=getO().includes(t);return `<button type="button" class="btn2 mkadd" ${own?`data-odel="${esc(t)}"`:`data-oadd="${esc(t)}"${u&&u.live?` data-ouid="${esc(u.id)}"`:''}`}>${own?'En Mercados · Quitar':'Añadir a Mercados'}</button>`}
 function coMarket(n,R){const W=coMk(n),t=(W&&W.ticker)||(R&&R.ticker);
   if(!W&&R&&R._u){const u=R._u;
+    const pa=u.par?uById(u.par):null;
+    if(!u.t&&pa&&pa.id!==u.id)return `<div class="cobx"><p class="sub" style="margin:0">Filial de <a href="#" data-uco="${esc(pa.id)}">${esc(pa.n)}</a>: no cotiza por separado${pa.t?`; su matriz cotiza como ${esc(pa.t)}`:''}.</p></div>`;
     if(!u.t)return `<div class="cobx"><p class="sub" style="margin:0">${u.fin?`Compañía extinguida o absorbida (${esc(String(u.fin).slice(0,4))}).`:'No tiene ticker registrado en Wikidata ni en la SEC: es privada, filial o no cotiza.'}</p></div>`;
     if(R.precio==null)return `<div class="cobx"><p class="sub" style="margin:0">${uPending(u)?`Buscando la cotización de ${esc(u.t)}…`:`Sin datos bursátiles disponibles para ${esc(u.t)}${u.x?' ('+esc(u.x)+')':''}: Yahoo Finance no publica cotización para este ticker${REG&&REG.url?'':''}.`}</p><div class="coact">${mkAddBtn(u.t,u)}</div></div>`}
   if(!W&&R&&R.ticker&&R.precio==null){const id=coId(n),a=((MNA&&MNA.acuerdos)||[]).find(x=>x.tipo!=='Licencia'&&coId(x.objetivo)===id);
@@ -2681,15 +2689,20 @@ function coPipeHtml(n,R0){const {L,C}=coPipe(n,R0),cl=R0&&R0._u?CTLV[norm(n)]:un
   let s=`<div class="ppb">${FASEB.map((t,i)=>`<div class="ppr"><b>${t}</b><div class="ppt"><i style="width:${cnt[i][0]/mx*100}%"></i><i class="aq" style="width:${cnt[i][1]/mx*100}%"></i></div><em>${cnt[i][0]+cnt[i][1]}</em></div>`).join('')}<p class="ppl"><span><i></i>Propia</span><span><i class="aq"></i>Adquirida o licenciada en 2026</span></p></div>`;
   const G=[4,3,2,1,0].map(f=>[f,L.filter(x=>x.f===f).sort((a,b)=>(b.src==='adq')-(a.src==='adq')||(b.e||0)-(a.e||0))]).filter(g=>g[1].length);
   s+=G.map(([f,X])=>`<details class="ppg"${f>=3?' open':''}><summary>${FASEB[f]} <em>${X.length}</em></summary>${X.slice(0,25).map(x=>`<div class="ppi"><div><b>${esc(x.n)}</b><small>${esc(x.c||'')}${x.src==='adq'?` · <span class="aqt">${esc(x.d.tipo==='Licencia'?'Licenciada':'Adquirida')} de ${esc(coShort(coBase(x.d.objetivo)))} (${fmtd(x.d.fecha)})</span>`:x.src==='pdufa'?` · decisión FDA ${pcD(x.pdufa)}`:x.e?` · ${x.e} ensayo${x.e===1?'':'s'}`:''}</small></div><span class="ppm" aria-label="${FASEB[f]}">${[0,1,2,3,4].map(k=>`<i class="${k<=f?(x.src==='adq'?'aq':'on'):''}"></i>`).join('')}</span></div>`).join('')}${X.length>25?`<p class="note">Y ${X.length-25} más.</p>`:''}</details>`).join('');
-  if(C&&(C.ampliaciones||[]).length)s+=`<h3 class="coh3">Ensayos para nuevas indicaciones de productos ya aprobados</h3><div class="chips wrap">${C.ampliaciones.slice(0,14).map(x=>`<span class="chip0">${esc(x.n)} · F${x.f}</span>`).join('')}</div>`;
   return s+`<p class="note">Cartera propia: ensayos de fase 1 a 3 activos en ClinicalTrials.gov con la compañía como patrocinador principal${C?` (${(C.ensayos||0).toLocaleString('es-ES')} ensayos)`:''}; cada molécula en su fase más avanzada. Registro: en revisión de la FDA. Adquirida: activos de las operaciones de 2026.</p>`}
 function coPort(n){const id=coId(n),own=pcOf(n).map(p=>[p,'']);{const U0=coSelU&&coBase(coSelU.n)===n?coSelU:uByName(n);((U0&&U0.fil)||[]).forEach(f=>pcOf(f).forEach(p=>{if(!own.some(x=>x[0]===p))own.push([p,''])}))}
   ((MNA&&MNA.acuerdos)||[]).filter(a=>a.tipo!=='Licencia'&&coId(a.comprador)===id).forEach(a=>pcOf(a.objetivo).forEach(p=>{if(!own.some(x=>x[0]===p))own.push([p,a])}));
   {const seen=new Set();for(let i=own.length-1;i>=0;i--){}own.sort((a,b)=>pcSales(b[0])-pcSales(a[0])||String(a[0].n).length-String(b[0].n).length);own.splice(0,own.length,...own.filter(x=>{const k=pcFw(x[0]);if(k.length>=4&&seen.has(k))return false;seen.add(k);return true}))}
   own.sort((a,b)=>pcSales(b[0])-pcSales(a[0])||String((b[0].us&&b[0].us.ap)||(b[0].eu&&b[0].eu.ap)||'').localeCompare(String((a[0].us&&a[0].us.ap)||(a[0].eu&&a[0].eu.ap)||'')));return own}
+const DONC=['#2F5D8A','#C46B2D','#3E8E7E','#8A5BA8','#B8913A','#5C7A99','#A8505F','#6E8B3D','#9AA3AD'];
+function coDonut(L){const C={};L.forEach(([p])=>{const a=(p.ar&&p.ar[0])||'Sin área asignada';C[a]=(C[a]||0)+1});let E=Object.entries(C).sort((a,b)=>b[1]-a[1]);
+  if(E.length>8){const o=E.slice(7).reduce((s,x)=>s+x[1],0);E=E.slice(0,7).concat([['Otras áreas',o]])}const T=L.length,R=42,c=2*Math.PI*R;let off=0;
+  const arcs=E.map(([k,v],i)=>{const d=v/T*c,g=E.length>1?Math.min(1.2,d*.15):0,s=`<circle r="${R}" cx="60" cy="60" fill="none" stroke="${DONC[i%DONC.length]}" stroke-width="16" stroke-dasharray="${Math.max(0,d-g).toFixed(2)} ${(c-d+g).toFixed(2)}" stroke-dashoffset="${(-off).toFixed(2)}" transform="rotate(-90 60 60)"><title>${esc(k)}: ${v}</title></circle>`;off+=d;return s}).join('');
+  return `<div class="codn"><svg viewBox="0 0 120 120" role="img" aria-label="Medicamentos por área terapéutica">${arcs}<text x="60" y="58" text-anchor="middle" class="dnn">${T}</text><text x="60" y="73" text-anchor="middle" class="dnl">medicamentos</text></svg>`+
+   `<ul>${E.map(([k,v],i)=>`<li><i style="background:${DONC[i%DONC.length]}"></i><span>${esc(k)}</span><b class="tn">${v}</b></li>`).join('')}</ul></div>`}
 function coPortHtml(n,all){if(!PC)return '<p class="empty">Cargando productos de FDA y EMA…</p>';const L=coPort(n);if(!L.length)return '<p class="empty">Sin medicamentos innovadores autorizados por la FDA o la EMA a su nombre.</p>';
   const S=all?L:L.slice(0,15);
-  return `<div class="mrk">${S.map(([p,a])=>{const U=pcLoeUS(p),[est,ec]=pcEstado(p),sl=pcSales(p);return `<button type="button" class="cpr" data-fx="${p._i}"><span><b>${esc(pcNm(p))}</b><small>${esc([p.a,pcInd(p)].filter(Boolean).join(' · '))}${a?` · <span class="aqt">vía ${esc(coShort(coBase(a.objetivo)))}</span>`:''}</small></span><em><span class="pcb ${ec}">${est}</span><small>${U?'LOE EE. UU. '+pcD(U.f):'Sin fecha'}${sl?' · '+sl.toLocaleString('es-ES',{useGrouping:'always'})+' M$':''}</small></em></button>`}).join('')}</div>`+(L.length>15&&!all?`<button type="button" class="btn2" data-coall>Ver los ${L.length} productos</button>`:'')}
+  return coDonut(L)+`<div class="mrk">${S.map(([p,a])=>{const U=pcLoeUS(p),[est,ec]=pcEstado(p),sl=pcSales(p);return `<button type="button" class="cpr" data-fx="${p._i}"><span><b>${esc(pcNm(p))}</b><small>${esc([p.a,pcInd(p)].filter(Boolean).join(' · '))}${a?` · <span class="aqt">vía ${esc(coShort(coBase(a.objetivo)))}</span>`:''}</small></span><em><span class="pcb ${ec}">${est}</span><small>${U?'LOE EE. UU. '+pcD(U.f):'Sin fecha'}${sl?' · '+sl.toLocaleString('es-ES',{useGrouping:'always'})+' M$':''}</small></em></button>`}).join('')}</div>`+(L.length>15&&!all?`<button type="button" class="btn2" data-coall>Ver los ${L.length} productos</button>`:'')}
 /* ---------- universo de compañías: fuente compartida del buscador, M&A (perfil) y Mercados ---------- */
 let UNIV=null,UNIVP=null,UNIVB={},UIDX=null,UXRX=null;const UQ={},ULIVE={};
 const UXK='pd-univ-extra';
@@ -2756,7 +2769,7 @@ const uPending=u=>u&&u.t&&!UNIVB[u.id]&&UQ[u.t]===null;
 function uRec(u){if(!u)return null;const q=uQuote(u);return {nombre:u.n,ticker:u.t||null,bolsa:(q&&q.x)||u.x||'',moneda:(q&&q.c)||'',precio:q?q.px:null,var:q?q.v:null,serie:q?q.s:[],cap_usd:q&&q.cap,fecha:q&&q.f,cotiza:u.t?true:(u.fin?false:null),_u:u}}
 function uRow(u){const q=UNIVB[u.id],pa=u.par?uById(u.par):null,sub=[u._via?'Incluye '+u._via:'',pa&&!u.t?'Filial de '+pa.n:u.t?u.t+(u.x?' · '+u.x:''):(u.fin?'Extinguida '+String(u.fin).slice(0,4):'Sin ticker: privada o no cotiza'),pa&&u.t?'filial de '+pa.n:'',u.p].filter(Boolean).join(' · ');
   return `<button type="button" class="urow" data-uco="${esc(u.id)}">${coLogo(u.n,'s')}<span class="uinf"><b>${esc(u.n)}</b><small>${esc(sub)}</small></span>${q&&q.px!=null?`<em><span>${num(q.px)} <small>${esc(q.c||'')}</small></span>${q.v!=null?`<i class="${ucls(q.v)}">${sg(q.v)} %</i>`:''}</em>`:u.live?'<em><small class="unew">Nueva</small></em>':''}</button>`}
-function openU(id){const u=uById(id)||(UFOUND[id]||null);if(!u)return;if(u.live)uSaveExtra(u);navPush();coSelU=u;coSelN=u.n;coLoad();pcLoad();go('compania');try{pdCount('evento/ficha-compania',true,u.n)}catch(_){}}
+function openU(id){coFilAll=false;const u=UFOUND[id]||uById(id)||null;if(!u)return;if(u.live)uSaveExtra(u);navPush();coSelU=u;coSelN=u.n;coLoad();pcLoad();go('compania');try{pdCount('evento/ficha-compania',true,u.n)}catch(_){}}
 const UFOUND={};let coSelU=null;
 /* cartera en desarrollo en vivo (ClinicalTrials.gov) para compañías sin ficha previa */
 const CTLV={};
@@ -2770,11 +2783,12 @@ function ctLive(n){const k=norm(n);if(CTLV[k]!==undefined)return CTLV[k];CTLV[k]
     CTLV[k]={ensayos:N,moleculas:Object.values(M).sort((a,b)=>b.f-a.f||b.e-a.e).slice(0,80).map(x=>({n:x.n,f:x.f,c:[...x.c].slice(0,3),e:x.e})),ampliaciones:[],live:1};if(route==='compania')render()})
    .catch(()=>{CTLV[k]={error:1};if(route==='compania')render()});return null}
 
-let coAll=false;
+let coAll=false,coFilAll=false;
 function uFicha(u){const L=[];if(u.p)L.push(['País',esc(u.p)]);if(u.o&&norm(u.o)!==norm(u.n))L.push(['Denominación',esc(u.o)]);if((u.a||[]).length)L.push(['También',esc(u.a.slice(0,4).join(', '))]);
   if(u.w&&url(u.w))L.push(['Web',`<a href="${url(u.w)}" target="_blank" rel="noopener">${esc(String(u.w).replace(/^https?:\/\/(www\.)?/,'').replace(/\/$/,''))}</a>`]);
   if(u.par){const pa=uById(u.par);if(pa)L.unshift(['Matriz',`<a href="#" data-uco="${esc(pa.id)}">${esc(pa.n)}</a>`])}
-  if((u.fil||[]).length)L.push(['Filiales y marcas',esc(u.fil.slice(0,8).join(', '))+(u.fil.length>8?` y ${u.fil.length-8} más`:'')]);
+  const FR=u.filr&&u.filr.length?u.filr:(u.fil||[]).map(n=>({n}));
+  if(FR.length)L.push(['Filiales y marcas',`<span class="ufl">${FR.slice(0,coFilAll?200:10).map(f=>f.id?`<a href="#" data-ufil="${esc(u.id)}|${esc(f.id)}">${esc(f.n)}</a>`:esc(f.n)).join('')}${FR.length>10&&!coFilAll?`<button type="button" class="lnk" data-filall>y ${FR.length-10} más</button>`:''}</span>`]);
   const ids=[u.q?`<a href="https://www.wikidata.org/wiki/${esc(u.q)}" target="_blank" rel="noopener">Wikidata ${esc(u.q)}</a>`:'',u.lei?`<a href="https://search.gleif.org/#/record/${esc(u.lei)}" target="_blank" rel="noopener">LEI ${esc(u.lei)}</a>`:'',u.cik?`<a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=${esc(u.cik)}" target="_blank" rel="noopener">SEC CIK ${esc(u.cik)}</a>`:''].filter(Boolean);
   if(ids.length)L.push(['Identificadores',ids.join(' · ')]);if(!L.length)return '';return `<dl class="ufi">${L.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`}
 V.compania=()=>{coLoad();pcLoad();const n=coSelN;
@@ -3843,6 +3857,8 @@ document.addEventListener('click',e=>{
   const ce=e.target.closest('[data-cte]');if(ce){cte=ce.dataset.cte;ctLoad();return}
   const cx=e.target.closest('[data-ctx]');if(cx){ctd='';ctlab='';ctq='';CTL=null;render();return}
   const uc=e.target.closest('[data-uco]');if(uc){e.preventDefault();openU(uc.dataset.uco);return}
+  const uf=e.target.closest('[data-ufil]');if(uf){e.preventDefault();const [pid,cid]=uf.dataset.ufil.split('|'),P=uById(pid),c=P&&(P.filr||[]).find(x=>x.id===cid);if(c){UFOUND[cid]=Object.assign({src:['Wikidata','FDA/EMA']},c,{par:P.id});openU(cid)}return}
+  if(e.target.closest('[data-filall]')){coFilAll=true;const y=scrollY;render().then(()=>scrollTo(0,y));return}
   const oa=e.target.closest('[data-oadd]');if(oa&&oa.dataset.ouid&&UFOUND[oa.dataset.ouid])uSaveExtra(UFOUND[oa.dataset.ouid]);if(oa){const A=getO();if(!A.includes(oa.dataset.oadd))A.push(oa.dataset.oadd);setO(A);oq='';if(route==='compania'){const y=scrollY;render().then(()=>scrollTo(0,y))}else render();toast('Añadida a Mercados · Otras');return}
   const od=e.target.closest('[data-odel]');if(od){e.stopPropagation();setO(getO().filter(t=>t!==od.dataset.odel));const y=scrollY;render().then(()=>{if(route==='compania')scrollTo(0,y)});return}
   if(e.target.closest('[data-nolink]'))return;
