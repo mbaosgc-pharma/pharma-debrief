@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-18T19:07+00:00",
-"total_acontecimientos": 2215,
+"actualizado": "2026-12-18T19:57+00:00",
+"total_acontecimientos": 2216,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -201,30 +201,6 @@
 "medio": "Nikkei Asia",
 "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989",
 "titulo": "BOJ raises rates to 1.5%; most hikes in a single year since 1989",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 2
-},
-{
-"evento": "g-74d359ecfd",
-"puntuacion": 9,
-"titulo": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-"resumen": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-"url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-"medio": "BBC News",
-"fecha": "2026-12-17T23:45+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU."
-],
-"analisis": false,
-"otras": [
-{
-"medio": "The Guardian",
-"url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-"titulo": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
 "idioma": "en"
 }
 ],
@@ -2113,21 +2089,6 @@
 "fuentes_independientes": 1
 },
 {
-"evento": "g-0cd1d90b49",
-"puntuacion": 8,
-"titulo": "Monetary policy decisions",
-"resumen": "",
-"url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-"medio": "Banco Central Europeo",
-"fecha": "2026-12-17T13:15+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
 "evento": "g-30aa7c598f",
 "puntuacion": 8,
 "titulo": "What we know about Andy Burnham's 10-year plan",
@@ -3795,6 +3756,36 @@
 "titulo": "Anuncio de formalización de contratos de: Dirección de la Agencia Espacial Española. Objeto: Contrato de servicios para la operación y mantenimiento del Centro Español de Vigilancia y Seguimiento Espacial (S3TOC) para la Agencia Espacial Española, mediante procedimiento abierto. Expediente: 2026/00000067.",
 "resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Referencia: BOE-B-2026-41485 - KBytes: 215 - Páginas: 2",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41485",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-08f237355d",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: Dirección General de la Entidad Pública Empresarial RED.ES. Objeto: Servicio de asistencia para las actuaciones de auditorías técnicas de programas de Red.es en el marco del FEDER 2021-2027. Expediente: 030/26-AF.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA - Referencia: BOE-B-2026-41491 - KBytes: 220 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41491",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-8d93c1776a",
+"puntuacion": 7,
+"titulo": "Resolución de la Dirección General para la Eficiencia del Servicio Público de Justicia sobre la prescripción por abandono de depósitos y consignaciones judiciales.",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Referencia: BOE-B-2026-41492 - KBytes: 472 - Páginas: 54",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41492",
 "medio": "BOE",
 "fecha": "2026-12-17T23:00+00:00",
 "pre_categoria": null,
