@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-18T15:00+00:00",
-"total_acontecimientos": 2159,
+"actualizado": "2026-12-18T15:54+00:00",
+"total_acontecimientos": 2181,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -110,25 +110,26 @@
 "fuentes_independientes": 2
 },
 {
-"evento": "g-d65f44d62b",
+"evento": "g-4cf47f34ea",
 "puntuacion": 9,
-"titulo": "El Banco de Japón eleva los tipos de interés al 1,5%, al nivel más alto en 31 años",
-"resumen": "Esta subida, de 25 puntos básicos, llega después de que el banco central elevara los tipos en junio, hasta el 1%, y en septiembre, hasta el 1,25%",
-"url": "https://elpais.com/economia/2026-12-18/el-banco-de-japon-sube-los-tipos-de-interes-al-15-al-nivel-mas-alto-en-31-anos.html",
-"medio": "Cinco Días",
-"fecha": "2026-12-18T06:24+00:00",
-"pre_categoria": "Economía",
+"titulo": "Ukraine strikes Russian bridge to Crimea, Russia says",
+"resumen": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene.",
+"url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+"medio": "BBC News",
+"fecha": "2026-12-18T08:07+00:00",
+"pre_categoria": "Geopolítica",
 "pre_ambito": "internacional",
 "paises": [
-"Japón"
+"Rusia",
+"Ucrania"
 ],
 "analisis": false,
 "otras": [
 {
-"medio": "Europa Press",
-"url": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-japon-sube-tipos-interes-15-nivel-mas-alto-31-anos-20261218090521.html",
-"titulo": "El Banco de Japón sube los tipos de interés al 1,5%, su nivel más alto en 31 años",
-"idioma": "es"
+"medio": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
+"titulo": "Ukraine strikes key bridge that connects Russia with Crimea",
+"idioma": "en"
 }
 ],
 "fuentes_independientes": 2
@@ -368,6 +369,38 @@
 "fuentes_independientes": 2
 },
 {
+"evento": "g-0cc0863ded",
+"puntuacion": 8,
+"titulo": "Council approves EU-UK fishing deal for 2027",
+"resumen": "Council approves EU-UK agreement on fishing opportunities for jointly managed stocks for 2027.",
+"url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/18/council-approves-eu-uk-fishing-deal-for-2027/",
+"medio": "Consejo de la UE",
+"fecha": "2026-12-18T15:35+00:00",
+"pre_categoria": "Mercados",
+"pre_ambito": "internacional",
+"paises": [
+"Reino Unido"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-759bc47c3d",
+"puntuacion": 8,
+"titulo": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
+"resumen": "European Commission Press release Brussels, 18 Dec 2026 Today, the European Union and the United Kingdom have reached an agreement securing fishing opportunities for the EU fleet of around 337,248 tonnes, with an estimat",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885",
+"medio": "Comisión Europea",
+"fecha": "2026-12-18T14:01+00:00",
+"pre_categoria": "Política y sociedad",
+"pre_ambito": "europeo",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
 "evento": "g-1064fcc43b",
 "puntuacion": 8,
 "titulo": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
@@ -378,6 +411,23 @@
 "pre_categoria": "Economía",
 "pre_ambito": "europeo",
 "paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-881377c43e",
+"puntuacion": 8,
+"titulo": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+"resumen": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase ",
+"url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+"medio": "SEC",
+"fecha": "2026-12-18T13:50+00:00",
+"pre_categoria": "Mercados",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU."
+],
 "analisis": false,
 "otras": [],
 "fuentes_independientes": 1
@@ -607,6 +657,21 @@
 "fuentes_independientes": 1
 },
 {
+"evento": "g-ed81e03e00",
+"puntuacion": 8,
+"titulo": "Commission approves Boston Scientific's acquisition of Penumbra, subject to conditions",
+"resumen": "European Commission Press release Brussels, 18 Dec 2026 The European Commission has approved, under the EU Merger Regulation, the proposed acquisition by Boston Scientific Corporation ('Boston Scientific') of Penumbra, I",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2863",
+"medio": "Comisión Europea",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": "Empresas",
+"pre_ambito": "europeo",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
 "evento": "g-2c230a6af0",
 "puntuacion": 8,
 "titulo": "Commission updates EU steel tariff quota distribution",
@@ -617,6 +682,23 @@
 "pre_categoria": "Geopolítica",
 "pre_ambito": "europeo",
 "paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-33d36dfdef",
+"puntuacion": 8,
+"titulo": "Solidarity with Ukraine",
+"resumen": "European Commission Factsheet Brussels, 18 Dec 2026 Solidarity with Ukraine Solidarity with Ukraine",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_24_6565",
+"medio": "Comisión Europea",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"Ucrania"
+],
 "analisis": false,
 "otras": [],
 "fuentes_independientes": 1
@@ -2088,23 +2170,6 @@
 "Ucrania"
 ],
 "analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-4cccdf482f",
-"puntuacion": 8,
-"titulo": "Factsheet - Standard Eurobarometer Autumn 2026 'Public opinion in the European Union'",
-"resumen": "European Commission Factsheet Brussels, 17 Dec 2026 Factsheet - Standard Eurobarometer Autumn 2026 'Public opinion in the European Union' Factsheet - Standard Eurobarometer Autumn 2026 'Public opinion in the Eu...",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2870",
-"medio": "Comisión Europea",
-"fecha": "2026-12-17T09:41+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "europeo",
-"paises": [
-"Italia"
-],
-"analisis": true,
 "otras": [],
 "fuentes_independientes": 1
 },
@@ -3738,66 +3803,6 @@
 "titulo": "Anuncio de formalización de contratos de: Junta de Contratación del Ministerio de Cultura . Objeto: Suministro de gasóleo \"C\" de calefacción para determinadas dependencias del Ministerio de Cultura. Expediente: JS260068.",
 "resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CULTURA - Referencia: BOE-B-2026-41476 - KBytes: 210 - Páginas: 2",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41476",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-8a37059d9f",
-"puntuacion": 7,
-"titulo": "Anuncio de formalización de contratos de: Subdirección General de Análisis Presupuestario y Gestión Financiera del Instituto de Mayores y Servicios Sociales . Objeto: Contrato de concesión del servicio de gestión de la cafetería del Centro de Atención a Personas con Discapacidad Física de Alcuéscar (Cáceres). Expediente: 505/2026.",
-"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DERECHOS SOCIALES, CONSUMO Y AGENDA 2030 - Referencia: BOE-B-2026-41480 - KBytes: 205 - Páginas: 1",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41480",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-65c31e7791",
-"puntuacion": 7,
-"titulo": "Anuncio de formalización de contratos de: Dirección General del Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas (CIEMAT). Objeto: Obras de adecuación, renovación, pruebas y legalización integral de las salas de calderas y sus equipos, en el complejo CIEMAT-MONCLOA. Expediente: 306342.",
-"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Referencia: BOE-B-2026-41481 - KBytes: 217 - Páginas: 2",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41481",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-ab4fed7d8e",
-"puntuacion": 7,
-"titulo": "Anuncio de licitación de: Dirección General del Centro para el Desarrollo Tecnológico y la Innovación, E.P.E. Objeto: Servicios de delegado de protección de datos (DPD) y consultoría en materia de protección de datos del Centro para el Desarrollo Tecnológico y la Innovación, E.P.E. (CDTI) y la Sociedad Innvierte Economía Sostenible, SICC S.M.E., S.A. (INNVIERTE). Expediente: 11/2026 AB (SG/AJ).",
-"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Referencia: BOE-B-2026-41483 - KBytes: 218 - Páginas: 3",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41483",
-"medio": "BOE",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": null,
-"pre_ambito": "estatal",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-57322e0f42",
-"puntuacion": 7,
-"titulo": "Anuncio de formalización de contratos de: Dirección de la Agencia Espacial Española. Objeto: Contrato de servicios para la operación y mantenimiento del Centro Español de Vigilancia y Seguimiento Espacial (S3TOC) para la Agencia Espacial Española, mediante procedimiento abierto. Expediente: 2026/00000067.",
-"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Referencia: BOE-B-2026-41485 - KBytes: 215 - Páginas: 2",
-"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41485",
 "medio": "BOE",
 "fecha": "2026-12-17T23:00+00:00",
 "pre_categoria": null,
