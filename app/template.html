@@ -1335,7 +1335,7 @@ html{background:var(--bg)}
 .nfb{border:1px solid var(--line);background:var(--sf);color:var(--ink);font:600 14px Inter,sans-serif;border-radius:999px;padding:8px 15px;min-height:38px;cursor:pointer}
 .nsr{margin:8px 0 4px}.nsr input{width:100%;box-sizing:border-box;border:1px solid var(--line);background:var(--sf);color:var(--ink);border-radius:12px;padding:11px 13px;font:16px Inter,sans-serif;outline:none}
 .nsr input:focus{border-color:var(--ac)}
-.ncov{margin:6px 0 4px;font-size:13px;color:var(--mut)}.ncov summary{cursor:pointer;list-style:none;padding:4px 0}.ncov summary::-webkit-details-marker{display:none}
+.ncov{margin:6px 0 4px;padding:4px 0;font-size:13px;color:var(--mut)}.ncov summary{cursor:pointer;list-style:none;padding:4px 0}.ncov summary::-webkit-details-marker{display:none}
 .ncov summary::after{content:'';display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:0 0 3px 8px;transition:transform .18s}.ncov[open] summary::after{transform:rotate(-135deg);margin-bottom:-1px}
 .ncl{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0}.ncl span{display:inline-flex;align-items:center;gap:6px;color:var(--ink)}
 .ncn{line-height:1.5;margin:6px 0 4px}.ncn b{color:var(--ink);font-weight:600}
@@ -2324,13 +2324,7 @@ function nlist(){NLIST.length=0;const wait=NF.per!=='hoy'&&!NARCH;if(wait){nArch
   const terms=norm(nq).trim().split(/\s+/).filter(Boolean),L=npool(NF.per).filter(n=>nmatch(n,NF,terms));
   return L.length?nGroups(L):`<p class="empty">${terms.length||nActive(NF)?'Ninguna noticia con estos criterios.':'Sin noticias en este periodo.'}</p>`}
 function nCover(){const g=NMODE()==='g',A=data[g?'global':'actualidad']||[],act=data.actualizado?`Actualizado a las <span class="tn">${esc(data.actualizado)}</span>`:'Edición del '+fmtd(data.fecha);
-  if(g){const R=(GEST&&GEST.resumen)||null,O=(GEST&&GEST.operativas)||[];
-    return `<details class="ncov"><summary>${act} · <span class="tn">${A.length}</span> noticias${R?` · <span class="tn">${R.operativas}</span> fuentes activas`:''}</summary>`+
-     (O.length?`<p class="ncl">${O.map(m=>`<span>${favi('https://'+m.d,m.n)}${esc(m.n)}</span>`).join('')}</p>`:'')+
-     (R?`<p class="ncn"><b>Cobertura.</b> ${R.operativas} fuentes leídas por RSS oficial de ${R.candidatas} registradas; ${R.pendientes} pendientes de integración y ${R.requieren_licencia} que requieren licencia. En las últimas ${GEST.ventana||72} horas: ${R.piezas_ventana} publicaciones en ${R.acontecimientos_ventana} acontecimientos. La cobertura no está auditada de forma independiente.</p>`:'')+`</details>`}
-  const M=(MEDIOS&&MEDIOS.fuentes)||[];
-  return `<details class="ncov"><summary>${act} · <span class="tn">${A.length}</span> noticias${M.length?` · <span class="tn">${M.length}</span> fuentes monitorizadas`:''}</summary>`+
-   (M.length?`<p class="ncl">${M.map(m=>`<span>${favi('https://'+m.d,m.n)}${esc(m.n)}</span>`).join('')}</p>`:'')+(data.fuentes?`<p class="ncn"><b>Fuentes revisadas en esta edición.</b> ${esc(data.fuentes)}</p>`:'')+`</details>`}
+  return `<p class="ncov">${act} · <span class="tn">${A.length}</span> noticias</p>`}
 const nlab=(k,v)=>k==='geo'?NGEOL(v):k==='rel'?'Relevancia '+v.toLowerCase():v;
 function nActiveLine(){const f=NF,parts=[];if(f.per!=='hoy')parts.push(['per','',(NPER.find(p=>p[0]===f.per)||[])[1]]);
   nfk().forEach(k=>(f[k]||[]).forEach(v=>parts.push([k,v,nlab(k,v)])));if(!parts.length)return '';
