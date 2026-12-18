@@ -2646,7 +2646,7 @@ const backBtn=()=>`<button type="button" class="bkb" data-goback>${P('<path d="M
 const musdB=v=>v>=1e6?(v/1e6).toLocaleString('es-ES',{maximumFractionDigits:2})+' B$ (billones)':v>=1000?(v/1000).toLocaleString('es-ES',{maximumFractionDigits:1})+' mil M$':v.toLocaleString('es-ES',{useGrouping:'always'})+' M$';
 const capTxt=v=>typeof v==='number'?(v>=1000?(v/1000).toLocaleString('es-ES',{maximumFractionDigits:1}).replace(/,0$/,'')+' mil M$':v.toLocaleString('es-ES',{useGrouping:'always'})+' M$'):'—';
 function coSpark(a){a=(a||[]).filter(x=>typeof x==='number');if(a.length<2)return '';const lo=Math.min(...a),hi=Math.max(...a),d=hi-lo||1,c=a.at(-1)>a[0]?'up':a.at(-1)<a[0]?'dn':'fl';
-  const Pp=a.map((v,i)=>[i/(a.length-1)*300,36-(v-lo)/d*30]),ln=smoothPath(Pp);
+  const Pp=a.map((v,i)=>[i/(a.length-1)*300,36-(v-lo)/d*30]),ln=linePath(Pp);
   return `<svg class="cosp" viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path class="ar ${c}" d="${ln} L300,40 L0,40 Z"/><path class="ln ${c}" d="${ln}"/></svg>`}
 function coMarket(n,R){const W=coMk(n),t=(W&&W.ticker)||(R&&R.ticker);
   if(!W&&R&&R.ticker&&R.precio==null){const id=coId(n),a=((MNA&&MNA.acuerdos)||[]).find(x=>x.tipo!=='Licencia'&&coId(x.objetivo)===id);
@@ -3379,10 +3379,10 @@ function otrasView(rd){coLoad();const own=getO().map(coQuote).filter(Boolean),fx
   if(fx.length)s+=`<h3 class="osh">Con decisión próxima</h3>`+qlist(fx);
   return s+`<p class="note">Las compañías que añades se guardan en este dispositivo. Su cotización es la del último cierre disponible (Yahoo Finance).</p>`}
 const weekCh=r=>{const a=(r.serie||[]).filter(x=>typeof x==='number');return a.length>1?(a.at(-1)/a[0]-1)*100:null};
-function smoothPath(P){if(P.length<2)return '';let d=`M${P[0][0].toFixed(1)},${P[0][1].toFixed(1)}`;for(let i=0;i<P.length-1;i++){const p0=P[i-1]||P[i],p1=P[i],p2=P[i+1],p3=P[i+2]||p2;
-  const c1=[p1[0]+(p2[0]-p0[0])/6,p1[1]+(p2[1]-p0[1])/6],c2=[p2[0]-(p3[0]-p1[0])/6,p2[1]-(p3[1]-p1[1])/6];d+=` C${c1[0].toFixed(1)},${c1[1].toFixed(1)} ${c2[0].toFixed(1)},${c2[1].toFixed(1)} ${p2[0].toFixed(1)},${p2[1].toFixed(1)}`}return d}
+/* curvas bursátiles: segmentos rectos entre cierres reales (interpolación lineal, sin puntos intermedios ni Bézier) */
+function linePath(P){if(P.length<2)return '';return P.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ')}
 function spark(r){const a=(r.serie||[]).filter(x=>typeof x==='number');if(a.length<2)return '';const lo=Math.min(...a),hi=Math.max(...a),d=hi-lo||1,c=a.at(-1)>a[0]?'up':a.at(-1)<a[0]?'dn':'fl',ch=weekCh(r);
-  const P=a.map((v,i)=>[i/(a.length-1)*300,36-(v-lo)/d*30]),ln=smoothPath(P);
+  const P=a.map((v,i)=>[i/(a.length-1)*300,36-(v-lo)/d*30]),ln=linePath(P);
   return `<div class="qsp"><div class="qsh"><span>Última semana <b class="${ucls(ch)}">${sg(ch)} %</b></span><span>${r.apertura!=null?`Ap. <b>${num(r.apertura)}</b>`:''}${r.prev!=null?` · Ant. <b>${num(r.prev)}</b>`:''}</span></div><svg viewBox="0 0 300 40" preserveAspectRatio="none" aria-hidden="true"><path class="ar ${c}" d="${ln} L300,40 L0,40 Z"/><path class="ln ${c}" d="${ln}"/></svg></div>`}
 const qlist=rows=>`<div class="qhd"><span>Compañía</span><span>Último</span><span>Var. intradía</span></div>`+rows.map((r,i)=>[r,i]).sort((a,b)=>inCartRow(b[0])-inCartRow(a[0])||a[1]-b[1]).map(x=>qrow(x[0])).join('');
 function fresh(M,L){if(L){const t=new Date(L.actualizado);return `<div class="fr ok"><i></i><div><b>Datos de las ${esc(t.toLocaleTimeString('es-ES',{timeZone:'Europe/Madrid',hour:'2-digit',minute:'2-digit'}))} (hora de Madrid)</b><span>Yahoo Finance, con unos minutos de retraso. Se actualizan cada 30 minutos con la bolsa abierta; desliza hacia abajo para recargar. Toca una compañía para ver su ficha.</span></div></div>`}const d=/^(\d{4})-(\d{2})-(\d{2})$/.exec(M.sesion_us||''),dl=d?DIA[new Date(+d[1],+d[2]-1,+d[3]).getDay()]+' '+fmtd(M.sesion_us):'';

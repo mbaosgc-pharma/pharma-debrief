@@ -1,0 +1,370 @@
+#!/usr/bin/env python3
+"""Universo de compañías farmacéuticas y biotecnológicas (GitHub Actions).
+
+Fuente compartida para el buscador, M&A y Mercados. Une, sin duplicados y con un identificador único por compañía:
+  1. Wikidata (consulta SPARQL): todas las compañías cuyo sector es la industria farmacéutica o la biotecnología, o que son
+     instancia de «compañía farmacéutica» / «compañía biotecnológica»; cotizadas y privadas, de cualquier país. Aporta nombre,
+     nombres alternativos, denominación oficial, país, web, LEI, CIK de la SEC y tickers con su bolsa.
+  2. SEC EDGAR: todas las sociedades registradas con códigos SIC 2833-2836 (medicamentos, biológicos, diagnóstico in vitro)
+     y 8731 (investigación biológica comercial) que tienen ticker en company_tickers_exchange.json: cubre las cotizadas en
+     EE. UU. de cualquier tamaño, también microcapitalizaciones y OTC.
+  3. data/companias.json: las fichas que ya tenía la app (operaciones, watchlist, blockbusters).
+  4. data/altas.json: compañías que los usuarios encontraron en la búsqueda dinámica y abrieron o añadieron a Mercados.
+Cotizaciones: Yahoo Finance (chart/spark, último mes) para todos los tickers; capitalización en dólares de
+companiesmarketcap.com cuando la publica. Lo que no tiene datos queda marcado como tal, sin inventar nada.
+
+Identificador: wd:Q… (Wikidata) si existe; si no, sec:CIK; si no, co:slug. Se fusiona por CIK, ticker y nombre normalizado.
+Salida: data/universo.json (índice para buscar) y data/universo_bolsa.json (cotización por identificador).
+Uso: python3 tools/universo.py [--solo-altas]"""
+import csv, datetime as dt, io, json, pathlib, re, sys, time, unicodedata, urllib.parse, urllib.request, http.cookiejar
+import xml.etree.ElementTree as ET
+
+root = pathlib.Path(__file__).resolve().parent.parent
+D = root / "data"
+NOW = dt.datetime.now(dt.timezone.utc)
+UA_WD = "PharmaDebrief/1.0 (https://mbaosgc-pharma.github.io/pharma-debrief/; contacto@pharma-debrief.app)"
+UA_SEC = "Pharma Debrief contacto@pharma-debrief.app"
+UA_WEB = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+OP = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+
+
+def get(url, ua=UA_WEB, accept="application/json,*/*", timeout=90, tries=3):
+    for k in range(tries):
+        try:
+            with OP.open(urllib.request.Request(url, headers={"User-Agent": ua, "Accept": accept}), timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 400):
+                raise
+            time.sleep(3 * (k + 1))
+        except Exception:  # noqa: BLE001
+            time.sleep(3 * (k + 1))
+    raise RuntimeError("sin respuesta: " + url[:120])
+
+
+def load(p, d):
+    try:
+        return json.loads((D / p).read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return d
+
+
+def fold(s):
+    s = unicodedata.normalize("NFD", str(s or "").lower())
+    return "".join(c for c in s if unicodedata.category(c) != "Mn")
+
+
+SUF = r"\b(therapeutics|sciences?|life|pharmaceuticals?|pharma|biosciences?|biotechnology|biologics|biopharmaceuticals?|biopharma|medicines|holdings|group|inc|plc|ltd|llc|co|corp|corporation|sa|ag|se|nv|kgaa|a/s|ab|s\.?p\.?a|limited|company|laboratories|labs?|gmbh|bv|oy|asa|spa|srl|kk|k\.k\.)\b\.?"
+
+
+def slug(n):
+    s = fold(re.sub(r"\s*\(.*?\)", "", str(n or "")))
+    s2 = re.sub(r"[^a-z0-9]", "", re.sub(SUF, " ", s.replace("merck kgaa", "merckkgaa")))
+    return s2 or re.sub(r"[^a-z0-9]", "", s)
+
+
+# ---------- 1. Wikidata ----------
+def sparql(q):
+    b = get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q), UA_WD, "application/sparql-results+json", 120)
+    return json.loads(b)["results"]["bindings"]
+
+
+def v(r, k):
+    return (r.get(k) or {}).get("value")
+
+
+def qid(u):
+    return u.rsplit("/", 1)[-1] if u else None
+
+
+def wikidata():
+    # clases y sectores por etiqueta (se registran en el log para poder auditarlos)
+    lab = sparql("""SELECT ?x ?l WHERE { VALUES ?l { "pharmaceutical industry"@en "biotechnology"@en "biopharmaceutical industry"@en
+        "pharmaceutical company"@en "biotechnology company"@en "biopharmaceutical company"@en "drug manufacturer"@en "pharmaceutical manufacturer"@en }
+        ?x rdfs:label ?l . ?x wdt:P31|wdt:P279 [] . }""")
+    Q = {}
+    for r in lab:
+        Q.setdefault(v(r, "l"), []).append(qid(v(r, "x")))
+    print("Wikidata clases:", Q)
+    ind = [q for k in ("pharmaceutical industry", "biotechnology", "biopharmaceutical industry") for q in Q.get(k, [])]
+    cls = [q for k in ("pharmaceutical company", "biotechnology company", "biopharmaceutical company", "drug manufacturer", "pharmaceutical manufacturer") for q in Q.get(k, [])]
+    vals_i = " ".join("wd:" + q for q in ind)
+    vals_c = " ".join("wd:" + q for q in cls)
+    base = f"""{{ VALUES ?ind {{ {vals_i} }} ?c wdt:P452 ?ind }} UNION {{ VALUES ?cl {{ {vals_c} }} ?c wdt:P31 ?cl }}
+        FILTER NOT EXISTS {{ ?c wdt:P31 wd:Q5 }}"""
+    rows = sparql(f"""SELECT DISTINCT ?c ?en ?es ?off ?pais ?web ?lei ?cik ?fin WHERE {{ {base}
+        OPTIONAL {{ ?c rdfs:label ?en FILTER(lang(?en)="en") }} OPTIONAL {{ ?c rdfs:label ?es FILTER(lang(?es)="es") }}
+        OPTIONAL {{ ?c wdt:P1448 ?off }} OPTIONAL {{ ?c wdt:P17 ?p . ?p rdfs:label ?pais FILTER(lang(?pais)="es") }}
+        OPTIONAL {{ ?c wdt:P856 ?web }} OPTIONAL {{ ?c wdt:P1278 ?lei }} OPTIONAL {{ ?c wdt:P5531 ?cik }} OPTIONAL {{ ?c wdt:P576 ?fin }} }}""")
+    time.sleep(2)
+    tk = sparql(f"""SELECT DISTINCT ?c ?t ?ex ?exl WHERE {{ {base} ?c p:P414 ?s . ?s ps:P414 ?ex . ?s pq:P249 ?t .
+        FILTER NOT EXISTS {{ ?s pq:P582 [] }} OPTIONAL {{ ?ex rdfs:label ?exl FILTER(lang(?exl)="en") }} }}""")
+    time.sleep(2)
+    try:
+        al = sparql(f"""SELECT ?c ?a WHERE {{ {base} ?c skos:altLabel ?a FILTER(lang(?a) IN ("en","es")) }}""")
+    except Exception as e:  # noqa: BLE001
+        print("alias Wikidata:", e)
+        al = []
+    W = {}
+    for r in rows:
+        q = qid(v(r, "c"))
+        n = v(r, "es") or v(r, "en")
+        if not n or re.fullmatch(r"Q\d+", n):
+            continue
+        w = W.setdefault(q, {"q": q, "n": n, "a": set(), "src": ["Wikidata"]})
+        for k in ("en", "off"):
+            if v(r, k) and v(r, k) != w["n"]:
+                w["a"].add(v(r, k))
+        for k, kk in (("pais", "p"), ("web", "w"), ("lei", "lei"), ("cik", "cik"), ("off", "o")):
+            if v(r, k) and not w.get(kk):
+                w[kk] = v(r, k)
+        if v(r, "fin"):
+            w["fin"] = v(r, "fin")[:10]
+    for r in al:
+        q = qid(v(r, "c"))
+        if q in W and len(W[q]["a"]) < 8:
+            W[q]["a"].add(v(r, "a"))
+    for r in tk:
+        q = qid(v(r, "c"))
+        if q in W:
+            W[q].setdefault("tk", []).append((v(r, "t"), v(r, "exl") or qid(v(r, "ex"))))
+    print(f"Wikidata: {len(W)} compañías · {sum(1 for w in W.values() if w.get('tk'))} con ticker · {sum(1 for w in W.values() if w.get('fin'))} extinguidas")
+    return W
+
+
+EXSUF = [(r"nasdaq(?! (copenhagen|stockholm|helsinki|iceland|riga|tallinn|vilnius))|new york stock exchange|nyse|otc|american stock exchange", ""),
+         (r"london stock exchange", ".L"), (r"euronext paris|paris bourse", ".PA"), (r"frankfurt|xetra|deutsche b", ".DE"), (r"six swiss|swiss exchange", ".SW"),
+         (r"tokyo stock exchange|japan exchange", ".T"), (r"hong kong", ".HK"), (r"national stock exchange of india", ".NS"), (r"bombay|bse limited", ".BO"),
+         (r"shanghai", ".SS"), (r"shenzhen", ".SZ"), (r"kosdaq", ".KQ"), (r"korea exchange|korea stock", ".KS"), (r"toronto", ".TO"), (r"tsx venture", ".V"),
+         (r"australian securities", ".AX"), (r"copenhagen", ".CO"), (r"stockholm", ".ST"), (r"oslo", ".OL"), (r"helsinki", ".HE"), (r"borsa italiana|italian stock|milan", ".MI"),
+         (r"madrid|bolsas y mercados", ".MC"), (r"euronext amsterdam", ".AS"), (r"euronext brussels", ".BR"), (r"tel aviv", ".TA"), (r"taiwan stock", ".TW"),
+         (r"taipei exchange", ".TWO"), (r"singapore", ".SI"), (r"warsaw", ".WA"), (r"vienna", ".VI"), (r"euronext lisbon", ".LS"), (r"euronext dublin|irish stock", ".IR"),
+         (r"johannesburg", ".JO"), (r"b3|bm&f|bovespa|são paulo", ".SA"), (r"mexican stock|bolsa mexicana", ".MX"), (r"saudi|tadawul", ".SR"), (r"istanbul|borsa istanbul", ".IS"),
+         (r"new zealand", ".NZ"), (r"bursa malaysia", ".KL"), (r"stock exchange of thailand", ".BK"), (r"indonesia stock", ".JK"), (r"philippine stock", ".PS"),
+         (r"euronext oslo", ".OL"), (r"athens", ".AT"), (r"budapest", ".BD"), (r"prague", ".PR"), (r"iceland", ".IC")]
+EXSUF = [(re.compile(a, re.I), b) for a, b in EXSUF]
+
+
+def ysym(t, ex):
+    t = str(t or "").strip().upper()
+    if not t or len(t) > 15:
+        return None
+    t = re.sub(r"^(NASDAQ|NYSE|LSE|TYO|HKEX|SEHK|SIX|EPA|ETR|FRA|NSE|BSE|SSE|SZSE|KRX|TSX|ASX)\s*[:：]\s*", "", t)
+    for rx, suf in EXSUF:
+        if rx.search(ex or ""):
+            if suf == ".HK":
+                t = t.lstrip("0").zfill(4)
+            if suf == "" and "." in t:
+                t = t.replace(".", "-")
+            return t + suf
+    return None
+
+
+# ---------- 2. SEC EDGAR ----------
+def sec():
+    tk = json.loads(get("https://www.sec.gov/files/company_tickers_exchange.json", UA_SEC))
+    F = tk["fields"]
+    T = {}
+    for row in tk["data"]:
+        r = dict(zip(F, row))
+        T.setdefault(int(r["cik"]), []).append(r)
+    ciks = {}
+    for sic in (2833, 2834, 2835, 2836, 8731):
+        start = 0
+        while True:
+            u = f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&SIC={sic}&type=&dateb=&owner=include&count=100&start={start}&output=atom"
+            try:
+                x = ET.fromstring(get(u, UA_SEC, "application/atom+xml,*/*"))
+            except Exception as e:  # noqa: BLE001
+                print("SEC SIC", sic, start, e)
+                break
+            ns = {"a": "http://www.w3.org/2005/Atom"}
+            E = x.findall("a:entry", ns)
+            for e in E:
+                ci = e.find(".//a:cik", ns)
+                if ci is not None and ci.text:
+                    ciks[int(ci.text)] = sic
+            if len(E) < 100 or start > 6000:
+                break
+            start += 100
+            time.sleep(0.15)
+    S = {}
+    for cik, sic in ciks.items():
+        for r in T.get(cik, []):
+            S.setdefault(cik, {"cik": str(cik), "n": r["name"], "sic": sic, "tk": []})["tk"].append((r["ticker"], r["exchange"]))
+    print(f"SEC: {len(ciks)} registradas con SIC farmacéutico/biotecnológico · {len(S)} con ticker")
+    return S
+
+
+# ---------- 4. Yahoo ----------
+def spark(syms):
+    out = {}
+    syms = sorted(set(s for s in syms if s))
+    for i in range(0, len(syms), 20):
+        part = syms[i:i + 20]
+        for host in ("query1", "query2"):
+            try:
+                j = json.loads(get(f"https://{host}.finance.yahoo.com/v8/finance/spark?symbols={urllib.parse.quote(','.join(part))}&range=1mo&interval=1d", timeout=40, tries=2))
+                for s, r in (j or {}).items():
+                    try:
+                        cl = [round(x, 4) for x in (r.get("close") or []) if x is not None]
+                        if not cl:
+                            continue
+                        out[s] = {"s": cl[-23:], "px": cl[-1], "prev": r.get("chartPreviousClose"), "c": r.get("dataGranularity") and None}
+                    except Exception:  # noqa: BLE001
+                        pass
+                break
+            except Exception as e:  # noqa: BLE001
+                if host == "query2":
+                    print("spark", part[0], e)
+        time.sleep(0.6)
+    return out
+
+
+def chart_meta(s):
+    for host in ("query1", "query2"):
+        try:
+            j = json.loads(get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(s)}?range=1mo&interval=1d", timeout=30, tries=1))
+            r = j["chart"]["result"][0]
+            cl = [round(x, 4) for x in r["indicators"]["quote"][0]["close"] if x is not None]
+            m = r["meta"]
+            return {"s": cl[-23:], "px": m.get("regularMarketPrice") or (cl[-1] if cl else None), "prev": m.get("chartPreviousClose"), "c": m.get("currency"),
+                    "x": m.get("fullExchangeName") or m.get("exchangeName"), "nm": m.get("longName") or m.get("shortName")}
+        except Exception:  # noqa: BLE001
+            time.sleep(0.8)
+    return None
+
+
+def caps():
+    try:
+        txt = get("https://companiesmarketcap.com/?download=csv", timeout=60).decode("utf-8", "replace")
+        R = {}
+        for r in csv.DictReader(io.StringIO(txt)):
+            t = (r.get("Symbol") or "").strip().upper()
+            try:
+                R[t] = round(float(r.get("marketcap") or 0) / 1e6)
+            except ValueError:
+                pass
+        print("companiesmarketcap:", len(R))
+        return R
+    except Exception as e:  # noqa: BLE001
+        print("companiesmarketcap:", e)
+        return {}
+
+
+def main():
+    solo_altas = "--solo-altas" in sys.argv
+    prev = load("universo.json", {"companias": []})
+    prevb = load("universo_bolsa.json", {"cotizaciones": {}})
+    altas = load("altas.json", {"altas": []}).get("altas", [])
+    if solo_altas:
+        U = {c["id"]: c for c in prev.get("companias", [])}
+    else:
+        W, S = wikidata(), sec()
+        U = {}
+        bycik, bytk, byslug = {}, {}, {}
+
+        def put(r):
+            U[r["id"]] = r
+            if r.get("cik"):
+                bycik[str(int(r["cik"]))] = r["id"]
+            if r.get("t"):
+                bytk[r["t"]] = r["id"]
+            byslug.setdefault(slug(r["n"]), r["id"])
+
+        for q, w in W.items():
+            T = [ysym(t, ex) for t, ex in w.get("tk", [])]
+            T = [t for t in T if t]
+            us = [t for t in T if "." not in t or "-" in t]
+            r = {"id": "wd:" + q, "q": q, "n": w["n"], "a": sorted(a for a in w["a"] if a and slug(a) != slug(w["n"]))[:8], "p": w.get("p"), "w": w.get("w"), "lei": w.get("lei"),
+                 "cik": w.get("cik"), "o": w.get("o"), "t": (us or T or [None])[0], "tt": T[:4], "x": None, "fin": w.get("fin"), "src": ["Wikidata"]}
+            put(r)
+        for cik, s in S.items():
+            T = [(t.replace(".", "-"), ex) for t, ex in s["tk"]]
+            main_t = sorted(T, key=lambda x: (x[1] == "OTC", len(x[0])))[0]
+            hit = bycik.get(str(cik)) or next((bytk[t] for t, _ in T if t in bytk), None)
+            if hit:
+                r = U[hit]
+                r["cik"] = str(cik)
+                r["t"] = r.get("t") or main_t[0]
+                r["x"] = r.get("x") or main_t[1]
+                if "SEC EDGAR" not in r["src"]:
+                    r["src"].append("SEC EDGAR")
+                continue
+            n = s["n"].title() if s["n"].isupper() else s["n"]
+            put({"id": f"sec:{cik}", "n": n, "a": [], "cik": str(cik), "t": main_t[0], "tt": [t for t, _ in T][:4], "x": main_t[1], "p": "Estados Unidos" if main_t[1] != "OTC" else None, "src": ["SEC EDGAR"]})
+        for k, c in load("companias.json", {"companias": {}}).get("companias", {}).items():
+            t = c.get("ticker")
+            hit = (bytk.get(t) if t else None) or byslug.get(slug(c["nombre"]))
+            if hit:
+                r = U[hit]
+                r["co"] = k
+                r["t"] = t or r.get("t")
+                if c.get("bolsa"):
+                    r["x"] = c["bolsa"]
+                if c["nombre"] != r["n"] and slug(c["nombre"]) != slug(r["n"]):
+                    r["a"] = (r.get("a") or []) + [c["nombre"]]
+                if "Pharma Debrief" not in r["src"]:
+                    r["src"].append("Pharma Debrief")
+            else:
+                put({"id": "co:" + k, "n": c["nombre"], "a": [], "t": t, "x": c.get("bolsa"), "co": k, "cotiza": c.get("cotiza"), "src": ["Pharma Debrief"]})
+    # altas de usuarios (búsqueda dinámica)
+    for a in altas:
+        i = a.get("id")
+        if not i:
+            continue
+        if i in U:
+            continue
+        U[i] = {"id": i, "q": a.get("q"), "n": a.get("n"), "a": a.get("a") or [], "t": a.get("t"), "x": a.get("x"), "p": a.get("p"), "w": a.get("w"), "lei": a.get("lei"), "src": ["Alta desde la búsqueda", a.get("fuente") or ""]}
+    # cotizaciones
+    B = dict(prevb.get("cotizaciones", {}))
+    syms = {r["t"]: i for i, r in U.items() if r.get("t") and not r.get("fin")}
+    todo = list(syms) if not solo_altas else [r["t"] for i, r in U.items() if r.get("t") and i not in B]
+    print("tickers a cotizar:", len(todo))
+    sp = spark(todo)
+    print("spark con datos:", len(sp))
+    cap = caps() if not solo_altas else {}
+    fecha = NOW.date().isoformat()
+    falt = [s for s in todo if s not in sp]
+    for s in todo:
+        i = syms.get(s)
+        if not i:
+            continue
+        q = sp.get(s)
+        meta = None
+        if not q or s in falt[:150] or i not in B or not B[i].get("c"):
+            meta = chart_meta(s) if (not q or not (B.get(i) or {}).get("c")) else None
+            time.sleep(0.25)
+        q = meta or q
+        if not q or q.get("px") is None:
+            B.pop(i, None)
+            U[i]["sd"] = 1  # sin datos bursátiles en Yahoo para ese ticker
+            continue
+        U[i].pop("sd", None)
+        pr = q.get("prev") or (q["s"][-2] if len(q.get("s") or []) > 1 else None)
+        old = B.get(i, {})
+        B[i] = {"t": s, "px": q["px"], "v": round((q["px"] / pr - 1) * 100, 2) if pr else None, "s": q.get("s") or [], "c": q.get("c") or old.get("c"),
+                "x": q.get("x") or old.get("x") or U[i].get("x"), "cap": cap.get(s) or old.get("cap"), "f": fecha}
+        if B[i]["x"] and not U[i].get("x"):
+            U[i]["x"] = B[i]["x"]
+    L = sorted(U.values(), key=lambda r: (0 if r["id"] in B else 1, fold(r["n"])))
+    out = []
+    for r in L:
+        r = {k: v for k, v in r.items() if v not in (None, [], "", set())}
+        if isinstance(r.get("a"), set):
+            r["a"] = sorted(r["a"])
+        r["src"] = [x for x in r.get("src", []) if x]
+        out.append(r)
+    res = {"actualizado": NOW.isoformat(timespec="minutes"), "total": len(out), "cotizadas": sum(1 for r in out if r.get("t")), "con_cotizacion": len(B),
+           "privadas_o_sin_ticker": sum(1 for r in out if not r.get("t")), "extinguidas": sum(1 for r in out if r.get("fin")),
+           "fuentes": {"Wikidata": "Compañías con sector farmacéutico o biotecnológico (cotizadas y privadas, todo el mundo)", "SEC EDGAR": "Registradas con SIC 2833-2836 y 8731 con ticker",
+                       "Pharma Debrief": "Fichas existentes (operaciones, watchlist y blockbusters)", "Yahoo Finance": "Cotización del último mes, con retraso", "companiesmarketcap.com": "Capitalización en dólares"},
+           "companias": out}
+    (D / "universo.json").write_text(json.dumps(res, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    (D / "universo_bolsa.json").write_text(json.dumps({"actualizado": res["actualizado"], "cotizaciones": B}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"universo: {res['total']} compañías · {res['cotizadas']} con ticker · {res['con_cotizacion']} con cotización · {res['privadas_o_sin_ticker']} sin ticker · {res['extinguidas']} extinguidas")
+    print("tamaño:", (D / "universo.json").stat().st_size, (D / "universo_bolsa.json").stat().st_size)
+
+
+if __name__ == "__main__":
+    main()

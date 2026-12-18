@@ -1,0 +1,38 @@
+name: Universo de compañías
+on:
+  schedule:
+    - cron: "10 2 * * *"      # universo completo y cotizaciones, cada noche
+    - cron: "35 7-21 * * 1-5" # altas de usuarios, cada hora en horario de mercado
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "completo o altas"
+        default: "completo"
+permissions:
+  contents: write
+concurrency:
+  group: universo
+  cancel-in-progress: false
+jobs:
+  universo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Altas desde la hoja (si la versión 5 del script está desplegada)
+        run: python3 -u tools/altas.py || true
+      - name: Universo
+        run: |
+          if [ "${{ github.event.schedule }}" = "35 7-21 * * 1-5" ] || [ "${{ github.event.inputs.modo }}" = "altas" ]; then
+            python3 -u tools/universo.py --solo-altas
+          else
+            python3 -u tools/universo.py
+          fi
+      - name: Guardar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add data/universo.json data/universo_bolsa.json data/altas.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Universo de compañías $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3 4 5; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 7; done
