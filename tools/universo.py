@@ -59,7 +59,7 @@ SUF = r"\b(therapeutics|sciences?|life|pharmaceuticals?|pharma|biosciences?|biot
 
 
 def slug(n):
-    s = fold(re.sub(r"\s*\(.*?\)", "", str(n or "")))
+    s = fold(re.sub(r"\s*\(.*?\)", "", str(n or ""))).replace(".", "")
     s2 = re.sub(r"[^a-z0-9]", "", re.sub(SUF, " ", s.replace("merck kgaa", "merckkgaa")))
     return s2 or re.sub(r"[^a-z0-9]", "", s)
 
@@ -343,6 +343,13 @@ def main():
                 if len(c) < 3:
                     continue
                 k = slug(c)
+                if k and k not in byslug:  # filial o razón social de una compañía ya presente (p. ej. «Hikma International Pharmaceuticals LLC»)
+                    par = next((byslug[k[:j]] for j in range(len(k) - 1, 4, -1) if k[:j] in byslug), None)
+                    if par:
+                        U[par]["a"] = list(dict.fromkeys(list(U[par].get("a") or []) + [c]))[:12]
+                        if "FDA/EMA" not in U[par]["src"]:
+                            U[par]["src"].append("FDA/EMA")
+                        continue
                 if not k or k in byslug:
                     hit = byslug.get(k)
                     if hit and "FDA/EMA" not in U[hit]["src"]:
@@ -368,7 +375,7 @@ def main():
     fecha = NOW.date().isoformat()
     # orden: fichas propias, cotizadas en EE. UU., resto; presupuesto de tiempo para no pasar de la hora del workflow
     pri = lambda t: (0 if U[syms[t]].get("co") else 1 if "." not in t else 2, t)
-    todo = sorted(set(todo), key=pri)
+    todo = sorted({t for t in todo if t in syms}, key=pri)
     import concurrent.futures as cf
     t0, BUDGET, got, fail = time.time(), (25 * 60 if not solo_altas else 8 * 60), 0, 0
 
