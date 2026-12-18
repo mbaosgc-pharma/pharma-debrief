@@ -219,7 +219,7 @@ def wd_entities(F, W, check_desc=True):
 EXSUF = [(r"nasdaq(?! (copenhagen|stockholm|helsinki|iceland|riga|tallinn|vilnius))|new york stock exchange|nyse|otc|american stock exchange", ""),
          (r"london stock exchange", ".L"), (r"euronext paris|paris bourse", ".PA"), (r"frankfurt|xetra|deutsche b", ".DE"), (r"six swiss|swiss exchange", ".SW"),
          (r"tokyo stock exchange|japan exchange", ".T"), (r"hong kong", ".HK"), (r"national stock exchange of india", ".NS"), (r"bombay|bse limited", ".BO"),
-         (r"shanghai", ".SS"), (r"shenzhen", ".SZ"), (r"kosdaq", ".KQ"), (r"korean? (stock )?exchange|korea stock|\\bkrx\\b", ".KS"), (r"toronto", ".TO"), (r"tsx venture", ".V"),
+         (r"shanghai", ".SS"), (r"shenzhen", ".SZ"), (r"kosdaq", ".KQ"), (r"korean? (stock )?exchange|korea stock|\bkrx\b", ".KS"), (r"toronto", ".TO"), (r"tsx venture", ".V"),
          (r"australian securities", ".AX"), (r"copenhagen", ".CO"), (r"stockholm", ".ST"), (r"oslo", ".OL"), (r"helsinki", ".HE"), (r"borsa italiana|italian stock|milan", ".MI"),
          (r"madrid|bolsas y mercados", ".MC"), (r"euronext amsterdam", ".AS"), (r"euronext brussels", ".BR"), (r"tel aviv", ".TA"), (r"taiwan stock", ".TW"),
          (r"taipei exchange", ".TWO"), (r"singapore", ".SI"), (r"warsaw", ".WA"), (r"vienna", ".VI"), (r"euronext lisbon", ".LS"), (r"euronext dublin|irish stock", ".IR"),
