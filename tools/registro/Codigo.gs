@@ -159,7 +159,7 @@ function cotizacion_(s) {
   const r = j && j.chart && j.chart.result && j.chart.result[0];
   if (!r) return salida_({ ok: false, error: 'sin datos en Yahoo Finance' });
   const cl = ((r.indicators.quote[0] || {}).close || []).filter(x => x != null);
-  const m = r.meta || {}, px = m.regularMarketPrice != null ? m.regularMarketPrice : cl[cl.length - 1], pr = m.chartPreviousClose;
+  const m = r.meta || {}, px = m.regularMarketPrice != null ? m.regularMarketPrice : cl[cl.length - 1], pr = cl.length > 1 ? cl[cl.length - 2] : null;
   const o = { ok: true, fuente: 'Yahoo Finance', t: s, px: px, v: pr ? Math.round((px / pr - 1) * 10000) / 100 : null, s: cl.slice(-23),
     c: m.currency || '', x: m.fullExchangeName || m.exchangeName || '', nm: m.longName || m.shortName || '', f: Utilities.formatDate(new Date(), 'Europe/Madrid', 'yyyy-MM-dd') };
   c.put(k, JSON.stringify(o), 900);

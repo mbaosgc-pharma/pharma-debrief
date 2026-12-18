@@ -55,7 +55,7 @@ def fold(s):
     return "".join(c for c in s if unicodedata.category(c) != "Mn")
 
 
-SUF = r"\b(therapeutics|sciences?|life|pharmaceuticals?|pharma|biosciences?|biotechnology|biologics|biopharmaceuticals?|biopharma|medicines|holdings|group|inc|plc|ltd|llc|co|corp|corporation|sa|ag|se|nv|kgaa|a/s|ab|s\.?p\.?a|limited|company|laboratories|labs?|gmbh|bv|oy|asa|spa|srl|kk|k\.k\.)\b\.?"
+SUF = r"\b(therapeutics|sciences?|life|pharmaceuticals?|pharma|biosciences?|biotechnology|biologics|biopharmaceuticals?|biopharma|medicines|holdings|group|inc|plc|ltd|llc|co|corp|corporation|sa|ag|se|nv|kgaa|a/s|ab|s\.?p\.?a|limited|company|laboratories|laboratorios|laboratoires|labs?|farmaceuticos?|farmaceutica|gmbh|bv|oy|asa|spa|srl|kk|k\.k\.)\b\.?"
 
 
 def slug(n):
@@ -298,6 +298,10 @@ def main():
             if r.get("t"):
                 bytk[r["t"]] = r["id"]
             byslug.setdefault(slug(r["n"]), r["id"])
+            for al in (r.get("a") or []):
+                k = slug(al)
+                if len(k) > 4:
+                    byslug.setdefault(k, r["id"])
 
         for q, w in W.items():
             T = [ysym(t, ex) for t, ex in w.get("tk", [])]
@@ -396,7 +400,7 @@ def main():
                 continue
             got += 1
             U[i].pop("sd", None)
-            pr = q.get("prev") or (q["s"][-2] if len(q.get("s") or []) > 1 else None)
+            pr = q["s"][-2] if len(q.get("s") or []) > 1 else None  # cierre anterior (chartPreviousClose es el previo al mes, no al día)
             old = B.get(i, {})
             B[i] = {"t": sym, "px": q["px"], "v": round((q["px"] / pr - 1) * 100, 2) if pr else None, "s": q.get("s") or [], "c": q.get("c") or old.get("c") or cur_of(sym),
                     "x": q.get("x") or old.get("x") or U[i].get("x"), "cap": cap.get(sym) or old.get("cap"), "f": fecha}

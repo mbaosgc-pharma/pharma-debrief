@@ -1329,10 +1329,12 @@ html{background:var(--bg)}
 /* universo de compañías */
 .ures{display:grid;gap:0;background:var(--sf);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-bottom:6px}.ures>.note,.ures>.empty{margin:10px 14px}
 .urow{display:flex;align-items:center;gap:12px;width:100%;min-height:56px;padding:9px 14px;border:0;border-top:1px solid var(--line);background:transparent;color:var(--ink);text-align:left;font:inherit;cursor:pointer}.urow:first-child{border-top:0}
-.urow>span{flex:1;min-width:0;display:flex;flex-direction:column}.urow b{font-weight:600;font-size:15px}.urow small{font-size:12.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.urow>.uinf{flex:1;min-width:0;display:flex;flex-direction:column}.urow>span:first-child{flex:none}.urow b{font-weight:600;font-size:15px}.urow small{font-size:12.5px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .urow>em{font-style:normal;text-align:right;display:flex;flex-direction:column;align-items:flex-end;font-size:14px;font-variant-numeric:tabular-nums}.urow>em i{font-style:normal;font-size:12.5px}.urow .unew{color:var(--ac);font-weight:600}
 .ufi{display:grid;gap:6px;margin:10px 0 4px;padding:12px 14px;background:var(--sf);border:1px solid var(--line);border-radius:14px;font-size:13.5px}.ufi div{display:flex;gap:10px}.ufi dt{flex:0 0 108px;color:var(--mut)}.ufi dd{margin:0;min-width:0;overflow-wrap:anywhere}
 .coact{margin-top:10px}.mkadd{width:auto}
+.osg>span:first-child{flex:none!important}.osg>.uinf{flex:1;min-width:0}
+.qdel{white-space:nowrap;width:auto!important;height:auto!important;border-radius:999px!important;padding:6px 12px!important}
 /* ===== Noticias · refinamiento editorial ===== */
 .tn{font-variant-numeric:tabular-nums}
 .nhd{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 2px}.nhd h1{margin:0}
@@ -2742,7 +2744,7 @@ function uQuote(u){if(!u||!u.t)return null;if(UNIVB[u.id])return UNIVB[u.id];if(
 const uPending=u=>u&&u.t&&!UNIVB[u.id]&&UQ[u.t]===null;
 function uRec(u){if(!u)return null;const q=uQuote(u);return {nombre:u.n,ticker:u.t||null,bolsa:(q&&q.x)||u.x||'',moneda:(q&&q.c)||'',precio:q?q.px:null,var:q?q.v:null,serie:q?q.s:[],cap_usd:q&&q.cap,fecha:q&&q.f,cotiza:u.t?true:(u.fin?false:null),_u:u}}
 function uRow(u){const q=UNIVB[u.id],sub=[u.t?u.t+(u.x?' · '+u.x:''):(u.fin?'Extinguida '+String(u.fin).slice(0,4):'Sin ticker: privada o no cotiza'),u.p].filter(Boolean).join(' · ');
-  return `<button type="button" class="urow" data-uco="${esc(u.id)}">${coLogo(u.n,'s')}<span><b>${esc(u.n)}</b><small>${esc(sub)}</small></span>${q&&q.px!=null?`<em><span>${num(q.px)} <small>${esc(q.c||'')}</small></span>${q.v!=null?`<i class="${ucls(q.v)}">${sg(q.v)} %</i>`:''}</em>`:u.live?'<em><small class="unew">Nueva</small></em>':''}</button>`}
+  return `<button type="button" class="urow" data-uco="${esc(u.id)}">${coLogo(u.n,'s')}<span class="uinf"><b>${esc(u.n)}</b><small>${esc(sub)}</small></span>${q&&q.px!=null?`<em><span>${num(q.px)} <small>${esc(q.c||'')}</small></span>${q.v!=null?`<i class="${ucls(q.v)}">${sg(q.v)} %</i>`:''}</em>`:u.live?'<em><small class="unew">Nueva</small></em>':''}</button>`}
 function openU(id){const u=uById(id)||(UFOUND[id]||null);if(!u)return;if(u.live)uSaveExtra(u);navPush();coSelU=u;coSelN=u.n;coLoad();pcLoad();go('compania');try{pdCount('evento/ficha-compania',true,u.n)}catch(_){}}
 const UFOUND={};let coSelU=null;
 /* cartera en desarrollo en vivo (ClinicalTrials.gov) para compañías sin ficha previa */
@@ -3456,7 +3458,7 @@ function coQuote(t){const c=coList().find(x=>x.ticker===t);if(!c){const u=uByT(t
   return {nombre:c.nombre,ticker:c.ticker,cierre:c.precio,var:c.var,moneda:c.moneda||'USD',serie:se.slice(-5),prev:se.length>1?se[se.length-2]:null,cap:c.cap||null,logo:coKey(c.nombre)||'',_user:1}}
 function otrasSug(){const q=norm(oq).trim(),box=document.getElementById('osug');if(!box)return;if(q.length<2){box.innerHTML='';box.hidden=true;return}
   uLoad();const {ph,bt,M}=mk(),have=new Set(ph.concat(bt,M.radar||[]).map(r=>r.ticker).concat(getO()));
-  const L=uSearch(oq,8,true).filter(u=>!have.has(u.t)),row=u=>`<button type="button" class="osg" data-oadd="${esc(u.t)}"${u.live?` data-ouid="${esc(u.id)}"`:''}>${coLogo(u.n,'s')}<span><b>${esc(u.n)}</b><small>${esc([u.t,u.x,u.p].filter(Boolean).join(' · '))}${UNIVB[u.id]?'':u.live?' · nueva':' · sin datos bursátiles'}</small></span><em>Añadir</em></button>`;
+  const L=uSearch(oq,8,true).filter(u=>!have.has(u.t)),row=u=>`<button type="button" class="osg" data-oadd="${esc(u.t)}"${u.live?` data-ouid="${esc(u.id)}"`:''}>${coLogo(u.n,'s')}<span class="uinf"><b>${esc(u.n)}</b><small>${esc([u.t,u.x,u.p].filter(Boolean).join(' · '))}${UNIVB[u.id]?'':u.live?' · nueva':' · sin datos bursátiles'}</small></span><em>Añadir</em></button>`;
   box.hidden=false;box.innerHTML=(L.map(row).join('')||'')+(oq.trim().length>=3?'<p class="note osl" id="osl">Buscando también en Wikidata y Yahoo Finance…</p>':'')+(!L.length&&oq.trim().length<3?(UIDX?'<p class="empty" style="padding:8px 4px">Sin compañías cotizadas con ese nombre.</p>':'<p class="note">Cargando el universo de compañías…</p>'):'');
   if(oq.trim().length>=3){const q0=oq;uLoad().then(()=>uLive(q0)).then(X=>{if(oq!==q0)return;const el=document.getElementById('osl');if(!el)return;const Y=X.filter(u=>u.t&&!have.has(u.t)&&!L.some(l=>l.t===u.t));Y.forEach(u=>UFOUND[u.id]=u);
     el.outerHTML=Y.map(row).join('')+(!Y.length&&!L.length?'<p class="empty" style="padding:8px 4px">Sin compañías cotizadas con ese nombre en el universo ni en la búsqueda en vivo.</p>':'')})}}
@@ -3510,7 +3512,7 @@ function mk(){const o=mk0();o.rows=o.ph.concat(o.bt);o.M=Object.assign({},o.M,{r
 /* ---------- ficha de compañía ---------- */
 let SHEET=null;
 function findRow(t){const {ph,bt,M}=mk();return ph.concat(bt,M.radar||[]).find(r=>r.ticker===t)}
-function openSheet(t){const r=findRow(t);if(!r)return;SHEET={t,hist:{},met:null,err:null};drawSheet();document.body.classList.add('shopen')}
+function openSheet(t){const r=findRow(t);if(!r){const u=uByT(t)||uExtra().find(x=>x.t===t);if(u){UFOUND[u.id]=UFOUND[u.id]||u;openU(u.id)}else{const c=coList().find(x=>x.ticker===t);if(c)openCo(c.nombre)}return}SHEET={t,hist:{},met:null,err:null};drawSheet();document.body.classList.add('shopen')}
 function closeSheet(){SHEET=null;NFD=null;NDET=null;document.body.classList.remove('shopen','shside');$('#sheet').innerHTML=''}
 function drawSheet(){const el=$('#sheet');if(!SHEET){el.innerHTML='';return}const r=findRow(SHEET.t)||{};
   const v=nb(r.var),cur=r.moneda||'USD',has=nb(r.cierre)!=null,fo=has&&nb(r.apertura)?(r.cierre-r.apertura)/r.apertura*100:null;
