@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-17T23:58+00:00",
-"total_acontecimientos": 1820,
+"actualizado": "2026-12-18T00:00+00:00",
+"total_acontecimientos": 1521,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -88,7 +88,7 @@
 "medio": "El Confidencial",
 "fecha": "2026-12-17T16:25+00:00",
 "pre_categoria": "Geopolítica",
-"pre_ambito": "internacional",
+"pre_ambito": "estatal",
 "paises": [],
 "analisis": false,
 "otras": [
@@ -180,7 +180,7 @@
 "medio": "Europa Press",
 "fecha": "2026-12-17T07:52+00:00",
 "pre_categoria": "Empresas",
-"pre_ambito": "internacional",
+"pre_ambito": "estatal",
 "paises": [],
 "analisis": false,
 "otras": [
@@ -238,885 +238,6 @@
 }
 ],
 "fuentes_independientes": 2
-},
-{
-"evento": "g-de21dac8df",
-"puntuacion": 8,
-"titulo": "CEI_PC032 - \"Dataset: updated data\"",
-"resumen": "Generation of waste excluding major mineral wastes per GDP unit",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/CEI_PC032",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-47ee1c7507",
-"puntuacion": 8,
-"titulo": "EDUC_UOE_PERD01 - \"Dataset: updated data\"",
-"resumen": "Distribution of teachers at education level and programme orientation by age groups",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EDUC_UOE_PERD01",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EDUC_UOE_PERD02",
-"titulo": "EDUC_UOE_PERD02 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EDUC_UOE_PERD03",
-"titulo": "EDUC_UOE_PERD03 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EDUC_UOE_PERD04",
-"titulo": "EDUC_UOE_PERD04 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-0ee2f57582",
-"puntuacion": 8,
-"titulo": "EDUC_UOE_PERD05 - \"Dataset: updated data\"",
-"resumen": "Teachers working part-time by education level - % of teachers working full-time and part-time",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EDUC_UOE_PERD05",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EDUC_UOE_PERP01",
-"titulo": "EDUC_UOE_PERP01 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EDUC_UOE_PERP02",
-"titulo": "EDUC_UOE_PERP02 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EDUC_UOE_PERP03",
-"titulo": "EDUC_UOE_PERP03 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-7b40e7fe6e",
-"puntuacion": 8,
-"titulo": "EDUC_UOE_PERP04 - \"Dataset: updated data\"",
-"resumen": "Ratio of pupils and students to teachers and academic staff by education level and programme orientation",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EDUC_UOE_PERP04",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EDUC_UOE_PERP05",
-"titulo": "EDUC_UOE_PERP05 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-c203260803",
-"puntuacion": 8,
-"titulo": "EF_FSI_LSK - \"Dataset: updated data\"",
-"resumen": "Livestock units by animal groups and size classes of livestock units",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EF_FSI_LSK",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EF_FSI_LSKDS",
-"titulo": "EF_FSI_LSKDS - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EF_FSI_LUS",
-"titulo": "EF_FSI_LUS - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-ac8de6855f",
-"puntuacion": 8,
-"titulo": "MIGR_ASYUMTPWQ - \"Dataset: updated data\"",
-"resumen": "Decisions withdrawing temporary protection to unaccompanied minors by citizenship and reason - quarterly data",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/MIGR_ASYUMTPWQ",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/MIGR_ASYUMWIFQ",
-"titulo": "MIGR_ASYUMWIFQ - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/MIGR_ASYWITFSTQ",
-"titulo": "MIGR_ASYWITFSTQ - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-09dfa2253f",
-"puntuacion": 8,
-"titulo": "NAIDQ_10_PE - \"Dataset: updated data\"",
-"resumen": "Employment and population - international data cooperation - quarterly data",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NAIDQ_10_PE",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_CB_E",
-"titulo": "NRG_CB_E - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_CB_EIM",
-"titulo": "NRG_CB_EIM - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_CB_EM",
-"titulo": "NRG_CB_EM - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_CB_GAS",
-"titulo": "NRG_CB_GAS - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_CB_H",
-"titulo": "NRG_CB_H - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-f2797420c1",
-"puntuacion": 8,
-"titulo": "NRG_CB_COSM - \"Dataset: updated data\"",
-"resumen": "Crude oil supply - monthly data",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_CB_COSM",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_CB_GASM",
-"titulo": "NRG_CB_GASM - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_CB_PEM",
-"titulo": "NRG_CB_PEM - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_STK_GASM",
-"titulo": "NRG_STK_GASM - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_TE_GASM",
-"titulo": "NRG_TE_GASM - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_TI_GASM",
-"titulo": "NRG_TI_GASM - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-50a11b2b5e",
-"puntuacion": 8,
-"titulo": "NRG_IND_PEHNF - \"Dataset: updated data\"",
-"resumen": "Electricity and derived heat gross production from non-combustible fuels",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_IND_PEHNF",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_IND_PSTH2",
-"titulo": "NRG_IND_PSTH2 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_IND_MARKET",
-"titulo": "NRG_IND_MARKET - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-45acc64c41",
-"puntuacion": 8,
-"titulo": "NRG_INF_BT - \"Dataset: updated data\"",
-"resumen": "Batteries power capacities and energy storage",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_INF_BT",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_INF_EPC",
-"titulo": "NRG_INF_EPC - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_INF_EPCT",
-"titulo": "NRG_INF_EPCT - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_INF_H2STPC",
-"titulo": "NRG_INF_H2STPC - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-d5c7df5e92",
-"puntuacion": 8,
-"titulo": "NRG_TI_COIFPM - \"Dataset: updated data\"",
-"resumen": "Crude oil imports by field of production - monthly data",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_TI_COIFPM",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_TE_SFF",
-"titulo": "NRG_TE_SFF - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NRG_TI_SFF",
-"titulo": "NRG_TI_SFF - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-fc73f5568d",
-"puntuacion": 8,
-"titulo": "SDG_07_20 - \"Dataset: updated data\"",
-"resumen": "Final energy consumption in households per capita",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/SDG_07_20",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/SDG_08_10",
-"titulo": "SDG_08_10 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/SDG_16_30",
-"titulo": "SDG_16_30 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TAG00001",
-"titulo": "TAG00001 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-a7c001395d",
-"puntuacion": 8,
-"titulo": "TAG00124 - \"Dataset: updated data\"",
-"resumen": "Agricultural holdings with livestock",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TAG00124",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TAG00125",
-"titulo": "TAG00125 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-92649ea5fc",
-"puntuacion": 8,
-"titulo": "TAI04 - \"Dataset: updated data\"",
-"resumen": "Final energy consumption by agriculture and forestry sector – tonne of oil equivalent per hectare of UAA",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TAI04",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TAI05",
-"titulo": "TAI05 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-2818844774",
-"puntuacion": 8,
-"titulo": "TAI06 - \"Dataset: updated data\"",
-"resumen": "Share of main livestock types in total livestock units (LSU)",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TAI06",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEC00001",
-"titulo": "TEC00001 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-541ffad28a",
-"puntuacion": 8,
-"titulo": "TEC00009 - \"Dataset: updated data\"",
-"resumen": "Final consumption expenditure of households and non-profit institutions serving households",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEC00009",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEC00010",
-"titulo": "TEC00010 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-efaf940ae0",
-"puntuacion": 8,
-"titulo": "TEC00110 - \"Dataset: updated data\"",
-"resumen": "Goods and services, imports and exports",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEC00110",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Comercio y logística",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEC00112",
-"titulo": "TEC00112 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-46ad6aaf27",
-"puntuacion": 8,
-"titulo": "TEC00115 - \"Dataset: updated data\"",
-"resumen": "Real GDP growth rate - volume",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEC00115",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEC00116",
-"titulo": "TEC00116 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-e47d93bf33",
-"puntuacion": 8,
-"titulo": "TEN00121 - \"Dataset: updated data\"",
-"resumen": "Gross available energy by product",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEN00121",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEN00122",
-"titulo": "TEN00122 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-621ab962d8",
-"puntuacion": 8,
-"titulo": "TEN00123 - \"Dataset: updated data\"",
-"resumen": "Final energy consumption by product",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEN00123",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEN00124",
-"titulo": "TEN00124 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-e3ddb76073",
-"puntuacion": 8,
-"titulo": "TEN00125 - \"Dataset: updated data\"",
-"resumen": "Final energy consumption in households by type of fuel",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEN00125",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEN00126",
-"titulo": "TEN00126 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-5ac3fc66b7",
-"puntuacion": 8,
-"titulo": "TEN00127 - \"Dataset: updated data\"",
-"resumen": "Final energy consumption in road transport by type of fuel",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEN00127",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEN00129",
-"titulo": "TEN00129 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-f278b199ce",
-"puntuacion": 8,
-"titulo": "TET00004 - \"Dataset: updated data\"",
-"resumen": "Imports of goods and services in % of GDP",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TET00004",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TIPSEN10",
-"titulo": "TIPSEN10 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-7cc9cd55f3",
-"puntuacion": 8,
-"titulo": "TIPSEX13 - \"Dataset: updated data\"",
-"resumen": "Export market shares in volume",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TIPSEX13",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TIPSHO50",
-"titulo": "TIPSHO50 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-70cce7b9b6",
-"puntuacion": 8,
-"titulo": "TIPSNA40 - \"Dataset: updated data\"",
-"resumen": "Real GDP per capita",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TIPSNA40",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TIPSNA51",
-"titulo": "TIPSNA51 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-6eb1205ab0",
-"puntuacion": 8,
-"titulo": "EF_MP_DIGILSK - \"Dataset: updated structure and data\"",
-"resumen": "Machinery for livestock management by age and training of manager, size classes of livestock and NUTS 2 region",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EF_MP_DIGILSK",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EF_MP_EFA",
-"titulo": "EF_MP_EFA - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EF_MP_MACH",
-"titulo": "EF_MP_MACH - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/FOR_AREA_EFA",
-"titulo": "FOR_AREA_EFA - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/FOR_VOL_EFA",
-"titulo": "FOR_VOL_EFA - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-8a0b4352b6",
-"puntuacion": 8,
-"titulo": "EI_LMHR_M - \"Dataset: updated structure and data\"",
-"resumen": "Unemployment rate (%) - monthly data",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EI_LMHR_M",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EI_LMHU_M",
-"titulo": "EI_LMHU_M - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/FOR_AWU",
-"titulo": "FOR_AWU - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-612381d92a",
-"puntuacion": 8,
-"titulo": "ROAD_EQR_BUSMOT - \"Dataset: updated structure and data\"",
-"resumen": "New motor coaches, buses and trolley buses by type of motor energy",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ROAD_EQR_BUSMOT",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ROAD_EQR_MOPEDS",
-"titulo": "ROAD_EQR_MOPEDS - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ROAD_EQS_BUSMOT",
-"titulo": "ROAD_EQS_BUSMOT - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ROAD_EQS_MOPEDS",
-"titulo": "ROAD_EQS_MOPEDS - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-3319ea2f4a",
-"puntuacion": 8,
-"titulo": "SPR_NET_SHAM - \"Dataset: updated structure and data\"",
-"resumen": "Share of social benefits subject to taxes or social contributions by means-testing",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/SPR_NET_SHAM",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-c1e32bc2b2",
-"puntuacion": 8,
-"titulo": "TEILM010 - \"Dataset: updated structure and data\"",
-"resumen": "Unemployment by sex",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEILM010",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEILM011",
-"titulo": "TEILM011 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEILM012",
-"titulo": "TEILM012 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-8fce42461e",
-"puntuacion": 8,
-"titulo": "TEILM020 - \"Dataset: updated structure and data\"",
-"resumen": "Unemployment rate by sex",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEILM020",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEILM021",
-"titulo": "TEILM021 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEILM022",
-"titulo": "TEILM022 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-a59dd55c76",
-"puntuacion": 8,
-"titulo": "TEN00119 - \"Dataset: updated structure and data\"",
-"resumen": "Market share of the largest generator in the electricity market",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEN00119",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TPS00082",
-"titulo": "TPS00082 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TPS00083",
-"titulo": "TPS00083 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-83b398ca56",
-"puntuacion": 8,
-"titulo": "UNE_RT_M - \"Dataset: updated structure and data\"",
-"resumen": "Unemployment by sex and age - monthly data",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/UNE_RT_M",
-"medio": "Eurostat",
-"fecha": "2026-12-17T23:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
 },
 {
 "evento": "g-eaad127ed7",
@@ -1355,559 +476,6 @@
 "fuentes_independientes": 1
 },
 {
-"evento": "g-943fcc2849",
-"puntuacion": 8,
-"titulo": "EI_ISIND_Q - \"Dataset: updated data\"",
-"resumen": "Industry index by NACE Rev. 2 activity - quarterly data",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EI_ISIND_Q",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EI_ISIN_M",
-"titulo": "EI_ISIN_M - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-39add42b59",
-"puntuacion": 8,
-"titulo": "EI_ISPPI_Q - \"Dataset: updated data\"",
-"resumen": "Service producer prices index - quarterly data",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EI_ISPPI_Q",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EI_ISSET_Q",
-"titulo": "EI_ISSET_Q - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-bc68c7911a",
-"puntuacion": 8,
-"titulo": "EI_ISSE_Q - \"Dataset: updated data\"",
-"resumen": "Turnover in services - quarterly data - growth rates (NACE Rev.2)",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EI_ISSE_Q",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EI_ISSPR_M",
-"titulo": "EI_ISSPR_M - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-6b8b25aea5",
-"puntuacion": 8,
-"titulo": "EI_MFIR_M - \"Dataset: updated data\"",
-"resumen": "Interest rates - monthly data",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EI_MFIR_M",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/IRT_ST_M",
-"titulo": "IRT_ST_M - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/IRT_EURYLD_D",
-"titulo": "IRT_EURYLD_D - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-ce395ef11a",
-"puntuacion": 8,
-"titulo": "PRC_HICP_FPD - \"Dataset: updated data\"",
-"resumen": "Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - first released data",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/PRC_HICP_FPD",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/PRC_HICP_MINR",
-"titulo": "PRC_HICP_MINR - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/PRC_HICP_CT",
-"titulo": "PRC_HICP_CT - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/PRC_HICP_CTR",
-"titulo": "PRC_HICP_CTR - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-a8a76dbc2c",
-"puntuacion": 8,
-"titulo": "TEICP040 - \"Dataset: updated data\"",
-"resumen": "HICP - housing",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEICP040",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEICP050",
-"titulo": "TEICP050 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-93f0333f9f",
-"puntuacion": 8,
-"titulo": "TEICP100 - \"Dataset: updated data\"",
-"resumen": "HICP - education",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEICP100",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEICP110",
-"titulo": "TEICP110 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-f52df1cdbe",
-"puntuacion": 8,
-"titulo": "TEICP200 - \"Dataset: updated data\"",
-"resumen": "HICP - all items excluding energy, food, alcohol and tobacco",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEICP200",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEICP210",
-"titulo": "TEICP210 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-568960d914",
-"puntuacion": 8,
-"titulo": "TEICP220 - \"Dataset: updated data\"",
-"resumen": "HICP - all items excluding energy and unprocessed food",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEICP220",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEICP230",
-"titulo": "TEICP230 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-b459d93f71",
-"puntuacion": 8,
-"titulo": "TEICP290 - \"Dataset: updated data\"",
-"resumen": "HICP - non-energy industrial goods",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEICP290",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS010",
-"titulo": "TEIIS010 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-b274e9e89b",
-"puntuacion": 8,
-"titulo": "TEIIS011 - \"Dataset: updated data\"",
-"resumen": "Import prices - total industry",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS011",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Comercio y logística",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS012",
-"titulo": "TEIIS012 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-95ea491629",
-"puntuacion": 8,
-"titulo": "TEIIS013 - \"Dataset: updated data\"",
-"resumen": "Import prices - intermediate goods",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS013",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Comercio y logística",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS014",
-"titulo": "TEIIS014 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-b3a9fb7219",
-"puntuacion": 8,
-"titulo": "TEIIS015 - \"Dataset: updated data\"",
-"resumen": "Import prices - consumer durables",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS015",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Comercio y logística",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS016",
-"titulo": "TEIIS016 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-0c8dc11195",
-"puntuacion": 8,
-"titulo": "TEIIS020 - \"Dataset: updated data\"",
-"resumen": "Domestic producer prices - manufacturing",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS020",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS030",
-"titulo": "TEIIS030 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-6e2f679159",
-"puntuacion": 8,
-"titulo": "TEIIS100 - \"Dataset: updated data\"",
-"resumen": "Production in industry - energy",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS100",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIIS110",
-"titulo": "TEIIS110 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-e6ed1b6622",
-"puntuacion": 8,
-"titulo": "TEIMF040 - \"Dataset: updated data\"",
-"resumen": "3-month-interest rate",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIMF040",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEIMF100",
-"titulo": "TEIMF100 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-0faf9a8390",
-"puntuacion": 8,
-"titulo": "TIPSNA50 - \"Dataset: updated data\"",
-"resumen": "Residential construction - annual data, % of GDP",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TIPSNA50",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TPS00189",
-"titulo": "TPS00189 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-c3a5e1035f",
-"puntuacion": 8,
-"titulo": "ERT_BIL_EUR_D - \"Dataset: updated structure and data\"",
-"resumen": "Euro/ECU exchange rates - daily data",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ERT_BIL_EUR_D",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-6ca4b10bf0",
-"puntuacion": 8,
-"titulo": "ISOC_AI_IAIU - \"Dataset: updated structure and data\"",
-"resumen": "Individuals - use of generative AI tools",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ISOC_AI_IAIU",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Tecnología",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ISOC_AI_IAIUXR",
-"titulo": "ISOC_AI_IAIUXR - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ISOC_CIEGI_AC",
-"titulo": "ISOC_CIEGI_AC - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ISOC_CIEGI_PB22",
-"titulo": "ISOC_CIEGI_PB22 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ISOC_CIEGI_RTX",
-"titulo": "ISOC_CIEGI_RTX - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-73fe7e46e8",
-"puntuacion": 8,
-"titulo": "PRC_IPC_G20 - \"Dataset: updated structure and data\"",
-"resumen": "G20 CPI all-items - Group of Twenty - Consumer price index",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/PRC_IPC_G20",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/PRC_PPP_IND_1",
-"titulo": "PRC_PPP_IND_1 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/PRC_PPP_CONV",
-"titulo": "PRC_PPP_CONV - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-ecbd6c93cf",
-"puntuacion": 8,
-"titulo": "TEC00114 - \"Dataset: updated structure and data\"",
-"resumen": "GDP per capita in PPS",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEC00114",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEC00120",
-"titulo": "TEC00120 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TGS00047",
-"titulo": "TGS00047 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-7688cacde3",
-"puntuacion": 8,
-"titulo": "TEPSR_SP410 - \"Dataset: updated structure and data\"",
-"resumen": "Individuals who have basic or above basic overall digital skills by sex",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TEPSR_SP410",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TGS00050",
-"titulo": "TGS00050 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-c3aa94365d",
-"puntuacion": 8,
-"titulo": "TGS00052 - \"Dataset: updated structure and data\"",
-"resumen": "Individuals who ordered goods or services over the internet for private use in the last year by NUTS 2 region",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TGS00052",
-"medio": "Eurostat",
-"fecha": "2026-12-17T11:00+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TIN00028",
-"titulo": "TIN00028 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TIN00091",
-"titulo": "TIN00091 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
 "evento": "g-efe5eccc10",
 "puntuacion": 8,
 "titulo": "22nd package of sanctions: EU extends sanctions for three more years and cuts off Russia’s financial networks, revenue streams, and access to the EU",
@@ -1922,23 +490,6 @@
 "Ucrania"
 ],
 "analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-4cccdf482f",
-"puntuacion": 8,
-"titulo": "Factsheet - Standard Eurobarometer Autumn 2026 'Public opinion in the European Union'",
-"resumen": "European Commission Factsheet Brussels, 17 Dec 2026 Factsheet - Standard Eurobarometer Autumn 2026 'Public opinion in the European Union' Factsheet - Standard Eurobarometer Autumn 2026 'Public opinion in the Eu...",
-"url": "https://ec.europa.eu/commission/presscorner/detail/en/fs_26_2870",
-"medio": "Comisión Europea",
-"fecha": "2026-12-17T09:41+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "europeo",
-"paises": [
-"Italia"
-],
-"analisis": true,
 "otras": [],
 "fuentes_independientes": 1
 },
@@ -2010,1309 +561,6 @@
 "paises": [],
 "analisis": false,
 "otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-5d3d2f98c7",
-"puntuacion": 8,
-"titulo": "NRG_BAL - \"Updated code list\"",
-"resumen": "Energy balance",
-"url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/NRG_BAL/26.0?format=TSV&lang=EN",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-0e2dca3be8",
-"puntuacion": 8,
-"titulo": "HLTH_DHC060 - \"Dataset: updated data\"",
-"resumen": "Housing cost overburden rate by level of disability (activity limitation), sex and age",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/HLTH_DHC060",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/HLTH_DHC140",
-"titulo": "HLTH_DHC140 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/HLTH_DLM200",
-"titulo": "HLTH_DLM200 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-84a5820fa0",
-"puntuacion": 8,
-"titulo": "HLTH_DM010 - \"Dataset: updated data\"",
-"resumen": "Severe material and social deprivation rate by level of disability (activity limitation), sex and age",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/HLTH_DM010",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/HLTH_DM020",
-"titulo": "HLTH_DM020 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/HLTH_DM030",
-"titulo": "HLTH_DM030 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-3e9ef3eb31",
-"puntuacion": 8,
-"titulo": "HLTH_DM090 - \"Dataset: updated data\"",
-"resumen": "Share of persons who cannot afford a computer by level of disability (activity limitation), sex and age",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/HLTH_DM090",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/HLTH_DM110",
-"titulo": "HLTH_DM110 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/HLTH_DPE010",
-"titulo": "HLTH_DPE010 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-c73cf0462e",
-"puntuacion": 8,
-"titulo": "ILC_CAINDFORM25 - \"Dataset: updated data\"",
-"resumen": "Children in formal childcare or education by age group, duration and risk of poverty or social exclusion",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_CAINDFORM25",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_CAINDFORM25B",
-"titulo": "ILC_CAINDFORM25B - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_CAINDFORM25Q",
-"titulo": "ILC_CAINDFORM25Q - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-52f561007c",
-"puntuacion": 8,
-"titulo": "ILC_CAINDFORMAL - \"Dataset: updated data\"",
-"resumen": "Children in formal childcare or education by age group and duration - % over the population of each age group",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_CAINDFORMAL",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_CAINDOTHER",
-"titulo": "ILC_CAINDOTHER - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_CAMDFORG0",
-"titulo": "ILC_CAMDFORG0 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-f925baeef4",
-"puntuacion": 8,
-"titulo": "ILC_CHG04 - \"Dataset: updated data\"",
-"resumen": "Children living in households facing housing cost overburden by at risk of poverty or social exclusion situation (population aged 0-17)",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_CHG04",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_CHG05",
-"titulo": "ILC_CHG05 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_CHG06",
-"titulo": "ILC_CHG06 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-5ba48248bb",
-"puntuacion": 8,
-"titulo": "ILC_HCH16 - \"Dataset: updated data\"",
-"resumen": "Persons reporting basic activity difficulty by sex, age, level of difficulty and educational attainment level",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_HCH16",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_HCH17",
-"titulo": "ILC_HCH17 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_HCH18",
-"titulo": "ILC_HCH18 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-fcc6f14de0",
-"puntuacion": 8,
-"titulo": "ILC_MDDU03 - \"Dataset: updated data\"",
-"resumen": "Persons who cannot afford a computer",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU03",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU03A",
-"titulo": "ILC_MDDU03A - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU03B",
-"titulo": "ILC_MDDU03B - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-5ab199d4ee",
-"puntuacion": 8,
-"titulo": "ILC_MDDU03F - \"Dataset: updated data\"",
-"resumen": "Persons who cannot afford a computer by sex, age, and risk of poverty threshold",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU03F",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU05",
-"titulo": "ILC_MDDU05 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU05A",
-"titulo": "ILC_MDDU05A - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-85746627b5",
-"puntuacion": 8,
-"titulo": "ILC_MDDU05B - \"Dataset: updated data\"",
-"resumen": "Persons who cannot afford a personal car by sex, age and risk of poverty threshold",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU05B",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU05C",
-"titulo": "ILC_MDDU05C - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU06A",
-"titulo": "ILC_MDDU06A - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-a6187c4ffb",
-"puntuacion": 8,
-"titulo": "ILC_MDDU06B - \"Dataset: updated data\"",
-"resumen": "Persons who cannot afford to replace worn-out clothes by some new (not second-hand) ones by employment status and income quintile",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU06B",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU07A",
-"titulo": "ILC_MDDU07A - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU07B",
-"titulo": "ILC_MDDU07B - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-e8f19458c0",
-"puntuacion": 8,
-"titulo": "ILC_MDDU07C - \"Dataset: updated data\"",
-"resumen": "Persons who cannot afford internet connection for personal use at home by sex, age, degree of urbanisation and educational attainment",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU07C",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU07D",
-"titulo": "ILC_MDDU07D - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU07E",
-"titulo": "ILC_MDDU07E - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-f3c40ca8ed",
-"puntuacion": 8,
-"titulo": "ILC_MDDU07F - \"Dataset: updated data\"",
-"resumen": "Persons not having internet connection for personal use at home for other reasons than affordability by sex, age, degree of urbanisation and educational attainment",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU07F",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU07G",
-"titulo": "ILC_MDDU07G - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDED01",
-"titulo": "ILC_MDED01 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-a28c63f598",
-"puntuacion": 8,
-"titulo": "ILC_MDES10A - \"Dataset: updated data\"",
-"resumen": "Persons who cannot afford to get-together with friends or family (relatives) for a drink or meal at least once a month by age, sex and income group",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDES10A",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDES10B",
-"titulo": "ILC_MDES10B - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDES11A",
-"titulo": "ILC_MDES11A - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-9523ef321f",
-"puntuacion": 8,
-"titulo": "ILC_MDES11B - \"Dataset: updated data\"",
-"resumen": "Persons who cannot afford to regularly participate in a leisure activity by employment status and income quintile",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDES11B",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDES12A",
-"titulo": "ILC_MDES12A - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDES12B",
-"titulo": "ILC_MDES12B - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-479b500970",
-"puntuacion": 8,
-"titulo": "ILC_MDHO07 - \"Dataset: updated data\"",
-"resumen": "Persons who cannot afford to replace worn-out furniture by income group and type of household",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDHO07",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_PEPS13",
-"titulo": "ILC_PEPS13 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SBJP01",
-"titulo": "ILC_SBJP01 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-54e04f959d",
-"puntuacion": 8,
-"titulo": "ILC_SBJP02 - \"Dataset: updated data\"",
-"resumen": "Subjective poverty by educational attainment level (population aged 18 and over)",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SBJP02",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SBJP03",
-"titulo": "ILC_SBJP03 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SBJP04",
-"titulo": "ILC_SBJP04 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-1fa650f516",
-"puntuacion": 8,
-"titulo": "NAIO_10_CP1620 - \"Dataset: updated data\"",
-"resumen": "Table of trade and transport margins",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NAIO_10_CP1620",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Comercio y logística",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NAIO_10_CP1630",
-"titulo": "NAIO_10_CP1630 - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NAIO_10_CP1700",
-"titulo": "NAIO_10_CP1700 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-c03b525022",
-"puntuacion": 8,
-"titulo": "NAIO_10_PYP1620 - \"Dataset: updated data\"",
-"resumen": "Table of trade and transport margins (previous years prices)",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NAIO_10_PYP1620",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Comercio y logística",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NAIO_10_PYP1630",
-"titulo": "NAIO_10_PYP1630 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-7d093ba3a4",
-"puntuacion": 8,
-"titulo": "NAMQ_10_AN6 - \"Dataset: updated data\"",
-"resumen": "Gross fixed capital formation by main asset type - quarterly data",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NAMQ_10_AN6",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NAMQ_10_GDP",
-"titulo": "NAMQ_10_GDP - \"Dataset: updated data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/NAMQ_10_LP_ULC",
-"titulo": "NAMQ_10_LP_ULC - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-e3b7e0bd7e",
-"puntuacion": 8,
-"titulo": "TIPSLM14 - \"Dataset: updated data\"",
-"resumen": "Compensation of employees - quarterly data, million units of national currency",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TIPSLM14",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Mercados",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TIPSLM40",
-"titulo": "TIPSLM40 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-1c6a73bb3b",
-"puntuacion": 8,
-"titulo": "TIPSNA15 - \"Dataset: updated data\"",
-"resumen": "Gross domestic product (GDP) at market prices - quarterly data",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TIPSNA15",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TIPSNA61",
-"titulo": "TIPSNA61 - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-41f9d309d6",
-"puntuacion": 8,
-"titulo": "TIPSNA71 - \"Dataset: updated data\"",
-"resumen": "Real labour productivity per hour worked - quarterly data",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TIPSNA71",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/EI_CPHI_M",
-"titulo": "EI_CPHI_M - \"Dataset: updated data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-23b17849e5",
-"puntuacion": 8,
-"titulo": "HLTH_DHC030 - \"Dataset: updated structure and data\"",
-"resumen": "Severe housing deprivation rate by level of disability (activity limitation), sex and age",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/HLTH_DHC030",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/HLTH_DHC070",
-"titulo": "HLTH_DHC070 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/HLTH_DHC100",
-"titulo": "HLTH_DHC100 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/HLTH_DHC110",
-"titulo": "HLTH_DHC110 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-369b5df052",
-"puntuacion": 8,
-"titulo": "HLTH_DM100 - \"Dataset: updated structure and data\"",
-"resumen": "Share of persons who cannot afford a washing machine by level of activity limitation, sex and age",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/HLTH_DM100",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/TESSI292",
-"titulo": "TESSI292 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-92b9335cd8",
-"puntuacion": 8,
-"titulo": "ILC_ATSB01A - \"Dataset: updated structure and data\"",
-"resumen": "Employed people entitled or not to unemployment and/or sickness benefits by status in employment, age and sex",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ATSB01A",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ATSB01B",
-"titulo": "ILC_ATSB01B - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ATSB02A",
-"titulo": "ILC_ATSB02A - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ATSB02B",
-"titulo": "ILC_ATSB02B - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-9d50197ffa",
-"puntuacion": 8,
-"titulo": "ILC_ATSB03A - \"Dataset: updated structure and data\"",
-"resumen": "Employees entitled or not to unemployment and/or sickness benefits by age, sex and type of contract",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ATSB03A",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ATSB03B",
-"titulo": "ILC_ATSB03B - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ATSC01",
-"titulo": "ILC_ATSC01 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ATSC01A",
-"titulo": "ILC_ATSC01A - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-c3e98fc31e",
-"puntuacion": 8,
-"titulo": "ILC_ATST03 - \"Dataset: updated structure and data\"",
-"resumen": "Persons using public transport by frequency, age, sex and disability (activity limitation)",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ATST03",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Comercio y logística",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ATST04",
-"titulo": "ILC_ATST04 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ATST05",
-"titulo": "ILC_ATST05 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ATST06",
-"titulo": "ILC_ATST06 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-a2ec2e69e6",
-"puntuacion": 8,
-"titulo": "ILC_HCH07 - \"Dataset: updated structure and data\"",
-"resumen": "Persons performing physical activity outside working time by duration in a typical week, educational attainment level, sex and age (2017)",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_HCH07",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_HCH08",
-"titulo": "ILC_HCH08 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_HCH09",
-"titulo": "ILC_HCH09 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_HCH12",
-"titulo": "ILC_HCH12 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-49631d469f",
-"puntuacion": 8,
-"titulo": "ILC_LVHD01 - \"Dataset: updated structure and data\"",
-"resumen": "Persons having experienced housing difficulties in their lifetime by sex and current risk of poverty or social exclusion situation",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHD01",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHD02",
-"titulo": "ILC_LVHD02 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHD03",
-"titulo": "ILC_LVHD03 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHD04",
-"titulo": "ILC_LVHD04 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-0ff142dad2",
-"puntuacion": 8,
-"titulo": "ILC_LVHD05 - \"Dataset: updated structure and data\"",
-"resumen": "Persons having experienced housing difficulties in their lifetime by sex and reason",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHD05",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHD06",
-"titulo": "ILC_LVHD06 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHD07",
-"titulo": "ILC_LVHD07 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHD08",
-"titulo": "ILC_LVHD08 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-3378924993",
-"puntuacion": 8,
-"titulo": "ILC_LVHE04 - \"Dataset: updated structure and data\"",
-"resumen": "Persons heating their dwelling with district heating by used energy source, household composition and degree of urbanisation",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHE04",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Energía y materias primas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHE05",
-"titulo": "ILC_LVHE05 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHE06",
-"titulo": "ILC_LVHE06 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_LVHE07",
-"titulo": "ILC_LVHE07 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-4d34514e10",
-"puntuacion": 8,
-"titulo": "ILC_MDDU01 - \"Dataset: updated structure and data\"",
-"resumen": "Persons who cannot afford a telephone",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU01",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU02",
-"titulo": "ILC_MDDU02 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU04",
-"titulo": "ILC_MDDU04 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU08A",
-"titulo": "ILC_MDDU08A - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-5b81c627d9",
-"puntuacion": 8,
-"titulo": "ILC_MDDU08B - \"Dataset: updated structure and data\"",
-"resumen": "Persons who cannot afford two pairs of properly fitting shoes by most frequent activity status and income quantile",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDU08B",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Salud y ciencia",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDW01",
-"titulo": "ILC_MDDW01 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDW02",
-"titulo": "ILC_MDDW02 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDDW03",
-"titulo": "ILC_MDDW03 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-8457072084",
-"puntuacion": 8,
-"titulo": "ILC_MDES13A - \"Dataset: updated structure and data\"",
-"resumen": "Persons who cannot afford a regular use of public transport by age, sex and income group",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDES13A",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Comercio y logística",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDES13B",
-"titulo": "ILC_MDES13B - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDHO01",
-"titulo": "ILC_MDHO01 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_MDHO01C",
-"titulo": "ILC_MDHO01C - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-5d555c0f5f",
-"puntuacion": 8,
-"titulo": "ILC_ODBT07 - \"Dataset: updated structure and data\"",
-"resumen": "Persons with loans for education purposes by risk of poverty threshold",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ODBT07",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ODBT08",
-"titulo": "ILC_ODBT08 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ODBT09",
-"titulo": "ILC_ODBT09 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_ODBT10",
-"titulo": "ILC_ODBT10 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-6d8ace468b",
-"puntuacion": 8,
-"titulo": "ILC_PW05 - \"Dataset: updated structure and data\"",
-"resumen": "Overall life satisfaction by level of satisfaction, age and educational attainment",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_PW05",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_PW05B",
-"titulo": "ILC_PW05B - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_PW06",
-"titulo": "ILC_PW06 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_PW07",
-"titulo": "ILC_PW07 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-633a16ace5",
-"puntuacion": 8,
-"titulo": "ILC_PW08 - \"Dataset: updated structure and data\"",
-"resumen": "Persons being happy in the last 4 weeks by sex, age, educational attainment and frequency",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_PW08",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_PW09",
-"titulo": "ILC_PW09 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_PW10",
-"titulo": "ILC_PW10 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_PW11",
-"titulo": "ILC_PW11 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-88536ed89b",
-"puntuacion": 8,
-"titulo": "ILC_SCP03 - \"Dataset: updated structure and data\"",
-"resumen": "Persons participating in cultural or sport activities in the last 12 months by sex, age, educational attainment, activity type and frequency",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP03",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Comercio y logística",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP04",
-"titulo": "ILC_SCP04 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP05",
-"titulo": "ILC_SCP05 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP06",
-"titulo": "ILC_SCP06 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-f5bb07b4b3",
-"puntuacion": 8,
-"titulo": "ILC_SCP07 - \"Dataset: updated structure and data\"",
-"resumen": "Persons practicing artistic activities by sex, age, educational attainment and frequency",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP07",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP08",
-"titulo": "ILC_SCP08 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP09",
-"titulo": "ILC_SCP09 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP10",
-"titulo": "ILC_SCP10 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-363873c856",
-"puntuacion": 8,
-"titulo": "ILC_SCP11 - \"Dataset: updated structure and data\"",
-"resumen": "Persons having contacts with family (relatives) or friends by sex, age, educational attainment and frequency",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP11",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP12",
-"titulo": "ILC_SCP12 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP19",
-"titulo": "ILC_SCP19 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP20",
-"titulo": "ILC_SCP20 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-fad5e6b6d7",
-"puntuacion": 8,
-"titulo": "ILC_SCP23 - \"Dataset: updated structure and data\"",
-"resumen": "Persons participating in formal voluntary activities by sex, age, educational attainment and type of organisation",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP23",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP24",
-"titulo": "ILC_SCP24 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP25",
-"titulo": "ILC_SCP25 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP26",
-"titulo": "ILC_SCP26 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 1
-},
-{
-"evento": "g-b1a70ea4bd",
-"puntuacion": 8,
-"titulo": "ILC_SCP27 - \"Dataset: updated structure and data\"",
-"resumen": "Persons reading books in the last 12 months by sex, age, educational attainment and number of books",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP27",
-"medio": "Eurostat",
-"fecha": "2026-12-16T23:00+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP28",
-"titulo": "ILC_SCP28 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP29",
-"titulo": "ILC_SCP29 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-},
-{
-"medio": "Eurostat",
-"url": "https://ec.europa.eu/eurostat/databrowser/product/page/ILC_SCP30",
-"titulo": "ILC_SCP30 - \"Dataset: updated structure and data\"",
-"idioma": "en"
-}
-],
 "fuentes_independientes": 1
 },
 {
@@ -4541,6 +1789,1723 @@
 "fecha": "2026-12-16T23:00+00:00",
 "pre_categoria": "Empresas",
 "pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-694939b76d",
+"puntuacion": 8,
+"titulo": "Anuncio de la Confederación Hidrográfica del Júcar, O.A. relativo a la información pública de expediente de extinción de una concesión de reutilización de aguas depuradas en el T.M. de Sagunto (Valencia). Expediente 2023EC0007.",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Referencia: BOE-B-2026-41407 - KBytes: 206 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41407",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": "Política y sociedad",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-7d34f71fec",
+"puntuacion": 8,
+"titulo": "Anuncio de la Confederación Hidrográfica del Guadalquivir, O.A., de información pública de procedimiento de transmutación de derechos de aguas privadas a públicas para riego y un volumen de 3.165 m³/año a captar de aguas subterráneas en el término municipal de Paradas (Sevilla). Expediente A-4892/2024-ing.",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Referencia: BOE-B-2026-41408 - KBytes: 199 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41408",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": "Política y sociedad",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-9867f7518f",
+"puntuacion": 8,
+"titulo": "Anuncio de la Comisaría de Aguas de la Confederación Hidrográfica del Cantábrico, O.A., de información pública del expediente de autorización para las obras de rehabilitación del cauce del río Güeña, en Mestas de Con, T.M. de Cangas de Onís (Asturias). (A/33/49282).",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Referencia: BOE-B-2026-41413 - KBytes: 201 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41413",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": "Política y sociedad",
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-767f899644",
+"puntuacion": 8,
+"titulo": "Anuncio de la Confederación Hidrográfica del Ebro de información pública de una solicitud de revisión de autorización de vertido de aguas residuales procedentes de las instalaciones hosteleras y centro de visitantes del Parque Natural del Monasterio de Piedra en el término municipal de Nuévalos (Zaragoza). Expediente 2026-S-202.",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Referencia: BOE-B-2026-41414 - KBytes: 200 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41414",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": "Política y sociedad",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-1afc5febaa",
+"puntuacion": 8,
+"titulo": "Anuncio de la Tesorería General de la Seguridad Social de Lugo por el que se convoca segunda subasta pública de un inmueble en Lugo.",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES - Referencia: BOE-B-2026-41416 - KBytes: 199 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41416",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": "Política y sociedad",
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-5c779e65fc",
+"puntuacion": 8,
+"titulo": "Resolución del Servicio de Ordenación Industrial, Energética y Minera, de la Consejería de Industria, Energía, Ciencia y Territorio, por la que se declaran, en concreto de utilidad pública las instalaciones correspondientes al proyecto denominado \"Soterramiento y renovación del CT CR Navalmoral (T) nº140500180, en Navalmoral de la Mata (Cáceres)\". Término municipal: Navalmoral de la Mata (Cáceres). Expediente: AT-9681.",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - COMUNIDAD AUTÓNOMA DE EXTREMADURA - Referencia: BOE-B-2026-41417 - KBytes: 221 - Páginas: 4",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41417",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": "Empresas",
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-2821167ec0",
+"puntuacion": 8,
+"titulo": "Press release - Metsola to EU leaders: “Our resolve and support to Ukraine must continue”",
+"resumen": "At the European Council, President Roberta Metsola outlined the legislation that Parliament delivered as part of the One Europe, One Market roadmap. Source : © European Union, 2026 - EP",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261216IPR49438/",
+"medio": "Parlamento Europeo",
+"fecha": "2026-12-16T22:33+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"Ucrania"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-bc35d73b4e",
+"puntuacion": 8,
+"titulo": "Conclusiones del Consejo Europeo, 16 de diciembre de 2026",
+"resumen": "El 16 de diciembre, el Consejo Europeo adopta Conclusiones sobre Ucrania, la República de Moldavia y la ampliación.",
+"url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/16/european-council-conclusions-16-december-2026/",
+"medio": "Consejo de la UE",
+"fecha": "2026-12-16T22:22+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"Ucrania"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-3471427c91",
+"puntuacion": 8,
+"titulo": "Telefónica cierra la venta de su filial en México a Melissa por 420 millones de euros",
+"resumen": "La operadora española ingresará 93 millones en efectivo y financiará el resto mediante un crédito al comprador",
+"url": "https://cincodias.elpais.com/companias/2026-12-16/telefonica-cierra-la-venta-de-su-filial-en-mexico-a-melissa-por-420-millones-de-euros.html",
+"medio": "Cinco Días",
+"fecha": "2026-12-16T21:54+00:00",
+"pre_categoria": null,
+"pre_ambito": "internacional",
+"paises": [
+"América Latina"
+],
+"analisis": false,
+"otras": [
+{
+"medio": "La Vanguardia",
+"url": "https://www.lavanguardia.com/economia/20261217/11710449/telefonica-cierra-venta-empresas-mexico-420-millones-euros.html",
+"titulo": "Telefónica cierra la venta de sus empresas en México por 420 millones de euros",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 2
+},
+{
+"evento": "g-45bb10c959",
+"puntuacion": 8,
+"titulo": "Pablo Hernández de Cos, nombrado presidente del Banco Central Europeo",
+"resumen": "El Consejo Europeo ha nombrado a Pablo Hernández de Cos próximo presidente del BCE. Laurence Boone y Markus Brunnermeier han sido nombrados miembros del Comité Ejecutivo del BCE.",
+"url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/16/pablo-hernandez-de-cos-appointed-president-of-the-european-central-bank/",
+"medio": "Consejo de la UE",
+"fecha": "2026-12-16T21:45+00:00",
+"pre_categoria": "Economía",
+"pre_ambito": "europeo",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-a2ab957d70",
+"puntuacion": 8,
+"titulo": "Press release - EU priorities for 2027: competitiveness, resilience and affordability",
+"resumen": "The Presidents of the EU institutions signed a new Joint Declaration today on their shared priorities: strengthening Europe's competitiveness, security, and social model by end of 2027. Source : © European Union, 2026 - ",
+"url": "https://www.europarl.europa.eu/news/en/press-room/20261214IPR49385/",
+"medio": "Parlamento Europeo",
+"fecha": "2026-12-16T21:33+00:00",
+"pre_categoria": "Política y sociedad",
+"pre_ambito": "europeo",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-615d12ae96",
+"puntuacion": 8,
+"titulo": "Joint press release following the EU-India Leaders' meeting",
+"resumen": "The President of the European Council, António Costa, the President of the European Commission, Ursula von der Leyen, and the Prime Minister of India, Narendra Modi, met in Brussels on 16 December 2026.",
+"url": "https://www.consilium.europa.eu/es/press/press-releases/2026/12/16/joint-press-release-following-the-eu-india-leaders-meeting/",
+"medio": "Consejo de la UE",
+"fecha": "2026-12-16T20:05+00:00",
+"pre_categoria": "Mercados",
+"pre_ambito": "internacional",
+"paises": [
+"India"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-c9ac14bff8",
+"puntuacion": 8,
+"titulo": "Science Corp. Is Making a ‘Living’ Brain Implant",
+"resumen": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.",
+"url": "https://www.wired.com/story/science-corp-living-brain-implant/",
+"medio": "Wired",
+"fecha": "2026-12-15T16:00+00:00",
+"pre_categoria": "Empresas",
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "Ars Technica",
+"url": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+"titulo": "Science Corp. is making a \"living\" brain implant",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 2
+},
+{
+"evento": "g-90a02915f4",
+"puntuacion": 7,
+"titulo": "EU slaps TikTok with record €1.9 billion fine over addictive design",
+"resumen": "The Commission has also ordered TikTok to disable infinite scrolling and default video autoplay.",
+"url": "https://www.politico.eu/article/eu-slaps-e1-9-billion-fine-on-tiktok-over-addictive-design/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+"medio": "Politico Europe",
+"fecha": "2026-12-17T11:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "europeo",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "Wired",
+"url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+"titulo": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 2
+},
+{
+"evento": "g-d53de3d02b",
+"puntuacion": 7,
+"titulo": "Daily News 17 / 12 / 2026",
+"resumen": "European Commission Daily news Brussels, 17 Dec 2026 Commission fines TikTok €1.91 billion for breaching the Digital Services Act Today, the Commission fined TikTok €1.91 billion for breaching the Digital Services...",
+"url": "https://ec.europa.eu/commission/presscorner/detail/en/mex_26_2873",
+"medio": "Comisión Europea",
+"fecha": "2026-12-17T10:50+00:00",
+"pre_categoria": null,
+"pre_ambito": "europeo",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-124a7dbf72",
+"puntuacion": 7,
+"titulo": "Panel to review additional duties imposed by the United States on products from Brazil",
+"resumen": "The Dispute Settlement Body (DSB) agreed at its meeting on 17 December to a request from Brazil for the establishment of a panel to review additional US duties on products originating in Brazil as a result of two investi",
+"url": "https://www.wto.org/english/news_e/news26_e/dsb_17dec26_587_e.htm",
+"medio": "OMC",
+"fecha": "2026-12-17T00:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU.",
+"América Latina"
+],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-51bbfe12ab",
+"puntuacion": 7,
+"titulo": "AGE - \"Updated code list\"",
+"resumen": "Age class",
+"url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/codelist/ESTAT/AGE/20.0?format=TSV&lang=EN",
+"medio": "Eurostat",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "internacional",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-d00d34ea30",
+"puntuacion": 7,
+"titulo": "Sumario",
+"resumen": "Sumario del diario núm. 312, correspondiente al jueves 17 de diciembre de 2026. - Referencia: BOE-S-2026-312 - KBytes: 417",
+"url": "https://www.boe.es/boe/dias/2026/12/17/",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-daaaf233e6",
+"puntuacion": 7,
+"titulo": "Resolución de 11 de diciembre de 2026, de la Dirección General de Aviación Civil, por la que se publican las decisiones n.º 26/188 y n.º 26/189 de la Comisión Ampliada de la Organización Europea para la Seguridad de la Navegación Aérea («Eurocontrol»), por las que, respectivamente, se determinan las tarifas unitarias por el uso de la red de ayudas a la navegación aérea, y por la que se modifica el tipo de interés por mora en el pago de dichas tarifas, ambas para el periodo de aplicación que comienza el 1 de enero de 2027.",
+"resumen": "I. Disposiciones generales - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Navegación aérea. Tarifas - Referencia: BOE-A-2026-26419 - KBytes: 236 - Páginas: 4",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26419",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-f342778a76",
+"puntuacion": 7,
+"titulo": "Resolución de 3 de diciembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara la jubilación voluntaria del notario de Cullera don Severino José Cebolla Camarena.",
+"resumen": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Situaciones - Referencia: BOE-A-2026-26423 - KBytes: 187 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26423",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-e05cbb3eed",
+"puntuacion": 7,
+"titulo": "Resolución de 4 de diciembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara la jubilación del notario de Madrid don Juan Díez Herrera.",
+"resumen": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Situaciones - Referencia: BOE-A-2026-26424 - KBytes: 188 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26424",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26425",
+"titulo": "Resolución de 9 de diciembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, por la que se declara la jubilación del notario de La Ramallosa-Nigran don Manuel Landeiro Aller.",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-52dca30092",
+"puntuacion": 7,
+"titulo": "Resolución de 11 de diciembre de 2026, de la Subsecretaría, por la que se resuelve la convocatoria de libre designación, efectuada por Resolución de 25 de septiembre de 2026, en el Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas.",
+"resumen": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES - Destinos - Referencia: BOE-A-2026-26426 - KBytes: 198 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26426",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-0b11b9672f",
+"puntuacion": 7,
+"titulo": "Resolución de 11 de diciembre de 2026, de la Universidad de Alicante, por la que se corrigen errores en la de 25 de noviembre de 2026, por la que se nombra Profesor Titular de Universidad a don Francisco Javier Esclapés Jover.",
+"resumen": "II. Autoridades y personal. - A. Nombramientos, situaciones e incidencias - UNIVERSIDADES - Nombramientos - Referencia: BOE-A-2026-26427 - KBytes: 186 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26427",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-2d28bfe847",
+"puntuacion": 7,
+"titulo": "Resolución 430/38486/2026, de 4 de diciembre, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, como personal laboral fijo en los grupos profesionales M1, E2 y E1, sujetos al IV Convenio colectivo único para el personal laboral de la Administración General del Estado.",
+"resumen": "II. Autoridades y personal. - B. Oposiciones y concursos - MINISTERIO DE DEFENSA - Personal laboral - Referencia: BOE-A-2026-26428 - KBytes: 265 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26428",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-738ff4457d",
+"puntuacion": 7,
+"titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+"resumen": "II. Autoridades y personal. - B. Oposiciones y concursos - MINISTERIO DEL INTERIOR - Procedimientos de libre designación - Referencia: BOE-A-2026-26429 - KBytes: 237 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26429",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26430",
+"titulo": "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-0b34784544",
+"puntuacion": 7,
+"titulo": "Resolución de 2 de diciembre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se convoca proceso selectivo para acceso, por promoción interna, a la condición de personal estatutario fijo en plazas de la categoría de Técnico/a Titulado Superior en Informática de las Instituciones Sanitarias.",
+"resumen": "II. Autoridades y personal. - B. Oposiciones y concursos - MINISTERIO DE SANIDAD - Personal estatutario de los servicios de salud - Referencia: BOE-A-2026-26431 - KBytes: 393 - Páginas: 31",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26431",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-afeefc2ff6",
+"puntuacion": 7,
+"titulo": "Resolución de 24 de noviembre de 2026, del Ayuntamiento de Bárcena de Cicero (Cantabria), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+"resumen": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario - Referencia: BOE-A-2026-26432 - KBytes: 186 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26432",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26434",
+"titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Cuenca, referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+"idioma": "es"
+},
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26435",
+"titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Albacete, referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-45d04f21f5",
+"puntuacion": 7,
+"titulo": "Resolución de 9 de diciembre de 2026, del Consorcio para la Gestión de Servicios Medioambientales de la Diputación de Badajoz, referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+"resumen": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario - Referencia: BOE-A-2026-26433 - KBytes: 186 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26433",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-414ac83172",
+"puntuacion": 7,
+"titulo": "Resolución de 2 de diciembre de 2026, del Consorcio de Extinción de Incendios y Salvamento de Alicante (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
+"resumen": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-26436 - KBytes: 187 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26436",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-039e051323",
+"puntuacion": 7,
+"titulo": "Resolución de 3 de diciembre de 2026, del Ayuntamiento de Relleu (Alicante/Alacant), referente a la convocatoria para proveer una plaza.",
+"resumen": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-26437 - KBytes: 186 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26437",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26441",
+"titulo": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Ares (A Coruña), referente a la convocatoria para proveer una plaza.",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-644bf2fc7d",
+"puntuacion": 7,
+"titulo": "Resolución de 9 de diciembre de 2026, del Cabildo Insular de Gran Canaria (Las Palmas), referente a la convocatoria para proveer varias plazas.",
+"resumen": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-26438 - KBytes: 187 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26438",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-9ca08cb111",
+"puntuacion": 7,
+"titulo": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Molina de Segura (Murcia), referente a la convocatoria para proveer varias plazas.",
+"resumen": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-26439 - KBytes: 187 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26439",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26440",
+"titulo": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Ares (A Coruña), referente a la convocatoria para proveer varias plazas.",
+"idioma": "es"
+},
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26442",
+"titulo": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Sonseca (Toledo), referente a la convocatoria para proveer varias plazas.",
+"idioma": "es"
+},
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26446",
+"titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Librilla (Murcia), referente a la convocatoria para proveer varias plazas.",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-1ac6b00908",
+"puntuacion": 7,
+"titulo": "Resolución de 9 de diciembre de 2026, de la Comarca Campo de Daroca (Zaragoza), referente a la convocatoria para proveer varias plazas.",
+"resumen": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-26443 - KBytes: 186 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26443",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26454",
+"titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Caspe (Zaragoza), referente a la convocatoria para proveer varias plazas.",
+"idioma": "es"
+},
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26455",
+"titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Caspe (Zaragoza), referente a la convocatoria para proveer una plaza.",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-fc583ad854",
+"puntuacion": 7,
+"titulo": "Resolución de 9 de diciembre de 2026, del Ayuntamiento de La Roda (Albacete), referente a la convocatoria para proveer una plaza.",
+"resumen": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-26444 - KBytes: 186 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26444",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26448",
+"titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Gines (Sevilla), referente a la convocatoria para proveer una plaza.",
+"idioma": "es"
+},
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26450",
+"titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Ólvega (Soria), referente a la convocatoria para proveer una plaza.",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-5b10bf62e9",
+"puntuacion": 7,
+"titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Roquetas de Mar (Almería), referente a la convocatoria para proveer varias plazas.",
+"resumen": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-26445 - KBytes: 186 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26445",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26447",
+"titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Zeanuri (Bizkaia), referente a la convocatoria para proveer varias plazas.",
+"idioma": "es"
+},
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26453",
+"titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Aracena (Huelva), referente a la convocatoria para proveer varias plazas.",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-33ffd4cca8",
+"puntuacion": 7,
+"titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Pollença (Illes Balears), referente a la convocatoria para proveer varias plazas.",
+"resumen": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-26449 - KBytes: 186 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26449",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26451",
+"titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Palma (Illes Balears), referente a la convocatoria para proveer varias plazas.",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-797999facb",
+"puntuacion": 7,
+"titulo": "Resolución de 10 de diciembre de 2026, del Ayuntamiento de Algarrobo (Málaga), referente a la convocatoria para proveer una plaza.",
+"resumen": "II. Autoridades y personal. - B. Oposiciones y concursos - ADMINISTRACIÓN LOCAL - Personal funcionario y laboral - Referencia: BOE-A-2026-26452 - KBytes: 186 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26452",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26456",
+"titulo": "Resolución de 11 de diciembre de 2026, del Ayuntamiento de Sedaví (Valencia/València), referente a la convocatoria para proveer una plaza.",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-0d76431f87",
+"puntuacion": 7,
+"titulo": "Resolución de 27 de noviembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio con la Comunidad Foral de Navarra, para el funcionamiento por medios electrónicos del Registro de Convenios Colectivos, Acuerdos Colectivos de Trabajo y Planes de Igualdad, el Depósito de Estatutos de las Organizaciones Sindicales y Empresariales y el Registro de Empresas de Trabajo Temporal.",
+"resumen": "III. Otras disposiciones - MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL - Comunidad Foral de Navarra. Convenio - Referencia: BOE-A-2026-26459 - KBytes: 221 - Páginas: 6",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26459",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-7b40e29f58",
+"puntuacion": 7,
+"titulo": "Resolución de 25 de noviembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio entre el Instituto Nacional de Seguridad y Salud en el Trabajo O.A., M.P., y la Asociación Española de Normalización, en el ámbito del asesoramiento técnico para el desarrollo de la normalización a nivel nacional, europeo e internacional.",
+"resumen": "III. Otras disposiciones - MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL - Convenios - Referencia: BOE-A-2026-26460 - KBytes: 253 - Páginas: 10",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26460",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-8a76e91927",
+"puntuacion": 7,
+"titulo": "Orden CLT/1365/2026, de 9 de diciembre, por la que se otorga la garantía del Estado a 90 obras para su exhibición en el ámbito de la exposición permanente del Museo Nacional y Centro de Investigación de Altamira.",
+"resumen": "III. Otras disposiciones - MINISTERIO DE CULTURA - Patrimonio histórico - Referencia: BOE-A-2026-26469 - KBytes: 381 - Páginas: 14",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26469",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-2e428b1dd0",
+"puntuacion": 7,
+"titulo": "Resolución de 11 de diciembre de 2026, del Banco de España, por la que se publica el Convenio la Universidad de Castilla-La Mancha, para la realización de prácticas académicas externas.",
+"resumen": "III. Otras disposiciones - BANCO DE ESPAÑA - Comunidad Autónoma de Castilla-La Mancha. Convenio - Referencia: BOE-A-2026-26473 - KBytes: 230 - Páginas: 7",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26473",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-ca2581e8a0",
+"puntuacion": 7,
+"titulo": "Resolución de 4 de diciembre de 2026, del Banco de España, por la que se publica el alta en el Registro de entidades de crédito de «Unicredit Bank GmbH, Sucursal en España».",
+"resumen": "III. Otras disposiciones - BANCO DE ESPAÑA - Entidades de crédito - Referencia: BOE-A-2026-26474 - KBytes: 186 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26474",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-4d3856112f",
+"puntuacion": 7,
+"titulo": "Acuerdo GOV/313/2025, de 23 de diciembre, por el que se aprueban las normas de organización y funcionamiento de la Universidad Ramon Llull.",
+"resumen": "III. Otras disposiciones - COMUNIDAD AUTÓNOMA DE CATALUÑA - Universidad Ramon Llull. Organización - Referencia: BOE-A-2026-26476 - KBytes: 379 - Páginas: 29",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26476",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-ecacd5be3c",
+"puntuacion": 7,
+"titulo": "Resolución de 27 de noviembre de 2026, de la Dirección General de Patrimonio Cultural, de la Consejería de Cultura, Turismo y Deporte, por la que se inicia procedimiento para la declaración de la cestería del castaño en Castilla y León como bien de interés cultural de carácter inmaterial.",
+"resumen": "III. Otras disposiciones - COMUNIDAD DE CASTILLA Y LEÓN - Bienes de interés cultural - Referencia: BOE-A-2026-26477 - KBytes: 210 - Páginas: 5",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26477",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-8663907d9a",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: Consejo General del Poder Judicial. Objeto: Suministro de licencias LIFERAY Digital Experience Platform (DXP), en la modalidad de suscripción, para su aplicación en el desarrollo y adaptación del portal web del Consejo General del Poder Judicial. Expediente: 26/011.0.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - CONSEJO GENERAL DEL PODER JUDICIAL - Referencia: BOE-B-2026-41256 - KBytes: 219 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41256",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-35dbbc45c5",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Consejo de Administración del Patrimonio Nacional. Objeto: Mantenimiento preventivo y correctivo de instalaciones de protección contra el rayo y toma de tierra de Patrimonio Nacional. Expediente: 202620PA0292.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Referencia: BOE-B-2026-41257 - KBytes: 212 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41257",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-93c7922913",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Jefatura de Asuntos Económicos del CG de la Comandancia Gral. de Melilla. Objeto: ULOG 24. OMP. Suministro de motores fueraborda y kit de pre-instalación (pre-rigging) para embarcaciones en la compañía de mar. Expediente: 2026/ETSAE0287/00001019E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41258 - KBytes: 216 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41258",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-06bda8bb8f",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: Intendente de Ferrol. Objeto: Sostenimiento de compresores y cámaras hiperbáricas. Expediente: 2026/AR42U/00002693E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41259 - KBytes: 218 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41259",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-e4b8514191",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Sección de Asuntos Económicos de la Jefatura Sistemas de Información, Telecomunicaciones y Asistencia Técnica. Objeto: CEPRUVAL-mantenimiento sala técnica CEPRUVAL. Expediente: 2026/ETSAE0904/00000698E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41262 - KBytes: 236 - Páginas: 4",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41262",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-7559f06087",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC). Objeto: Contrato Basado 4 en la Prórroga Extraordinaria del Lote 3: Servicios e infraestructuras de comunicaciones satelitales, del Acuerdo Marco para la Contratación de Servicios e Infraestructuras de Telecomunicaciones de la I3D (Exp. 2021/JCMDEF/00000070E). Expediente: 2026/SP03032007/00001060E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41264 - KBytes: 210 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41264",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41283",
+"titulo": "Anuncio de formalización de contratos de: Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC). Objeto: Contrato Basado 1 del Lote 4: Servicios e Infraestructuras de Acceso a Internet de la I3D del Ministerio de Defensa, del AM para la Contratación de Servicios e Infraestructuras de Telecomunicaciones de la I3D, tramitado por la Junta de Contratación del MINISDEF (N.º 2025/JCMDEF/00000105). Expediente: 2026/SP03032007/00001127E.",
+"idioma": "es"
+},
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41286",
+"titulo": "Anuncio de formalización de contratos de: Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC). Objeto: Contrato Basado 1 del Lote 1: Servicios e infraestructuras de Datos, Telefonía y Localización, del AM para la Contratación de Servicios e Infraestructuras de Telecomunicaciones de la I3D, tramitado por la Junta de Contratación del MINISDEF. (N.º 2025/JCMDEF/00000105). Expediente: 2026/SP03032007/00001100E.",
+"idioma": "es"
+},
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41289",
+"titulo": "Anuncio de formalización de contratos de: Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC). Objeto: Contrato Basado 1 del Lote 2: Servicios e infraestructuras de Comunicaciones Móviles, del AM para la Contratación de Servicios e Infraestructuras de Telecomunicaciones de la I3D, tramitado por la Junta de Contratación del MINISDEF. (N.º 2025/JCMDEF/00000105). Expediente: 2026/SP03032007/00001112E.",
+"idioma": "es"
+},
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41302",
+"titulo": "Anuncio de formalización de contratos de: Subdirección General de Contratación de Tecnologías de la Información y de las Comunicaciones (TIC). Objeto: Contrato Basado 1 del Lote 8: Apoyo técnico logístico a los servicios e infraestructuras de la I3D, del AM para la Contratación de Servicios e Infraestructuras de Telecomunicaciones de la I3D, tramitado por la JUCONDEF (0105E). Expediente: 2026/SP03032007/00001159.",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-b90837ac7a",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de Ferrol. Objeto: ENM.- DERIVADO AM 1321/2025. Suministro de artículos de bazar. Expediente: 2026/AR42U/00003034E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41270 - KBytes: 209 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41270",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41290",
+"titulo": "Anuncio de formalización de contratos de: Intendente de Ferrol. Objeto: ENM. - Derivado Lote 2 AM 1186/2025. Pintura. Expediente: 2026/AR42U/00003278E.",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-523f7ede56",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: Jefatura de Asuntos Económicos del Estado Mayor de la Defensa. Objeto: Servicio de provisión de actividades culturales asociadas a las funciones del CESEDEN. Expediente: 2026/SP02004000/00000613E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41272 - KBytes: 214 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41272",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-ae51b54403",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de Ferrol. Objeto: ENM.- Servicio abierto de cátering para eventos. Expediente: 2026/AR42U/00003124E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41275 - KBytes: 209 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41275",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-992556bb74",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de Ferrol. Objeto: SERFER. 4TO CBAM 1640/24 LOTE 3. Suministro abierto de repuestos SEC aprovisionamiento y habitabilidad con destino buques ARFER. Expediente: 2026/AR42U/00002173.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41279 - KBytes: 209 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41279",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41281",
+"titulo": "Anuncio de formalización de contratos de: Intendente de Ferrol. Objeto: SERFER. 7TO CBAM 1641/24 LOTE 1. Suministro abierto de repuestos SEC planta TAR con destino buques ARFER. Expediente: 2026/AR42U/00002174.",
+"idioma": "es"
+},
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41282",
+"titulo": "Anuncio de formalización de contratos de: Intendente de Ferrol. Objeto: SERFER. 5TO CBAM 1641/24 LOTE 2. Suministro abierto de repuestos SEC generación de agua con destino buques ARFER. Expediente: 2026/AR42U/00002175.",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-d0be6c9884",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de Ferrol. Objeto: ENM Medicamentos y otros productos sanitarios farmacia 2027 (período 1DIC26 al 23MAY27). Expediente: 2026/AR42U/00003243E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41287 - KBytes: 209 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41287",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-f9ff9bbc15",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Jefatura de Intendencia de Asuntos Económicos Este. Objeto: Trabajos de revisión y adecuación de la instalación eléctrica de baja tensión de 37 edificios a la normativa vigente incluida la revisión por organismo de control autorizado con resultado favorable. Expediente: 2026/ETSAE0327/00006141E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41296 - KBytes: 208 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41296",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-5b7d5e2476",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Jefatura de Intendencia de Asuntos Económicos Este. Objeto: Suministro de remolcador eléctrico para cargas pesadas para el RPEI 12 (Zaragoza). Expediente: 2026/ETSAE0327/00006187E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41298 - KBytes: 209 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41298",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-3943ec32c0",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: ORM:2018AYM2033S - Mantenimiento de los equipos de habitabilidad, hostelería y de prevención de contaminación ambiental para BAM. Expediente: 2026/AR45U/00002409E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41299 - KBytes: 210 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41299",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-c7cffd89a7",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: ORM: 2018AYM2033S - Mantenimiento y optimización de las Centrales telefónicas instaladas en los BAM. Expediente: 2026/AR45U/00002388E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41300 - KBytes: 210 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41300",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-ca0a50d343",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de Ferrol. Objeto: CB Servicio Limpiezas Instalaciones Armada Lote 5.- Desde 01 de diciembre de 2026 al 08 de marzo de 2027. Expediente: 2026/AR42U/00003346E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41301 - KBytes: 209 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41301",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-40498c9a92",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: Jefatura de Intendencia de Asuntos Económicos Oeste. Objeto: Servicio de recogida de residuos peligrosos no sanitarios para Bases ubicadas en el ámbito regional de la 4ª SUIGE. Expediente: 2026/ETSAE0427/00006338E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41304 - KBytes: 222 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41304",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-e64e3724c8",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: ORM: 2018AYM2033S - Contrato Basado Mantenimiento de los elementos de control de fluidos de las embarcaciones del Mando Naval de Canarias. Expediente: 2026/AR45U/00001075E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41305 - KBytes: 208 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41305",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-6572a7b86c",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: ORM: 2018AYM2072S CB4 del AM 2622/24.- Mantenimiento integral eléctrico en buques de la clase BAM del Mando Naval de Canarias. Expediente: 2026/AR45U/00000910E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41306 - KBytes: 209 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41306",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-f79f2eb26c",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: ORM: 2018AYM2033S.- Suministro abierto de pertrechos para atender deficiencias operativas sobre los buques apoyados por el Arsenal de Las Palmas. Expediente: 2026/AR45U/00001083E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41307 - KBytes: 216 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41307",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-5d9b517825",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: Suministro repuestos para sistemas de rodamiento y transmisores de potencia. Expediente: 2026/AR45U/00000909E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41308 - KBytes: 209 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41308",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-b243285cfe",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: Las Palmas- Adecuacion de locales para la creacion de zonas de acceso restringido (ZAR) del Cuartel General del Mando Naval de Canarias. Expediente: 2025/AR45U/00001927E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41309 - KBytes: 210 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41309",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-2292418124",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: 5ª CB de la prorroga 2026/AR45U/00000657 del AM 2880/2024.- Mantenimiento y tratamiento de superficies en buques de la Armada apoyados por el Arsenal de Las Palmas. Expediente: 2026/AR45U/00001472E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41310 - KBytes: 209 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41310",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-ab774e0574",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: INFRA 26-136.- Obra de instalación de acometida en BT 400V del Parque de automóviles del Arsenal de Las Palmas. Expediente: 2026/AR45U/00000894E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41311 - KBytes: 209 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41311",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-d462c1359a",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: Limpieza y saneado de tanques en los Buques de Acción marítima del Mando Naval de Canarias y Embarcaciones de Apoyo. Expediente: 2025/AR45U/00002415E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41312 - KBytes: 210 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41312",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-43d79f280c",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: ORM: 2018AYM2033S.- Contrato Derivado AM Suministro de repuestos durante las varadas y los planes de inmovilización programada (PIP) acometidaen los buques clase BAM con base en el ARPAL. LOTE 5. Expediente: 2026/AR45U/00001563E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41313 - KBytes: 209 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41313",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-53bd3701c0",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: ORM: 2018AYM2033S.- Suministro abierto de material deportivo para los Buques de Acción Marítima de Canarias. Expediente: 2026/AR45U/00000641E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41314 - KBytes: 212 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41314",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-56c808e7a4",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: INFRA 26-052.- Reparación de revestimientos de fachada en el Edificio Anexo. Expediente: 2026/AR45U/00000535E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41315 - KBytes: 209 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41315",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-33e75c968c",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: Finalización de la adecuación de vestuarios y despacho en el Edificio Sur del CGMNC. Expediente: 2026/AR45U/00000172E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41316 - KBytes: 210 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41316",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-dd4e603248",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: ORM: 2018AYM2061S Suministro de grupo de bombeo de gran caudal para combustible. Expediente: 2026/AR45U/00000615E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41317 - KBytes: 209 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41317",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-22aedd2f1e",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: INFRA 26-119.- Rehabilitación del Edificio del cuerpo de guardia en la Estación de Radio Picacho¨. Expediente: 2026/AR45U/00000587E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41318 - KBytes: 210 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41318",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-b0d84fa461",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Intendente de las Palmas. Objeto: Suministro de material diverso para mantenimiento y actualización de equipos que operan en redes SC2N y sistemas informáticos. Expediente: 2026/AR45U/00000490E.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE DEFENSA - Referencia: BOE-B-2026-41321 - KBytes: 209 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41321",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-ff942d8ef4",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Delegación Especial de la Agencia Tributaria en Valencia. Objeto: Servicio de transporte y movimiento interno AEAT- DECV, ámbito València y Castellón. Expediente: 26B70058700.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE HACIENDA - Referencia: BOE-B-2026-41322 - KBytes: 212 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41322",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-0bafcf768b",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Dirección del Servicio de Gestión Económica de la Agencia Estatal de la Administración Tributaria. Objeto: Suministro de veinticinco cierrapuertas ocultos para puertas cortafuegos de la Delegación Central de Grandes Contribuyentes. Expediente: 26700059600.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE HACIENDA - Referencia: BOE-B-2026-41323 - KBytes: 210 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41323",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-39285d3f0c",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Dirección del Servicio de Gestión Económica de la Agencia Estatal de la Administración Tributaria. Objeto: Seguro RC para la flota de drones del Departamento de Aduanas e IIEE. Expediente: 26710091900.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE HACIENDA - Referencia: BOE-B-2026-41324 - KBytes: 210 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41324",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-132f5d0834",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Dirección del Servicio de Gestión Económica de la Agencia Estatal de la Administración Tributaria. Objeto: Servicio de mediación y asesoramiento técnico de los seguros necesarios para cubrir los riesgos derivados de las actividades encomendadas al personal al servicio de la AEAT. Expediente: 26700026200.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE HACIENDA - Referencia: BOE-B-2026-41325 - KBytes: 211 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41325",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-06d956f5a9",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: Dirección del Servicio de Gestión Económica de la Agencia Estatal de la Administración Tributaria. Objeto: Servicio de Apoyo para el Funcionamiento Operativo y Producción del Centro de Impresión y Ensobrado de la AEAT. Expediente: 26700107100.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE HACIENDA - Referencia: BOE-B-2026-41326 - KBytes: 217 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41326",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-1c59a3e1b9",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Dirección General de Tráfico. Objeto: Suministro de periféricos para portátiles. 4 lotes. Expediente: SC4DGT6A0133.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DEL INTERIOR - Referencia: BOE-B-2026-41328 - KBytes: 213 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41328",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41329",
+"titulo": "Anuncio de formalización de contratos de: Dirección General de Tráfico. Objeto: Suministro de periféricos para portátiles. 4 lotes. Expediente: SC4DGT6A0133.",
+"idioma": "es"
+},
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41330",
+"titulo": "Anuncio de formalización de contratos de: Dirección General de Tráfico. Objeto: Suministro de periféricos para portátiles. 4 lotes. Expediente: SC4DGT6A0133.",
+"idioma": "es"
+},
+{
+"medio": "BOE",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41331",
+"titulo": "Anuncio de formalización de contratos de: Dirección General de Tráfico. Objeto: Suministro de periféricos para portátiles. 4 lotes. Expediente: SC4DGT6A0133.",
+"idioma": "es"
+}
+],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-879d7c5e88",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: Jefatura de Asuntos Económicos de la Guardia Civil. Objeto: Mantenimiento preventivo, conductivo, técnico-legal, correctivo menor, servicio de atención de emergencias 24 horas y mantenimiento correctivo mayor de las instalaciones de Protección Contra Incendios (PCI), ubicadas en el Colegio de Guardias Jóvenes de la Guardia Civil, Carretera de Andalucía km. 25, 28340 -Valdemoro(Madrid). Expediente: C/0025/A/26/2.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DEL INTERIOR - Referencia: BOE-B-2026-41332 - KBytes: 221 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41332",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-48a25d849b",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Dirección General de Tráfico. Objeto: Suministro de dos licencias del programa AMPED FIVE para la Agrupación de Tráfico de la Guardia Civil. Expediente: 4DGT6B000229.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DEL INTERIOR - Referencia: BOE-B-2026-41333 - KBytes: 218 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41333",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-1f22bd9e2b",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: Dirección General de Carreteras. Objeto: 30.1310/26; AT-CON-26003 Consultoría y asistencia técnica para la supervisión de los contratos de conservación y explotación de carreteras y contratos de servicios de mantenimiento preventivo. Provincia de Madrid. Expediente: C30269332761.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41335 - KBytes: 220 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41335",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-5f70dd0abd",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: ADIF -Consejo de Administración. Objeto: Ejecución de las obras del proyecto de construcción de la nueva estación de Tres Cantos Norte (Madrid). Expediente: 3.26/06110.0021.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41336 - KBytes: 214 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41336",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-156b7c1ac9",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Dirección General de Carreteras. Objeto: 38-O-6540; 51.738/25 Estabilización del talud en la Autovía A-8, calzada derecha, entre los PP.KK. 392+600 y 392+700. Provincia de Asturias. Expediente: C51253365400.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41337 - KBytes: 214 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41337",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-3ded3b1c8a",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: ADIF -Consejo de Administración. Objeto: Suministro y los servicios de mantenimiento y calibración de equipos de inspección de carril mediante ultrasonidos y corrientes inducidas. Expediente: 4.26/28510.0119.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41338 - KBytes: 222 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41338",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-2a5e2f2133",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: ADIF -Consejo de Administración. Objeto: Redacción de proyecto constructivo y ejecución de obra para las instalaciones de comunicaciones de la estación de Santander. Expediente: 3.26/27507.0004.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41339 - KBytes: 213 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41339",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-3fc214a399",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Servicios de asistencia técnica a las obras de ejecución del proyecto de construcción de actuaciones de mejora del drenaje frente a inundaciones en la línea Madrid - Valencia a su paso por el término municipal de Benifaió (Valencia). Expediente: 3.26/27507.0189.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41341 - KBytes: 221 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41341",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-05f8943b9d",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Servicios de asistencia técnica para el control y vigilancia de la ejecución de las obras de reposición y ejecución de cerramientos en la subdirección de operaciones de red convencional (RC) sur. Línea 440 (p.k. 26/340 al 28/100, 40/264 al 41/248, 45/006 al 46/000, 67/780 al 68/220, 105/607 al 106/000, 106/900 al 107/700). Expediente: 3.26/27507.0230.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41342 - KBytes: 222 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41342",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-a6bf8e1f83",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Ejecución de las obras del proyecto de adecuación de pasos superiores para la instalación de detectores de caída de objetos y de mejora de pasos superiores de la línea 610 bifurcación Teruel-Sagunto (trayecto: Caminreal-Fuentes Claras-Sagunto). Expediente: 3.26/27507.0319.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41343 - KBytes: 220 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41343",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-cc74a6d1f9",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Servicios de asistencia técnica para el control de las obras de refuerzo del talud existente entre los PP.KK. 236/700 y 237/250 de la línea 700 Castejón de Ebro - Bilbao. Expediente: 3.26/27507.0119.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41344 - KBytes: 219 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41344",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-da7189b284",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Asistencia técnica para el control y vigilancia de las obras del Proyecto de reparación de los puentes río Nalón y paso inferior Raíces n-632, en los pp.kk. 0/579 Y 20/299 de la línea 750 Pravia-Gijón Sanz Crespo. Expediente: 3.26/27506.0023.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41345 - KBytes: 220 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41345",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-aa1fc401e5",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Presidencia de la Autoridad Portuaria de Huelva. Objeto: Obras relativas al Proyecto Básico y de ejecución para la \"Habilitación del antiguo edificio de Estihuelva\". Expediente: ORD/IN/0740.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41346 - KBytes: 212 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41346",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-8339357bf0",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Dirección de la Agencia Estatal de Seguridad Aérea. Objeto: 187/A26 Contratación de un servicio especializado para el estudio y evaluación del grado de satisfacción de los usuarios con los servicios prestados por la Agencia Estatal de Seguridad Aérea en el ámbito de los derechos de los pasajeros. Expediente: 2026CPW00084.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41347 - KBytes: 211 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41347",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-d56fd7925a",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Dirección General de Carreteras. Objeto: 33-LE-50115; 51.1085/25 Construcción de glorieta en la intersección de la carretera N-120, P.K. 314+000 y la carretera a Montejos del Camino. Tramo: Valverde de la Virgen. Provincia de León. Expediente: C51252450115.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41348 - KBytes: 214 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41348",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-a317b4b5ff",
+"puntuacion": 7,
+"titulo": "Anuncio de licitación de: ADIF - Presidencia. Objeto: Ejecución de las obras del proyecto de tratamiento del túnel de Otzaurte, PP.KK. 543 + 698, en la línea 100 Madrid - Hendaya, tramo Altsasu - Zegama - Otzaurte (Guipuzcoa). Expediente: 3.26/27507.0286.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE - Referencia: BOE-B-2026-41349 - KBytes: 220 - Páginas: 3",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41349",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-92d66c1e59",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Delegación del Gobierno en la Ciudad Autónoma de Ceuta. Objeto: servicio desinfección, desinsectación, desratización y control de aguas. Expediente: 202655000005.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE POLÍTICA TERRITORIAL Y MEMORIA DEMOCRÁTICA - Referencia: BOE-B-2026-41353 - KBytes: 210 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41353",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-91c09fa2d9",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Dirección del Museo Nacional del Prado. Objeto: Servicio de mantenimiento de los equipos y sistemas electrónicos de la red de seguridad de los edificios que componen el campus del Museo Nacional del Prado. Expediente: 26AAD300.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE CULTURA - Referencia: BOE-B-2026-41362 - KBytes: 213 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41362",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-3406d4deee",
+"puntuacion": 7,
+"titulo": "Anuncio de formalización de contratos de: Gerencia de Atención Sanitaria del Instituto Nacional de Gestión Sanitaria en Ceuta. Objeto: Suministro de equipos médicos para el Hospital Universitario de Ceuta. Expediente: PASA/2025/033/GCE.",
+"resumen": "V. Anuncios. - A. Contratación del Sector Público - MINISTERIO DE SANIDAD - Referencia: BOE-B-2026-41363 - KBytes: 214 - Páginas: 2",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41363",
+"medio": "BOE",
+"fecha": "2026-12-16T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
 "paises": [],
 "analisis": false,
 "otras": [],
