@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- build-stamp 2026-12-18T00:10:02+00:00 -->
+<!-- build-stamp 2026-12-18T00:18:07+00:00 -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -1340,6 +1340,11 @@ html{background:var(--bg)}
 .mxs{grid-column:1/-1;font-size:12px;color:var(--mut);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mxs b{color:var(--ink)}
 @media(max-width:400px){.mrw{grid-template-columns:minmax(0,1fr) 16px minmax(0,1fr) auto;gap:4px 6px;padding:10px 10px}.mx1 .lg.mx{width:74px}.mx1 .lg.mx img{max-width:74px!important}.mvl{font-size:14.5px;min-width:64px}}
 
+.mperf svg.ch{transition:transform .18s}.mperf[aria-expanded=true] svg.ch{transform:rotate(90deg)}
+.msubl{margin:0 0 4px 22px;padding-left:12px;border-left:1px solid var(--line)}.msubl a{font-size:15.5px;min-height:42px}.msubl a svg.i{width:32px;height:32px;padding:6px}
+.msubl .msi{color:var(--mut)}
+.grpz{border-bottom:0;padding-top:6px}
+@media (prefers-reduced-motion:reduce){.mperf svg.ch{transition:none}}
 /* ===== Noticias · refinamiento editorial ===== */
 .tn{font-variant-numeric:tabular-nums}
 .nhd{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:6px 0 2px}.nhd h1{margin:0}
@@ -1785,6 +1790,8 @@ const IC={
  vigilancia:P('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/><path d="M12 12l5.5-5.5"/>'),
  radar:P('<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".8"/><path d="M12 12l5.5-5.5"/>'),
  avisos:P('<path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/>'),
+ guardadas:P('<path d="M6.5 3.5h11v17l-5.5-4-5.5 4z"/>'),
+ yo:P('<circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c.8-3.8 3.8-5.8 7.5-5.8s6.7 2 7.5 5.8"/>'),
  archivo:P('<rect x="3.5" y="4" width="17" height="5" rx="1.5"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9M10 13h4"/>'),
  obesidad:P('<rect x="4" y="5" width="16" height="14" rx="2"/><path d="M6.5 15l3-4 2.5 2.5 3-4.5 2.5 3"/>'),
  oncologia:P('<path d="M8 3c0 5 8 6 8 11 0 3-2 5-4 7M16 3c0 5-8 6-8 11 0 3 2 5 4 7M9 7h6M9.5 17h5"/>'),
@@ -1794,10 +1801,10 @@ const IC={
 const MENU=[
  ['Inversión',[['catalizadores','Catalizadores'],['mna','M&A y licencias']]],
  ['Industria',[['pipeline','Pipeline'],['patentes','Patent Cliff'],['ensayos','Ensayos clínicos'],['acceso','Market Access España'],['regulacion','Regulación'],['vigilancia','Seguridad y tecnología']]],
- ['Herramientas',[['guardadas','Guardadas'],['cartera','Mi cartera'],['archivo','Ediciones anteriores']]],
- ['Ajustes',[['yo','Mi perfil'],['avisos','Notificaciones'],['alertas','Mis alertas'],['como','Cómo trabajamos']]]
+ ['Herramientas',[['guardadas','Guardadas'],['cartera','Mi cartera']]],
+ ['Ajustes',[['avisos','Notificaciones']]]
 ];
-const TITLES=Object.assign({compania:'Compañía',farmaco:'Línea de tiempo',buscar:'Buscar',hoy:'Hoy',noticias:'Noticias',global:'Global',mercados:'Mercados',compet:'Inteligencia competitiva',temas:'Temas clave'},Object.fromEntries(MENU.flatMap(g=>g[1])));
+const TITLES=Object.assign({yo:'Mi perfil',alertas:'Mis alertas',como:'Cómo trabajamos',archivo:'Ediciones anteriores',compania:'Compañía',farmaco:'Línea de tiempo',buscar:'Buscar',hoy:'Hoy',noticias:'Noticias',global:'Global',mercados:'Mercados',compet:'Inteligencia competitiva',temas:'Temas clave'},Object.fromEntries(MENU.flatMap(g=>g[1])));
 
 /* ---------- perfiles: adaptan el contenido, no la interfaz (sin registro: se guarda en este dispositivo) ---------- */
 const PERF={
@@ -3645,9 +3652,14 @@ function refreshBadge(){const H=alertHits(),b=document.getElementById('abadge');
   if(b){b.hidden=!n;b.textContent=n>99?'99+':n}
   const bt=b&&b.closest('button');if(bt)bt.setAttribute('aria-label',n?`Mis alertas: ${n} novedad${n===1?'':'es'}`:'Mis alertas')}
 const foot=()=>route==='como'?'':`<div class="foot">${data.fuentes?`<details class="fsrc"><summary>Fuentes revisadas en esta edición</summary><p>${esc(data.fuentes)}</p></details>`:''}${data.actualizado?`<p>Actualizado: ${esc(data.actualizado)} (hora de Madrid).</p>`:''}<p class="aiw">Edición elaborada automáticamente con inteligencia artificial (Claude, de Anthropic) a partir de las fuentes enlazadas en cada pieza; puede contener errores: comprueba siempre la fuente original. Información para profesionales: no es asesoramiento médico, jurídico, regulatorio ni de inversión.${/^(mercados|catalizadores|mna|pipeline|compet)$/.test(route)?' Cotizaciones con retraso (Yahoo Finance): no son una recomendación de compra o venta de valores.':''} <a href="#como" data-go="como">Cómo trabajamos</a></p></div>`;
-function menu(){const P=PF();
-  $('#menulist').innerHTML=MENU.map(([g,its])=>`<div class="grp"><p>${esc(g)}</p>${its.map(([k,t])=>`<a href="#${k}" data-go="${k}" ${route===k?'aria-current="page"':''}>${IC[k]}<span>${esc(t)}</span>${CHEV}</a>`).join('')}${g==='Ajustes'?`<a href="#" data-perfil-open>${IC[P.ic]||IC.hoy}<span>Qué consulto: ${esc(P.c)}</span>${CHEV}</a>`:''}</div>`).join('')+
-  `<div class="mapr"><p>Apariencia</p><div class="seg" role="group" aria-label="Modo">${[['auto','Automático'],['light','Claro'],['dark','Oscuro']].map(([k,t])=>`<button type="button" data-tema-ui="${k}" aria-pressed="${TEMA===k}">${t}</button>`).join('')}</div><div class="seg" role="group" aria-label="Tamaño de letra">${[[1,'A'],[1.1,'A+'],[1.2,'A++']].map(([k,t])=>`<button type="button" data-letra="${k}" aria-pressed="${LETRA===k}">${t}</button>`).join('')}</div></div>`}
+let MSUB=false;
+function menu(){const P=PF(),it=(k,t,x)=>`<a href="#${k}" data-go="${k}" ${route===k?'aria-current="page"':''}${x||''}>${IC[k]}<span>${esc(t)}</span>${CHEV}</a>`;
+  if(/^(yo|alertas|como)$/.test(route))MSUB=true;
+  const prof=`<a href="#" class="mperf" data-msub aria-expanded="${MSUB}" aria-controls="msubl">${IC.yo}<span>Mi perfil</span>${CHEV}</a><div class="msubl" id="msubl"${MSUB?'':' hidden'}>`+
+    it('yo','Datos y preferencias')+it('alertas','Mis alertas')+`<a href="#" data-perfil-open>${IC[P.ic]||IC.hoy}<span>Qué consulto: ${esc(P.c)}</span>${CHEV}</a>`+it('como','Cómo trabajamos',' class="msi"')+`</div>`;
+  $('#menulist').innerHTML=MENU.map(([g,its])=>`<div class="grp"><p>${esc(g)}</p>${g==='Ajustes'?prof:''}${its.map(([k,t])=>it(k,t)).join('')}</div>`).join('')+
+  `<div class="mapr"><p>Apariencia</p><div class="seg" role="group" aria-label="Modo">${[['auto','Automático'],['light','Claro'],['dark','Oscuro']].map(([k,t])=>`<button type="button" data-tema-ui="${k}" aria-pressed="${TEMA===k}">${t}</button>`).join('')}</div><div class="seg" role="group" aria-label="Tamaño de letra">${[[1,'A'],[1.1,'A+'],[1.2,'A++']].map(([k,t])=>`<button type="button" data-letra="${k}" aria-pressed="${LETRA===k}">${t}</button>`).join('')}</div></div>`+
+  `<div class="grp grpz">${it('archivo','Ediciones anteriores')}</div>`}
 const openMenu=()=>{menu();document.body.classList.add('menu');$('#drawer').setAttribute('aria-hidden','false')};
 const closeMenu=()=>{document.body.classList.remove('menu');$('#drawer').setAttribute('aria-hidden','true')};
 const valid=r=>!!V[r];
@@ -3683,6 +3695,7 @@ document.addEventListener('click',e=>{
   const fo=e.target.closest('[data-fopen]');if(fo){fopen=fopen===fo.dataset.fopen?'':fo.dataset.fopen;render();return}
   const pf=e.target.closest('[data-perfil]');if(pf){setPerfil(pf.dataset.perfil);return}
   const jm=e.target.closest('[data-jump]');if(jm){e.preventDefault();const t=document.getElementById(jm.dataset.jump);if(t){t.scrollIntoView({behavior:'smooth',block:'start'});setTimeout(()=>scrollBy(0,-70),400)}return}
+  {const ms=e.target.closest('[data-msub]');if(ms){e.preventDefault();MSUB=!MSUB;ms.setAttribute('aria-expanded',String(MSUB));const l=document.getElementById('msubl');if(l)l.hidden=!MSUB;return}}
   if(e.target.closest('[data-perfil-open]')){e.preventDefault();showWelcome();return}
   if(e.target.closest('[data-yo-open]')){closeWelcome();FD=null;go('yo');return}
   if(e.target.id==='f-noind'){fRead();fDraw();return}
@@ -3848,7 +3861,7 @@ if(CFG.archivo&&qd&&/^\d{4}-\d{2}-\d{2}$/.test(qd)&&(!ED||ED.fecha!==qd)){
 <script>
 {
   // Si hay una versión nueva publicada, la app se recarga sola (al abrirla o al volver a ella)
-  const BUILD="2026-12-18T00:10:02+00:00";window.PD_BUILD=BUILD;
+  const BUILD="2026-12-18T00:18:07+00:00";window.PD_BUILD=BUILD;
   const check=()=>fetch('version.json?'+Date.now(),{cache:'no-store'}).then(r=>r.ok?r.json():null).then(v=>{
     if(!v||v.build===BUILD)return;
     let k='';try{k=sessionStorage.getItem('pd-rl')||''}catch(_){}
