@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T21:42+00:00",
+ "actualizado": "2026-12-18T08:00+00:00",
  "pharma": [
   {
    "nombre": "Eli Lilly",
@@ -13,7 +13,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 1331.47,
+   "max": 1331.5,
    "min": 1315.25,
    "serie": [
     1374.86,
@@ -60,7 +60,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 285.57,
-   "min": 279.9,
+   "min": 279.85,
    "serie": [
     290.78,
     286.58,
@@ -76,23 +76,21 @@
    "logo": "roche",
    "producto": "Oncología y diagnóstico",
    "bolsa": "SIX Swiss",
-   "fecha": "2026-12-17",
-   "apertura": 387.0,
+   "fecha": "2026-12-16",
+   "apertura": 386.1,
    "cierre": 394.9,
-   "prev": 388.6,
+   "prev": 388.4,
    "moneda": "CHF",
-   "estado": "cerrado",
+   "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "max": 394.9,
-   "min": 386.2,
+   "max": 390.3,
+   "min": 386.0,
    "serie": [
-    393.0,
     387.7,
     388.4,
-    388.6,
-    394.9
+    388.6
    ],
-   "var": 1.62
+   "var": 1.67
   },
   {
    "nombre": "Merck & Co.",
@@ -106,7 +104,7 @@
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 139.61,
+   "max": 139.69,
    "min": 135.99,
    "serie": [
     139.17,
@@ -153,7 +151,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 149.8,
-   "min": 147.62,
+   "min": 147.61,
    "serie": [
     151.71,
     149.52,
@@ -263,14 +261,14 @@
    "logo": "gilead",
    "producto": "Lenacapavir, anito-cel",
    "fecha": "2026-12-17",
-   "apertura": 154.7,
+   "apertura": 154.72,
    "cierre": 154.56,
    "prev": 155.24,
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 155.35,
-   "min": 152.98,
+   "max": 155.37,
+   "min": 152.97,
    "serie": [
     166.23,
     159.62,
@@ -316,7 +314,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 1037.85,
-   "min": 1020.21,
+   "min": 1017.55,
    "serie": [
     1041.1,
     1034.47,
@@ -355,13 +353,13 @@
    "logo": "moderna",
    "producto": "Vacunas de ARNm",
    "fecha": "2026-12-17",
-   "apertura": 261.98,
+   "apertura": 262.2,
    "cierre": 242.05,
    "prev": 220.83,
    "moneda": "USD",
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
-   "max": 282.47,
+   "max": 282.5,
    "min": 239.25,
    "serie": [
     235.11,
@@ -401,7 +399,7 @@
    "logo": "genmab",
    "producto": "Epkinly, royalties de Darzalex",
    "fecha": "2026-12-17",
-   "apertura": 51.96,
+   "apertura": 52.01,
    "cierre": 53.03,
    "prev": 52.2,
    "moneda": "USD",
@@ -501,7 +499,7 @@
    "url": "https://investors.dyne-tx.com/node/12531/pdf",
    "importancia": "Revisión prioritaria para aprobación acelerada en Duchenne con omisión del exón 51; Dyne prevé lanzarlo en EE. UU. en el primer trimestre de 2027.",
    "fecha": "2026-12-17",
-   "apertura": 19.05,
+   "apertura": 18.42,
    "cierre": 19.08,
    "prev": 18.23,
    "moneda": "USD",
@@ -534,7 +532,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 369.77,
-   "min": 349.86,
+   "min": 349.83,
    "serie": [
     385.18,
     363.1,
@@ -605,7 +603,7 @@
    "url": "https://media.ideayabio.com/2026-11-30-IDEAYA-Biosciences-Announces-FDA-Acceptance-of-New-Drug-Application-for-Darovasertib-in-Combination-with-Crizotinib-for-Patients-with-Metastatic-Uveal-Melanoma",
    "importancia": "Primera solicitud de IDEAYA, con revisión prioritaria: combinación oral para el melanoma uveal metastásico, un tumor sin tratamientos eficaces.",
    "fecha": "2026-12-17",
-   "apertura": 26.53,
+   "apertura": 26.54,
    "cierre": 27.78,
    "prev": 26.13,
    "moneda": "USD",
@@ -690,7 +688,7 @@
    "estado": "cerrado",
    "fuente": "Yahoo Finance",
    "max": 56.4,
-   "min": 53.71,
+   "min": 53.69,
    "serie": [
     41.32,
     41.5,
