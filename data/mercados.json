@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T14:00+00:00",
+ "actualizado": "2026-12-18T14:22+00:00",
  "pharma": [
   {
    "nombre": "Eli Lilly",
@@ -83,7 +83,7 @@
    "moneda": "CHF",
    "estado": "en sesión",
    "fuente": "Yahoo Finance",
-   "max": 397.6,
+   "max": 397.8,
    "min": 392.9,
    "serie": [
     387.7,
