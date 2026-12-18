@@ -1260,15 +1260,6 @@
   "r": 3.5,
   "dark": "biosearchtechnologies-d.png"
  },
- "cambridgeantibodytechnology": {
-  "tipo": "filial",
-  "nombre": "Cambridge Antibody Technology",
-  "archivo": "Black with strap v2.png",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Black_with_strap_v2.png",
-  "file": "cambridgeantibodytechnology.png",
-  "r": 2.14,
-  "dark": "cambridgeantibodytechnology-d.png"
- },
  "cetuscorporation": {
   "tipo": "filial",
   "nombre": "Cetus Corporation",
@@ -1403,15 +1394,6 @@
   "file": "glaxosmithklinepharmaceuticals.png",
   "r": 3.11,
   "dark": "glaxosmithklinepharmaceuticals-d.png"
- },
- "guangzhoubaiyunshanpharmaceuticalholdingscompanylimited": {
-  "tipo": "filial",
-  "nombre": "Guangzhou Baiyunshan Pharmaceutical Holdings Company Limited",
-  "archivo": "Guangzhou Evergrande Taobao logo.svg",
-  "fuente": "https://en.wikipedia.org/wiki/File:Guangzhou_Evergrande_Taobao_logo.svg",
-  "file": "guangzhoubaiyunshanpharmaceuticalholdingscompanylimited.png",
-  "r": 0.74,
-  "dark": "guangzhoubaiyunshanpharmaceuticalholdingscompanylimited-d.png"
  },
  "hemofarmad": {
   "tipo": "filial",
