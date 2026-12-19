@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-19T11:49+00:00",
-"total_acontecimientos": 1775,
+"actualizado": "2026-12-19T13:05+00:00",
+"total_acontecimientos": 1752,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -192,30 +192,6 @@
 "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss",
 "titulo": "Ukraine strikes key bridge that connects Russia with Crimea",
 "idioma": "en"
-}
-],
-"fuentes_independientes": 2
-},
-{
-"evento": "g-9ccae0f8e8",
-"puntuacion": 9,
-"titulo": "Al menos tres muertos en un nuevo ataque de EEUU contra una supuesta narcolancha en el mar Caribe",
-"resumen": "El Mando Sur del Ejército de Estados Unidos (SOUTHCOM) ha anunciado la muerte de tres personas en un ataque ejecutado contra una embarcación rápida que navegaba en aguas del mar Caribe, en el marco de la campaña contra e",
-"url": "https://www.europapress.es/internacional/noticia-menos-tres-muertos-nuevo-ataque-eeuu-contra-supuesta-narcolancha-mar-caribe-20261218050633.html",
-"medio": "Europa Press",
-"fecha": "2026-12-18T04:06+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU."
-],
-"analisis": false,
-"otras": [
-{
-"medio": "El Confidencial",
-"url": "https://www.elconfidencial.com/mundo/2026-12-18/ataque-embarcacion-caribe-narcotrafico-1tps_4487203/",
-"titulo": "Un nuevo ataque de EEUU contra una supuesta narcolancha en el Caribe deja tres muertos",
-"idioma": "es"
 }
 ],
 "fuentes_independientes": 2
@@ -2260,30 +2236,6 @@
 "fuentes_independientes": 1
 },
 {
-"evento": "g-90afb0e2be",
-"puntuacion": 8,
-"titulo": "Ascienden a 19 los muertos y 15 los desaparecidos tras un deslizamiento de tierra en Huancavelica, Perú",
-"resumen": "Al menos 19 personas han fallecido y alrededor de 15 permanecen desaparecidas a causa del deslizamiento de lodo y rocas registrado la tarde de este miércoles en el distrito peruano de Ascensión, en la provincia y departa",
-"url": "https://www.europapress.es/internacional/noticia-ascienden-19-muertos-15-desaparecidos-deslizamiento-tierra-huancavelica-peru-20261218041158.html",
-"medio": "Europa Press",
-"fecha": "2026-12-18T03:11+00:00",
-"pre_categoria": null,
-"pre_ambito": "internacional",
-"paises": [
-"América Latina"
-],
-"analisis": false,
-"otras": [
-{
-"medio": "El Confidencial",
-"url": "https://www.elconfidencial.com/mundo/2026-12-18/deslizamiento-lodo-huancavelica-victimas-1tps_4487204/",
-"titulo": "Un deslizamiento de tierra en Huancavelica (Perú) deja al menos 19 muertos y 15 desaparecidos",
-"idioma": "es"
-}
-],
-"fuentes_independientes": 2
-},
-{
 "evento": "g-8fff0410d9",
 "puntuacion": 8,
 "titulo": "Sara Duterte Ousted as Philippines’ VP",
@@ -3296,6 +3248,36 @@
 "titulo": "U.R. SUBASTAS MURCIA",
 "resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE HACIENDA - Referencia: BOE-B-2026-41673 - KBytes: 194 - Páginas: 1",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41673",
+"medio": "BOE",
+"fecha": "2026-12-18T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-d060cb826b",
+"puntuacion": 7,
+"titulo": "U.R. SUBASTAS MURCIA",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE HACIENDA - Referencia: BOE-B-2026-41674 - KBytes: 194 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41674",
+"medio": "BOE",
+"fecha": "2026-12-18T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-84250b55dc",
+"puntuacion": 7,
+"titulo": "U.R. SUBASTAS MURCIA",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE HACIENDA - Referencia: BOE-B-2026-41675 - KBytes: 194 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41675",
 "medio": "BOE",
 "fecha": "2026-12-18T23:00+00:00",
 "pre_categoria": null,
