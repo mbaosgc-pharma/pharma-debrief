@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-19T01:21+00:00",
-"total_acontecimientos": 2087,
+"actualizado": "2026-12-19T02:57+00:00",
+"total_acontecimientos": 2032,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -294,74 +294,6 @@
 "medio": "Al Jazeera",
 "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
 "titulo": "UK mosques warned to stay vigilant after bomb threats: What we know",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 2
-},
-{
-"evento": "g-7e964e4934",
-"puntuacion": 9,
-"titulo": "Congress overrides Trump’s Epstein bill veto",
-"resumen": "Republican-controlled House and Senate overwhelmingly back legislation to force the release of more files",
-"url": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
-"medio": "Financial Times",
-"fecha": "2026-12-17T19:30+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU."
-],
-"analisis": false,
-"otras": [
-{
-"medio": "South China Morning Post",
-"url": "https://www.scmp.com/news/world/united-states-canada/article/3378527/us-congress-overrides-epstein-bill-veto-rebuke-trump",
-"titulo": "US Congress overrides Trump’s Epstein veto in show of bipartisan defiance",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 2
-},
-{
-"evento": "g-b30817ac86",
-"puntuacion": 9,
-"titulo": "Palace seeks assurances over Burnham plan to replace House of Lords",
-"resumen": "Proposal to overhaul parliament’s upper chamber sparks major constitutional row",
-"url": "https://www.ft.com/content/66596aa5-e3c7-4975-89ef-816f8d5bacee?syn-25a6b1a6=1",
-"medio": "Financial Times",
-"fecha": "2026-12-17T15:36+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "BBC News",
-"url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-"titulo": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 2
-},
-{
-"evento": "g-e52057127a",
-"puntuacion": 9,
-"titulo": "Apple announces $8.5 billion deal with Micron for memory",
-"resumen": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
-"url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-"medio": "CNBC",
-"fecha": "2026-12-16T20:48+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Ars Technica",
-"url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
-"titulo": "Apple and Micron announce $8.5 billion deal for American-made memory",
 "idioma": "en"
 }
 ],
@@ -1950,21 +1882,6 @@
 }
 ],
 "fuentes_independientes": 2
-},
-{
-"evento": "g-1c193128a4",
-"puntuacion": 8,
-"titulo": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-"resumen": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
-"url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
-"medio": "Reserva Federal",
-"fecha": "2026-12-17T20:30+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [],
-"fuentes_independientes": 1
 },
 {
 "evento": "g-0f92e16de6",
@@ -3819,6 +3736,66 @@
 "fecha": "2026-12-17T23:00+00:00",
 "pre_categoria": null,
 "pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-21c36aae71",
+"puntuacion": 7,
+"titulo": "Anuncio de la Facultad de Ciencias Políticas y Sociología de la Universidad Complutense de Madrid sobre extravío de título universitario.",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - UNIVERSIDADES - Referencia: BOE-B-2026-41547 - KBytes: 196 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41547",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-c9ea408f5e",
+"puntuacion": 7,
+"titulo": "Anuncio de la Comunidad de Regantes de Isso sobre la convocatoria de la Asamblea General Ordinaria.",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2026-41548 - KBytes: 198 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41548",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-472c5cccea",
+"puntuacion": 7,
+"titulo": "Anuncio de la Comunidad de Regantes Santa Bárbara de Macastre sobre convocatoria de Junta.",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2026-41549 - KBytes: 199 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41549",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-43835fbcf2",
+"puntuacion": 7,
+"titulo": "Anuncio de la Comunidad de Regantes de las Villas de Río Antiguo del Iregua sobre convocatoria de Junta.",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - OTROS ENTES - Referencia: BOE-B-2026-41550 - KBytes: 197 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41550",
+"medio": "BOE",
+"fecha": "2026-12-17T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "estatal",
 "paises": [],
 "analisis": false,
 "otras": [],
