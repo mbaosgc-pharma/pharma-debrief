@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-18T23:47+00:00",
-"total_acontecimientos": 2151,
+"actualizado": "2026-12-19T01:21+00:00",
+"total_acontecimientos": 2087,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -346,30 +346,6 @@
 "fuentes_independientes": 2
 },
 {
-"evento": "g-c267776c69",
-"puntuacion": 9,
-"titulo": "El Congreso de EE.UU. anula el veto de Trump a la ley que obliga a publicar los archivos del caso Epstein",
-"resumen": "Republicanos y demócratas unen fuerzas para tumbar el bloqueo del presidente",
-"url": "https://www.lavanguardia.com/internacional/20261217/11710669/trump-veta-sobre-bocina-ley-epstein-obligaba-publicar-archivos-censurados.html",
-"medio": "La Vanguardia",
-"fecha": "2026-12-17T07:02+00:00",
-"pre_categoria": "Política y sociedad",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU."
-],
-"analisis": false,
-"otras": [
-{
-"medio": "El País",
-"url": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
-"titulo": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
-"idioma": "es"
-}
-],
-"fuentes_independientes": 2
-},
-{
 "evento": "g-e52057127a",
 "puntuacion": 9,
 "titulo": "Apple announces $8.5 billion deal with Micron for memory",
@@ -386,6 +362,30 @@
 "medio": "Ars Technica",
 "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
 "titulo": "Apple and Micron announce $8.5 billion deal for American-made memory",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 2
+},
+{
+"evento": "g-6972a63ccd",
+"puntuacion": 8,
+"titulo": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+"resumen": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+"url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+"medio": "BBC News",
+"fecha": "2026-12-18T21:18+00:00",
+"pre_categoria": null,
+"pre_ambito": "internacional",
+"paises": [
+"América Latina"
+],
+"analisis": false,
+"otras": [
+{
+"medio": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss",
+"titulo": "Chile firefighters, forestry workers get long jail terms for fatal arson",
 "idioma": "en"
 }
 ],
