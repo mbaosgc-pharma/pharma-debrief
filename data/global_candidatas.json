@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-19T02:57+00:00",
-"total_acontecimientos": 2032,
+"actualizado": "2026-12-19T03:57+00:00",
+"total_acontecimientos": 1975,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -76,6 +76,31 @@
 }
 ],
 "fuentes_independientes": 3
+},
+{
+"evento": "g-5853f9e48e",
+"puntuacion": 9,
+"titulo": "Trump Floats Potential Meeting With North Korea’s Kim Next Year",
+"resumen": "President Donald Trump said he may meet with North Korean leader Kim Jong Un next year, reiterating his desire to reengage with the reclusive regime while suggesting US troops could exit South Korea if the two countries ",
+"url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-floats-potential-meeting-with-north-korea-s-kim-next-year",
+"medio": "Bloomberg",
+"fecha": "2026-12-18T21:58+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU.",
+"Asia-Pacífico"
+],
+"analisis": false,
+"otras": [
+{
+"medio": "Nikkei Asia",
+"url": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year",
+"titulo": "Trump hints at possible meeting with North Korea's Kim next year",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 2
 },
 {
 "evento": "g-06399a7633",
@@ -1860,28 +1885,6 @@
 "analisis": false,
 "otras": [],
 "fuentes_independientes": 1
-},
-{
-"evento": "g-eaad127ed7",
-"puntuacion": 8,
-"titulo": "New York passes bill targeting Amazon delivery model",
-"resumen": "Legislation backed by mayor Zohran Mamdani will make it mandatory for delivery operators to be licensed",
-"url": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1",
-"medio": "Financial Times",
-"fecha": "2026-12-17T21:25+00:00",
-"pre_categoria": null,
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Supply Chain Dive",
-"url": "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/",
-"titulo": "New York City passes bill tightening oversight on Amazon delivery model",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 2
 },
 {
 "evento": "g-0f92e16de6",
