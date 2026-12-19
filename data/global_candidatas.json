@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-19T07:58+00:00",
+"actualizado": "2026-12-19T08:55+00:00",
 "total_acontecimientos": 1877,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
@@ -44,38 +44,6 @@
 }
 ],
 "fuentes_independientes": 4
-},
-{
-"evento": "g-02b5ad6881",
-"puntuacion": 12,
-"titulo": "Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-"resumen": "Board of Peace officials are optimistic about working with Prime Minister Gadi Eisenkot of Israel on their plans for the Palestinian enclave after he ousted Benjamin Netanyahu from office.",
-"url": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-"medio": "The New York Times",
-"fecha": "2026-12-17T15:03+00:00",
-"pre_categoria": "Geopolítica",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU.",
-"Oriente Medio",
-"África"
-],
-"analisis": false,
-"otras": [
-{
-"medio": "The Guardian",
-"url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
-"titulo": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-"idioma": "en"
-},
-{
-"medio": "BBC News",
-"url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss",
-"titulo": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 3
 },
 {
 "evento": "g-5853f9e48e",
@@ -165,7 +133,7 @@
 "medio": "Europa Press",
 "fecha": "2026-12-18T08:31+00:00",
 "pre_categoria": "Economía",
-"pre_ambito": "europeo",
+"pre_ambito": "estatal",
 "paises": [],
 "analisis": false,
 "otras": [
@@ -372,7 +340,7 @@
 {
 "evento": "g-5c94a414d2",
 "puntuacion": 8,
-"titulo": "Acuerdo de 15 de diciembre de 2026, del Pleno del Consejo General del Poder Judicial, por el que se publica la relación de aspirantes que ingresarán en la Escuela Judicial tras haber superado la primera fase del proceso selectivo convocado por Acuerdo de 29 de octubre de 2025, de la Comisión de Sele",
+"titulo": "Acuerdo de 15 de diciembre de 2026, del Pleno del Consejo General del Poder Judicial, por el que se publica la relación de aspirantes que ingresarán en la Escuela Judicial tras haber superado la primera fase del proceso selectivo convocado por Acuerdo de 29 de octubre de 2025, de la Comisión de Selección prevista en el artículo 305 de la Ley Orgánica del Poder Judicial.",
 "resumen": "II. Autoridades y personal. - B. Oposiciones y concursos - CONSEJO GENERAL DEL PODER JUDICIAL - Carrera Judicial - Referencia: BOE-A-2026-26592 - KBytes: 347 - Páginas: 5",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26592",
 "medio": "BOE",
@@ -419,7 +387,7 @@
 {
 "evento": "g-5d243584b8",
 "puntuacion": 8,
-"titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se publica la Adenda de modificación y prórroga del Convenio entre el Ministerio de Defensa y la Universidad Nacional de Educación a Distancia, para la impartición de títulos de grado a personal de las escalas de suboficiales de ",
+"titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se publica la Adenda de modificación y prórroga del Convenio entre el Ministerio de Defensa y la Universidad Nacional de Educación a Distancia, para la impartición de títulos de grado a personal de las escalas de suboficiales de las Fuerzas Armadas.",
 "resumen": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Convenios - Referencia: BOE-A-2026-26629 - KBytes: 200 - Páginas: 3",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26629",
 "medio": "BOE",
@@ -434,7 +402,7 @@
 {
 "evento": "g-06fd06386c",
 "puntuacion": 8,
-"titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se publica la Adenda de modificación y prórroga del Convenio entre la Agencia Estatal de Administración Digital, la Secretaría de Estado de Función Pública, la Secretaría de Estado de Migraciones, y la Secretaría de Estado de Pol",
+"titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se publica la Adenda de modificación y prórroga del Convenio entre la Agencia Estatal de Administración Digital, la Secretaría de Estado de Función Pública, la Secretaría de Estado de Migraciones, y la Secretaría de Estado de Política Territorial, para el uso y soporte de los servicios digitales y servicio telefónico 060 para el cumplimiento de las previsiones del Real Decreto 316/2026, de 14 de abril, relativo al Reglamento de la Ley Orgánica 4/2000, de 11 de enero, sobre derechos y libertades de los extranjeros en España y su integración social.",
 "resumen": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Convenios - Referencia: BOE-A-2026-26630 - KBytes: 249 - Páginas: 8",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26630",
 "medio": "BOE",
@@ -449,7 +417,7 @@
 {
 "evento": "g-646914f128",
 "puntuacion": 8,
-"titulo": "Resolución de 14 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica la Adenda de prórroga al Convenio entre el Ayuntamiento de Cáceres y la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, para la colaboración en el ámbito de la inserció",
+"titulo": "Resolución de 14 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica la Adenda de prórroga al Convenio entre el Ayuntamiento de Cáceres y la Entidad Estatal de Derecho Público Trabajo Penitenciario y Formación para el Empleo, para la colaboración en el ámbito de la inserción sociolaboral de las personas en situación de privación de libertad.",
 "resumen": "III. Otras disposiciones - MINISTERIO DEL INTERIOR - Convenios - Referencia: BOE-A-2026-26641 - KBytes: 199 - Páginas: 3",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26641",
 "medio": "BOE",
@@ -526,7 +494,7 @@
 {
 "evento": "g-ee12053084",
 "puntuacion": 8,
-"titulo": "Resolución de 10 de diciembre de 2026, de la Presidencia de la Confederación Hidrográfica del Júcar, O. A., por la que se publica el Convenio con el Ayuntamiento de Benagéber, para la elaboración de material científico-divulgativo de caracterización de los municipios afectados por procesos de inunda",
+"titulo": "Resolución de 10 de diciembre de 2026, de la Presidencia de la Confederación Hidrográfica del Júcar, O. A., por la que se publica el Convenio con el Ayuntamiento de Benagéber, para la elaboración de material científico-divulgativo de caracterización de los municipios afectados por procesos de inundación en el ámbito territorial de la Confederación Hidrográfica del Júcar.",
 "resumen": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Convenios - Referencia: BOE-A-2026-26648 - KBytes: 265 - Páginas: 10",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26648",
 "medio": "BOE",
@@ -541,7 +509,7 @@
 {
 "evento": "g-f284b1412f",
 "puntuacion": 8,
-"titulo": "Resolución de 3 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Módulos de almacenamiento de energía \"BESS El Salt\" y \"BESS Helicón\", y parte de su infraestructura de evacuación, en la provincia de Cast",
+"titulo": "Resolución de 3 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Módulos de almacenamiento de energía \"BESS El Salt\" y \"BESS Helicón\", y parte de su infraestructura de evacuación, en la provincia de Castellón».",
 "resumen": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Impacto ambiental - Referencia: BOE-A-2026-26649 - KBytes: 2253 - Páginas: 12",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26649",
 "medio": "BOE",
@@ -556,7 +524,7 @@
 {
 "evento": "g-ac83c81fbd",
 "puntuacion": 8,
-"titulo": "Resolución de 3 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Nueva línea subterránea de media tensión 20 KV múltiple circuito de las líneas Raal-Beniel-Aparecida a CS Raiguero, en las provincias de A",
+"titulo": "Resolución de 3 de diciembre de 2026, de la Dirección General de Calidad y Evaluación Ambiental, por la que se formula informe de impacto ambiental del proyecto «Nueva línea subterránea de media tensión 20 KV múltiple circuito de las líneas Raal-Beniel-Aparecida a CS Raiguero, en las provincias de Alicante y Murcia».",
 "resumen": "III. Otras disposiciones - MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO - Impacto ambiental - Referencia: BOE-A-2026-26650 - KBytes: 1515 - Páginas: 10",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26650",
 "medio": "BOE",
@@ -571,7 +539,7 @@
 {
 "evento": "g-496a750908",
 "puntuacion": 8,
-"titulo": "Resolución de 11 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica la Adenda de modicación del Convenio con la Asociación Española Primera de Socorros Mutuos, sobre la prestación de asistencia sanitaria subvencionada a los emigrantes españoles residentes en Uruguay que ca",
+"titulo": "Resolución de 11 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica la Adenda de modicación del Convenio con la Asociación Española Primera de Socorros Mutuos, sobre la prestación de asistencia sanitaria subvencionada a los emigrantes españoles residentes en Uruguay que carezcan de recursos suficientes.",
 "resumen": "III. Otras disposiciones - MINISTERIO DE INCLUSIÓN, SEGURIDAD SOCIAL Y MIGRACIONES - Convenios - Referencia: BOE-A-2026-26652 - KBytes: 206 - Páginas: 3",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26652",
 "medio": "BOE",
@@ -2403,7 +2371,7 @@
 {
 "medio": "BOE",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26653",
-"titulo": "Resolución de 18 de diciembre de 2026, del Banco de España, por la que se publican los cambios del euro correspondientes al día 18 de diciembre de 2026, publicados por el Banco Central Europeo, que tendrán la consideración de cambios oficiales, de acuerdo con lo dispuesto en el artículo 36 de la Ley",
+"titulo": "Resolución de 18 de diciembre de 2026, del Banco de España, por la que se publican los cambios del euro correspondientes al día 18 de diciembre de 2026, publicados por el Banco Central Europeo, que tendrán la consideración de cambios oficiales, de acuerdo con lo dispuesto en el artículo 36 de la Ley 46/1998, de 17 de diciembre, sobre la Introducción del Euro.",
 "idioma": "es"
 }
 ],
@@ -2815,7 +2783,7 @@
 {
 "evento": "g-f46ffb18fd",
 "puntuacion": 7,
-"titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre el Ministerio de Cultura, el Ministerio de Hacienda y la Fundació Sitges, Festival Internacional de Cinema de Catalunya, para la creación de la Comisión Interadministrativa del Acontecimiento de excep",
+"titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre el Ministerio de Cultura, el Ministerio de Hacienda y la Fundació Sitges, Festival Internacional de Cinema de Catalunya, para la creación de la Comisión Interadministrativa del Acontecimiento de excepcional interés público «60.º aniversario del Festival de Sitges».",
 "resumen": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Convenios - Referencia: BOE-A-2026-26624 - KBytes: 236 - Páginas: 8",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26624",
 "medio": "BOE",
@@ -2830,7 +2798,7 @@
 {
 "evento": "g-346b5cd53a",
 "puntuacion": 7,
-"titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre el Ministerio de Defensa y el Organismo Autónomo Centro Nacional de Información Geográfica, relativo a la formulación de los mecanismos operativos para la comercialización de productos cartográficos y",
+"titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre el Ministerio de Defensa y el Organismo Autónomo Centro Nacional de Información Geográfica, relativo a la formulación de los mecanismos operativos para la comercialización de productos cartográficos y geográficos.",
 "resumen": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Convenios - Referencia: BOE-A-2026-26625 - KBytes: 315 - Páginas: 11",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26625",
 "medio": "BOE",
@@ -2845,7 +2813,7 @@
 {
 "evento": "g-f467e00083",
 "puntuacion": 7,
-"titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y la Autoridad Portuaria de Las Palmas, para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» c",
+"titulo": "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se publica el Convenio entre la Agencia Estatal de Administración Digital y la Autoridad Portuaria de Las Palmas, para la prestación de los servicios asociados a la utilización de la «Gestión Integrada de Servicios de Registro» como aplicación integral de registro.",
 "resumen": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Convenios - Referencia: BOE-A-2026-26628 - KBytes: 262 - Páginas: 11",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26628",
 "medio": "BOE",
@@ -2860,7 +2828,7 @@
 {
 "evento": "g-a5dff74f7b",
 "puntuacion": 7,
-"titulo": "Orden PJC/1371/2026, de 14 de diciembre, por la que se publica el Acuerdo del Consejo de Ministros de 10 de noviembre de 2026, por el que se aprueba el Plan de Contratación Pública Ecológica de la Administración General del Estado, sus Organismos Públicos y la Administración de la Seguridad Social 2",
+"titulo": "Orden PJC/1371/2026, de 14 de diciembre, por la que se publica el Acuerdo del Consejo de Ministros de 10 de noviembre de 2026, por el que se aprueba el Plan de Contratación Pública Ecológica de la Administración General del Estado, sus Organismos Públicos y la Administración de la Seguridad Social 2026-2033.",
 "resumen": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Plan de Contratación Pública Ecológica - Referencia: BOE-A-2026-26631 - KBytes: 511 - Páginas: 36",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26631",
 "medio": "BOE",
@@ -2875,7 +2843,7 @@
 {
 "evento": "g-26f0f36c18",
 "puntuacion": 7,
-"titulo": "Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación de la registradora de la propiedad de Fuenlabrada n.º 3, por la que se suspende la cancelación de una anotación preventiva en virtud de sentencia judici",
+"titulo": "Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la calificación de la registradora de la propiedad de Fuenlabrada n.º 3, por la que se suspende la cancelación de una anotación preventiva en virtud de sentencia judicial.",
 "resumen": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2026-26632 - KBytes: 227 - Páginas: 7",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26632",
 "medio": "BOE",
@@ -2890,7 +2858,7 @@
 {
 "evento": "g-9557ae5d4c",
 "puntuacion": 7,
-"titulo": "Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación negativa emitida por el registrador de la propiedad de Almoradí a inscribir una obra nueva declarada por antigüedad sobre finca constando la ref",
+"titulo": "Resolución de 3 de septiembre de 2026, de la Dirección General de Seguridad Jurídica y Fe Pública, en el recurso interpuesto contra la nota de calificación negativa emitida por el registrador de la propiedad de Almoradí a inscribir una obra nueva declarada por antigüedad sobre finca constando la referencia catastral de la parcela cuya correspondencia se afirma incorporada en el folio real de finca distinta.",
 "resumen": "III. Otras disposiciones - MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES - Recursos - Referencia: BOE-A-2026-26634 - KBytes: 254 - Páginas: 13",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26634",
 "medio": "BOE",
@@ -2905,7 +2873,7 @@
 {
 "evento": "g-447ba52f2d",
 "puntuacion": 7,
-"titulo": "Resolución de 14 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica Adenda de prórroga del Convenio entre la Secretaría General de Instituciones Penitenciarias y la Ciudad de Ceuta, a través del Plan sobre Drogas y otras Conductas Adictivas, en materia de intervención en d",
+"titulo": "Resolución de 14 de diciembre de 2026, de la Secretaría General Técnica, por la que se publica Adenda de prórroga del Convenio entre la Secretaría General de Instituciones Penitenciarias y la Ciudad de Ceuta, a través del Plan sobre Drogas y otras Conductas Adictivas, en materia de intervención en drogodependencias en el Centro Penitenciario de Ceuta.",
 "resumen": "III. Otras disposiciones - MINISTERIO DEL INTERIOR - Ciudad de Ceuta. Convenio - Referencia: BOE-A-2026-26640 - KBytes: 197 - Páginas: 2",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26640",
 "medio": "BOE",
@@ -3305,6 +3273,21 @@
 "titulo": "U.R. SUBASTAS MURCIA",
 "resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE HACIENDA - Referencia: BOE-B-2026-41672 - KBytes: 194 - Páginas: 1",
 "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41672",
+"medio": "BOE",
+"fecha": "2026-12-18T23:00+00:00",
+"pre_categoria": null,
+"pre_ambito": "ccaa",
+"paises": [],
+"analisis": false,
+"otras": [],
+"fuentes_independientes": 1
+},
+{
+"evento": "g-4d2f05cadf",
+"puntuacion": 7,
+"titulo": "U.R. SUBASTAS MURCIA",
+"resumen": "V. Anuncios. - B. Otros anuncios oficiales - MINISTERIO DE HACIENDA - Referencia: BOE-B-2026-41673 - KBytes: 194 - Páginas: 1",
+"url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-41673",
 "medio": "BOE",
 "fecha": "2026-12-18T23:00+00:00",
 "pre_categoria": null,
