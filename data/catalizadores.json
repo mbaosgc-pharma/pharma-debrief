@@ -1,14 +1,6 @@
 {
- "actualizado": "2026-12-18",
+ "actualizado": "2026-12-19",
  "eventos": [
-  {
-   "fecha": "2026-12-18",
-   "tipo": "PDUFA",
-   "t": "CAM2029 (octreotida de liberación prolongada)",
-   "compania": "Camurus",
-   "ticker": "CAMX",
-   "url": "https://catalystalert.io/pdufa"
-  },
   {
    "fecha": "2027-01-03",
    "tipo": "PDUFA",
