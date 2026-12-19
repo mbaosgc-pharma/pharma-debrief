@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-19T08:55+00:00",
-"total_acontecimientos": 1877,
+"actualizado": "2026-12-19T09:52+00:00",
+"total_acontecimientos": 1872,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -44,6 +44,31 @@
 }
 ],
 "fuentes_independientes": 4
+},
+{
+"evento": "g-a980492cf1",
+"puntuacion": 9,
+"titulo": "Trump Threatens to Withdraw Troops From Korea Over Trade Deficit",
+"resumen": "President Donald Trump warned he will pull American troops from South Korea if no deal is reached to address the US trade deficit with the Asian nation, seeking to tie the two countries’ military alliance to their trade ",
+"url": "https://www.bloomberg.com/news/articles/2026-12-18/trump-threatens-to-withdraw-troops-from-korea-over-trade-deficit",
+"medio": "Bloomberg",
+"fecha": "2026-12-18T22:57+00:00",
+"pre_categoria": "Economía",
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU.",
+"Asia-Pacífico"
+],
+"analisis": false,
+"otras": [
+{
+"medio": "Al Jazeera",
+"url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+"titulo": "Trump threatens to pull US troops from South Korea over trade deficit",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 2
 },
 {
 "evento": "g-5853f9e48e",
@@ -133,7 +158,7 @@
 "medio": "Europa Press",
 "fecha": "2026-12-18T08:31+00:00",
 "pre_categoria": "Economía",
-"pre_ambito": "estatal",
+"pre_ambito": "europeo",
 "paises": [],
 "analisis": false,
 "otras": [
@@ -220,30 +245,6 @@
 "fuentes_independientes": 2
 },
 {
-"evento": "g-1791bab7d7",
-"puntuacion": 9,
-"titulo": "BOJ Live News: Japan Raises Rates, Most Hikes Since 1989",
-"resumen": "",
-"url": "https://www.bloomberg.com/news/live-blog/2026-12-18/bank-of-japan-monetary-policy-decision",
-"medio": "Bloomberg",
-"fecha": "2026-12-18T02:17+00:00",
-"pre_categoria": "Economía",
-"pre_ambito": "internacional",
-"paises": [
-"Japón"
-],
-"analisis": false,
-"otras": [
-{
-"medio": "Nikkei Asia",
-"url": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989",
-"titulo": "BOJ raises rates to 1.5%; most hikes in a single year since 1989",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 2
-},
-{
 "evento": "g-998bd9528a",
 "puntuacion": 9,
 "titulo": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
@@ -287,6 +288,36 @@
 "medio": "Al Jazeera",
 "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
 "titulo": "UK mosques warned to stay vigilant after bomb threats: What we know",
+"idioma": "en"
+}
+],
+"fuentes_independientes": 2
+},
+{
+"evento": "g-30aa7c598f",
+"puntuacion": 9,
+"titulo": "What to expect in Andy Burnham’s 10-year plan",
+"resumen": "The prime minister will unveil his long-awaited blueprint, and is expected to have plans for housing, energy, AI and ties with Europe Andy Burnham’s 10-year plan is coming, and just before Christmas as promised. The prim",
+"url": "https://www.theguardian.com/politics/2026/dec/16/what-to-expect-in-andy-burnhams-10-year-plan",
+"medio": "The Guardian",
+"fecha": "2026-12-16T22:30+00:00",
+"pre_categoria": "Geopolítica",
+"pre_ambito": "internacional",
+"paises": [
+"Reino Unido"
+],
+"analisis": false,
+"otras": [
+{
+"medio": "BBC News",
+"url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+"titulo": "What we know about Andy Burnham's 10-year plan",
+"idioma": "en"
+},
+{
+"medio": "Financial Times",
+"url": "https://www.ft.com/content/872b6dca-254b-4419-82b8-5507304642a2?syn-25a6b1a6=1",
+"titulo": "What’s in Burnham’s 10-year plan?",
 "idioma": "en"
 }
 ],
@@ -2322,28 +2353,6 @@
 "medio": "Ars Technica",
 "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
 "titulo": "Anthropic wants to solve biology. It needs scientists’ help.",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 2
-},
-{
-"evento": "g-30aa7c598f",
-"puntuacion": 8,
-"titulo": "What we know about Andy Burnham's 10-year plan",
-"resumen": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\".",
-"url": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
-"medio": "BBC News",
-"fecha": "2026-12-17T07:10+00:00",
-"pre_categoria": null,
-"pre_ambito": "internacional",
-"paises": [],
-"analisis": false,
-"otras": [
-{
-"medio": "Financial Times",
-"url": "https://www.ft.com/content/872b6dca-254b-4419-82b8-5507304642a2?syn-25a6b1a6=1",
-"titulo": "What’s in Burnham’s 10-year plan?",
 "idioma": "en"
 }
 ],
