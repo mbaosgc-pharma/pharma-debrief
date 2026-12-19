@@ -1,6 +1,6 @@
 {
-"actualizado": "2026-12-19T09:52+00:00",
-"total_acontecimientos": 1872,
+"actualizado": "2026-12-19T10:50+00:00",
+"total_acontecimientos": 1802,
 "nota": "Para la redacción de Global: los 200 acontecimientos con más señales (fuentes independientes, prioridad e institucionales) de las últimas 30 h que aún no se han publicado. La puntuación NO es la relevancia editorial: la decide la redacción. Cubre todas las regiones, no solo EE. UU. y Europa.",
 "candidatas": [
 {
@@ -319,6 +319,30 @@
 "url": "https://www.ft.com/content/872b6dca-254b-4419-82b8-5507304642a2?syn-25a6b1a6=1",
 "titulo": "What’s in Burnham’s 10-year plan?",
 "idioma": "en"
+}
+],
+"fuentes_independientes": 2
+},
+{
+"evento": "g-a7940068dd",
+"puntuacion": 8,
+"titulo": "Un juez de EE.UU. reconoce la inmunidad de Delcy Rodríguez y desestima una demanda por torturas",
+"resumen": "La demanda fue presentada por tres ciudadanos estadounidenses, quienes denunciaron haber sido secuestrados y mantenidos como rehenes durante casi dos años por el Gobierno de Nicolás Maduro",
+"url": "https://www.lavanguardia.com/internacional/20261219/11712684/juez-ee-uu-reconoce-inmunidad-delcy-rodriguez-desestima-demanda-torturas.html",
+"medio": "La Vanguardia",
+"fecha": "2026-12-19T06:35+00:00",
+"pre_categoria": null,
+"pre_ambito": "internacional",
+"paises": [
+"EE. UU."
+],
+"analisis": false,
+"otras": [
+{
+"medio": "El País",
+"url": "https://elpais.com/internacional/2026-12-19/un-juez-de-ee-uu-reconoce-la-inmunidad-de-delcy-rodriguez-y-desestima-una-demanda-por-torturas.html",
+"titulo": "Un juez de EE UU reconoce la inmunidad de Delcy Rodríguez y desestima una demanda por torturas",
+"idioma": "es"
 }
 ],
 "fuentes_independientes": 2
@@ -2234,31 +2258,6 @@
 "analisis": false,
 "otras": [],
 "fuentes_independientes": 1
-},
-{
-"evento": "g-a311e30e72",
-"puntuacion": 8,
-"titulo": "South Korea approves US$7.6 billion for Texas power plant ahead of Trump talks",
-"resumen": "The South Korean government has approved the transfer of US$7.6 billion to the United ‌States for a project to build a power plant in Texas, the industry ministry said on Friday. The decision to transfer the funds follow",
-"url": "https://www.scmp.com/news/asia/east-asia/article/3378559/south-korea-approves-us76-billion-texas-power-plant-ahead-trump-talks",
-"medio": "South China Morning Post",
-"fecha": "2026-12-18T03:54+00:00",
-"pre_categoria": "Empresas",
-"pre_ambito": "internacional",
-"paises": [
-"EE. UU.",
-"Asia-Pacífico"
-],
-"analisis": false,
-"otras": [
-{
-"medio": "Nikkei Asia",
-"url": "https://asia.nikkei.com/politics/international-relations/south-korea-approves-7.6bn-for-texas-power-plant-ahead-of-lee-trump-talks",
-"titulo": "South Korea approves $7.6bn for Texas power plant ahead of Lee-Trump talks",
-"idioma": "en"
-}
-],
-"fuentes_independientes": 2
 },
 {
 "evento": "g-90afb0e2be",
